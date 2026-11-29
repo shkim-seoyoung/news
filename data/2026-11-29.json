@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29T06:47:20.942529+09:00",
-  "article_count": 3,
+  "updated_at": "2026-11-29T11:47:24.689788+09:00",
+  "article_count": 6,
   "ai_enabled": true,
   "articles": [
     {
@@ -114,6 +114,115 @@
       "integration_signature": "4aba7f90c9b0f856",
       "image_url": "",
       "persistent_event_id": "b9b7166ece9ea838"
+    },
+    {
+      "id": "870c585b4f8a7d",
+      "title": "미 USTR '韓 자동차 과잉생산' 주장…공식 통계와 정반대 : 국제 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MdFlZanZQRFlDSjhwVFdWYXpnUTM5RE5GYzZIV0x6bW9nN1czQ2dwNkhWS1hEekpMeG9hQUFfdVYxOFhtME9RckxnMA?oc=5",
+      "source": "재경일보",
+      "published": "2026-11-29T06:00:00+09:00",
+      "category": "자동차",
+      "description": "미 USTR '韓 자동차 과잉생산' 주장…공식 통계와 정반대 : 국제 재경일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 75,
+      "event_cluster": "batch0-n003",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "미국 무역대표부(USTR)가 제기한 한국 자동차 과잉생산 주장이 실제 공식 통계와 배치된다는 지적이 제기되었다. 이는 양국 간 무역 갈등 및 통계 해석의 차이를 보여주는 사례로 평가된다.",
+      "impact": "미국의 한국 자동차 산업에 대한 인식과 통계 해석 차이는 향후 무역 협상 및 관세 정책 결정 과정에서 변수로 작용할 수 있음.",
+      "importance": "보통",
+      "detail": {
+        "background": "미 USTR의 한국 자동차 산업 과잉생산 주장과 이에 대한 반론.",
+        "key_points": [
+          "미 USTR의 한국 자동차 과잉생산 주장",
+          "공식 통계와 상충되는 주장 제기"
+        ],
+        "what_to_watch": "미국 정부의 향후 통상 압박 수위 및 관련 통계에 대한 양측의 추가 입장.",
+        "fact_check": "원문 발췌 없음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "ceed046b4fd3f18e",
+      "image_url": "",
+      "persistent_event_id": "b39083172e78717c"
+    },
+    {
+      "id": "29b5954e490518",
+      "title": "현대글로비스, BYD·노르웨이 공세에 ‘긴축 압박’ 거세져 - 뉴스프리존",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pQmVSVWlRdm9uYk1DOE5QaFBNMU41dVFEV195cl9NNkNFWnlDVTN2T21UeHl3SnpYWjd2NHl2cExlbTE2aWU0UXFSa0E0YktmMTVraGZxbzdnd3UzTldEMElzcXM3Q0VKVlBlSDJUeHdaUHPSAXdBVV95cUxPc0hFSjRQQzRFNXo2RGZHaFM5NjllWVM5d2EyY0VVcnBNNGwtU3EwOFY4NmxTbTFrOWR2M0JfVGR3Rms5VVFhV0EzQ1BxVmZkV1FPTHgtdjNGTTZGam5UbERYNG5SbUVBN2ttb3lFVVVTeTY5RVhKRQ?oc=5",
+      "source": "뉴스프리존",
+      "published": "2026-11-27T13:14:52+09:00",
+      "category": "CKD·물류",
+      "description": "현대글로비스, BYD·노르웨이 공세에 ‘긴축 압박’ 거세져 뉴스프리존",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 75,
+      "event_cluster": "batch0-n015",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "BYD의 유럽 시장 공세와 노르웨이 등 주요 시장의 경쟁 심화로 인해 현대글로비스의 물류 사업 환경에 긴축 압박이 가중되고 있습니다. 시장 경쟁 변화에 따른 물류 전략 재편 가능성이 제기됩니다.",
+      "impact": "글로벌 완성차 물류 시장의 경쟁 심화는 현대글로비스의 운송 효율성 제고 및 비용 절감 압박으로 이어질 수 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "중국 전기차 업체 BYD의 유럽 진출 가속화가 기존 완성차 물류 및 공급망에 미치는 영향이 주목받고 있습니다.",
+        "key_points": [
+          "BYD의 유럽 시장 공세 강화",
+          "노르웨이 등 주요 시장 내 경쟁 심화",
+          "현대글로비스의 긴축 경영 압박 증대"
+        ],
+        "what_to_watch": "BYD의 물류 파트너십 변화 및 현대글로비스의 대응 전략.",
+        "fact_check": "RSS 기반 정보로, 구체적인 물류 계약 변경이나 수치적 근거는 확인되지 않음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "0099dd4c2d4eb072",
+      "image_url": "",
+      "persistent_event_id": "171da31df476e76a"
+    },
+    {
+      "id": "f5cdc664d040f7",
+      "title": "ECB Survey: One-year inflation expectations accelerate to 3.5% in October - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcGZCZkc0QUFycVZKc015UFg0NnpENllxTjZOajNyeHdpdDl5dUdyUmlaTGRjdmRLSHNlMU9idHRuUjJ4RFhwMXJjUTlPSHR6cTluY19COUVRR2RIajhVVlhtNGc3NjZzYTdEajhqQW5ONF8zNUNKbGxyaTFPckFmaFZoTmhIYjhyaDlvbUZHOVJGX0o2bDlGRi1oc1kxak5EWm1VbGtuVG9qNXpKRmw0Z28yczdETEwyU3FNTE5uRk41Z0g3ZGdQU3pIeUZNc19KZ1E?oc=5",
+      "source": "tmgm.com",
+      "published": "2026-11-27T18:14:31+09:00",
+      "category": "경제·금융",
+      "description": "ECB Survey: One-year inflation expectations accelerate to 3.5% in October tmgm.com",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n009",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "유럽중앙은행(ECB)의 10월 설문조사 결과, 1년 기대 인플레이션이 3.5%로 상승했습니다. 이는 유럽 내 물가 상승 압력이 여전히 높음을 시사합니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "ECB의 정기적인 인플레이션 기대치 조사 결과입니다.",
+        "key_points": [
+          "10월 1년 기대 인플레이션 3.5% 기록",
+          "유럽 내 물가 상승 압력 지속"
+        ],
+        "what_to_watch": "ECB의 향후 금리 정책 및 유럽 내 소비 심리 변화.",
+        "fact_check": "ECB 설문조사 결과에 기반한 경제 지표 정보임."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "7aef348c7e7ef705",
+      "image_url": "",
+      "persistent_event_id": "9aca4522339fd1c8"
     }
   ]
 }
