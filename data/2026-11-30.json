@@ -1,0 +1,176 @@
+{
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T06:47:20.818424+09:00",
+  "article_count": 4,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "697ea640e3babd",
+      "title": "현대글로비스, 세계 최대 자동차 운반선 '글로비스 나비스' 도입 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RUldxY2lRNnZvNk82ZTIzMHJXZnpfYWFOdnZOeVplWlVKdXBfWHlCTGtnbnVXRXBBb1pMOTRkNElfbzBxZ3dCR21LbVQ2eFktWXVVYlNsai1tMVRxZ0E3YUpjc05wd3VYTGN4TFh30gFzQVVfeXFMTVJYeUV5UlRSbFlOUUxULWtpS1NleHlLZlRGMWJKQnBkZFlobDAwUjRtcnlYUDBpVXVtQklwRWVYeFdDenRwNmtaUE1vVTYzdXB6WnhFZkRTZE5ncjdzU3NjX2xwZGJoaXNsRTlvRHNZQmYxYw?oc=5",
+      "source": "한국일보",
+      "published": "2026-11-29T12:55:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "현대글로비스, 세계 최대 자동차 운반선 '글로비스 나비스' 도입 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n011",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "현대글로비스가 세계 최대 규모의 자동차 운반선(PCTC)인 '글로비스 나비스'호를 도입했습니다. 해당 선박은 대규모 완성차 수송 효율을 높여 글로벌 물류 경쟁력을 강화할 것으로 기대됩니다.",
+      "impact": "완성차 해상 운송 효율성 증대 및 글로벌 물류 네트워크의 수송 능력 확대에 기여할 것으로 보입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "글로벌 완성차 물동량 증가에 대응하기 위한 현대글로비스의 선대 확충 전략의 일환입니다.",
+        "key_points": [
+          "세계 최대 규모의 자동차 운반선 도입",
+          "글로벌 완성차 해상 운송 역량 강화"
+        ],
+        "what_to_watch": "신규 선박 투입에 따른 주요 노선별 수송 효율 및 물류 비용 절감 효과.",
+        "fact_check": "선박의 구체적인 제원 및 투입 노선은 추가 확인 필요."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "bafaed3db8db13c3",
+      "image_url": "",
+      "persistent_event_id": "c781c1e38dedda8a"
+    },
+    {
+      "id": "a8ae2981c54f51",
+      "title": "Beyond the chip shortage: AI reshapes automotive supply chains - ITLN",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONFM3eGJBajFPV09UT3dEaGIwMHY4SUljWGRrNmQycG1DdGdjXzhDQUp4ang1blUyb0lhM0EtMEhRWlNUenVFRUQ0akVJLXh0ZVJvM2cxbEgwcGVIS1JuUUFPY3YtNDB0VzFOVzFtbHcwU3hUUDlsUWRTOUl1c2hVTFdFUVlqd2FieXJGb2hJOEpSU3hpTGNnNkFDOXpBdzZvRC1NNtIBqgFBVV95cUxNdlJPZURPYXVWZnNuMmxIQk9IaWdrbEh1VFh1bXVrSlY2X3laMnBlU2cwTVZFcUNyLWxBbFlNVjVaRzBVRlVNYTlDY1gyaHFJZjJiellyLW85TlBzbWx4SEdhelhOdWtyREFiMXBnTm9IWVBmQ1pveFFxT2RKdVl6WnFUbC0tcS1GYl90Sk5acGNDVFZLMVZOYWp5eFhxYXVMeXVRZ1BvcHZRZw?oc=5",
+      "source": "ITLN",
+      "published": "2026-11-28T20:48:02+09:00",
+      "category": "CKD·물류",
+      "description": "Beyond the chip shortage: AI reshapes automotive supply chains ITLN",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 75,
+      "event_cluster": "batch0-n018",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "반도체 부족 사태 이후 자동차 공급망이 AI 기술을 중심으로 재편되고 있습니다. AI는 물류 최적화와 생산 효율성을 높이는 핵심 동력으로 부상했습니다.",
+      "impact": "자동차 산업 전반의 디지털 전환 및 공급망 관리 효율화가 가속화될 것으로 예상됩니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "글로벌 자동차 산업이 반도체 수급난을 겪은 후, 공급망 리스크 관리를 위해 AI 도입을 확대하는 추세입니다.",
+        "key_points": [
+          "AI를 통한 자동차 공급망 재편",
+          "물류 및 생산 효율성 제고",
+          "디지털 전환을 통한 리스크 관리"
+        ],
+        "what_to_watch": "AI 기술 도입이 실제 물류 및 생산 현장에 적용되는 구체적인 사례.",
+        "fact_check": "AI 도입이 공급망에 미치는 정량적 효과에 대한 데이터 확인 필요."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "704d4fd7932c8b0f",
+      "image_url": "",
+      "persistent_event_id": "84bab29ce868dc7a"
+    },
+    {
+      "id": "3b15d44274d917",
+      "title": "국민성장펀드, 현대차 새만금 AI 사업에 2.2조원 지원⋯누적 28.2조원 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiWV9VYzJSbndFeHFnWEI2aC1JTlN0MnU3WGJqcEZYUnNoQU13b05PaDl3QnEtMDVpQ0JKamlWTFVXaFpaVTFoVjNHcGdXOVNta2lCNA?oc=5",
+      "source": "이투데이",
+      "published": "2026-11-29T12:00:00+09:00",
+      "category": "자동차",
+      "description": "국민성장펀드, 현대차 새만금 AI 사업에 2.2조원 지원⋯누적 28.2조원 이투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 70,
+      "event_cluster": "batch0-n007",
+      "related_articles": [
+        {
+          "title": "국민성장펀드, 현대차·대한항공·두산 등 4.3조원 지원…미래사업 속도 - 디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM0xSbVpVWElESjJoemd1SkNqa3BGSFFvWWF3T0d0bGtlWWR0OEZYeU5wRjFkMnBLUnludEU2dlg0UEdGSTRZSmxJV1hyYXkwMnUwWU1qSWtvM1BaQVM4MlVFNUI?oc=5",
+          "source": "디지털데일리",
+          "published": "2026-11-29T17:24:55+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차 GPU 2만장·대한항공 무인기…국민성장펀드 4.3조 승인 - 조세일보",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XdEJtcjkxUjVBWFdQZFlIb01qZHcydEVGQWhjS3Vva2J5eG1CdTB3S3JtQ2hEUy1WVFhxRjN3Y1lJR191S0poTVhOM2V4M0VnMXF4VjVheXEzWXlvVzRSbFJ1OVlqNVp4VkMzdjRXYmk0VExF?oc=5",
+          "source": "조세일보",
+          "published": "2026-11-29T12:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "국민성장펀드, 현대차 GPU 등에 4.3조 자금지원 - 서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uSTZrYkpKNFpkTnpWNW1vVTlucXhtZnNEYmFjWXlmMC05clBKYW1Bc0NBbjdTSWVrVzlMLUhjZDhpcG1DTU9WelZGREVHc1FZcmfSAVNBVV95cUxPM3p2ZkpVMjhQTVVrUEVYTDMzT0YtOUxzZ3dGTXo1RWhQRS1nckpiX1BOTnA3T2lieXZZUnQ1dzhLX1FGRnc1ZjRVUUxGdUNqcEZSMA?oc=5",
+          "source": "서울경제",
+          "published": "2026-11-29T15:38:07+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "국민성장펀드가 현대차의 새만금 AI 사업 및 GPU 도입을 포함한 미래 사업에 총 4.3조 원 규모의 자금 지원을 승인했다. 이번 지원을 통해 현대차는 AI 인프라 확충과 미래 모빌리티 기술 고도화에 속도를 낼 전망이다.",
+      "impact": "현대차의 AI 인프라 및 미래 사업 투자 확대는 향후 자율주행 및 스마트 팩토리 고도화와 연계될 가능성이 있으며, 관련 설비 도입에 따른 물류 및 공급망 관리 전략 변화를 주시할 필요가 있다.",
+      "importance": "높음",
+      "detail": {
+        "background": "국민성장펀드는 국내 기업의 미래 성장 동력 확보를 위해 대규모 자금을 지원하는 정책 금융 프로그램임.",
+        "key_points": [
+          "국민성장펀드, 현대차·대한항공·두산 등 미래 사업에 총 4.3조 원 지원 승인",
+          "현대차, AI 연산용 GPU 2만 장 도입 등 AI 인프라 구축 가속화",
+          "새만금 AI 사업 등 현대차의 미래 모빌리티 전략에 자금 투입"
+        ],
+        "what_to_watch": "현대차의 AI 인프라 구축이 실제 생산 현장(스마트 팩토리) 및 CKD 물류 최적화에 미치는 영향",
+        "fact_check": "현대차에 대한 구체적인 지원 금액과 GPU 도입 수량은 보도마다 차이가 있어 확인 필요"
+      },
+      "source_comparison": "이투데이는 현대차 지원액을 2.2조 원으로 보도했으나, 디지털데일리·조세일보·서울경제는 전체 펀드 지원액 4.3조 원 중 현대차를 포함한 주요 기업 지원 규모를 종합적으로 다루며 현대차의 GPU 2만 장 도입 사실을 구체적으로 언급함.",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "2011830b3ae06b31",
+      "image_url": "",
+      "persistent_event_id": "cf3f974bc0298462"
+    },
+    {
+      "id": "f6c72721f22cef",
+      "title": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\" | - 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2c1hjdEZYUmdJU3owR0V6MGFOYVo1V2FRc2ZTN0E0MUk4aWt3NEM4NkZSWXRTbWdCQ3VyUWZ1emNLdlFISzN6b2MxOWswclpvTnhJaFBmSElXX29EaUk3eWJpSmZWRUc0d09ZelNxV25QbERo?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-11-29T18:37:30+09:00",
+      "category": "정치·정책",
+      "description": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\" | 연합인포맥스",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 55,
+      "event_cluster": "batch0-n005",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "李대통령이 미국의 반도체 과잉생산론에 대해 \"모르고 한 소리가 아닐 것\"이라며 신중한 입장을 밝혔다. 이는 글로벌 반도체 공급망 이슈와 관련한 정부 차원의 대응 기조를 시사한다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "미국의 반도체 정책은 글로벌 공급망 재편의 핵심이며, 국내 산업계에 미치는 영향이 매우 큼.",
+        "key_points": [
+          "李대통령, 미국의 반도체 과잉생산론에 대한 견해 표명",
+          "글로벌 반도체 공급망 이슈에 대한 정부의 전략적 대응 필요성",
+          "반도체 정책 변화가 국내 자동차 산업에 미칠 파급력"
+        ],
+        "what_to_watch": "미국의 반도체 관련 정책 변화 및 국내 자동차 산업 공급망에 미치는 영향",
+        "fact_check": "발언의 구체적 맥락과 향후 정부의 후속 조치 확인"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "2e31887f5e8ccd10",
+      "image_url": "",
+      "persistent_event_id": "96a3fd956fd8e3ec"
+    }
+  ]
+}
