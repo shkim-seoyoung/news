@@ -311,7 +311,14 @@
       "section": "일반 뉴스",
       "editorial_score_ai": 55,
       "event_cluster": "batch0-n005",
-      "related_articles": [],
+      "related_articles": [
+        {
+          "title": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\" - KB Think",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QZGFZckhUWnNGS2xxR2ZfM2swWUZ1Tkh1VHQ4cldINldNWXZ4cWhHWDdIeVgyamJHRVZMRzh6UnBSRmZyTV92SGRLT2xtTFQ4LXdrNkh3bjM3eDIxZUItR040ZXdEcnhadFRGWWFJVUZ3Zw?oc=5",
+          "source": "KB Think",
+          "published": "2026-11-29T18:33:49+09:00"
+        }
+      ],
       "content_status": "rss_only",
       "summary": "李대통령이 미국의 반도체 과잉생산론에 대해 \"모르고 한 소리가 아닐 것\"이라며 신중한 입장을 밝혔다. 이는 글로벌 반도체 공급망 이슈와 관련한 정부 차원의 대응 기조를 시사한다.",
       "impact": "",
@@ -1325,6 +1332,637 @@
       "published": "2026-11-28T07:08:17+09:00",
       "category": "경제·금융",
       "description": "1866조에서 1664조로…코스피 19% 빠지자 국민연금 202조 ‘순삭’ 서울신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "dc539539a9b4ce",
+      "title": "[11/30 미국금리와 서민경제] 코스피 5,000선 회복…소비 4.2% 감소·월세 비중 68.6%, 살림은 팍팍 - 전국시민의소리",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxcHE0RVE3VmxMZlNIZVh2Wjc5XzYzODBLZTZpa2FVdEpqd3dxWlJNMmwzanZ0U1RZd2x2SWFGaDhiM3ZiN2ZhM0p0WG1lYUQtSndQczZBRW9sdUF6NHdCcVo5ZkpucmNVaWJYZQ?oc=5",
+      "source": "전국시민의소리",
+      "published": "2026-11-30T11:23:51+09:00",
+      "category": "경제·금융",
+      "description": "[11/30 미국금리와 서민경제] 코스피 5,000선 회복…소비 4.2% 감소·월세 비중 68.6%, 살림은 팍팍 전국시민의소리",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b7b81426ce6fef",
+      "title": "스페인 차기총리 유력 페이호…자수성가한 관료 출신 리더 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UZFlqeWZVWTkxbGlFaGpUTDhnWkxNc3poRWlOc1QzbXQ5RXk3UUs0QWRjeTYzR3lHUUhoY2swQkMwSXM1ekhNSjYtTmJ6d1hYY2hyd18wYWF4Wk3SAWBBVV95cUxOcS1jNlZKSUVETDhCcnFPZG1WRWVrRmt0S2s5ZHhTMGFXR1NhMDFUaUNwZktJZW1JU252TURDR2t1TnFkbDU2OUU3WEVrRW8xWnBPRC03Zks2dVo2WnRqTTI?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-11-30T11:09:44+09:00",
+      "category": "정치·정책",
+      "description": "스페인 차기총리 유력 페이호…자수성가한 관료 출신 리더 연합뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "aea773e022419a",
+      "title": "허은아, 청와대 떠나 정치 현장 복귀…“이재명 정부 성공과 국민통합에 힘 보탤 것” - 시사의창",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ncE9vdkl2MmlMNEp4cUQ2OE90NUhxa1hwQXdXR0F2dEgwemZ5Y2tqQXJ0eXRqR19RenMybWtoeS1OLTFCNzBMYjBqTDlhQUNncm5zMA?oc=5",
+      "source": "시사의창",
+      "published": "2026-11-30T11:06:32+09:00",
+      "category": "정치·정책",
+      "description": "허은아, 청와대 떠나 정치 현장 복귀…“이재명 정부 성공과 국민통합에 힘 보탤 것” 시사의창",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "917a67d905aa62",
+      "title": "국민성장펀드, 현대차 AI 인프라에 2.2조 투입…두산·대한항공도 수혈 - 뉴스포스트",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiejdIMmlXVmRXV3U4ZWluOHBBY0NiMndhN2YwTURLUEV3OFlVUHhiTlVMWDRNeThyS01ucmJTYU5IdGQyYWNyQ0pxeUpTOUZYeExPeWZZZjVBb0xiTjBMSjIxa2xpRmJY?oc=5",
+      "source": "뉴스포스트",
+      "published": "2026-11-30T11:05:06+09:00",
+      "category": "자동차",
+      "description": "국민성장펀드, 현대차 AI 인프라에 2.2조 투입…두산·대한항공도 수혈 뉴스포스트",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 75,
+      "event_cluster": "batch0-n001",
+      "related_articles": [
+        {
+          "title": "현대차 GPU 2만장·대한항공 무인기…국민성장펀드 4.3조 승인 - 조세일보",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XdEJtcjkxUjVBWFdQZFlIb01qZHcydEVGQWhjS3Vva2J5eG1CdTB3S3JtQ2hEUy1WVFhxRjN3Y1lJR191S0poTVhOM2V4M0VnMXF4VjVheXEzWXlvVzRSbFJ1OVlqNVp4VkMzdjRXYmk0VExF?oc=5",
+          "source": "조세일보",
+          "published": "2026-11-29T12:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "국민성장펀드, 현대차 GPU 등에 4.3조 자금지원 - 서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uSTZrYkpKNFpkTnpWNW1vVTlucXhtZnNEYmFjWXlmMC05clBKYW1Bc0NBbjdTSWVrVzlMLUhjZDhpcG1DTU9WelZGREVHc1FZcmfSAVNBVV95cUxPM3p2ZkpVMjhQTVVrUEVYTDMzT0YtOUxzZ3dGTXo1RWhQRS1nckpiX1BOTnA3T2lieXZZUnQ1dzhLX1FGRnc1ZjRVUUxGdUNqcEZSMA?oc=5",
+          "source": "서울경제",
+          "published": "2026-11-29T15:38:07+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "국민성장펀드가 현대차의 AI 인프라 구축을 위해 2.2조 원을 포함한 총 4.3조 원 규모의 자금 지원을 승인했다. 현대차는 이를 통해 GPU 2만 장을 확보하는 등 AI 인프라를 대폭 확충할 계획이다.",
+      "impact": "현대차의 AI 인프라 투자는 자율주행 및 스마트 팩토리 고도화의 기반이 되며, 향후 생산 효율성 및 기술 경쟁력 강화에 기여할 것으로 전망된다.",
+      "importance": "높음",
+      "detail": {
+        "background": "국민성장펀드를 통한 국내 주요 기업의 AI 및 미래 기술 인프라 투자 지원.",
+        "key_points": [
+          "국민성장펀드 총 4.3조 원 자금 지원 승인",
+          "현대차 AI 인프라 구축에 2.2조 원 투입",
+          "현대차 GPU 2만 장 확보 계획"
+        ],
+        "what_to_watch": "현대차의 AI 인프라 구축이 실제 생산 현장 및 자율주행 기술 개발에 미치는 실질적 진척도.",
+        "fact_check": "RSS 정보 기반으로 작성되었으며 원문 발췌 없음."
+      },
+      "source_comparison": "뉴스포스트는 현대차 2.2조 투입을 강조한 반면, 조세일보와 서울경제는 총 4.3조 규모의 펀드 승인과 현대차의 GPU 2만 장 확보 사실을 구체적으로 보도함.",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "2c612afbc113e6ae",
+      "image_url": "",
+      "persistent_event_id": "4f0cdea49e158fb2"
+    },
+    {
+      "id": "80eee3dfa1ddce",
+      "title": "'4% 성장률'의 착시와 '삼전닉스'의 눈물...고금리·강달러 파고 넘는 연말 '... - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPenJ4RXl5RE1KdXQtMld3WUxzLTJwbXd0WlE5U2lFRmFyTzJBdUU3bDY1UXVWOVVsdHBxbE1hQTVTOFotQVFIeVJNWGdhX2kxUjZxa2NMUUxSTDRtSTFYblUwaDh2bF91Y0Vvcmx1bnBVQnpCMmNNTGJMaG1ZekI3WQ?oc=5",
+      "source": "이데일리",
+      "published": "2026-11-30T11:01:21+09:00",
+      "category": "경제·금융",
+      "description": "'4% 성장률'의 착시와 '삼전닉스'의 눈물...고금리·강달러 파고 넘는 연말 '... 이데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e2372878d21d91",
+      "title": "청와대, 김정은 방중에 \"中정부와 긴밀히 소통 중...변화 예의주시\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSWtCMHo1UUxuTVpZQVV1X2ZZQnJwTENrZHlxSGUyRkh6eTE3UERxT3M2SVpGWUFWRUxrTjVMUWZpNXZabUR5dlAxVGVZbUFfMHJScFhOMlE2T25DaG1fY0Z5aDVEYkpRR3NXQkVn0gFzQVVfeXFMUGhEN0tVLVAyb0N1M0syRzFiZDVOSVYyczRORUNxV01XYzhQTG5FQWNER0NzSUxjdmpGY25xTVUyZk9XLU1DRHlSVllmX0d6dmxfWFMzWVJvQzdBWVI0Y0xqUUNxZGl3QVpRSXZWVDlzTlRyWQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-11-30T10:44:00+09:00",
+      "category": "정치·정책",
+      "description": "청와대, 김정은 방중에 \"中정부와 긴밀히 소통 중...변화 예의주시\" 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6bbff5a1521945",
+      "title": "LG엔솔, 600GW 수주 앞세웠지만···美 수율·순손실 ‘현실의 벽’ - 뉴스프리존",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zc3dUSmpVUTJKMUduVUxtaVYyZmk3V2x0V3loUUFOeDNCbFd4eUJtNnBlNnVkOXplMUhjZ3VZVEtWVW1LMm5QS3NsSDkwZ1BENjFTblBLTklZMTFYUFVGc3ZmZ2FXb2dpNWVtc0VKNGVDcHfSAXdBVV95cUxPeE4xSktTQ3VyVkRiRUlITzlSRVVKMGxkeG1MbUdrazdraDhSQk1RV0FNVEp5d1FyVWpQbUZibWI0RDVMOU5hWF84Z2FFXzZCc2RtemQ5cW1KelFDenoyNTRyU05jbW1sU3hHQzRmZ0J3ZUVkNmdacw?oc=5",
+      "source": "뉴스프리존",
+      "published": "2026-11-30T10:32:16+09:00",
+      "category": "스크랩 추적",
+      "description": "LG엔솔, 600GW 수주 앞세웠지만···美 수율·순손실 ‘현실의 벽’ 뉴스프리존",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "18731e1acbdde8",
+      "title": "포천시 ‘천황’ 대추, 대한민국 대표과일 선발대회 최우수상 수상 - 포천신문",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96MFdKSTVHUXhrbEFDSFppUkg2T0hLNG5ZeE5QUEhWbDIxOHZyMHdzUDVDbmVkcFRSZzFmdjNVOEJSRGYyME9oTENaNDlWYnc?oc=5",
+      "source": "포천신문",
+      "published": "2026-11-30T10:27:28+09:00",
+      "category": "국내 주요 사건",
+      "description": "포천시 ‘천황’ 대추, 대한민국 대표과일 선발대회 최우수상 수상 포천신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e35d6c465dc0ef",
+      "title": "[환율 전망] 배당은 해피 엔딩? 아직 남은 쿠키 영상 - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kMGQxY2UzZDJVU09ZZE4tdk4zLTNVbk52SmZZMkYxTGF6VFVKOWp3c2g3V0Fhd3FNWGV2ZlZtbE9jbHBHVGxkN0JEMmEwZFZmYk5mREpHOWJHWUo3dGtFdQ?oc=5",
+      "source": "KB Think",
+      "published": "2026-11-30T10:21:43+09:00",
+      "category": "경제·금융",
+      "description": "[환율 전망] 배당은 해피 엔딩? 아직 남은 쿠키 영상 KB Think",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3eefca71549da9",
+      "title": "도쿄 외환시장, 엔화 환율 1달러=159엔대 중반 하락 출발… 우에다 BOJ 총재 발언 주목 - 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hcWJDcDJ0MUoyMGJJWnIyNFJmbHo1MUxnYVBuclVCQXIwbXRYTVo2a21NRzExbFdZa0dpZ0NaTXAzRXdTVFJ0TXpCb3k1WmFXcE1aMVJTWFBtMmg2bUNkcnNTbnREY3FOU25V?oc=5",
+      "source": "서울뉴스통신",
+      "published": "2026-11-30T10:17:45+09:00",
+      "category": "경제·금융",
+      "description": "도쿄 외환시장, 엔화 환율 1달러=159엔대 중반 하락 출발… 우에다 BOJ 총재 발언 주목 서울뉴스통신",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "eb06e5c2395e7b",
+      "title": "[특파원] 강달러마저 눌렀다…‘금리 인상·개입 경계·캐리 청산’ 3중 매수에 꿈틀대는 엔화 By 알파경제 alphabiz - Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sbXpJTlJ0T1VKR2lCcVJUa3dHSmtzUU02OHZRSVBhckJxemNReThyZlVUcG4yQTYwYzRMZ0VKT0daYzZpV1JJX1NoeC1RSURYQWplalR6aktUWENmdVFBS2c5MkREMzJXaXVHbjFIYjg?oc=5",
+      "source": "Investing.com 한국어",
+      "published": "2026-11-30T10:13:00+09:00",
+      "category": "경제·금융",
+      "description": "[특파원] 강달러마저 눌렀다…‘금리 인상·개입 경계·캐리 청산’ 3중 매수에 꿈틀대는 엔화 By 알파경제 alphabiz Investing.com 한국어",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "82e276ad7f2f68",
+      "title": "BBQ, 인도 3호점 오픈…내년 현지 가맹사업 추진 - 한국면세뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIZFlKV2VidEZibE9ZeGotQVA3RjlzS1JjMHVpNl9JTDRHUGFaWnp4dF92eTg1MDRLTVFoeGpuM0xXSTNsNXZpVlVKd2dEMVRnU0xhWDFSSEdmRkFQUnUwdHlNQ3R0WklDdVE?oc=5",
+      "source": "한국면세뉴스",
+      "published": "2026-11-30T10:11:40+09:00",
+      "category": "국내 주요 사건",
+      "description": "BBQ, 인도 3호점 오픈…내년 현지 가맹사업 추진 한국면세뉴스",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "148887f7c2002e",
+      "title": "반도체 호황 언제까지 갈까…성장률 0.7%p 가를 변수 놓고 AMRO 방한 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93WTRIU0hkbS1tai15N0VoN0l2dW5WanU3eloyOGJCaG1xelV2Q3lWX3UxbmwtRXBaSjVWX25YbGh1Ml9BdjlIalA5bkZsOG82a2hubXR6dw?oc=5",
+      "source": "데일리안",
+      "published": "2026-11-30T10:11:00+09:00",
+      "category": "경제·금융",
+      "description": "반도체 호황 언제까지 갈까…성장률 0.7%p 가를 변수 놓고 AMRO 방한 데일리안",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "a43c0b4e5ab641",
+      "title": "[달러-원 POLL] 박스에 갇힌 환율…12월 저점 1,311원·고점 1,365원 | - 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZSEdGRG9HRy1pa0xkbExtb3RVTFhyblBkWUtHUGdhWTRRSlFzWUxobnUzNlVtV1VwTnpmdWkzUmtnM25keTJGeHVkN01uTkVSaTB4TG92bDJsNWtOS21NYTAtclhJU2w5dmd5cDRpWjBfOWlV?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-11-30T10:03:24+09:00",
+      "category": "경제·금융",
+      "description": "[달러-원 POLL] 박스에 갇힌 환율…12월 저점 1,311원·고점 1,365원 | 연합인포맥스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "7ff4ed4b5c1913",
+      "title": "한국거래소도 뚫렸다… 138명 이름·회사 전화번호 유출 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93SWtJTndKZFBrN2RtQUFrZE1zY1JDR0NRQnV3SmNpYmJCU0dPb1hSX2RoUzNjajVsdFJ4YWEwdmxYV1hXVVVOcDJmU0FrLS1ueFY1cU5tejJON2EwVlBTdG1JRzU5NkR6dDNJLVVn0gFzQVVfeXFMUE52V19yWnRJbVFNRTZFc0dsa0VSUGRlc3NEcnFiNVlyR1FiRm9lX01IVWRYN2s0cUJHeXpwbWpHVk1GenNPNFQ5elZ5SjBtVXVMUkVTOWZmaWx4MTMtMS1pNzhaLW8wWC1DS1J3T0ZKVkdGdw?oc=5",
+      "source": "한국일보",
+      "published": "2026-11-30T10:03:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "한국거래소도 뚫렸다… 138명 이름·회사 전화번호 유출 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "2c9d9650e2914a",
+      "title": "[국회와 경제] 전기차 국내생산 세액공제 30일 분수령···현대차·기아 국내 공장 역할 달라지나 - 폴리뉴스 Polinews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JSlBKNDF0OFA5QnFpQUlKRXJCSlFqT01WZ1VlV1pxdHFrWElmYm15d3hLT1lCcURRMl92WHBqZ3hfTzRFTFlmZHV3V1FCS2dmeEtwQVRoRV94Z1ZRcy1FVjB5YW95WVVUMDFIMUpn?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "published": "2026-11-30T09:57:29+09:00",
+      "category": "자동차",
+      "description": "[국회와 경제] 전기차 국내생산 세액공제 30일 분수령···현대차·기아 국내 공장 역할 달라지나 폴리뉴스 Polinews",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b6f03f580d508b",
+      "title": "엔화, 주말 美 증시 강세에 1달러=159엔대 중반 하락 출발 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRHZZWU5EdE1aSXFaRnJ0allwc2VrdkpYeWdHckFhNU1fTVJBUkg0QU9oRXBMbTJMSmlvekZwdDVISUtWXy1wb2RSeEQ4TThYTFprUmxiUFRkZ2d5S2hCWtIBeEFVX3lxTFBPU0cwLUQwNlZwd1I4ZWY2NExxR1pqZVZ0X1o1ZzAtd3dmeVkzR3NCMGd1NUw0LUlyMmVWSXg1TjdsdlBBUWt6NVJlY3ljU2xNcExnUnFIM3BFYUpER1U0ZXh0M0hUZHU4S2ZIdHA4QlZEWTRaQTc0Ug?oc=5",
+      "source": "뉴시스",
+      "published": "2026-11-30T09:56:08+09:00",
+      "category": "경제·금융",
+      "description": "엔화, 주말 美 증시 강세에 1달러=159엔대 중반 하락 출발 뉴시스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "38b6979100b5a6",
+      "title": "Euro softens below 1.0950 as France enters technical recession, German data looms - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMU05OE9aWnlCRURobm1JR0hOTkllZm1YTG9iUEFTRlYzaUduMWNCS2tEc0ppWXdCVXhpVlZmWkRrSE5KY3ZDbFlTUDJYcEMta0FnZVR2cXhsaEtrcEFXSnNuZUM1a1lFWXZtZ2d2emhHeXVhRXh2am9WRzE0NXVGTEsyaFNEczlOM2tIUGxNc0lzSGkxSW9zb1R5N0ZyQ1NKUlpRU0gycV83b1JfOHdaMXdQWnpqRlR1YW5kYnB6U0EzMlFRNURwUk9LOTBZV0V2dXV1cXl4V3ZRV3NhV1E?oc=5",
+      "source": "tmgm.com",
+      "published": "2026-11-30T09:47:17+09:00",
+      "category": "경제·금융",
+      "description": "Euro softens below 1.0950 as France enters technical recession, German data looms tmgm.com",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "562d4550168214",
+      "title": "한국지방행정연구원, 사회연대경제 2.0 시대의 정책 방향과 지방정부 역할 논의 - 미디어데일",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VT2ZHREJWb1BfX0pDaXlSdFpuSWJ1Q3VQQ2psWmlwZG4tSHhiTTBHNWNicF9oQVRPU1d5UkNWYkpjTWNhaVNLQTI4eEhWYWFTMnREM3dHQ2k4NVZpMnF3RzExZnJ6T2ZxeVRj?oc=5",
+      "source": "미디어데일",
+      "published": "2026-11-30T09:45:22+09:00",
+      "category": "정치·정책",
+      "description": "한국지방행정연구원, 사회연대경제 2.0 시대의 정책 방향과 지방정부 역할 논의 미디어데일",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "a06bebe7ae7595",
+      "title": "사회연대경제 정부 정책 선도…제주도, 대통령 표창 수상 - 채널제주",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yZDR3ZjNZT0NJRVo5T3FfRXdKZ2tUeUViTGFhY3YteFhxUnBTQ2M5M1B4NWJ1bWtYUVdJLUNpUHdqWHpxUjlUU3JaazZvUDBwTU9yZ1JJUmFmdzNUV05vZWFKWDBBYnFhUndVSm9QYw?oc=5",
+      "source": "채널제주",
+      "published": "2026-11-30T09:25:33+09:00",
+      "category": "정치·정책",
+      "description": "사회연대경제 정부 정책 선도…제주도, 대통령 표창 수상 채널제주",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "934de074dcdb44",
+      "title": "스페인 극우의 중심 산티아고 아바스칼은 누구 - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12b0l1bXp1TXY3VF9wRVhudXRCR1JyQ01PVUlDOEtJdnRuWmRmWXliLVZUS1VoRGVtTlhQX1B4dHc3WHRxbndDYmVzZ0ZWWk1xVWFFbWo2UmU5cnNjVHVmWnBYVm5QZGlYaWdsdFhQalJwUQ?oc=5",
+      "source": "KB Think",
+      "published": "2026-11-30T09:23:26+09:00",
+      "category": "정치·정책",
+      "description": "스페인 극우의 중심 산티아고 아바스칼은 누구 KB Think",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1054542c1b33bb",
+      "title": "李, 외교 성과 직접 묻는다...대사들 성적표 첫 생중계 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Cb3AydFBmcW9HUmNnMmhPS2NFNGE1OFg1UzNjN2NrYnh2QmMzTEFnM2dCR0JsTmd4SUxWVDdqZnJGbHhUR3pEVC1wWDNjSHZ3VkxJN0N4LVFFSGtOTkZMS0x6UzFyZW9HYWc?oc=5",
+      "source": "OBC 뉴스",
+      "published": "2026-11-30T09:23:20+09:00",
+      "category": "정치·정책",
+      "description": "李, 외교 성과 직접 묻는다...대사들 성적표 첫 생중계 OBC 뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "783303d3afe930",
+      "title": "Korea’s auto industry faces its toughest reinvention yet - Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3RBR3J0RWRtdXB3aGtVZ2F3cUc1ZUhpWnFjX21DUndfTklpalhleXA0NVl3OWZnWkZXTkczWGVtTlYxTmxxTXBJWXdDV2dZWUJ4N1FuNmJYU25mT0c2R3U1bHFuRGxHNmM4MW5PbUdta0oteFJqdExjdnRZN2NYVWRWVUpwTU5FSWxzbjVMVFhtTVNmN3M3ZG1YcGVMcUdJZ3psazlLT1RnbHBaYXFpN2xVVnFydw?oc=5",
+      "source": "Korea JoongAng Daily",
+      "published": "2026-11-30T09:21:18+09:00",
+      "category": "전동화",
+      "description": "Korea’s auto industry faces its toughest reinvention yet Korea JoongAng Daily",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3a612986e14fe2",
+      "title": "2035년 업라이트형 진공청소기 시장: 프리미엄화와 교체 주기가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOHdTY1YyLWhQNHNGclp5WlQxSERWdy1fU0gtV0NzaUtnczZ1VU1sVzdRRXFqYzJQTk1jS3lOTERERnlnTkd2MXBqYzl4QU1YTHZGNUluQXZpNmhOUllhX0ItVjBRcS1QeXhacGZZNS1TLW9Pb1RKeFhyZXhBV01RVnJRN2dDYXdGb19JNENYcnlqNWU2bmpJcmNwZTZJdzM5SGxhb3MwSG9fNWFJdWZRSWZCVkl2WTRaX0xYY3NuMkdKeUZ1aUNvRU5HWQ?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-30T09:21:04+09:00",
+      "category": "자동차",
+      "description": "2035년 업라이트형 진공청소기 시장: 프리미엄화와 교체 주기가 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "289d3012523be0",
+      "title": "iM증권 \"이번주 환율 1320~1390원 전망, 젠슨 황 증언·미국 고용지표 변수\" - 비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LVVdmVFV1YjVnQy02SnltQUk2Q2xUeW9fNzQ4MVhWUUpCQ2wxVWZiMzVOYjdCVV93OWNkWWxqR09oVXBLUVlLSG9hbnNkTjlNcEowdU5pLVNQd3oxYVdvQy1KRFYzMU9iR2hMS1J6aFFEN2s?oc=5",
+      "source": "비즈니스포스트",
+      "published": "2026-11-30T09:10:28+09:00",
+      "category": "경제·금융",
+      "description": "iM증권 \"이번주 환율 1320~1390원 전망, 젠슨 황 증언·미국 고용지표 변수\" 비즈니스포스트",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "767b4623d98964",
+      "title": "인천시 중문소식지 '인천지창' 커뮤니케이션대상 2년 연속 수상 - 미디어인천신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MY2xZc2JGV2FYRXJSLXlWOE1zMUotVmpxSElxTzJmcGtwd3k4czFhNHJGbEJScXpjWWFVWFhtc3MxVEVlS3g2V0F4cW81RUxaYXNWVG9iTVRsUzdSc0cwMEFET0JiYXo0QVE?oc=5",
+      "source": "미디어인천신문",
+      "published": "2026-11-30T08:59:07+09:00",
+      "category": "국내 주요 사건",
+      "description": "인천시 중문소식지 '인천지창' 커뮤니케이션대상 2년 연속 수상 미디어인천신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1d7295633c2bb4",
+      "title": "현대모비스, ‘그룹 부품사’에서 ‘글로벌 기술기업’으로 - 파이낸셜투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sWTZLQ25xTnBvZnVzcmZvSUdUUXBIWDQzazh2QURtZjhKUy1jbmVqaTdScURZOG5PX1c5R2E0eDVxTjNNSmFCSUx0ZnZTRzhtYnNaZkkydUdZcjhLMkwzX3RzUGw4T3NIN1JHUXFn0gFuQVVfeXFMTWxZNktDbnFOcG9mdXNyZm9JR1RRcEhYNDNrOHZBRG1mOEpTLWNuZWppN1JxRFk4bk9fVzlHYTR4NXFOM01KYUJJTHRmdlNHOG1ic1pmSTJ1R1lyOEsyTDNfdHNQbDhPc0g3UkdRcWc?oc=5",
+      "source": "파이낸셜투데이",
+      "published": "2026-11-30T08:50:50+09:00",
+      "category": "자동차",
+      "description": "현대모비스, ‘그룹 부품사’에서 ‘글로벌 기술기업’으로 파이낸셜투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "30bd358ace0868",
+      "title": "인천시, 내년에 '대한민국 해상풍력 대전' 개최…그로벌 네트워크 강화 - 미디어인천신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DLWU0R0dBUnRYRjVMc2xiSDZwc1NRQ3pjZ1c2aXAyQmRiYXdWdFZoTWlpWTZuRnFvdzU5SEQtbVpmTXZpd0VUamhDa2JSWEdMZ2VwTFRhZlhLajF4UV9qd3BINUZvbzBVTWc?oc=5",
+      "source": "미디어인천신문",
+      "published": "2026-11-30T08:47:03+09:00",
+      "category": "국내 주요 사건",
+      "description": "인천시, 내년에 '대한민국 해상풍력 대전' 개최…그로벌 네트워크 강화 미디어인천신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "00f72c9a2522dd",
+      "title": "셀 한 장 흠결도 '꼼짝마'…현대차 中 수소 공장의 비결 [르포] - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeklWMk93VVdGTkZlUUFRTTFkam55cE9NU2lCRTBaN1pwaWx6c3JFUlFYR0drelM0TTlsN2NlckhzVXF0MmtaNlhYQ0JmS3RDczVOQVZZc3Z1Z0NhN2JqQkdqZHBZZC1LQUp4aHA3NnFLTWN3d2w4QkRIdk5HMlNmTw?oc=5",
+      "source": "이데일리",
+      "published": "2026-11-30T08:30:03+09:00",
+      "category": "자동차",
+      "description": "셀 한 장 흠결도 '꼼짝마'…현대차 中 수소 공장의 비결 [르포] 이데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "935e4870bd15f6",
+      "title": "10월 생산·소비·투자 '트리플 감소'…건설기성도 5.6% 줄어 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83WVRzZWRfVDYtM0VMWWNfRjVEU0U3MzFFUkdIYm03VTNEMFVWaHA1MGZHTzFNZFkyYURWbjVRSkNMakh2alpZTzFIb0RpSW1MTmtOYXp2VmtuMEsx?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-11-30T08:05:00+09:00",
+      "category": "자동차",
+      "description": "10월 생산·소비·투자 '트리플 감소'…건설기성도 5.6% 줄어 뉴스핌",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "015d41809d8f6c",
+      "title": "[주간환율전망] 수출업체 달러 매도에…상단 1350원 예상 - 자본시장뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrVnB6UWM3SVJtWWlBNDBLUnQ0RGF4cTZ3V2JMRFdoWWUzQ3RZM2FvckRpeWwtZFdfb3BUUkRfb2pvWFJDbFlGbjFPd0VnWHZCNFN1SDk3a1FaZnpGN3R5TWZOeTJ4NjA?oc=5",
+      "source": "자본시장뉴스",
+      "published": "2026-11-30T07:30:00+09:00",
+      "category": "경제·금융",
+      "description": "[주간환율전망] 수출업체 달러 매도에…상단 1350원 예상 자본시장뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b31624dcc2f2c2",
+      "title": "\"씨젠, 3분기 환율에 주춤했지만…비호흡기 시약 앞세워 성장 이어갈 것\"-상상인 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iV3I0cmVSeTZFdlhGZTFwWm42VmV6VkZqYl9scXVyS3JGRWRWZ3JBamF4ZzRIM2pwQlB0SmN1NlU0UXhoS3c5Slp6ejFBRlBEOG9lMlUyWFVuUQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-11-30T07:18:54+09:00",
+      "category": "경제·금융",
+      "description": "\"씨젠, 3분기 환율에 주춤했지만…비호흡기 시약 앞세워 성장 이어갈 것\"-상상인 한국경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8877a2ab3c9b20",
+      "title": "[배터리 체력 점검①] LG엔솔, 투자비 46% 줄였지만…현금창출력 부진 - 뷰어스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mMHNYY1pCNTd1Nk5jZFpXVUU1ME5QdnFaYzQ3UEhYM3hDdC10ZGNlbDFkQy1KX2pWNkRET3lxNXpnSFl5dENJS1dHQ2RxQ3RxNnhmbWRjNG0?oc=5",
+      "source": "뷰어스",
+      "published": "2026-11-30T07:00:13+09:00",
+      "category": "스크랩 추적",
+      "description": "[배터리 체력 점검①] LG엔솔, 투자비 46% 줄였지만…현금창출력 부진 뷰어스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "f8bc8418ea7e8d",
+      "title": "[현대차그룹 인사] ③'트랜시스→모비스' 백철승 사장, 원가율 개선 '고삐' - FETV",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMVJiMzg1Q1E0aUtxcVpLNVVHdDhwV2FOTEtfN0hqTDdfVW95TlM3ckkzZXdfb0txeUItbUI1dXFxTFctY1Q2ZE5HbVR3Y0xQUDl3SG1YOWV2aTJERzJKWDUwVnRHRFRO?oc=5",
+      "source": "FETV",
+      "published": "2026-11-30T07:00:00+09:00",
+      "category": "자동차",
+      "description": "[현대차그룹 인사] ③'트랜시스→모비스' 백철승 사장, 원가율 개선 '고삐' FETV",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "17b352e294b8b7",
+      "title": "[속보] ＂주담대 금리가 중기대출보다 비싸다니＂...역전폭 ＇역대 최대＇ - 한국경제TV",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FQnVIMjcwd2V6dE5ockpLeWREOFdSeHB3WlZUT2hETTB1ZVNyakNOblRtTE4zTDJGU2RyaHdjalItcFYxVUpPbW13b2NqNFVBcGxNckRqeklWR3RwSHV1azRPREc0eExVajc4RmlvblUzemVrMjVR?oc=5",
+      "source": "한국경제TV",
+      "published": "2026-11-30T06:58:00+09:00",
+      "category": "경제·금융",
+      "description": "[속보] ＂주담대 금리가 중기대출보다 비싸다니＂...역전폭 ＇역대 최대＇ 한국경제TV",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "88e09a371e5a90",
+      "title": "Electrified Models Make Up 59% of New Car Registrations in Korea - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzU2UThIZDA3c05FT3BBTEd2b1ljZW15aXM2b0FPcnRfOU1lUUJFZGdJdnpUTTlzajVicDRIbGR3OTc0UU43cG1uaFBBMXZpU21yNUV4WDBOQnZWRnFMc2tTUGdSdVp2X2Ixc2VxMVBZQVJGOVVoeWVVejFTdXFrX01Ma3Y5YUtxdk1falFzaTlEd1FFTHc?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-11-30T06:50:12+09:00",
+      "category": "전동화",
+      "description": "Electrified Models Make Up 59% of New Car Registrations in Korea Seoul Economic Daily",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "881154cf829621",
+      "title": "[김동명 한국노총 위원장] “정부·여당 노동 존중 없어, 사회적 대화 중단 검토” - 매일노동뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qd01pc3RnNXp6NFdKRDhlYVVuVzY4SEhjT2lzZ09jdFQwWDFMdy00QUFqcGNNaXhWTU9YV003ZWEyalZ1Y0tHcVoyTVlPc0ZTMHNJQkdnYk5rR3VsYXM5N2tKLTRSZTc5amZibndCaVA?oc=5",
+      "source": "매일노동뉴스",
+      "published": "2026-11-30T06:30:03+09:00",
+      "category": "정치·정책",
+      "description": "[김동명 한국노총 위원장] “정부·여당 노동 존중 없어, 사회적 대화 중단 검토” 매일노동뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1eec69c282feaa",
+      "title": "주간 이슈 TOP10 | 2026년 11월 16일~22일 - 데일리25",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WcHMxQ3A2S1Y1ZVlwVUdnSnJyZHlqeG1hOGg4a1pVbURDMWplUXFRNEVBNnNpUDFGVnpZTW4wQW1aQnRBWUotcXhGWDhRNVJnb0ltTEUyTFBaMnQ3Y2pUUm1TRDhJUzFLY1pRXw?oc=5",
+      "source": "데일리25",
+      "published": "2026-11-30T06:30:00+09:00",
+      "category": "정치·정책",
+      "description": "주간 이슈 TOP10 | 2026년 11월 16일~22일 데일리25",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "085dfa4cff998a",
+      "title": "2035년 자동차 내장용 폴리프로필렌 라미네이트 시장: 경량화와 전기차 플랫폼이 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQXJwNlg1U0tkYlZ6VHNnQ05YV0l2QmtvdHZ3Y0lUYVV3dFJoVmtlb3kyZUtKaEhBYjY5Qzlvd3NpX2I3cDR3SFp3YTA5aUtSRHB2U080Z0gxQ0c0dHFJQlo5N0Vyall4Y1dEMXlETnB6cGJjWk5pRTJNQS1IUy1kSVBJaHMzSGFwSk51RnVvS3JJY2dDcWxiVl9wMmQ2YkRDYU5HYzNDc0Fqb0FCSmJrZ2k2aGZaaFpFU3R4MndqamhqcllhdWQ4VURSOEFMMDZObWEwd21NWVRoTUFTdjNHUlVR?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-30T05:21:07+09:00",
+      "category": "자동차",
+      "description": "2035년 자동차 내장용 폴리프로필렌 라미네이트 시장: 경량화와 전기차 플랫폼이 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "2c063a6b979732",
+      "title": "\"한미동맹 부활, 중국 자극 우려\" \"한미훈련 연기, 북미 대화 걸림돌 제거\" 홍익표 과거 발언 주목 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14bG1zMzhLTzl5bElLZnZLTkhXOEVyZGRPc2VoMVdldGs5LUdkNTRFbmRjWVV0ZU1PeUJibG1VMFpzcnczanNQTGdCeVVQZkF5MGJ3Tld6MlpMSHIwa0s4bEtCaFVkdDRWN1lHUENn0gFzQVVfeXFMUDNkamhZbDJINm9raEEzNUZ6ZVEwdXNCRnRPblpQYVNVVDEyd3gtRm5rX21xWEJRdEdyaHlmb1hKNlpUSUU4dG84XzZGRDR2UlY1dEdLVU1kZkVQbm15S2hHYmpDdlpsZlNGbkk1WE05TzJ4dw?oc=5",
+      "source": "한국일보",
+      "published": "2026-11-30T04:30:00+09:00",
+      "category": "정치·정책",
+      "description": "\"한미동맹 부활, 중국 자극 우려\" \"한미훈련 연기, 북미 대화 걸림돌 제거\" 홍익표 과거 발언 주목 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "c523c9d3b6d4cf",
+      "title": "2035년 쇼트키 다이오드 시장: 전기차 충전기·서버 전원의 SiC 수요가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3ZzOWR1Smh6SnF5LU1HcTJ6Tl9TcG1rTjNJYmJvc1pZRkczYkdQSkdlYzZIbE9zSk04aXhyb0k5M2NaeGxKRV9mN1Y0Yk1ZaDdHY1ZrVkhfczEtekZPV1lNeUYtVjZWd3p6ZVJ1Tzl5OXM3eEFyeHFwaDBhbDlkV2xEWW1pY3ZtVE1yTFhFdmlPV18wMFg0aTgxU2VvcTljM0lYdDBnQ0Z0M2xZcGhiSTAyZ292MC00NTdaVmdrNjVZQ3dISnUxc0lPSjBycllsZTVFX1dhUXFSdk8yZGc?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-30T02:41:04+09:00",
+      "category": "자동차",
+      "description": "2035년 쇼트키 다이오드 시장: 전기차 충전기·서버 전원의 SiC 수요가 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "564b5cf5125667",
+      "title": "실리콘 폼 열 차단재 시장 2035년 전망: 전기차 배터리 수요가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNGRFTGc3VXBXbGdNMzVPOFZPWWhVXzI1ejFlTTE4NU5Jb2lMY1dscUo4THRMSG5zUTZfRU0tUjA0R3JDbDhrMktoYmw2Z214dzhMdmo2bzZGTEZ6Vm1FY29aSXlMV1RZM3M4QW9xMTNGcms0bDAwcFJhSlExSlVHMC1NSmM1QXJMR0xDNXkzeDdvS1A5VjNBQy16VzhWNE1feXdnc0RERnFjVUMxbm5Lc3oyWHFVUTBJVnNJRHFnd3JKdWd6?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-30T01:21:04+09:00",
+      "category": "자동차",
+      "description": "실리콘 폼 열 차단재 시장 2035년 전망: 전기차 배터리 수요가 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "5d81a10ee25fa9",
+      "title": "2035년 연료 이송 펌프 시장 전망: 차량 교체와 산업 수요가 성장 견인 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaEVKR2c3SzQ4aGppUmFDS2ZWaVp0cXBWdnM4VXoyN19hSVBWTmxObFRwWVRIaXNtaG5VbHNDVmplMFFDYTFXZmNFZS10NUdYdDFnVFNYbmlKckpWcXVHYkM2ZmU3R3I5Yjd0YkxOM3M0RnpxbWw3dm92M0pQYkVBVlNleGhTc3h0bFB1WlF0d1lhYndWdEZrTHlvdU0xQTk2RFNBOVRnckRoRmlDZGZidC14Y2NEOXpTS29mWDh6em1GY0hnMHhILUVB?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-29T19:11:09+09:00",
+      "category": "자동차",
+      "description": "2035년 연료 이송 펌프 시장 전망: 차량 교체와 산업 수요가 성장 견인 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "cea1124fbbacd8",
+      "title": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\" - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QZGFZckhUWnNGS2xxR2ZfM2swWUZ1Tkh1VHQ4cldINldNWXZ4cWhHWDdIeVgyamJHRVZMRzh6UnBSRmZyTV92SGRLT2xtTFQ4LXdrNkh3bjM3eDIxZUItR040ZXdEcnhadFRGWWFJVUZ3Zw?oc=5",
+      "source": "KB Think",
+      "published": "2026-11-29T18:33:49+09:00",
+      "category": "정치·정책",
+      "description": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\" KB Think",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "eb8b15ece31c40",
+      "title": "네팔·스리랑카 전철 밟나…曺 대법원장 탄핵에 쏟아진 우려 [이정우의 중대사안] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NZ3puRDQ3a0xUUW1IY1dQNFBZT3JCTXc0TEgwX0Itdm1XUHk2c1FlSHJmTXZNZ3RicFlXaENBR29wblZtU0YwaE83bEoxbGR6TFFrNHI4Y3RRdw?oc=5",
+      "source": "한국경제",
+      "published": "2026-11-29T14:19:44+09:00",
+      "category": "국내 주요 사건",
+      "description": "네팔·스리랑카 전철 밟나…曺 대법원장 탄핵에 쏟아진 우려 [이정우의 중대사안] 한국경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "074473740cfe43",
+      "title": "영국, 한국, 미국에서 일련의 사이버 보안 사고가 발생했습니다. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbXNfVFRmQ0JsdGdDUzlYc1EzenVuRFFIVEZ6MnRBTF9oY09GV2Z0cDFvUThtX3pyZFA4MEszN3hTWnpueDNWVlprd2N4RjlnNUdic21uZWZLQ2VmMXg5cUxXX0tUQW05RTk1amdWdzJJNlI2OFVDbkhHblJ6VUxUSkh6SQ?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-11-29T13:18:44+09:00",
+      "category": "국내 주요 사건",
+      "description": "영국, 한국, 미국에서 일련의 사이버 보안 사고가 발생했습니다. Vietnam.vn",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1e72b9025fea22",
+      "title": "소재 트렌드 시장 2035년 전망: 전동화·경량화가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUEZHcVdsNVRWak1IcVM5cFVITmE1TloxcV9YRmJsWnk2VkZxSndia2RLMmc2ZnJIYm5iU2xKR08yWTJSVUhFOEI1LWZSaEJlNDQ4dUxEVmFNdy1Ib3JpTHZ4TmlfdkdSMWJoQlY2LTViMlIyYmxHdFk5QVpEM0kwMmg0cGRORFlqQ3lMc1V0M3Y1amJUTmVHYndRbk5CSnlOQU1IZDBnalEzYjI0WWlySmlPYmR6b2MydUxkcEkwMlc1MVM5?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-29T13:16:05+09:00",
+      "category": "자동차",
+      "description": "소재 트렌드 시장 2035년 전망: 전동화·경량화가 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "7309cbf78dede1",
+      "title": "1억원의 주인공은?…12월 1일 '모두의 아이디어' 톱5 경연 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sX3dyaXB4X2dKd3FmYjhZSDF0NHNwQnp1cFV3Mkd5bW53VFdpSnhTWHMybW1paWxvQy1uUUI5SGo3N21lbHRpMm1hY1pYZTlFOVdTbGw4MUVGekVjRDZONNIBYEFVX3lxTE9sX3dyaXB4X2dKd3FmYjhZSDF0NHNwQnp1cFV3Mkd5bW53VFdpSnhTWHMybW1paWxvQy1uUUI5SGo3N21lbHRpMm1hY1pYZTlFOVdTbGw4MUVGekVjRDZONA?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-11-29T12:00:18+09:00",
+      "category": "국내 주요 사건",
+      "description": "1억원의 주인공은?…12월 1일 '모두의 아이디어' 톱5 경연 연합뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "93d7dd22f2e58e",
+      "title": "임광현 \"李, 자본시장 대전환위 '민관 공동위원장안'에 NO... 정부 타성 수정\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tcEI0Y2hZN0pxLVFyOE5oTmdBZmxDcmJiemR6VW5XWHlnWlFOMFl5YjBsRkVXMWx0SlJxTE5SS1FuMnFEQlRBRzlpWFctZ2dzRHlEYXB0SVVlMWZPSW5HSzFndk1PNlU0c0k5QzF30gFzQVVfeXFMTWd6X21YMm9JWGxQWDRDNDZIZFIxalBKbHZ4Tnl4UHZqc0NFV25sazJFR1JTZHh3c1pqS29pdzBxR0hZVzM3dXZoOG5fUkpVWV9NbVFkekpkMThoRHUxUHZIbm5pVWFGdjZJVjV5RE1DMERsQQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-11-29T10:54:00+09:00",
+      "category": "정치·정책",
+      "description": "임광현 \"李, 자본시장 대전환위 '민관 공동위원장안'에 NO... 정부 타성 수정\" 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "c02365ed75eda8",
+      "title": "2035년 해머 시장 전망: 건설 경기와 DIY 수요가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZkt5X2NaNGRlOEhfdi1QaXdCVnF4WEQyQ21iN3BuTDZMTHlxZTBQVGdfVjBCZVV4YVlsc3dEcW1MQ3FjU1g3SUVPcVlDYURNOWNGMHktUEpVeVRzRFpjRXZIb3F2TjMzak5HaVZIQ1VEam4zZDl2TzFVV3VSLVV3bEQ0blN6dnlyVWtzenQ2bS1tQ2gzdXFNWDc0Ym0zdWY4anFYZ0RDd3MydkN1Z194Y3hJWEkyb1lhdGl3OFgzS1RSdw?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-29T06:56:05+09:00",
+      "category": "자동차",
+      "description": "2035년 해머 시장 전망: 건설 경기와 DIY 수요가 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "baf6a3ad24a31c",
+      "title": "[12·3 계엄 2년] 헌정질서 정상화·내란청산 진행형…국민통합은 '먼길' - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HQ3kxWDVOeUFSS1pXd3hvQTNJdXNxRjBBTjc1dnhuMU1jZ0MtcDBEVUNXY2dSZmp1SFlURkZHTWotMGRaa3NWZFpwdTY1SXhMZVAteHBweURhZVE?oc=5",
+      "source": "뉴스1",
+      "published": "2026-11-29T05:00:00+09:00",
+      "category": "정치·정책",
+      "description": "[12·3 계엄 2년] 헌정질서 정상화·내란청산 진행형…국민통합은 '먼길' 뉴스1",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3bc544a6bb3fd7",
+      "title": "'수주잔고 100조' 깨진 K-방산…'통합 K-DEX'서 반전 노린다 - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzMm9ua0JaNzNueVZmVTZoVlBGTHlhWnFRYU5yRW9Sb2hMVXdNNFc1MkFaallkNUNDcUQtZFY5TzZURmxtdnFlcWl5d2YyaXk5TlhmNURodGxMVVV0V0I2UkNOUXdRWnN5SDdHUG90WdIBc0FVX3lxTFAxWFBBWlhxQlJleFMwNE1weXozNlBBRUxta2x5WGhxVWxSZUlUNGFYa2tvbFpiWlllYTJsdldhdTN4M2pjQnUyOUQ3UkRVLUU4Q1FHYjlLNHhrZm5yOGg3MndPcEREeVBlZndnWEFEWnp3dEk?oc=5",
+      "source": "뉴스웍스",
+      "published": "2026-11-28T14:00:00+09:00",
+      "category": "스크랩 추적",
+      "description": "'수주잔고 100조' 깨진 K-방산…'통합 K-DEX'서 반전 노린다 뉴스웍스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "f2465bf2d2d2f7",
+      "title": "국민연금 적립금 1천664조원…국내주식 66% 선방에도 채권·대체 손실 - 글로벌에픽",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05SlpKQjZMalBkV090LUdUYjM1WFFGUkRENGZLYnlWb2l2WExSTzlRY3drb2I5akdiNzZlMU84SXZoZXdQUFRZWnQwcXlJMmhLYi1RbXdMbnloZjRzc3Bad1dEMmV1U21HX3FVQm1qWHBNOHpVQVd5dkI5VDQ?oc=5",
+      "source": "글로벌에픽",
+      "published": "2026-11-28T12:25:44+09:00",
+      "category": "경제·금융",
+      "description": "국민연금 적립금 1천664조원…국내주식 66% 선방에도 채권·대체 손실 글로벌에픽",
       "priority_markets": [],
       "source_link_status": "rss_only"
     }

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30T06:47:20.818424+09:00",
-  "article_count": 4,
+  "updated_at": "2026-11-30T11:47:23.561223+09:00",
+  "article_count": 5,
   "ai_enabled": true,
   "articles": [
     {
@@ -39,6 +39,57 @@
       "integration_signature": "bafaed3db8db13c3",
       "image_url": "",
       "persistent_event_id": "c781c1e38dedda8a"
+    },
+    {
+      "id": "917a67d905aa62",
+      "title": "국민성장펀드, 현대차 AI 인프라에 2.2조 투입…두산·대한항공도 수혈 - 뉴스포스트",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiejdIMmlXVmRXV3U4ZWluOHBBY0NiMndhN2YwTURLUEV3OFlVUHhiTlVMWDRNeThyS01ucmJTYU5IdGQyYWNyQ0pxeUpTOUZYeExPeWZZZjVBb0xiTjBMSjIxa2xpRmJY?oc=5",
+      "source": "뉴스포스트",
+      "published": "2026-11-30T11:05:06+09:00",
+      "category": "자동차",
+      "description": "국민성장펀드, 현대차 AI 인프라에 2.2조 투입…두산·대한항공도 수혈 뉴스포스트",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 75,
+      "event_cluster": "batch0-n001",
+      "related_articles": [
+        {
+          "title": "현대차 GPU 2만장·대한항공 무인기…국민성장펀드 4.3조 승인 - 조세일보",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XdEJtcjkxUjVBWFdQZFlIb01qZHcydEVGQWhjS3Vva2J5eG1CdTB3S3JtQ2hEUy1WVFhxRjN3Y1lJR191S0poTVhOM2V4M0VnMXF4VjVheXEzWXlvVzRSbFJ1OVlqNVp4VkMzdjRXYmk0VExF?oc=5",
+          "source": "조세일보",
+          "published": "2026-11-29T12:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "국민성장펀드, 현대차 GPU 등에 4.3조 자금지원 - 서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uSTZrYkpKNFpkTnpWNW1vVTlucXhtZnNEYmFjWXlmMC05clBKYW1Bc0NBbjdTSWVrVzlMLUhjZDhpcG1DTU9WelZGREVHc1FZcmfSAVNBVV95cUxPM3p2ZkpVMjhQTVVrUEVYTDMzT0YtOUxzZ3dGTXo1RWhQRS1nckpiX1BOTnA3T2lieXZZUnQ1dzhLX1FGRnc1ZjRVUUxGdUNqcEZSMA?oc=5",
+          "source": "서울경제",
+          "published": "2026-11-29T15:38:07+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "국민성장펀드가 현대차의 AI 인프라 구축을 위해 2.2조 원을 포함한 총 4.3조 원 규모의 자금 지원을 승인했다. 현대차는 이를 통해 GPU 2만 장을 확보하는 등 AI 인프라를 대폭 확충할 계획이다.",
+      "impact": "현대차의 AI 인프라 투자는 자율주행 및 스마트 팩토리 고도화의 기반이 되며, 향후 생산 효율성 및 기술 경쟁력 강화에 기여할 것으로 전망된다.",
+      "importance": "높음",
+      "detail": {
+        "background": "국민성장펀드를 통한 국내 주요 기업의 AI 및 미래 기술 인프라 투자 지원.",
+        "key_points": [
+          "국민성장펀드 총 4.3조 원 자금 지원 승인",
+          "현대차 AI 인프라 구축에 2.2조 원 투입",
+          "현대차 GPU 2만 장 확보 계획"
+        ],
+        "what_to_watch": "현대차의 AI 인프라 구축이 실제 생산 현장 및 자율주행 기술 개발에 미치는 실질적 진척도.",
+        "fact_check": "RSS 정보 기반으로 작성되었으며 원문 발췌 없음."
+      },
+      "source_comparison": "뉴스포스트는 현대차 2.2조 투입을 강조한 반면, 조세일보와 서울경제는 총 4.3조 규모의 펀드 승인과 현대차의 GPU 2만 장 확보 사실을 구체적으로 보도함.",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "2c612afbc113e6ae",
+      "image_url": "",
+      "persistent_event_id": "4f0cdea49e158fb2"
     },
     {
       "id": "a8ae2981c54f51",
@@ -148,7 +199,15 @@
       "section": "일반 뉴스",
       "editorial_score_ai": 55,
       "event_cluster": "batch0-n005",
-      "related_articles": [],
+      "related_articles": [
+        {
+          "title": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\" - KB Think",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QZGFZckhUWnNGS2xxR2ZfM2swWUZ1Tkh1VHQ4cldINldNWXZ4cWhHWDdIeVgyamJHRVZMRzh6UnBSRmZyTV92SGRLT2xtTFQ4LXdrNkh3bjM3eDIxZUItR040ZXdEcnhadFRGWWFJVUZ3Zw?oc=5",
+          "source": "KB Think",
+          "published": "2026-11-29T18:33:49+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
       "content_status": "rss_only",
       "summary": "李대통령이 미국의 반도체 과잉생산론에 대해 \"모르고 한 소리가 아닐 것\"이라며 신중한 입장을 밝혔다. 이는 글로벌 반도체 공급망 이슈와 관련한 정부 차원의 대응 기조를 시사한다.",
       "impact": "",
