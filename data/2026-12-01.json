@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T06:47:19.379268+09:00",
+  "article_count": 2,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "217fec01d7e82b",
+      "title": "10월 산업 생산 ·소비·투자 '트리플 감소'...반도체·자동차 등 생산 1년 만에 '최대 폭↓' - 글로벌경제신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zTW9kUHhSNXhkODY1V1FjY2ZIR01OUEhIN3JqdENNQm9PUlBSaW1YbXh2anhBY3BKd3dudjBBcnhKOExoNnE0R01JNkhkVXpCZVpQTWRUVG1BWVJMU0YzOHhHWU4zbHR1STZpd9IBcEFVX3lxTE1iZkdybFU1VTZwblZqUlZlcUtMQzgzNnNwLVJLRWdiVW5lMHBPOWUzMjNOYzRHSWFMWGFQX1RJb2MxY3otcXdVYnhrQ29hSk52ZWdRb0taYWNEcjJzLWNHSzZ5czhIQXUwTjhEUkR6VUs?oc=5",
+      "source": "글로벌경제신문",
+      "published": "2026-11-30T15:39:29+09:00",
+      "category": "자동차",
+      "description": "10월 산업 생산 ·소비·투자 '트리플 감소'...반도체·자동차 등 생산 1년 만에 '최대 폭↓' 글로벌경제신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n017",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "10월 국내 산업 생산, 소비, 투자가 모두 감소하는 '트리플 감소' 현상이 나타났습니다. 특히 반도체와 자동차 부문의 생산이 1년 만에 최대 폭으로 하락하며 제조업 전반의 성장세가 둔화되었습니다.",
+      "impact": "자동차 생산 감소는 관련 부품사 및 CKD 물류 물량에 직접적인 영향을 줄 수 있는 지표입니다. 향후 생산 회복 여부와 수출 물량 추이를 면밀히 점검해야 합니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "통계청이 발표한 10월 산업활동동향에 따르면 주요 지표가 일제히 하락세를 보였습니다.",
+        "key_points": [
+          "산업 생산·소비·투자 동반 감소",
+          "반도체 및 자동차 생산 1년 만에 최대 폭 하락",
+          "제조업 경기 둔화에 따른 산업 전반의 불확실성 증대"
+        ],
+        "what_to_watch": "자동차 생산 감소세가 일시적인지 여부와 향후 월별 생산량 추이.",
+        "fact_check": "통계청 발표 자료에 근거한 산업 동향 정보임."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "b19f51b438a9d87e",
+      "image_url": "",
+      "persistent_event_id": "237f55e2edfb2080"
+    },
+    {
+      "id": "96769644fdee59",
+      "title": "‘기아 유럽 EV의 역설’ 증설의 늪 빠지나…전기차 목표량 49만대인데 35만대 생산 불과 - 뉴스퀘스트",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEOTd1T3ZLWmljNl9RV2s4UHhNbXk2clpKZHRxRXIxSnl4aGU3ZEYwRF94TXRJNFM0UVFvVXdwWFpvOXRaQkZ0YUtTLWpiWkMxS0VScGRuZ1F4UVZkM3lKbk14bExyRWRYaGJ6NkhObw?oc=5",
+      "source": "뉴스퀘스트",
+      "published": "2026-11-30T17:00:01+09:00",
+      "category": "스크랩 추적",
+      "description": "‘기아 유럽 EV의 역설’ 증설의 늪 빠지나…전기차 목표량 49만대인데 35만대 생산 불과 뉴스퀘스트",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n012",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "기아가 유럽 시장에서 전기차 생산 목표량인 49만 대 대비 실제 생산량이 35만 대에 그치며 목표 달성에 차질을 빚고 있습니다. 전기차 수요 둔화와 생산 설비 증설에 따른 가동률 문제가 복합적으로 작용한 것으로 보입니다.",
+      "impact": "유럽 현지 생산량 저조는 기아의 유럽 내 CKD 공급 물량 및 부품 조달 계획에 변동을 줄 수 있는 요인입니다. 향후 현지 생산 전략 수정 여부에 따른 부품 공급망 최적화 필요성을 모니터링해야 합니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "기아는 유럽 시장 전동화 전환을 위해 생산 목표를 설정했으나, 실제 생산 실적이 목표치에 미치지 못하는 상황입니다. 이는 글로벌 전기차 시장의 수요 정체와 맞물려 생산 효율성 저하 우려를 낳고 있습니다.",
+        "key_points": [
+          "유럽 전기차 생산 목표 49만 대 대비 실제 생산 35만 대 기록",
+          "목표 대비 생산 차질로 인한 가동률 및 수익성 우려",
+          "유럽 시장 내 전기차 수요 둔화 영향 반영"
+        ],
+        "what_to_watch": "기아의 유럽 생산 전략 수정 발표 및 향후 연간 생산 목표 조정 여부",
+        "fact_check": "기사 발췌문에 기반한 수치이며, 구체적인 생산 거점별 가동률이나 CKD 물량 변화에 대한 세부 데이터는 명시되지 않음"
+      },
+      "ai_summary": true,
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "new_information": "",
+      "image_url": "",
+      "persistent_event_id": "2d813edc92f43c75"
+    }
+  ]
+}

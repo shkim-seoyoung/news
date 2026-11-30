@@ -3518,6 +3518,18 @@
       ],
       "facts": []
     },
+    "headline:1de4ef89323cdee90f66": {
+      "id": "4f0cdea49e158fb2",
+      "title": "국민성장펀드, 현대차 AI 인프라에 2.2조 투입…두산·대한항공도 수혈 - 뉴스포스트",
+      "summary": "국민성장펀드가 현대차의 AI 인프라 구축을 위해 2.2조 원을 포함한 총 4.3조 원 규모의 자금 지원을 승인했다. 현대차는 이를 통해 GPU 2만 장을 확보하는 등 AI 인프라를 대폭 확충할 계획이다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiejdIMmlXVmRXV3U4ZWluOHBBY0NiMndhN2YwTURLUEV3OFlVUHhiTlVMWDRNeThyS01ucmJTYU5IdGQyYWNyQ0pxeUpTOUZYeExPeWZZZjVBb0xiTjBMSjIxa2xpRmJY?oc=5",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiejdIMmlXVmRXV3U4ZWluOHBBY0NiMndhN2YwTURLUEV3OFlVUHhiTlVMWDRNeThyS01ucmJTYU5IdGQyYWNyQ0pxeUpTOUZYeExPeWZZZjVBb0xiTjBMSjIxa2xpRmJY?oc=5"
+      ],
+      "facts": []
+    },
     "headline:268aa719642d07ba6f31": {
       "id": "84bab29ce868dc7a",
       "title": "Beyond the chip shortage: AI reshapes automotive supply chains - ITLN",
@@ -3554,15 +3566,27 @@
       ],
       "facts": []
     },
-    "headline:1de4ef89323cdee90f66": {
-      "id": "4f0cdea49e158fb2",
-      "title": "국민성장펀드, 현대차 AI 인프라에 2.2조 투입…두산·대한항공도 수혈 - 뉴스포스트",
-      "summary": "국민성장펀드가 현대차의 AI 인프라 구축을 위해 2.2조 원을 포함한 총 4.3조 원 규모의 자금 지원을 승인했다. 현대차는 이를 통해 GPU 2만 장을 확보하는 등 AI 인프라를 대폭 확충할 계획이다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiejdIMmlXVmRXV3U4ZWluOHBBY0NiMndhN2YwTURLUEV3OFlVUHhiTlVMWDRNeThyS01ucmJTYU5IdGQyYWNyQ0pxeUpTOUZYeExPeWZZZjVBb0xiTjBMSjIxa2xpRmJY?oc=5",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+    "headline:54476e14266b83372815": {
+      "id": "237f55e2edfb2080",
+      "title": "10월 산업 생산 ·소비·투자 '트리플 감소'...반도체·자동차 등 생산 1년 만에 '최대 폭↓' - 글로벌경제신문",
+      "summary": "10월 국내 산업 생산, 소비, 투자가 모두 감소하는 '트리플 감소' 현상이 나타났습니다. 특히 반도체와 자동차 부문의 생산이 1년 만에 최대 폭으로 하락하며 제조업 전반의 성장세가 둔화되었습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zTW9kUHhSNXhkODY1V1FjY2ZIR01OUEhIN3JqdENNQm9PUlBSaW1YbXh2anhBY3BKd3dudjBBcnhKOExoNnE0R01JNkhkVXpCZVpQTWRUVG1BWVJMU0YzOHhHWU4zbHR1STZpd9IBcEFVX3lxTE1iZkdybFU1VTZwblZqUlZlcUtMQzgzNnNwLVJLRWdiVW5lMHBPOWUzMjNOYzRHSWFMWGFQX1RJb2MxY3otcXdVYnhrQ29hSk52ZWdRb0taYWNEcjJzLWNHSzZ5czhIQXUwTjhEUkR6VUs?oc=5",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiejdIMmlXVmRXV3U4ZWluOHBBY0NiMndhN2YwTURLUEV3OFlVUHhiTlVMWDRNeThyS01ucmJTYU5IdGQyYWNyQ0pxeUpTOUZYeExPeWZZZjVBb0xiTjBMSjIxa2xpRmJY?oc=5"
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zTW9kUHhSNXhkODY1V1FjY2ZIR01OUEhIN3JqdENNQm9PUlBSaW1YbXh2anhBY3BKd3dudjBBcnhKOExoNnE0R01JNkhkVXpCZVpQTWRUVG1BWVJMU0YzOHhHWU4zbHR1STZpd9IBcEFVX3lxTE1iZkdybFU1VTZwblZqUlZlcUtMQzgzNnNwLVJLRWdiVW5lMHBPOWUzMjNOYzRHSWFMWGFQX1RJb2MxY3otcXdVYnhrQ29hSk52ZWdRb0taYWNEcjJzLWNHSzZ5czhIQXUwTjhEUkR6VUs?oc=5"
+      ],
+      "facts": []
+    },
+    "headline:aa802e75d7967b934a69": {
+      "id": "2d813edc92f43c75",
+      "title": "‘기아 유럽 EV의 역설’ 증설의 늪 빠지나…전기차 목표량 49만대인데 35만대 생산 불과 - 뉴스퀘스트",
+      "summary": "기아가 유럽 시장에서 전기차 생산 목표량인 49만 대 대비 실제 생산량이 35만 대에 그치며 목표 달성에 차질을 빚고 있습니다. 전기차 수요 둔화와 생산 설비 증설에 따른 가동률 문제가 복합적으로 작용한 것으로 보입니다.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEOTd1T3ZLWmljNl9RV2s4UHhNbXk2clpKZHRxRXIxSnl4aGU3ZEYwRF94TXRJNFM0UVFvVXdwWFpvOXRaQkZ0YUtTLWpiWkMxS0VScGRuZ1F4UVZkM3lKbk14bExyRWRYaGJ6NkhObw?oc=5",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEOTd1T3ZLWmljNl9RV2s4UHhNbXk2clpKZHRxRXIxSnl4aGU3ZEYwRF94TXRJNFM0UVFvVXdwWFpvOXRaQkZ0YUtTLWpiWkMxS0VScGRuZ1F4UVZkM3lKbk14bExyRWRYaGJ6NkhObw?oc=5"
       ],
       "facts": []
     }
