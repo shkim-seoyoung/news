@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "updated_at": "2026-12-01T06:47:19.379268+09:00",
-  "article_count": 2,
+  "updated_at": "2026-12-01T11:47:24.865421+09:00",
+  "article_count": 4,
   "ai_enabled": true,
   "articles": [
     {
@@ -75,6 +75,88 @@
       "new_information": "",
       "image_url": "",
       "persistent_event_id": "2d813edc92f43c75"
+    },
+    {
+      "id": "c621d0b1d53e5d",
+      "title": "기아, 멕시코 진출 11년 만에 현지 누적 판매 100만대 달성 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMmVmY1BjaFhzZ1RsemhIUTl6TmJselczS2NWT2d4bldNQkV2RWIyNXExMFpDVlpmaVNXLUk2MmxCZnJ2aG8wTkt0T25EWk80RlFnUGc1RGVLalpXVExncXJTWGpxbGtnQTR2TmhTa2tTdkYtRU5uWnpkVmxhbmEyMG02MllIVEw3U1d4QzdzVzFteVE?oc=5",
+      "source": "Hyundai Motor Group",
+      "published": "2026-12-01T08:30:00+09:00",
+      "category": "자동차",
+      "description": "기아, 멕시코 진출 11년 만에 현지 누적 판매 100만대 달성 | 뉴스 | 현대자동차그룹 Hyundai Motor Group",
+      "priority_markets": [
+        "멕시코"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 75,
+      "event_cluster": "batch0-n009",
+      "related_articles": [
+        {
+          "title": "기아, 멕시코서 누적 100만대 넘었다...현지 판매 11년 만 - 생생비즈플러스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11YjJ6QnZfaWJ0MXhCLVNwb3NiWVZuTm5qU2UzUF94QkMycDF5ZjdFVmZ2VEdCZzZodmJfYlUwQS1fOUV2UThWZWRsRzV6VmFJdW04dnRQVEZ3MHhLSVVpNjg1ZV9Ra2ota3dXeg?oc=5",
+          "source": "생생비즈플러스",
+          "published": "2026-12-01T09:44:16+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "기아가 멕시코 진출 11년 만에 현지 누적 판매 100만 대를 달성했습니다. 이는 기아의 멕시코 시장 내 브랜드 입지 강화와 현지 생산 거점의 성과를 보여주는 지표입니다.",
+      "impact": "기아의 멕시코 생산 거점 안정화 및 북미 시장 공급망 전략의 성과를 의미하며, 향후 현지 생산 물량 및 CKD 부품 공급 수요의 지속 가능성을 판단하는 지표로 활용 가능합니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "기아는 멕시코 페스케리아 공장을 중심으로 북미 시장을 공략해 왔으며, 최근 관세 이슈 등 대외 환경 변화 속에서도 판매 성과를 기록함.",
+        "key_points": [
+          "기아 멕시코 진출 11년 만에 누적 판매 100만 대 돌파",
+          "현지 생산 거점의 시장 점유율 및 브랜드 인지도 확대"
+        ],
+        "what_to_watch": "멕시코 공장의 가동률 회복 여부 및 북미 수출 물량의 변동성",
+        "fact_check": "현대자동차그룹 공식 발표를 통해 누적 판매 100만 대 달성 확인"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "6473fe4d5c8a73de",
+      "image_url": "",
+      "persistent_event_id": "9e8b109a56a384a0"
+    },
+    {
+      "id": "935e4870bd15f6",
+      "title": "10월 생산·소비·투자 '트리플 감소'…건설기성도 5.6% 줄어 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83WVRzZWRfVDYtM0VMWWNfRjVEU0U3MzFFUkdIYm03VTNEMFVWaHA1MGZHTzFNZFkyYURWbjVRSkNMakh2alpZTzFIb0RpSW1MTmtOYXp2VmtuMEsx?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-11-30T08:05:00+09:00",
+      "category": "자동차",
+      "description": "10월 생산·소비·투자 '트리플 감소'…건설기성도 5.6% 줄어 뉴스핌",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch40-n003",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "10월 국내 산업활동동향에서 생산, 소비, 투자가 모두 감소하는 '트리플 감소' 현상이 나타났습니다. 특히 건설기성액이 5.6% 감소하며 내수 경기 부진이 심화되고 있습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "통계청의 10월 산업활동동향 발표.",
+        "key_points": [
+          "생산, 소비, 투자 지표 동반 하락",
+          "건설기성 5.6% 감소로 건설 경기 부진 확인"
+        ],
+        "what_to_watch": "경기 침체 장기화 여부와 이에 따른 자동차 내수 시장의 위축 정도.",
+        "fact_check": "뉴스핌 보도 및 통계청 발표 자료 기반."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "f8d187fcf609ff00",
+      "image_url": "",
+      "persistent_event_id": "4325bf70107561f8"
     }
   ]
 }
