@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-03T06:47:30.290789+09:00",
-  "article_count": 7,
+  "updated_at": "2026-12-03T11:47:19.632147+09:00",
+  "article_count": 8,
   "ai_enabled": true,
   "articles": [
     {
@@ -149,6 +149,41 @@
       "integration_signature": "f149bc95e926039b",
       "image_url": "",
       "persistent_event_id": "360eb5afcab4bf69"
+    },
+    {
+      "id": "cc3610e61e9ed4",
+      "title": "中 전기차 맞설 생산세액공제…현대차·기아 가격 인하 카드 꺼내나 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqUHMxb2ZYd0JKaERJUHMtWDlZOXVkZ0ZvWTdMSGZWVkV3TXZ3dVhpU2xzcWVZOXduVXl5TFBvRnkzR2Q0Q3Y0dW5udktISk5oWDU2RkVQOUZwZTU3?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-02T06:00:00+09:00",
+      "category": "자동차",
+      "description": "中 전기차 맞설 생산세액공제…현대차·기아 가격 인하 카드 꺼내나 뉴스핌",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch40-n010",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "전기차 국내 생산 세액공제 도입에 따라 현대차와 기아가 이를 활용해 전기차 가격 인하를 단행할 가능성이 제기되고 있다. 이는 중국 전기차와의 가격 경쟁에서 우위를 점하기 위한 전략으로 분석된다.",
+      "impact": "세액공제 혜택이 실제 소비자 가격 인하로 이어질 경우 국내 전기차 판매량 증대 및 시장 점유율 방어에 기여할 것으로 보임.",
+      "importance": "보통",
+      "detail": {
+        "background": "전기차 생산 세액공제 법안 통과에 따른 업계의 대응 전략 분석",
+        "key_points": [
+          "세액공제 혜택을 활용한 가격 인하 가능성 제기",
+          "중국 전기차와의 가격 경쟁력 확보 목적"
+        ],
+        "what_to_watch": "실제 현대차·기아의 전기차 가격 정책 변화 및 시장 반응",
+        "fact_check": "가격 인하는 업계의 예상 시나리오이며 확정된 사실은 아님"
+      },
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "1b98812ac0609bd4",
+      "image_url": "",
+      "persistent_event_id": "e7fdf47ab1dd54c4"
     },
     {
       "id": "7b4981ebcc1c69",
