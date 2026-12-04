@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04T06:47:24.587436+09:00",
-  "article_count": 2,
+  "updated_at": "2026-12-04T11:47:19.133607+09:00",
+  "article_count": 3,
   "ai_enabled": true,
   "articles": [
     {
@@ -184,6 +184,43 @@
       "integration_signature": "17a9c21a98eafe67",
       "image_url": "",
       "persistent_event_id": "4dc77d6eec0631b9"
+    },
+    {
+      "id": "1fa97e821aa842",
+      "title": "원/달러 환율 장중 1310원대로 내려와…2년2개월 만에 최저 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wVzN3c1FoWElXRkl1cnpLczRlMVB6dmlGR2NXaEtra1pQYjMwbmRJcXk4YTBHZjl4U05qaUFQUnNNcjhmSzlPRFZiLXB3MXBjU2JWeVBfTlR2ZDh2MndEVWxMb0h5dkpFWW1HaFBqY0LSAXBBVV95cUxOcFczd3NRaFhJV0ZJdXJ6S3M0ZTFQenZpRkdjV2hLa2taUGIzMG5kSXF5OGEwR2Y5eFNOamlBUFJzTXI4Zks5T0RWYi1wdzFwY1NiVnlQX05UdmQ4djJ3RFVsTG9IeXZKRVltR2hQamNC?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-03T16:29:40+09:00",
+      "category": "경제·금융",
+      "description": "원/달러 환율 장중 1310원대로 내려와…2년2개월 만에 최저 머니투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 65,
+      "event_cluster": "",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "원/달러 환율이 장중 1310원대까지 하락하며 약 2년 2개월 만에 최저치를 기록했습니다. 글로벌 달러 약세와 시장 내 환율 하락 압력이 지속되면서 나타난 현상으로 분석됩니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "최근 글로벌 금융 시장의 달러화 가치 변동과 국내 외환 시장의 수급 상황이 반영된 결과입니다.",
+        "key_points": [
+          "원/달러 환율 장중 1310원대 진입",
+          "2년 2개월 만의 최저치 경신",
+          "글로벌 달러 약세 기조 반영"
+        ],
+        "what_to_watch": "환율 하락세가 지속될 경우 수출 기업의 영업이익률 변화 및 외환 시장의 추가 변동성 여부.",
+        "fact_check": "원문 발췌가 없는 RSS 기반 정보로, 환율 수치는 보도 시점의 시장 상황을 반영함."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "b3ac69a13029be7a",
+      "image_url": "",
+      "persistent_event_id": "b1a62f3bf0965873"
     }
   ]
 }
