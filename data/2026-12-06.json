@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T06:47:27.048596+09:00",
+  "article_count": 5,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "9b4566529cc775",
+      "title": "현대모비스, 31년차 美 영업통 전격 영입…비계열 40% 정조준 - 한국신용신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaRk1QbWZ5RFFhdml4QVRFSVZueXF4V2RqZ3BpekRkUE5wcG1SUzJIMzZiN0QyT0ZqZVRmNTItUEJnT1RCeUtLNmtsNVdlX2xFbUhGcTctVFZ5TkVUT0JrcnRybW5paEFBRkRF?oc=5",
+      "source": "한국신용신문",
+      "published": "2026-12-05T05:26:00+09:00",
+      "category": "스크랩 추적",
+      "description": "현대모비스, 31년차 美 영업통 전격 영입…비계열 40% 정조준 한국신용신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n012",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "현대모비스가 미국 시장 영업 강화를 위해 31년 경력의 전문가를 영입했습니다. 이를 통해 현대차·기아 외 비계열사 매출 비중을 40%까지 확대하겠다는 전략을 추진합니다.",
+      "impact": "비계열사 수주 확대는 현대모비스의 고객사 다변화 전략의 핵심입니다. 향후 수주 품목과 생산 거점의 변화가 CKD 포장 및 물류 인프라에 미칠 영향을 파악해야 합니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "현대모비스는 글로벌 완성차 업체 대상 수주를 늘려 의존도를 낮추는 체질 개선을 진행 중입니다.",
+        "key_points": [
+          "미국 영업 전문가 영입",
+          "비계열사 매출 비중 40% 목표 설정"
+        ],
+        "what_to_watch": "비계열사 수주 확대에 따른 신규 물류 거점 확보 및 포장 물량 변화",
+        "fact_check": "미국 영업 전문가 영입 및 비계열사 매출 목표 40% 설정 확인"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "c24f14dbe084f4cc",
+      "image_url": "",
+      "persistent_event_id": "8170d6aec2c444a4"
+    },
+    {
+      "id": "a37b0b3eb42b7f",
+      "title": "현대차, 인니 7인승 전기차 ‘네이라’ 사전주문 사흘 만에 세 자릿수…연내 1000대 목표 - 더구루",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSM0Q1R0JobzhTNUptUnRTTjM2Y0VJcnprekNkZHBERzZNRVUwancySmMtaVg5aWFmX2oyYXlMbjFycnVMbUdDSEtWdmExZzVqaGZueWxoRktkZWFrbmc?oc=5",
+      "source": "더구루",
+      "published": "2026-12-05T09:23:53+09:00",
+      "category": "자동차",
+      "description": "현대차, 인니 7인승 전기차 ‘네이라’ 사전주문 사흘 만에 세 자릿수…연내 1000대 목표 더구루",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch0-n007",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "현대차가 인도네시아 시장에 출시한 7인승 전기차 '네이라'가 사전 주문 사흘 만에 세 자릿수를 기록하며 초기 흥행을 보이고 있습니다. 현대차는 올해 해당 모델의 판매 목표를 1,000대로 설정했습니다.",
+      "impact": "인도네시아 전기차 시장의 수요 확인 및 현대차의 현지 판매 전략 성과를 보여줍니다. 향후 현지 생산 및 부품 공급망의 안정적 운영이 중요합니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "현대차 인도네시아 전기차 라인업 확대 및 판매 전략",
+        "key_points": [
+          "7인승 전기차 '네이라' 사전 주문 사흘 만에 세 자릿수 달성",
+          "연내 판매 목표 1,000대 설정"
+        ],
+        "what_to_watch": "실제 인도네시아 시장 내 전기차 판매 추이 및 현지 생산 물량의 변동 여부",
+        "fact_check": "원문 발췌가 없는 RSS 기반 정보로, 구체적인 생산 방식 및 부품 조달 체계는 명시되지 않음"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "1ef4d0d73ba9fe91",
+      "image_url": "",
+      "persistent_event_id": "c802d46dfdc01374"
+    },
+    {
+      "id": "505d7fe6db1e46",
+      "title": "호르무즈 해협 F-16 추락이 한국 에너지 안보에 던진 경고 - 유스연합",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QTGp1cHNpYS0wQ2k2N05JMXJxdmZhSEpDZmtKckFXSXp0a0hrV1c3cWxWM1dnTG1vdldqRHJFeTEwbjZ0c0M2Z3ZoYTZINzhGcVlj?oc=5",
+      "source": "유스연합",
+      "published": "2026-12-06T05:51:16+09:00",
+      "category": "국내 주요 사건",
+      "description": "호르무즈 해협 F-16 추락이 한국 에너지 안보에 던진 경고 유스연합",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 65,
+      "event_cluster": "batch0-n001",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "호르무즈 해협 인근에서 발생한 F-16 추락 사고가 에너지 안보에 대한 경각심을 높이고 있습니다. 지정학적 리스크가 에너지 공급망에 미칠 잠재적 영향에 대한 우려가 제기됩니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "호르무즈 해협 지정학적 리스크와 에너지 안보",
+        "key_points": [
+          "호르무즈 해협 F-16 추락 사고 발생",
+          "에너지 공급망 안정성에 대한 경고",
+          "지정학적 리스크에 따른 물류 영향 가능성"
+        ],
+        "what_to_watch": "중동 지역 정세 변화 및 해상 물류 경로의 안전성 확보 여부",
+        "fact_check": "원문 발췌가 없는 RSS 기반 정보로, 사고의 구체적 원인 및 에너지 시장 영향은 추가 확인이 필요함"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "0648473acb3710cf",
+      "image_url": "",
+      "persistent_event_id": "146bfdb1d0961696"
+    },
+    {
+      "id": "c77ed8c46f356d",
+      "title": "11월 미국 비농업 취업자 6천 명 감소…연준 금리 경로와 한국 경제에 던지는 파장 - 한국공공정책신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0wRDlaMmxhRjVJVmF1OGQ4a3ItYWwxNzdNam5uUnVnRElncHVySVBqdHFLdkZtbzA2R0t1ajhkRV9pbm8?oc=5",
+      "source": "한국공공정책신문",
+      "published": "2026-12-05T03:00:31+09:00",
+      "category": "경제·금융",
+      "description": "11월 미국 비농업 취업자 6천 명 감소…연준 금리 경로와 한국 경제에 던지는 파장 한국공공정책신문",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 65,
+      "event_cluster": "batch0-n014",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "11월 미국 비농업 취업자 수가 6천 명 감소하며 고용 시장의 변화가 감지되고 있습니다. 이는 향후 미국 연방준비제도의 금리 결정 경로와 한국 경제에 미칠 파장에 대한 우려를 낳고 있습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "미국 고용 지표 변화와 글로벌 경제 영향",
+        "key_points": [
+          "11월 미국 비농업 취업자 6천 명 감소",
+          "연준의 금리 정책 경로에 대한 불확실성 증대",
+          "한국 경제에 미칠 파장 분석 필요"
+        ],
+        "what_to_watch": "미국 고용 지표 추이 및 연준의 금리 결정이 글로벌 물류 및 자동차 산업에 미치는 영향",
+        "fact_check": "원문 발췌가 없는 RSS 기반 정보로, 구체적인 경제 지표 수치는 추가 확인이 필요함"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "87d09971dd906c41",
+      "image_url": "",
+      "persistent_event_id": "f35e84f724d16747"
+    },
+    {
+      "id": "29f072eaec7485",
+      "title": "India's Central Bank Raises Rate by 0.5 Point in First Big Step in Four Years - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaWx3RkhVWEtjUmxTUUlzWkVwb0NmOEdEQkpQTEtoN05PcHpQekZTbTlQVnAtWk9rVU9tUlF5a3F4OGVTNE1UVFhfNExUVUlPdGZvaEp1cnlOQnl1SFpvdVcyX2dKM2k1ZFdVQWIwQ0RJclFEZUpZdGt4cWhtSjJZdjZIeWRxQWU0TC1oaDNXT2ZGa3dGNzExbHFjdXE?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-04T15:13:13+09:00",
+      "category": "경제·금융",
+      "description": "India's Central Bank Raises Rate by 0.5 Point in First Big Step in Four Years Seoul Economic Daily",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n026",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "인도 중앙은행(RBI)이 4년 만에 기준금리를 0.5%포인트 인상하며 본격적인 긴축 기조로 전환했습니다. 이는 인플레이션 억제와 통화 가치 방어를 위한 조치로 풀이됩니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "글로벌 인플레이션 압력과 통화 가치 하락에 대응하기 위해 인도 중앙은행이 4년 만에 큰 폭의 금리 인상을 단행했습니다.",
+        "key_points": [
+          "인도 중앙은행 기준금리 0.5%포인트 인상",
+          "4년 만의 대규모 금리 인상 단행",
+          "인플레이션 억제 및 통화 가치 방어 목적"
+        ],
+        "what_to_watch": "인도 현지 자동차 시장의 수요 변화 및 금리 인상이 향후 인도 내 물류 및 생산 비용에 미치는 영향",
+        "fact_check": "인도 중앙은행의 0.5%포인트 금리 인상 사실 확인"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "ac9e02431fecf201",
+      "image_url": "",
+      "persistent_event_id": "a4cb1b1ce3a32cc7"
+    }
+  ]
+}
