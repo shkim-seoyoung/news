@@ -47,7 +47,32 @@
       "category": "스크랩 추적",
       "description": "태국 전기차 소비세 35% 인상에 지리자동차, 2027년 현지 조립 전환 글로벌이코노믹",
       "priority_markets": [],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 78,
+      "event_cluster": "batch0-n004",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "태국 정부의 전기차 소비세 35% 인상 조치에 대응하여 지리자동차가 2027년부터 태국 현지 조립 생산으로 전환할 계획입니다.",
+      "impact": "동남아시아 시장의 전기차 관세 및 세제 변화는 현지 생산 거점을 보유하거나 진출을 검토하는 완성차 업체들의 CKD(반조립제품) 전략에 직접적인 영향을 미칩니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "태국은 동남아시아의 주요 자동차 생산 허브로, 최근 전기차 보급 확대를 위해 세제 혜택 및 규제를 조정하고 있습니다.",
+        "key_points": [
+          "태국 전기차 소비세 35% 인상 결정",
+          "지리자동차, 2027년 태국 현지 조립 생산 전환 확정"
+        ],
+        "what_to_watch": "태국 내 전기차 세제 변화에 따른 타 완성차 업체의 현지 생산 전환 여부",
+        "fact_check": "지리자동차의 2027년 현지 조립 전환 계획 확인"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "c5151c4191f4bc17",
+      "image_url": "",
+      "persistent_event_id": "caa9156a485724cc"
     },
     {
       "id": "b0c48f405bdfaa",
@@ -1543,6 +1568,410 @@
       "published": "2026-12-04T06:58:00+09:00",
       "category": "경제·금융",
       "description": "美증시, AI발 보안 우려 속 혼조‥다우 8거래일 만에 하락-[글로벌 마감 시황] 한국경제TV",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4ee5c773b02d21",
+      "title": "현대차 싼타페 HEV, 美 7만대 판매 '청신호' - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MdWowbTdueHhQdDhmZWRmT0JmZExRMHYxMVNySmZrVGVadHA0dlozQlVXREtyLXZpTGpjMjdNQlg2a29OX2RYR24xbXotZUQ3SGZ4N1ZCRmQ3eGhuc2hXalk3aWM?oc=5",
+      "source": "매일일보",
+      "published": "2026-12-06T11:11:38+09:00",
+      "category": "스크랩 추적",
+      "description": "현대차 싼타페 HEV, 美 7만대 판매 '청신호' 매일일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4ffcb485626836",
+      "title": "개원 30주년 한국국학진흥원, 문화유산의 보고가 된 사연들[글로벌 칼럼] - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzRUYwUmFTUWg0VXp1SnBSZUdEc1FfdWNWWVhoZWtyVzM2T1FaY1Iwbk15SFB4emlOUmJDR25ESzRtVU9KNTZ6RlQ0eTZHZlRWZmljeGhFUm4zM0ZLakRDZkdrZnpEbjZHNXZ4RVB30gFzQVVfeXFMTnUtSjczRmE1UEI3dXdsbVRwdzBsRFQwQkJGdGJrNFR1S2NMSnZ2MUVyd1dIUlF4NjJwSWQzQVFQRWlnSzM2alNtajVFUkNBYjlqQy1HaGZnaURFdVVwZFplMmRMdkdUTnEySDNhZGJITlk3NA?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-06T11:00:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "개원 30주년 한국국학진흥원, 문화유산의 보고가 된 사연들[글로벌 칼럼] 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "88d64d41ecc4c6",
+      "title": "현대차, 싼타페 HEV 질주…美 연간 판매 7만대 눈앞 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXN2hLdkFibkpIT2VBVlhRek1SbFVfQU9xZk9nenlqZkVOTHlFMEttZU80MGtiTmlfU21yZVRMb21TQmRucHpLZ1QzbGgydw?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-06T10:54:39+09:00",
+      "category": "스크랩 추적",
+      "description": "현대차, 싼타페 HEV 질주…美 연간 판매 7만대 눈앞 전자신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6094d566c1898a",
+      "title": "美 올해 마지막 FOMC에 브로드컴 실적까지…연말 증시 분수령 [한동훈의 위클리 전망대] - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41VXF3VmJETWw2RTlteElmMFlaalFIRWNUUUI5aW1iR2M2dVdNNy13djBONHl5ZUMyZHVMNVlhbFFCZ2ZnS1BNTUFpVEtHODZCUlE?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-06T09:55:04+09:00",
+      "category": "경제·금융",
+      "description": "美 올해 마지막 FOMC에 브로드컴 실적까지…연말 증시 분수령 [한동훈의 위클리 전망대] 서울경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "628614611d7ab2",
+      "title": "2035년 자동차 앞유리 햇빛가리개 시장 전망: 맞춤형 수요와 차종별 솔루션이 가치 성장 견인 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUGtad1M4cVJLWjgtZm0yX3J0elZmREdLdl9QbEFDTlludTNfZWZvZllLeDk1YmhvdlR4blZmeXF0eG9Vd2hMbFA4VC1aS1ZwSXNVSnhvd05BeUhPdm40djlHSWxOY1NmbnY4SzJpanRBSjZYRFA1TXRDN2g4dFUtQXcxaXhFdEIwbnBnbTFQeXI3VUY5cUJSMzhRVWMxTWRWQ1ZHZ0ROd09pSDQwRjROUTY3X2RHQWVURVBuR1BGakZqRmlqMnZYRFdnU3NHVkZXaGFBbkdsN0tNNnBacVE?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-06T09:31:05+09:00",
+      "category": "자동차",
+      "description": "2035년 자동차 앞유리 햇빛가리개 시장 전망: 맞춤형 수요와 차종별 솔루션이 가치 성장 견인 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1b7da95e0a53f3",
+      "title": "美 싼타페 판매 ‘연간 최다’ 기록… 절반이 하이브리드 모델 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oMnZpZHpxQUprM3hEVkZlbEQwYXVWSkkzR3pxblhoXzRvTHhEUzVGZ1NMX0daemFncFBVLVBLTmN3TXNmc3h3Smdldzh1SlFlV2pnTHFFcUtUQTloWkk2MXl0a1pkcUU1WnlVTDVpVm5KMDQ1VjUtRVpzNUlwbHfSAZMBQVVfeXFMUHdZcDVnS3hvcWEzaV9ENlpHa3Y1M3FXbGZtbk91ZzN0MWdtQ185ZUt5VTBmOWZNVTRCS21MTWN2NWw1S19PY0ZOSG1hbkJ6aUpIYUs3eGNPcWtwUGJQVTFuRGN4TEVhb2VoNHNKcFVSdzZINmpXUGlraE9WVklBYXpPYk9fWkRuQUJyNk9jaHdmWDRv?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-06T09:16:00+09:00",
+      "category": "스크랩 추적",
+      "description": "美 싼타페 판매 ‘연간 최다’ 기록… 절반이 하이브리드 모델 Chosunbiz",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "83ddcc1e1416f6",
+      "title": "친환경 선박은 선두, 도입은 꼴찌…'조선 강국' 대한민국의 착시[기후로운 경제생활] - 노컷뉴스",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRjRRQUNGRTdkS3JubVBuejRwMmxwQ05pM3ZlOHkzc0l5VUpsWEpRNmhfRDhjcjQ0VVpIQmV0Y2xkaVJnMTZyOF8tRlowb3FPRDc3S0lpQ2VhRkNmX0IwSFVYcENoTkpnaUlNU0NUc0VsQUdaZmVXNE1xbGoyaDNoVVBaemY5RUw4SG0tWEhMVlExQWI4UEhhQ0xrS2VlY21aT0liUQ?oc=5",
+      "source": "노컷뉴스",
+      "published": "2026-12-06T09:10:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "친환경 선박은 선두, 도입은 꼴찌…'조선 강국' 대한민국의 착시[기후로운 경제생활] 노컷뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "00a515d996e11c",
+      "title": "부분변경 앞두고도 미국서 신기록, 현대차 싼타페 하이브리드 7배 뛴 배경 - 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NM3NOMnlTSFNVYmRtVFBaUHBkX1gyWkszQ21FWlBEUUY1NFkxWlFUTVhsNlRiODdVYUFTR1UzbXhBOTRqOUpKNXAwTlNVekd2eWZSTWtPMEE2UQ?oc=5",
+      "source": "브릿지경제",
+      "published": "2026-12-06T08:01:00+09:00",
+      "category": "스크랩 추적",
+      "description": "부분변경 앞두고도 미국서 신기록, 현대차 싼타페 하이브리드 7배 뛴 배경 브릿지경제",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "45a01d63b03ebf",
+      "title": "부산시, 부산앵커센터장에 김병진 전 BISTEP 원장 임명 - 부산경제",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZY2tLR3JyNUtxcXdTVl9uYlY0N3U1dXdFX1l6VzF3eVNOWTJwOHdqRy1MS0FBN2xuYmRneVFRZ2c3cEFQTENvdDk4QjFrTVJmOVNRaVNlMUlxcU5mTlVfNlloMjQ5Zw?oc=5",
+      "source": "부산경제",
+      "published": "2026-12-06T07:34:53+09:00",
+      "category": "스크랩 추적",
+      "description": "부산시, 부산앵커센터장에 김병진 전 BISTEP 원장 임명 부산경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "efa8c1fd3474cf",
+      "title": "美금리인상에 물가까지…원화 강세 시험대[주간외환전망] - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0JCcXl6X0lsaFFzai1za3VCQWtSczZXYnNnaG1UMlpPNWlZLTJVMllYWXBhNW5qdlNrRGJVZWNKX1YzN3l4d2Q4bEdzdm1OZU00Wjh5SV9yeTE2eTZuOTMzLW9FY1dwNmV1SnJGNWxwRFJ4RVFQUkxJR1dTSVh6ZA?oc=5",
+      "source": "이데일리",
+      "published": "2026-12-06T07:00:03+09:00",
+      "category": "경제·금융",
+      "description": "美금리인상에 물가까지…원화 강세 시험대[주간외환전망] 이데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "95b418b26488b5",
+      "title": "[Who Is ?] 최인호 청와대 정무수석비서관 - 비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CU3NHMHBJa3g5bS1wT2tFUDlWVXRZSU45QkF6bGI1ejVoN0x4YkVRX2VSUFVGUG9wcXo0dGMxVHdkd25Ub1g0RVhTSDJaTkRQa3ROZG4tTkJlQl82U0I4X1Z3SVk3U0R1dFRWMlhZMnVsbTg?oc=5",
+      "source": "비즈니스포스트",
+      "published": "2026-12-06T07:00:00+09:00",
+      "category": "정치·정책",
+      "description": "[Who Is ?] 최인호 청와대 정무수석비서관 비즈니스포스트",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "5d365e41449309",
+      "title": "[최연혁 교수의 정치분석] ③말과 권력: 78년 한국 국회 담론의 궤적 - 4편 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmUTJSbC1oWC13YzlybTJjWU9VQ2V3TkpocUpIcXo5OUNvUjhwQXktajZtVTItZ2RWWE8wUVl1OVVjOWZjb2xfYUN1UGphc2pkY0t3blVUYk4xWXYz?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-06T07:00:00+09:00",
+      "category": "정치·정책",
+      "description": "[최연혁 교수의 정치분석] ③말과 권력: 78년 한국 국회 담론의 궤적 - 4편 뉴스핌",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "0ee228607c92c7",
+      "title": "경기·인천·강원 광역단체장에게 “5극 3특 1평화지대”제안 - 인천타임스",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3TDR6c21hQ2Z4NWR3NU9GZVlpMXNUcjQwd3g5OGZaaXJZb090STgxMjRDYUt6NUVadjlncmRxZEhWSEc2Qk0zckFyeElIbEJVSUt3VU9B?oc=5",
+      "source": "인천타임스",
+      "published": "2026-12-05T13:43:50+09:00",
+      "category": "정치·정책",
+      "description": "경기·인천·강원 광역단체장에게 “5극 3특 1평화지대”제안 인천타임스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "15d87884b808fc",
+      "title": "미국행 서학개미와 반토막 계좌 - 흔들리는 개미들의 선택 > 국장 복귀 계좌 반토막 충격 = 다시 짐 싸는 서학개미 속내 - 데일리머니",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KTEN5LXRBWUMtZGxRMS1oWEk1UkR2c2dlNnVpUTNRZkktVHBGcEZRSjVCdU5acWVqeDlOcDRPMnhqLWtVRE9oa2kwWFRjMFQ3WFZrdjJjeEtXZG9ySzRiOWhhck9XSlJRZHFiSEtLSnQ5YUU?oc=5",
+      "source": "데일리머니",
+      "published": "2026-12-05T11:33:41+09:00",
+      "category": "경제·금융",
+      "description": "미국행 서학개미와 반토막 계좌 - 흔들리는 개미들의 선택 > 국장 복귀 계좌 반토막 충격 = 다시 짐 싸는 서학개미 속내 데일리머니",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "fcd08fa9daa3ce",
+      "title": "대통령 공약 동물복지진흥원 내년 문 열 채비… '농장·실험동물까지' - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50eWg0YlZOXzdLb2pWZVlaejdBbU4wNWVvcDlFOGItNml2OFZUem0zb0FOSHFybHVDUkt0UDFGaFBsVHhPLWIwaHlyUVRGY05LM295X1dSZGZVRm1oSUZ3T1pZUFlyV0ltRjI1d0RR0gFzQVVfeXFMTzVQTTZNeUhEMm9hc2JFdHdRcEJINU9HSzdVcERvbnlPNnM0Y1VSdzk2c04zQ3hUQmxvdS0xb3FFcTJCc1Y3RWVzbGF4elpQOENIRnhTT0EzUmxqMm9EN3BYdnp1RE5GTkJKM0lkQmZyNU9sQQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-05T11:00:00+09:00",
+      "category": "정치·정책",
+      "description": "대통령 공약 동물복지진흥원 내년 문 열 채비… '농장·실험동물까지' 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e4fe113d71416b",
+      "title": "[다음주 경제] 경상수지 또 역대 최대 기록할까…美 금리 인상에도 촉각 - 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5adnJQSWRIc2tzOFdRM0Y4TUdiR0ZLbWZsYkdrSk0zamExR1FIeTFUMkhudWQyVzFHT1hlSmhDdDMxR0NjN0ZCbkZyODVoYy1QQ0ZMam9Pd1ZMWTdyZmc1Rk5tanZwQVRZb1JYSWxBUFPSAXRBVV95cUxOVTVIamxzeVJFMGhDT2g5ZG5vRmtXMGg0LTlheElNckg2a2prOWdHc0E2ZFdEN2g5VVU5U3FWN2RyTlllM1FoLWFjOEdabW5kRzFvNlMyRGJOQ05hOEMxTVg4UjJ4YzF2UlNxdm9uRnJlM1hjUg?oc=5",
+      "source": "산경투데이",
+      "published": "2026-12-05T10:15:54+09:00",
+      "category": "경제·금융",
+      "description": "[다음주 경제] 경상수지 또 역대 최대 기록할까…美 금리 인상에도 촉각 산경투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e8123788c2c42c",
+      "title": "[다음주 환율전망] 강달러에도 원화 강세…반도체發 환율 하락 이어지나 - 굿모닝경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JVmdmbWFhX00wd1hCQlowRG5MRFhMOFRydVI5ZXZMSUtxVDViRUkwTkJBeTVuR1piRXJVTjVicGpCc1VuWXhaNEJrbmw4OWxtNmM0cTBUVWkwU1dCaHJGYVlic2hZYmt4eEJnRA?oc=5",
+      "source": "굿모닝경제",
+      "published": "2026-12-05T07:00:00+09:00",
+      "category": "경제·금융",
+      "description": "[다음주 환율전망] 강달러에도 원화 강세…반도체發 환율 하락 이어지나 굿모닝경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "a818d3bfe7dc77",
+      "title": "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나 - 쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rbENvQVQ5MTNwRDUtNkY3aGVSb20zaHU5b3ZZY1FTVFBfVkpmTF82MDlpSUt3b0VYYlRvR1owM2xqWnRoalRvM19URWJwSFZRVG43d3RaWkI5RzZabDlTTlBQRQ?oc=5",
+      "source": "쿠키뉴스",
+      "published": "2026-12-05T06:08:59+09:00",
+      "category": "정치·정책",
+      "description": "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나 쿠키뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "68314d0afe66f6",
+      "title": "전시 ‘서도호’, 뮤지컬 ‘캣츠’, 연극 '기나긴 크리스마스 저녁'··· 함께 즐기는 전시·도서·뮤지컬·연극·공연·영화 - Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEpGX183RFAtYndBa2ZwRFROZDFtMVQ3Z0Zya09OLU9aZFh1Z0RZaVAzLXBOWTdfRHdfdElNSkFIQ2JyWXZ5bkprNXlTc2twdXRIai1uVWNmb05GNFZuNjFIbEl0cjhwZGZsRWx5ZXRETlJ6QTMwY0hTN2trY1lNUGs0UzBocHFWcDBENDF3?oc=5",
+      "source": "Naver Blog",
+      "published": "2026-12-05T01:29:32+09:00",
+      "category": "정치·정책",
+      "description": "전시 ‘서도호’, 뮤지컬 ‘캣츠’, 연극 '기나긴 크리스마스 저녁'··· 함께 즐기는 전시·도서·뮤지컬·연극·공연·영화 Naver Blog",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "af4f90d7b645da",
+      "title": "현대차 울산EV공장 준공…제네시스 GV90 첫 양산, 연간 전기차 최대 20만 대 규모 - 유카포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fVklaSlpjMUZQRF9kcnJIb0ZQQU5TNThwWkRHZVpOWDVpZDRHUm1sYnQ3MkxKT0JNbGtOeF9PblJnaWZWd2NobXJmMFNlMWd5OGxvQlRQbm5HTWdFc0FXQ3l0cDhHZjRuZ3ZtT1FxTGozMGJq0gF0QVVfeXFMTV9WSVpKWmMxRlBEX2RyckhvRlBBTlM1OHBaREdlWk5YNWlkNEdSbWxidDcyTEpPQk1sa054X09uUmdpZlZ3Y2htcmYwU2UxZ3k4bG9CVFBubkdNZ0VzQVdDeXRwOEdmNG5ndm1PUXFMajMwYmo?oc=5",
+      "source": "유카포스트",
+      "published": "2026-12-05T00:51:40+09:00",
+      "category": "자동차",
+      "description": "현대차 울산EV공장 준공…제네시스 GV90 첫 양산, 연간 전기차 최대 20만 대 규모 유카포스트",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "52aa7d13e106d7",
+      "title": "스콜라스 김선철 대표, 입체퍼즐의 교육 혁신으로 중기부 장관 표창 - 우먼스토리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MOElNVnVlaHZSZWhOdlpFWjlZUWVVOEduZ1B3MVppcXdiVWZXaXZXWWFpZXpyLS1BcWkzUE9rVWlBMHlnVVYwODR2V2E5cVMzRE8xSTVrU1pFb2JvZTRnOVE3S1B4YVhlbXNxSmtBRQ?oc=5",
+      "source": "우먼스토리뉴스",
+      "published": "2026-12-05T00:00:01+09:00",
+      "category": "스크랩 추적",
+      "description": "스콜라스 김선철 대표, 입체퍼즐의 교육 혁신으로 중기부 장관 표창 우먼스토리뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "415b430ad6277d",
+      "title": "\"5년·10년 뒤 내 자산 어디에 둘 건가\"…환율 예측 대신 '달러 자산' 확보하라 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3am9rNDdybWcyUVZWMDJyWTJqSkFFUElGQWRMeEFMQXVUZmxvNGJCUlFZNzg4RG0xQm5pYl8waUlhcUZ3aHdLUHFlamZXbDdwMXRtSFRvdjNydDJISXlaTNIBeEFVX3lxTE1rRzZhX1lNb2RSbXFkN0dfbUN4eXVvTzZsM3RDZ01jMGFidUVIVFJzQUZjaEhaZWtoOXlCSWYxMjFvLU5neVZKMFZ2aGpKWXI0bVpoU2Z5SEwyNDUzNDZhUjZleFdpYUJ0T09yRm11TlNEY2xQRy1DOQ?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-05T00:00:00+09:00",
+      "category": "경제·금융",
+      "description": "\"5년·10년 뒤 내 자산 어디에 둘 건가\"…환율 예측 대신 '달러 자산' 확보하라 뉴시스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "38620f54fb32ee",
+      "title": "강경화 \"외교라인 개편에 미국도 기대감\"… 북미 대화엔 \"가능성 여전\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRSTBxOFkwc2xnSHF5YXhJaFh5WGo1RmR0c2ZKVlVQS2U2b0xjWU1mZmZXMlJuZFU5blFpNVQ2cUVXYnplcDNQekp5aml1elVrbi00UXBPQVUzend5emVfQ3hkZ3NLUEpoNlg1dnc3M0otY0XSAXNBVV95cUxQUUkwcThZMHNsZ0hxeWF4SWhYeVhqNUZkdHNmSlZVUEtlNm9MY1lNZmZmVzJSbmRVOW5RaTVUNnFFV2J6ZXAzUHpKeWppdXpVa24tNFFwT0FVM3p3eXplX0N4ZGdzS1BKaDZYNXZ3NzNKLWNF?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-04T21:15:00+09:00",
+      "category": "정치·정책",
+      "description": "강경화 \"외교라인 개편에 미국도 기대감\"… 북미 대화엔 \"가능성 여전\" 한국일보",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "79f6e5e23aa522",
+      "title": "해남군‘내년 국·시비 3,901억원 확보’박지원 국회의원 초청 정책 간담회 - 뉴스파이어",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tQXV5c2lWX2hueUZmUmYzY1YySlpkRmg1TV9MX2d1OGtYbVJfSEJwQ21PWkpRWU5RRVJMTEd4b1praDhKeFhRdEhfTFFYZDd3Y3Q2VUdYdi1pT2ZQcHk2NVZRdUZRLWY5QTNjbi1Ddw?oc=5",
+      "source": "뉴스파이어",
+      "published": "2026-12-04T18:09:08+09:00",
+      "category": "정치·정책",
+      "description": "해남군‘내년 국·시비 3,901억원 확보’박지원 국회의원 초청 정책 간담회 뉴스파이어",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "79820cbb03e749",
+      "title": "현대차그룹 싱크탱크 “내년 중국과 경쟁 더 심화…글로벌 수요 1.6% 증가 그쳐” - 헤럴드경제 미주판",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kZTg2ZlN5ZWlBVDg3ZXpZWUk4VVhwandKVmgzcWlsNU80ZGYtVnFmUzJ2MlZTanhTZE5CWTg4cGw0djhXLVFpY0RGZlBYY014N29ZbTNCaWJoWmVVTVd4cw?oc=5",
+      "source": "헤럴드경제 미주판",
+      "published": "2026-12-04T17:38:00+09:00",
+      "category": "자동차",
+      "description": "현대차그룹 싱크탱크 “내년 중국과 경쟁 더 심화…글로벌 수요 1.6% 증가 그쳐” 헤럴드경제 미주판",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b78646a1472211",
+      "title": "엔·달러 환율 40년 만에 163엔 돌파…중동 불안·재정 우려 겹쳤다 - :: 위즈경제 ::",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81SFkyWWxhdUJtRDFSV1ZFTTdUd21pMmhmMjhKZm4tWElIck5KVm1CRWEwZmc1SE1vN1dGOVlrbkNIQmRKXzBHQ2dqWVdKSU1DOWJpRQ?oc=5",
+      "source": ":: 위즈경제 ::",
+      "published": "2026-12-04T17:10:35+09:00",
+      "category": "경제·금융",
+      "description": "엔·달러 환율 40년 만에 163엔 돌파…중동 불안·재정 우려 겹쳤다 :: 위즈경제 ::",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e5af40afd77528",
+      "title": "[HMG 생산 혁명]③ 생산능력 넘어 수익성으로…현대차그룹, 현지화·제조 혁신 승부 - 아시아타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CY3NzcFVjMk1qMlFiU1FhaVlQa0sxSkRULVRSeU54YU9NVjRjX0YyVDZIa2Z3bU1TUmtRbTc0dFQxczNDd2JFaFAtN0JKdWUtYXQyenYtdU1pb24tamc?oc=5",
+      "source": "아시아타임즈",
+      "published": "2026-12-04T17:00:00+09:00",
+      "category": "CKD·물류",
+      "description": "[HMG 생산 혁명]③ 생산능력 넘어 수익성으로…현대차그룹, 현지화·제조 혁신 승부 아시아타임즈",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "313127e13ff929",
+      "title": "하림식품, ‘부채 꼬리표’ 떼고 7년 만에 독립…‘천세기號’ 승부수는 - 마이데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZSmJOdFNyUGVxMjhwaGNRQ2ZNNTVlc19LU3h2TU9VMGp4ekNOemt5dkFBSUttWE1tQnlNMGRUbng1eDBXZUF2UU9SN2JQX0xoZy0yUzVJaG8tOTVqTlBTdw?oc=5",
+      "source": "마이데일리",
+      "published": "2026-12-04T16:35:38+09:00",
+      "category": "스크랩 추적",
+      "description": "하림식품, ‘부채 꼬리표’ 떼고 7년 만에 독립…‘천세기號’ 승부수는 마이데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "82206f6254f8c1",
+      "title": "코스피 5% 폭락에 원화도 출렁…환율 장 막판 급반등 [김혜란의 FX] - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PRHNsUmpNZzlRUDl4bGxSZXpTUzNWaHFsQ2ZVWW9mcE9lWHFRTU5qM0N0Sm1rNDMtTmF3MWp5dWRWalA0U0RNaHVOU1NWaktieXfSAVNBVV95cUxNZGZkeEE3Y1JYVmVIbENpSUE3U0NNZ1dNVktyVnFWaG5hNE9SLWthQ0VJdnVVckhFU2w2bEJHa0tuZUs3Z3FLekdMWlhoSEV6a1dIWQ?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-04T16:07:40+09:00",
+      "category": "경제·금융",
+      "description": "코스피 5% 폭락에 원화도 출렁…환율 장 막판 급반등 [김혜란의 FX] 서울경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "ad6358399a61c4",
+      "title": "고양소방서, 어린이 불조심 포스터 공모전 심사 - 내외뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMUXlUZF9Ua3pOSTNINFFGYWxvQV94SHdha25WbkFJbVMzSWFOR1RsM0RKbWdJeGNGa2JMWUNiVFllRThFMFp0Um1FMklwcGFRVWJsSi0wUmJaOXlMN1hMU0RQbFZIQWV4WHFjSNIBcEFVX3lxTE9oaDNtZ2ltTm10WjltZlpHLVczR1Rja2xyXzJDNGNmTkNUNFlBRlYxOU9ZQ2lhUFhHSFRQM1NYRElraXV4YTJuNmJESDlPTjNYTFZ1eTgwSnVrTGhnNWl2eFZQNWdwZ3h6WGNQdFJCcFU?oc=5",
+      "source": "내외뉴스통신",
+      "published": "2026-12-04T15:19:35+09:00",
+      "category": "국내 주요 사건",
+      "description": "고양소방서, 어린이 불조심 포스터 공모전 심사 내외뉴스통신",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "48d04bd9b50850",
+      "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jVFpweTE1b183dGFNa3Z2NHluUkVoUmV3SEdYYS1KWVVuOUhUV0hmNXJpV0R2bjgtQkU1SC1aUE52aWwtc1NsbnQtRUZkTFFYa3fSAVNBVV95cUxNcWpEWnJ6Q29TZ3N0cmxadmJQVzhkMzFBeExPNFVOendEMndxX2tKVi01RlFaUkNIYTQyd3duSFFlZ0NPTkZhckE2MHB0emdZNDI4QQ?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-04T15:00:38+09:00",
+      "category": "정치·정책",
+      "description": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% [한국갤럽] 서울경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1a8be7b7693c33",
+      "title": "당정, 청년고용·창업지원 확대…“실패해도 재도전하는 생태계 조성” - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qeFNDQndyOGlZdy1IeXZVUUkyRFkyNVlWU0tUdXVBalVwb192MlBZdU41a0c1XzFTaHdGcEVibFdxaUhkMmltZDMtOW1EUQ?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-04T14:12:57+09:00",
+      "category": "정치·정책",
+      "description": "당정, 청년고용·창업지원 확대…“실패해도 재도전하는 생태계 조성” 전자신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1f6cf70631d069",
+      "title": "현대차 인도 1000만대 돌파 주인공은 ‘바이욘’…출시 두 달 만에 대기록 By The Guru - Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12VXUxaVJNLS1qMEdLOGliM1VNLU91azVvTGdIc0Rfd3pBMnRxZUp2d0ZMTk1tZnViR0dHbHlkN0l6a1FscmFaX19Jbm9mNnN5cnd1OS10QzVOLVp5Y3VFR1dGMUZLYlZVX01fOWo3MTE?oc=5",
+      "source": "Investing.com 한국어",
+      "published": "2026-12-04T14:10:00+09:00",
+      "category": "자동차",
+      "description": "현대차 인도 1000만대 돌파 주인공은 ‘바이욘’…출시 두 달 만에 대기록 By The Guru Investing.com 한국어",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "539e0582c4dba3",
+      "title": "2035년 유기 폴리머 시장 전망: 포장 수요와 바이오 기반 전환이 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRmpwMXhZZU5SdWNIQ3lmLXVIRk5WaFRFYzhwVFhEVi05ZTJmZ0NQZDFUa2R4d3poYVBfWmVlakNhbEUwLUZNWHFFampIY0ZmNUFPWlJqRzZSVlA2dFFmT3ROaEtya0NsZUZEWjBsSmpJbHRVSjZaeTgwZ2lSaldpQ2QzMnBlbGxSM0RXUHM3dDVsaUZONjUtcll6dEtOMzkyRW1JSG1wcU5vTXR1UlZsMlI3a09GRnRFeXJCNHh1Y1h6cDZMUFRrdkxR?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-04T14:06:04+09:00",
+      "category": "자동차",
+      "description": "2035년 유기 폴리머 시장 전망: 포장 수요와 바이오 기반 전환이 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9cb164b86a5362",
+      "title": "Why Chung Euisun Kept Jose Muñoz Despite Mounting Warning Signs at Hyundai - 인사이트코리아",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92ajNhU3dNcWh5MzBVOF8xTl9hbVFMQldOZ3dmTDhvcXFya3VwVks4THl4WlhrSGFoTlFMOEs1MnFJQ214dEdIWDdKdlpYWXE4dzBmeHpOVEllV21TNUI3VVZQc2lOR05VRzhRc1ZYVVBRaGfSAXdBVV95cUxOaXdyUjhNbG9yOTJ6ZTdwUW1NNXYzak5hOEo4NmJaWjRaN1pSNmtWNjc3THZqZlVkM1VXVWFJNlZmSjFuX2R4dE5UbFhfMWRLSkE5TldtbURRMVNOLU84MFlicWc3X0Fya0dvTThvc3EydHZ2YWRyTQ?oc=5",
+      "source": "인사이트코리아",
+      "published": "2026-12-04T12:20:00+09:00",
+      "category": "자동차",
+      "description": "Why Chung Euisun Kept Jose Muñoz Despite Mounting Warning Signs at Hyundai 인사이트코리아",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "ee7e989d93a3a3",
+      "title": "주행시험장 자리에 들어선 전기차 공장, 현대차 울산EV공장 준공 - 오토카코리아",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wVGFVbEkwRXMtQ01CQWVjR0FhUURNeXlfY25xRm5kRDhZN0dVYllua20xdVNXeVE1YW50aVF5cml3dFl5cEp4M0hNNXU4cUtfUjFRRTh6NTRlbWRqRFhwQllXeGpqQ0h2ZVBKM9IBcEFVX3lxTE54MUZzQkRBRGdZMGhpTk9jWkMwWWJyNzJtLXhZOHVqNXRWZk5TemZhT19GeHlGekZyMFVDZG1NMzhLZFA5aUNsLXo0SEkxbEZ3NE04c0hJVGVRNWFTb2YwbEZwTEJJUk53M1FuN3JHSzI?oc=5",
+      "source": "오토카코리아",
+      "published": "2026-12-04T12:16:03+09:00",
+      "category": "자동차",
+      "description": "주행시험장 자리에 들어선 전기차 공장, 현대차 울산EV공장 준공 오토카코리아",
       "priority_markets": [],
       "source_link_status": "rss_only"
     }
