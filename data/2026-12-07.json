@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T06:47:20.548286+09:00",
+  "article_count": 1,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "d26b0bee8b5a79",
+      "title": "Ford has packed up too: Why are automakers leaving Europe... Chinese brands in empty factories; what about Hyundai and Kia? - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95QjlwVkxibzh4RzVHMUVKcHVaZW5qeE83SFJjb1pNX193clFvbnVVX05XSVRCMzdjSEtUaER3dFdaZm1YTW9zYVlFLUVXdUFZNTl5Qm5LU1Rrc25wYkE?oc=5",
+      "source": "경향신문",
+      "published": "2026-12-05T09:58:00+09:00",
+      "category": "전동화",
+      "description": "Ford has packed up too: Why are automakers leaving Europe... Chinese brands in empty factories; what about Hyundai and Kia? 경향신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch0-n021",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "유럽 내 자동차 제조사들의 공장 폐쇄와 철수가 이어지는 가운데, 중국 전기차 브랜드들이 빈 공장을 활용해 유럽 시장 진출을 가속화하고 있습니다. 현대차와 기아 역시 유럽 시장 내 경쟁 심화와 생산 전략 변화라는 과제에 직면해 있습니다.",
+      "impact": "유럽 내 생산 거점 재편과 중국 브랜드의 현지 생산 확대는 글로벌 공급망 및 물류 환경에 변화를 줄 수 있습니다. 향후 유럽 내 CKD 물량 및 부품 공급망의 변동 가능성을 모니터링할 필요가 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "유럽 자동차 시장의 수요 둔화와 환경 규제 강화로 인해 기존 완성차 업체들의 공장 가동률이 하락하고 있습니다.",
+        "key_points": [
+          "유럽 내 완성차 공장 폐쇄 및 철수 사례 증가",
+          "중국 전기차 브랜드의 유럽 현지 생산 거점 확보 전략",
+          "현대차·기아의 유럽 시장 대응 전략 및 경쟁 환경 분석"
+        ],
+        "what_to_watch": "유럽 내 중국 브랜드의 생산 거점 확대가 기존 완성차 업체의 부품 공급망에 미치는 영향",
+        "fact_check": "원문 발췌가 없어 기사 본문의 구체적인 수치나 현대차·기아 관련 세부 전략은 확인되지 않음"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "224007d7400e3eb2",
+      "image_url": "",
+      "persistent_event_id": "c88e17799917e9a7"
+    }
+  ]
+}
