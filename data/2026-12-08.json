@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T06:47:19.365569+09:00",
+  "article_count": 4,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "fd72a7f06b11f3",
+      "title": "Industry jitters mount as LG Energy Solution halts plants after cyberattack... experts urge plans to maintain core functions - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hMURCdGQxLWotbkhTUG1WVmZhTy16Y1hUZ1pod3ZpNV9QZGpFUURUa3hWazZXSUM2X28yVXJ3SXl2X0RXZnliWEd5Mjl0WlNmUU1lenRxdk5aekp6aUE?oc=5",
+      "source": "경향신문",
+      "published": "2026-12-07T18:13:00+09:00",
+      "category": "전동화",
+      "description": "Industry jitters mount as LG Energy Solution halts plants after cyberattack... experts urge plans to maintain core functions 경향신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 95,
+      "event_cluster": "batch0-n013",
+      "related_articles": [
+        {
+          "title": "LG Energy Solution Halts All 15 Plants After Cyberattack - Seoul Economic Daily",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2dBNW5iYTFFVGNHNTFVVDZheGo4T1RkUC1paWthQXh0c2NHeUN6UWJZNElCeTVvTWZpampLRFdFZWtlLWRHQWR1dnpXemRYN3BHQ3JMbURfWW1xc2NLdTNTcGlxaWFHaGFWY1ZSdHZhQ2ctdWVjZE5zb29DaEoweW1DUWlZeUJnYjBFMEN6V2l2LTYxdks1SlZKVzl1WGc?oc=5",
+          "source": "Seoul Economic Daily",
+          "published": "2026-12-07T18:02:57+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "LG에너지솔루션이 사이버 공격으로 인해 전 세계 15개 공장의 가동을 일시 중단했습니다. 전문가들은 이번 사태를 계기로 핵심 기능 유지를 위한 보안 및 비상 운영 계획 수립의 필요성을 강조하고 있습니다.",
+      "impact": "글로벌 배터리 공급망의 보안 리스크가 부각된 사례입니다. 향후 배터리 제조사의 생산 중단이 완성차 업체의 CKD 물류 및 생산 일정에 미칠 잠재적 영향에 대해 모니터링이 필요합니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "LG에너지솔루션의 글로벌 생산 시설이 사이버 공격으로 인해 가동 중단되는 사태가 발생함.",
+        "key_points": [
+          "LG에너지솔루션 전 세계 15개 공장 가동 중단",
+          "사이버 공격으로 인한 생산 차질 발생",
+          "핵심 기능 유지를 위한 보안 대책 강화 요구"
+        ],
+        "what_to_watch": "공장 가동 재개 시점 및 공급망 정상화 속도",
+        "fact_check": "15개 공장 전체 가동 중단 여부 확인"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "38a7f3ec62c42819",
+      "image_url": "",
+      "persistent_event_id": "f4dfe31b968b7df2"
+    },
+    {
+      "id": "f0a627baf5397c",
+      "title": "US maritime regulator probes MSC–Zim capacity deal and blank-sailing reports - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTJDZTNnWkxrYmk0djZwR0pTLTFaRUpEWmlEckV6TlpTRDItRU1RTlNLSks3dHdjZHh0Q2RsVjVUNHFzdTNUY1l5UDVQVy1Zcm9hTU1VNjFnLXZURXZDMGgwMEtBbE9OcWNHY1FlVjFSbVdfT0xLV1RJWEJQd3FkUXdod0VSTE05cVZIbDM1RjZwWWUyeVB1Unl3ZWY1NnM1ZG9BUmJ5NU9UQll1MW13?oc=5",
+      "source": "FreightWaves",
+      "published": "2026-12-07T23:59:07+09:00",
+      "category": "CKD·물류",
+      "description": "US maritime regulator probes MSC–Zim capacity deal and blank-sailing reports FreightWaves",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n005",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "미국 해사 당국이 MSC와 짐(Zim) 간의 선복량 공유 계약 및 공선 운항(Blank Sailing) 보고와 관련하여 조사에 착수했습니다.",
+      "impact": "글로벌 해운사의 선복량 운영 및 운항 전략에 대한 규제 당국의 조사는 향후 해상 운임 및 물류 공급망의 변동성을 초래할 수 있으므로, CKD 수출 물류 경로 및 비용에 미칠 영향을 예의주시해야 합니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "글로벌 해운사들의 동맹 및 선복량 공유 전략이 시장 경쟁을 저해하거나 운임에 부당한 영향을 미치는지에 대한 미국 당국의 감시 강화.",
+        "key_points": [
+          "미국 해사 당국의 MSC-Zim 선복량 계약 조사",
+          "공선 운항(Blank Sailing) 보고 관련 조사",
+          "해운 시장의 공급망 운영 투명성 제고 요구"
+        ],
+        "what_to_watch": "조사 결과에 따른 해운사들의 운항 전략 변화 및 해상 운임 추이.",
+        "fact_check": "미국 해사 당국의 조사 사실 확인."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "21ddc52ff46714af",
+      "image_url": "",
+      "persistent_event_id": "f31e5684abfc6a44"
+    },
+    {
+      "id": "5adcc0c8f942d8",
+      "title": "현대차, 싼타페 부분변경 출시 임박…미국선 EREV 카드 '만지작' - 데일리한국",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43c0tqLVdyVmk0NTJBakhUN3dTZ0lDWTBQUzllUERZRkxDenBIb1kwWHl5ZTBzQWFIbWhYRElhTG5iYUw2UFdjU0s0STlwY1p4TmNoVmNDREFEeXA1M0JySHhOMzVwWWZyQ05yQTQ4Z9IBc0FVX3lxTFBPc3NIdFp1LWZqSjJBREN2Yklxa3RyQlpkS3Z6RHJLbmMzVzZ0WVRNeGRQQXNPSGoxUjFzYnROZzg5Y2ViT1JxclZXNHE3QjBEaEdQQTdRVG1lRU5heG1QempaN0ZoN0dWX0w4aUVja09zRFU?oc=5",
+      "source": "데일리한국",
+      "published": "2026-12-07T15:59:44+09:00",
+      "category": "전동화",
+      "description": "현대차, 싼타페 부분변경 출시 임박…미국선 EREV 카드 '만지작' 데일리한국",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n018",
+      "related_articles": [
+        {
+          "title": "현대차그룹, 美에 EREV 출시 준비… 싼타페·GV70·텔루라이드 투입 - 미디어워치",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83U0MxUy1xQ0RJdnhoRmx5Q3pDdFNLZ3R2TzRLREpISWVFV2xXU0J0OGxITUc1ZGQzZ0E3N2wwd2VMbUZBdTk5TmlLRDZyMzlFaUR5MzRGSDdkUkkzcndSYWpEaw?oc=5",
+          "source": "미디어워치",
+          "published": "2026-12-07T14:53:38+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "현대차그룹이 미국 시장에 주행거리 연장형 전기차(EREV) 투입을 준비 중이며, 싼타페, GV70, 텔루라이드 등이 대상 모델로 거론되고 있습니다. 이는 전동화 전략의 일환으로 현지 생산 체계를 재편하려는 움직임입니다.",
+      "impact": "EREV 도입은 기존 내연기관 및 전기차 중심의 생산 포트폴리오 변화를 의미하며, 향후 관련 부품 공급망 및 CKD 포장 물량의 변화 가능성을 주시해야 합니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "전기차 캐즘 현상과 미국 내 환경 규제 및 관세 정책에 대응하기 위해 현대차그룹이 하이브리드와 전기차의 장점을 결합한 EREV 전략을 강화하고 있음.",
+        "key_points": [
+          "미국 시장 EREV 출시 준비 본격화",
+          "투입 예상 모델: 싼타페, GV70, 텔루라이드",
+          "현지 생산 체계 재편을 통한 시장 대응력 강화"
+        ],
+        "what_to_watch": "EREV 모델의 실제 양산 시점 및 현지 생산 거점별 배정 물량.",
+        "fact_check": "EREV 투입 모델명 확인."
+      },
+      "source_comparison": "데일리한국과 미디어워치 모두 미국 내 EREV 투입을 보도했으며, 미디어워치는 구체적인 차종(싼타페, GV70, 텔루라이드)을 명시함.",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "6d1f2e399e08be63",
+      "image_url": "",
+      "persistent_event_id": "b4f82c7bb07ed3f1"
+    },
+    {
+      "id": "a28401789b8449",
+      "title": "12월 FOMC, 금리 0.25%p 인상 유력 - 스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fYmlvZGU5U0pqbDN1dGRxLW4tVF9OR2doX3c3UG9pS3AyUnE3Tk9tTUxUaVo3LXg1Rlhpd1liR1RZT1QzTkNhdmVfUENacDM0SEpvRmZpVHZCNmY3ZElvc0xWUDJiX1drVGk2RXFkYWFWVFnSAXdBVV95cUxOS2d3WmFMUWxfb1dWNnRIZHhzejZhbUhPcDFjVGVXcEg4MHFHeHBhX3Rkc216SjhpbFo5SDFTdmpFWjV0WXg2VUNDekVDTHR4Vzh3QVRlcTdCY3dCbWxpNHV6ZG8ybGExRWtoQnl2c1ZyOEtEaENjNA?oc=5",
+      "source": "스트레이트뉴스",
+      "published": "2026-12-07T08:11:06+09:00",
+      "category": "경제·금융",
+      "description": "12월 FOMC, 금리 0.25%p 인상 유력 스트레이트뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 65,
+      "event_cluster": "batch40-n002",
+      "related_articles": [
+        {
+          "title": "11월 고용 부진에도 연준은 긴축 깃발을 내리지 않았다 - https://www.didimkorea.net/",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11bE9MYVpWYnpTQjViS1hla05GMXI2YjdwVG1acE1lUWtiQUN2YlhHYW44Vy14WGp0ZGJIZWNoREN4T0FkcDZiTmx5RHZrS2c?oc=5",
+          "source": "https://www.didimkorea.net/",
+          "published": "2026-12-07T01:30:36+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "미 금리 인상 유력한데…워시 입에 주목해야 하는 이유는? [잇슈 머니] - KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yQWtHMlBXWUw2VllpT0hIeTdUQzJhNUMzUEQ0WWdRWFM3dVlSU2tJcDBUSjk5MGFOZTlxZl90UXRuMWxrOUNlbklUNWRVczFnSS1fam1YWlFsTkU?oc=5",
+          "source": "KBS 뉴스",
+          "published": "2026-12-07T06:59:00+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "12월 FOMC에서 금리 0.25%p 인상이 유력하게 거론되고 있으며, 고용 지표 부진에도 불구하고 연준의 긴축 기조가 유지될 것이라는 전망이 우세합니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "미국 연준의 통화 정책 방향은 글로벌 경제의 유동성과 기업의 금융 비용에 직접적인 영향을 미치는 핵심 변수임.",
+        "key_points": [
+          "12월 FOMC 금리 0.25%p 인상 전망",
+          "고용 부진에도 긴축 기조 유지 가능성",
+          "연준 위원들의 발언에 따른 시장 민감도 상승"
+        ],
+        "what_to_watch": "실제 FOMC 결정 내용 및 향후 금리 인하 시점에 대한 연준의 시그널.",
+        "fact_check": "12월 금리 인상 전망 보도 종합."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "558fb7396dcdf973",
+      "image_url": "",
+      "persistent_event_id": "02ec64c90b2bf869"
+    }
+  ]
+}
