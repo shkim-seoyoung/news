@@ -1,9 +1,63 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T06:47:20.548286+09:00",
-  "article_count": 1,
+  "updated_at": "2026-12-07T11:47:19.952702+09:00",
+  "article_count": 4,
   "ai_enabled": true,
   "articles": [
+    {
+      "id": "02d72e42658792",
+      "title": "케이엔알시스템, 모비스인디아에 94만달러 규모 시험장비 공급 - 주간한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbVMxQ3RvNk95Q2RuSlJjN2JMdlJ5a1lZXzNPcWpmdWZDRjNZZUxoTjZ5UElnaUZaWWlPVTZMSFBEOUxQc3l5RlA1aTdISDdBRkhxWmV2ekcwYS1KR2g1UkM3dWVHOUlFYmJJTWk4RXPSAXRBVV95cUxNS0VnSGhVVHdNa3R4ZlJ6UFBXcXpWWGd3bGZIb2hJLWZZdHVfelF5MFltNUl1NXpTc3d1TkVNQURHMTllNllUN0ozdXZBb0NYa1hmaEZZQWlIM3dYZ0s2SmM4YzZDOWc4dTVhNTJvWEUxa3R2Tw?oc=5",
+      "source": "주간한국",
+      "published": "2026-12-07T10:39:21+09:00",
+      "category": "자동차",
+      "description": "케이엔알시스템, 모비스인디아에 94만달러 규모 시험장비 공급 주간한국",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 95,
+      "event_cluster": "batch0-n003",
+      "related_articles": [
+        {
+          "title": "케이엔알시스템, 현대모비스 인도법인에 94만달러 규모 시험장비 수주 - 에너지경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPaTRkUFJHNWY1eEc0Y2lRaHBfODdyclJfOTZEbU41WWVZMGFwTjlzdExCcFBxdTJPZGh2WEZRa2Y5Vl9XSk1qa3doOEgwS0FhWWVaQ0x2eWoxaVBLa2l1LWhldw?oc=5",
+          "source": "에너지경제신문",
+          "published": "2026-12-07T10:29:53+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "케이엔알시스템, 현대모비스 인도법인 조향 시험장비 수주 - 이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU0VqNG9YZ2h4LVNGX0tFc0tKYjZxMHUtRlFtZV9DaW1GemtuTEs1SjlnU3hUTTRPcXpVc1FlVzUxSktOdDVFX2h2MFVwWEdtQmNwTlFLV0tuZ3NLRndyeElwRjdDc1cxWDItTnp1RTdSeGZXQUd3WVB0QjFfUUtmdQ?oc=5",
+          "source": "이데일리",
+          "published": "2026-12-07T09:41:10+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "케이엔알시스템이 현대모비스 인도법인에 94만 달러 규모의 조향 시험장비를 공급하는 계약을 체결했습니다. 이번 수주는 현대모비스의 인도 현지 생산 거점 강화에 따른 시험 설비 수요를 반영한 것으로 보입니다.",
+      "impact": "현대모비스 인도법인의 생산 품질 관리 및 R&D 역량 강화를 위한 설비 투자로, 현지 생산 거점의 기술적 자립도가 높아지고 있음을 시사합니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "현대모비스는 인도 시장 내 생산 능력 확대와 현지화 전략을 추진 중이며, 이에 따른 품질 검증용 시험 장비 도입이 지속되고 있습니다.",
+        "key_points": [
+          "케이엔알시스템, 현대모비스 인도법인에 94만 달러 규모 장비 공급",
+          "조향 시스템 관련 시험 장비 수주",
+          "현대모비스 인도 생산 거점의 품질 관리 설비 확충"
+        ],
+        "what_to_watch": "현대모비스 인도법인의 추가적인 설비 투자 및 현지화율 변화 추이.",
+        "fact_check": "원문 발췌가 제공되지 않아 RSS 제목 및 발췌 내용을 바탕으로 작성함."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "b6fbe68a8f468f20",
+      "image_url": "",
+      "persistent_event_id": "2497214cf7d25423"
+    },
     {
       "id": "d26b0bee8b5a79",
       "title": "Ford has packed up too: Why are automakers leaving Europe... Chinese brands in empty factories; what about Hyundai and Kia? - 경향신문",
@@ -40,6 +94,87 @@
       "integration_signature": "224007d7400e3eb2",
       "image_url": "",
       "persistent_event_id": "c88e17799917e9a7"
+    },
+    {
+      "id": "649c8270822094",
+      "title": "“쿠팡, 미 무역정책 무기화해 한국 압박”…워싱턴서 유일하게 쓴소리 낸 미 단체 [인터뷰] - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10VjJVblZFd0hoZ052VUFVSmcybFBxWjlnMGtzSDZZelFZbExfNXBTcGFJazFISEM2YnlrR1Fla2luTi1DNU1yT0V2NEZLanlVTXJvNElZUFJGbUJKMUM2Q0RaYTVEajNka3RucXRBMA?oc=5",
+      "source": "한겨레",
+      "published": "2026-12-07T05:00:00+09:00",
+      "category": "정치·정책",
+      "description": "“쿠팡, 미 무역정책 무기화해 한국 압박”…워싱턴서 유일하게 쓴소리 낸 미 단체 [인터뷰] 한겨레",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 70,
+      "event_cluster": "batch0-n010",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "미국 내 한 단체가 쿠팡이 미국의 무역 정책을 활용해 한국 시장에서 압박을 가하고 있다고 주장했습니다. 해당 단체는 워싱턴 내에서 이러한 비판적 목소리를 낸 유일한 사례로 언급되었습니다.",
+      "impact": "글로벌 기업의 무역 정책 활용에 대한 국제적 감시와 비판이 제기되고 있으며, 향후 관련 규제 및 통상 환경에 미칠 영향이 주목됩니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "쿠팡의 사업 확장 및 무역 정책 관련 논란이 미국 내 시민단체 등을 통해 제기된 상황입니다.",
+        "key_points": [
+          "미국 단체의 쿠팡 무역 정책 활용 비판",
+          "한국 시장 내 압박 논란 제기",
+          "워싱턴 내 유일한 비판적 목소리로 보도됨"
+        ],
+        "what_to_watch": "해당 주장에 대한 쿠팡 측의 대응 및 향후 통상 관련 이슈화 여부.",
+        "fact_check": "원문 발췌가 제공되지 않아 RSS 제목 및 발췌 내용을 바탕으로 작성함."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "ffdcc9e3c4508180",
+      "image_url": "",
+      "persistent_event_id": "4f92e8b259d4a6d7"
+    },
+    {
+      "id": "e91cf43744a080",
+      "title": "트럼프 ＂美금리 너무 높은 건 연준 잘못…대폭 인하 필요＂ - 한국경제TV",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYTV1R216RVNLejBlclE3NlVKY1hfYkUwbHNEbHhHYUZWc1VVNlE5NFlyQTYtQTlwb2lLbjJnV3hVTzQzSENKOWFmMHBnQnFITjVENjZhc0hiLVJvQWtKU09YMTZVT2Fza1BNUTNkZENkVDQ4SkpmTlVVSDFxUjZCcA?oc=5",
+      "source": "한국경제TV",
+      "published": "2026-12-07T01:38:00+09:00",
+      "category": "경제·금융",
+      "description": "트럼프 ＂美금리 너무 높은 건 연준 잘못…대폭 인하 필요＂ 한국경제TV",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 65,
+      "event_cluster": "batch0-n002",
+      "related_articles": [
+        {
+          "title": "트럼프 “금리 너무 높은 건 연준 잘못…대폭 인하 필요” - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LQzZkQTE4aERXNm1qZEVkUzJBeDBhRi1EVFNqUk9BelJ2NGMxNzZ4NmF2MThCR0h4THUtakRKalFRTHk3WG5EbllLdDl1ampDWmc?oc=5",
+          "source": "매일경제",
+          "published": "2026-12-07T10:54:01+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "도널드 트럼프 전 미국 대통령이 현재의 미국 금리 수준이 너무 높다며 연방준비제도(Fed)의 정책을 비판하고 대폭적인 금리 인하가 필요하다고 주장했습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "미국 대선 후보 및 정치권의 연준 금리 정책에 대한 견제 발언.",
+        "key_points": [
+          "트럼프, 연준의 고금리 정책 비판",
+          "대폭적인 금리 인하 필요성 강조"
+        ],
+        "what_to_watch": "미국 연준의 향후 금리 결정 및 정치권의 통화 정책 개입 가능성",
+        "fact_check": "정치인의 발언으로, 실제 연준의 정책 결정과는 별개임"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "263dc065aa6cfd70",
+      "image_url": "",
+      "persistent_event_id": "fc69952ccf50390f"
     }
   ]
 }
