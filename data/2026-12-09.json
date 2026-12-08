@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T06:47:23.170498+09:00",
+  "article_count": 1,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "32fb7a860ad69a",
+      "title": "이규석 현대모비스 사장, 중국 충칭 모듈 공장 청산 완료…중국 거점 7곳→5곳 - CEO저널",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1leExuZ1l2ZjFqNTNnaExXUzVyd3cwTzd1bnBQeDlzX2hNS2VPZHdLWEJKSDRQMTNESDhXMXJQWjR0aS1hYmdZWXJzeXFaWms0dXhSQWFldnVIQnVoZ0dhUGpUc2pjclVmNVpB0gFrQVVfeXFMTWV4TG5nWXZmMWo1M2doTFdTNXJ3dzBPN3VucFB4OXNfaE1LZU9kd0tYQkpINFAxM0RIOFcxclBaNHRpLWFiZ1lZcnN5cVpaazR1eFJBYWV2dUhCdWhnR2FQalRzamNyVWY1WkE?oc=5",
+      "source": "CEO저널",
+      "published": "2026-12-08T11:36:55+09:00",
+      "category": "자동차",
+      "description": "이규석 현대모비스 사장, 중국 충칭 모듈 공장 청산 완료…중국 거점 7곳→5곳 CEO저널",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n018",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "이규석 현대모비스 사장이 중국 충칭 모듈 공장 청산을 완료했습니다. 이로써 현대모비스의 중국 내 생산 거점은 기존 7곳에서 5곳으로 축소되었습니다.",
+      "impact": "중국 시장 내 생산 효율화 및 거점 재편이 진행 중이며, 이는 글로벌 생산 거점 최적화 전략의 일환으로 해석됩니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "글로벌 완성차 업계의 중국 시장 수요 변화 및 전동화 전환에 따른 생산 거점 재편 흐름.",
+        "key_points": [
+          "충칭 모듈 공장 청산 완료",
+          "중국 내 생산 거점 7곳에서 5곳으로 축소",
+          "글로벌 생산 거점 최적화 전략의 일환"
+        ],
+        "what_to_watch": "잔여 중국 거점의 가동률 변화 및 향후 글로벌 생산 거점 재편 방향성.",
+        "fact_check": "충칭 공장 청산 및 거점 수 변화 확인됨."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "531094a177b3d608",
+      "image_url": "",
+      "persistent_event_id": "95fe28a2c0427683"
+    }
+  ]
+}
