@@ -1143,7 +1143,32 @@
       "priority_markets": [
         "인도"
       ],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch40-n010",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "현대차 인도법인이 푸네 공장 가동과 관련하여 투자자 초청 행사를 개최하며 자본시장과의 소통을 강화했습니다. 이는 인도 시장 내 생산 거점 확대에 대한 시장의 신뢰를 확보하려는 행보입니다.",
+      "impact": "인도 시장 내 대규모 투자에 대한 투자자들의 우려를 해소하고, 현지 생산 거점의 가동 효과를 홍보하여 기업 가치 제고를 도모하고 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "현대차의 인도 시장 20조 원 투자 및 푸네 신공장 가동 본격화.",
+        "key_points": [
+          "현대차 인도법인, 푸네 공장 투자자 초청 행사",
+          "자본시장 스킨십 확대 및 투자 신뢰 확보"
+        ],
+        "what_to_watch": "푸네 공장의 실제 가동률 및 인도 시장 내 수익성 개선 여부.",
+        "fact_check": "투자자 초청 행사 개최 사실 확인."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "57494dfce7e3d951",
+      "image_url": "",
+      "persistent_event_id": "58d24b14fd4f1412"
     },
     {
       "id": "dbea2b755a6da8",
@@ -2283,6 +2308,630 @@
       "priority_markets": [
         "미국"
       ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "36a3320b32674d",
+      "title": "현대차그룹, 美 현지 생산 확대 승부수…관세 대응·공급망 강화 - 이지경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fR2dLUmFfNmFJQ3Q0Wl95WEdQaTlMbWRIa3J2MG03Z3RzVlRNT3IzMm1hb3FLdFhXYndnbjBPWjZreDVCTmxiU1E0WGQxVW5GeEx1LXRyX0lvNDZfM3ktN3pTc1VRcWRTNE5fc2x3?oc=5",
+      "source": "이지경제",
+      "published": "2026-12-09T11:37:57+09:00",
+      "category": "CKD·물류",
+      "description": "현대차그룹, 美 현지 생산 확대 승부수…관세 대응·공급망 강화 이지경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "79b40af42e61d5",
+      "title": "안양시, ‘2026 대한민국 청년공감대상’ 지방자치단체 부문 수상 - 아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1OWcxZ29GTkVKLUNhVm9ac1E2VWtIallVOWxMSFZPMGhoT2N0anNLRDZ1ZTZyM1FBTjZsRWlMUzZSNzdMVVVLc2hWN0FUdG5aa0xuanE5YU1zdUdL?oc=5",
+      "source": "아시아뉴스통신",
+      "published": "2026-12-09T11:37:29+09:00",
+      "category": "국내 주요 사건",
+      "description": "안양시, ‘2026 대한민국 청년공감대상’ 지방자치단체 부문 수상 아시아뉴스통신",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "0279b92b7919e9",
+      "title": "대웅제약 \"요르단·레바논에 '미용 시술' 나보타 신규진출\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rLW5ZVkJCRy00ZEZLQlJnTGtCOUlOQXppTi1Jc2ZhdVUycU9fUGE5dGVmMzhRRWdWbDVBRWJFMTZnOTh3MWllYTZtZjBlZjFMekhMcGp0eWk1MWPSAWBBVV95cUxNWUs2X1UzYmcwTy1UajRCa3puYnAyazVJSnFuaXZnYjFKOE5yZEJDZlM2eDhqb2tiTlZlMUl2Y01aNUtiLWFfS3FoOXVYRXoxdEdiVXBLdmJpNjRvZ1NMbEg?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-09T11:35:16+09:00",
+      "category": "스크랩 추적",
+      "description": "대웅제약 \"요르단·레바논에 '미용 시술' 나보타 신규진출\" 연합뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b727d395161ddc",
+      "title": "KAMA “주요국, 차 환경규제 완화·자국 산업지원 병행…국내도 인센티브 연계해야” - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OTTJLaldqVVcxM2R2Y3BWZGpRT3BsOWswQmg1TDN2aXU3LVdkeEt5VTRhRkg1M0dsN1I1YWlZbWVuQVVlWWZxQ2xVb0dhQQ?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-09T10:53:54+09:00",
+      "category": "자동차",
+      "description": "KAMA “주요국, 차 환경규제 완화·자국 산업지원 병행…국내도 인센티브 연계해야” 전자신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "f5cff555d60a40",
+      "title": "현대건설, 글로벌 건설 공룡과 손잡았다…북미·유럽 원전시장 정조준 - 코리아데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TSUpQMDBUTGpwaU5Tc0xoaGFUbTg2LTYydUg0QjlkVjkwTnllVV9FVHBQZlMtRF8xUUdFS3puUnlDdHNpQ2FMazYyX1hoNmVQY2xpX29XT1lWZ0xTc0M5N0ViazhILWFKNUdhMmJJbUJzUQ?oc=5",
+      "source": "코리아데일리",
+      "published": "2026-12-09T10:48:07+09:00",
+      "category": "스크랩 추적",
+      "description": "현대건설, 글로벌 건설 공룡과 손잡았다…북미·유럽 원전시장 정조준 코리아데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "04093be70fa7b5",
+      "title": "현대건설, 글로벌 원자력 시장 '적극 공략'…해외 기업 협력 확대 - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12LVNwU2h5N0pwNC1FSVVzZnEwdmpLZ18wRmFtQ0JvMm5pR05IQjctWHdNUzh1RGN2ZzNCUE55bFRiVFptZVNSblNqMi1YSWhTS2dCNmQ2X0FNZlQxemQ5SEFXR2RTUGFWMlVqWENTNzE?oc=5",
+      "source": "신아일보",
+      "published": "2026-12-09T10:43:56+09:00",
+      "category": "스크랩 추적",
+      "description": "현대건설, 글로벌 원자력 시장 '적극 공략'…해외 기업 협력 확대 신아일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "21fde85bb45afe",
+      "title": "현대건설, 美 터너·獨 호흐티프와 손잡고 북미·유럽 원전시장 공략 - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBybVA2X1ZiUEtqWmJzYV9wT0FWZGJ0VWh1dlR6Y3pIdFVNWFdOMUJycnlXSWRyaHRqdFlKZlpuaXVVQmhKa21xV0FPa29naFkwVFRzLUFOenpoMEhCSkdXZElB?oc=5",
+      "source": "디지털데일리",
+      "published": "2026-12-09T10:43:28+09:00",
+      "category": "스크랩 추적",
+      "description": "현대건설, 美 터너·獨 호흐티프와 손잡고 북미·유럽 원전시장 공략 디지털데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8680f57873d923",
+      "title": "From Beauty to Gifting: Three Expressions of Holiday Elegance [KDF Luxury] - 한국면세뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11aWpkMjlrZlpxUUhIcm1fVkdqQ2pCSlVsWGRrdHpXWV8tNVhTbHZNT3BGbmQzdkluUDNPT1lWR2RxbVhMVDB0SXpPTjNWVGtVSGxuejh0OG0tcXktcm9QRy1henRURm1NRlE?oc=5",
+      "source": "한국면세뉴스",
+      "published": "2026-12-09T10:37:15+09:00",
+      "category": "국내 주요 사건",
+      "description": "From Beauty to Gifting: Three Expressions of Holiday Elegance [KDF Luxury] 한국면세뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "acbe133d24569c",
+      "title": "車업계 국내 생산 전기차 '규제 우대' 촉구…수입차 비중 45% 차지 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrT1RiRmsxQUcyYlRmWjNFS0twRlJaZi1MQWhNZ0FXQUtNdE1xQ2FYSjYxUlZqUlVhTDdhY3pNT0dYdlZ4VVZaSENxM3h1Q0pEdXYtbVp3aW5lT1V5YkZxUXBiUmNJN0hpdEtZdNIBckFVX3lxTFBJUWR1all6QnpjekxlaGR6MWRsMFppSV9WeXF6ZWZpYjY2MW50UzRlYzlpVFZHRlQ2eDJlTmNDSGdwWFhxMjQ2MEloRTIwbGM1OGN1NXZZZGJQU29CMkJBT2RxLUsxa1ZEaXR6Q21aYU9ydw?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-09T10:23:14+09:00",
+      "category": "자동차",
+      "description": "車업계 국내 생산 전기차 '규제 우대' 촉구…수입차 비중 45% 차지 머니투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1a8eca02950087",
+      "title": "\"자동차 환경규제, 국내 생산·공급망 경쟁력 강화와 연계해야\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hdUo1Wmp3OXZWOEg1djZkSUV1RWNod3VESlY1NEZkSnZmbG54NFVNRGhzNGFDWlBfdU1qOFJvakdWdURYQmRocW1TNXFPS2t6V1NJdzNTaU14NWvSAWBBVV95cUxPTzd5b05kSUwzVFlPeXFWSXNMS0ZuNVAyUGo5MXNIOU5HOWh1RnlodG5FWGRzNnBKbS1vM2d5RFpBbXpBUVJTeFp0XzhmRkFmRWdUajdGcUZsQWU0OHJmekY?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-09T10:22:42+09:00",
+      "category": "자동차",
+      "description": "\"자동차 환경규제, 국내 생산·공급망 경쟁력 강화와 연계해야\" 연합뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b008ccf1045c89",
+      "title": "무신사, 상하이 팝업 3만5000명 방문…K패션 中 오프라인 공략 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UdjdMTktKTXRuWWp2R3l1NjhRaWR0Y3lJZ3J3N043bnZkZkk5LWxGVXdGQWJ5bm9SNVpaakZIejFlVVJJOVNFVTFfTGZDUy1wQ0NJOEpqOVlGZnBuMFUtaNIBeEFVX3lxTFBoT1UtLXJPRjlMdDh2UmZFbmM1b3RUSW5XU0Zsd05vYTRtU1RJNlZXVU4yb1ZwWm03Z2htcE42OUY2ZThUeUNROTdGbGdud3hPTERUZDNYYU53OG41RjhDUnktRDN0SF9SMTlHYWVMdjlkWWp2eVB1YQ?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-09T10:22:24+09:00",
+      "category": "스크랩 추적",
+      "description": "무신사, 상하이 팝업 3만5000명 방문…K패션 中 오프라인 공략 뉴시스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "f17ea9e9c63735",
+      "title": "삼성전자, 美 모덱서스 19조원에 인수…‘AI 성장 동력 확보’ - 뷰어스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LUVhZVFdhNGNwZU5JajZGbGVwTjJoWDJES1c3ZkNBUXA2M1l4MXk0NmtORlBNZ2dZa29aeG9MUzZfSmJITjZzT1l5SEFmSXQ4X2F4OHFFeVc?oc=5",
+      "source": "뷰어스",
+      "published": "2026-12-09T10:17:18+09:00",
+      "category": "스크랩 추적",
+      "description": "삼성전자, 美 모덱서스 19조원에 인수…‘AI 성장 동력 확보’ 뷰어스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "5024b31fe31219",
+      "title": "무신사, 상하이 팝업 3개월간 3만5000명 방문…K-패션 수요 확인 - 서울경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XSUVxRkRUV05ZTXVJenRuNi1UcjUwM2ZFUEljOThkZ3F2SFJmTEpaNzVuY1U2RjhORmtTbmpQVjVwekJTNnBhQnVmaWk1TVloa3JfZVZ3bXRrZ2pZVmRCV29FdUY?oc=5",
+      "source": "서울경제TV",
+      "published": "2026-12-09T10:12:55+09:00",
+      "category": "스크랩 추적",
+      "description": "무신사, 상하이 팝업 3개월간 3만5000명 방문…K-패션 수요 확인 서울경제TV",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4e3ad8ed3d97c0",
+      "title": "케이엔알시스템, 현대모비스 인도법인에 94만 달러 규모 수주 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSDF2di1UYUcwV2syT0V0dTlyTmM2c09LYWZ1Ty1ZMlFyMy1yaXc0RlBKc0ZLRVBTUUdjRHh2WTIybVhVNzBXTlVSekJ1MGlfbGtndTQ3N083UGJoYkt4Y1NZeExzRDN0NFZWNW9jaVpEaGRMVDlHb0FuZWFIdEl0MTZQNkloX3IwcXEyejN3NEpfS1l1cnNNUXBFWFJlVU5QcHQ4YnZTUE9NSzZCTVBxaHd6eVZ0aS0tZHN0cWplUEVlOFFmWEMtWDVsX2ZnOEJHZ2lEVzBuRDl1T0JBSFJ6cTZjZHA2ZUNGbk5MTEZUQlRCdVhIVVVFajlWdlkwT0ZnZk1pSUcwUXhVa0xVMmh2OEJoZEpLTnRUQnZrdko4d0tVVDA?oc=5",
+      "source": "데일리안",
+      "published": "2026-12-09T10:09:00+09:00",
+      "category": "자동차",
+      "description": "케이엔알시스템, 현대모비스 인도법인에 94만 달러 규모 수주 데일리안",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9db49fedd83c07",
+      "title": "삼성, 美모덱서스 인수…글로벌 AIDC 냉각 솔루션 사업 기반 확보 - IT비즈뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTTmtJV2FVc2szZnNIXzREUUl0c0wxMFEwZk5yVjRNX2xrN2hKNWxTd1BGMUJOMGVLTDJNTmM5a0tGS1ZyRmNEQy1LV04zdlA3ZDVja0pybGl5RUFfeGI2elJGNFlFcjdOYXQyWA?oc=5",
+      "source": "IT비즈뉴스",
+      "published": "2026-12-09T10:00:00+09:00",
+      "category": "스크랩 추적",
+      "description": "삼성, 美모덱서스 인수…글로벌 AIDC 냉각 솔루션 사업 기반 확보 IT비즈뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "0fdff98be67e9a",
+      "title": "中 전기차 공세에 美·유럽 규제 완화…韓도 '자국산 우대' 시급 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9odTdKWDVoVXVWQTlCY3VMYUdfd0JFeHdOTnZobHBuclRKZmpBZC1KeTJseGM5OGd6UUdQRi16WVUtS3lNTm9mZEFLNzBLX2FWbnRDYVV0UE1aZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-09T09:58:42+09:00",
+      "category": "자동차",
+      "description": "中 전기차 공세에 美·유럽 규제 완화…韓도 '자국산 우대' 시급 파이낸셜뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9048b786382339",
+      "title": "中 전기차 공세에 美·유럽 규제 완화…KAMA “국내 생산 지원 강화해야” - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHUEVpUFBzT3gyajMzWG5Ydm9XNG82VmRwbm9BeExXQVNiNkJsMnpkNXBRR25Dc3Jlb1lKUUJmcTVtOEJSSEtzZFlMRTYyNm9wYk9Fa044T1M3R1pNeGY1WGVwTWw?oc=5",
+      "source": "디지털데일리",
+      "published": "2026-12-09T09:56:38+09:00",
+      "category": "자동차",
+      "description": "中 전기차 공세에 美·유럽 규제 완화…KAMA “국내 생산 지원 강화해야” 디지털데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9b62ddcff0d22d",
+      "title": "KAMA 경고, 해외공장 확대로 국내 자동차 생산기반 흔들 - nbn 시사경제",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wRUIyMG5la3FoSTNLaTBNWGlIdjF2UFdCc0ZacDlaSDlONlVWaUJCOVpmY2oxY28za1R5Q0JrTlpPY1lRUUhVSVBUalJqYzQ2dE5aM1lldFZzb0xQV3d6d1ZzNWQzV1VjQkE?oc=5",
+      "source": "nbn 시사경제",
+      "published": "2026-12-09T09:46:18+09:00",
+      "category": "자동차",
+      "description": "KAMA 경고, 해외공장 확대로 국내 자동차 생산기반 흔들 nbn 시사경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "82f4b67b3ba209",
+      "title": "원·달러 환율, FOMC 경계 심리 속 상승 출발···0.3원↑ - 직썰",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZYk5yYzhVbjhqOUEwaUFXdEZsRFR3QmNfcFZvM3lLSXp0WWdpbnliQVRkYzNVWUU0TkhMQlF1T3lsV09ZT0stdkdYWGZqTG5SMlVUV2RrQ3Q3dVItNG5oLTBpUHVGbWh40gFsQVVfeXFMTXJ2bmE2cXlLSmhDNi00VDdlT1ZOd3VXV042MURlUVppV2pCUXA0WDV3NW95ZzN2WlBKUmZxUVVmU2tiUDBoU3hDYkRhalNkQnhmZDhhVEsxSHBkVkItZDR2Skg1dmltbUNCM1dP?oc=5",
+      "source": "직썰",
+      "published": "2026-12-09T09:41:29+09:00",
+      "category": "경제·금융",
+      "description": "원·달러 환율, FOMC 경계 심리 속 상승 출발···0.3원↑ 직썰",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "40bbfe1e6fe7f9",
+      "title": "가온전선, 美 AI 데이터센터서 1340억 수주…수주잔고 1조원 돌파 눈앞 - 아시아투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nX2s1UnhBMnA2bTNrR0tJZ2tlSjhwTmZtS1FYTHhFWkxPb1FJVl96TFNEMGUwY3Ewb25aTHdzb0dJWGNTSjB2QWozclExT19uVjYzSnpwVEIxaEhMcTc3RjZYUklvNUpDcFBEcQ?oc=5",
+      "source": "아시아투데이",
+      "published": "2026-12-09T09:37:40+09:00",
+      "category": "스크랩 추적",
+      "description": "가온전선, 美 AI 데이터센터서 1340억 수주…수주잔고 1조원 돌파 눈앞 아시아투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "54ccdd7c3c537b",
+      "title": "Samsung SDI Wins Presidential Award for Next-Generation Prismatic Battery - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcW1aSkpodVppX0dfbkdmZkhyeHZOQUU2a1JiVF9Pel80b0lHa05Oc1I2ZTZMTjZOc0kweF80cmRkQThkRU5JQ2Rncm9KZEl5V2hQVHBNQ3NzVGpNZmltU3dFLXBGWGFxRjdFTDFYQjctZ1BfOG9zSDFoSFdseWNMZ1NTdWR6RExZSXg3aDFSb0E0Uk9nUnhDbUFPbW8?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-09T09:21:19+09:00",
+      "category": "전동화",
+      "description": "Samsung SDI Wins Presidential Award for Next-Generation Prismatic Battery Seoul Economic Daily",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "c209b2b59efc3e",
+      "title": "[강릉보선 인터뷰②]김경수 민주당 전 지역위원장 \"책임 정치할 것\" - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vWE5Ba2gwTXVoemhGekNXUEhfbHlzZlNLWDJxR1dKSU40TDF2SDVZRDJrRWhlZnRiblE1X05rTXZhTEJ1RGRRS1lIMjFsRGdfYi1qSzJSa1ZNYXVPNFlyadIBeEFVX3lxTE1oZ0MwZGV6ZVZFemNKVWtuUlRNa25UZTdBT1BlY25aR01KMFNjZk1lSUZZZFBpUnJfMk5CU0RWR2ttcWRFZ1lXOU1XVzFDVjE5TmhkZE5Ud2VyMjNnMml1c3NSY1B4clR5LXp6NzZxNGdOLWNIcFo3eQ?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-09T09:20:56+09:00",
+      "category": "정치·정책",
+      "description": "[강릉보선 인터뷰②]김경수 민주당 전 지역위원장 \"책임 정치할 것\" 뉴시스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "457bc003887733",
+      "title": "한국대사관 옆 700m에 '86층 트럼프타워' 뜬다...하노이 최고층 지각변동 - 아세안데일리 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qa0MzVGtvQWZ0T0xyTEVhOXIta2Z2dzlWQmc1bVdHRGR4VUZla3FKNXJuMEJuSi1tWF9UQlNyc0lTSzFyS0l6cTNoRkg4bDFDZzhLakpkYUd2OUY5TjROQVJDYUczdklYYUlFOVJLc1gzdw?oc=5",
+      "source": "아세안데일리 뉴스",
+      "published": "2026-12-09T09:12:28+09:00",
+      "category": "국내 주요 사건",
+      "description": "한국대사관 옆 700m에 '86층 트럼프타워' 뜬다...하노이 최고층 지각변동 아세안데일리 뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "56afa1a6c5cd28",
+      "title": "상하이 홀린 K패션…무신사 팝업에 3만5000명 몰렸다 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE05S3FyNU5Dcjl2R1h5ci1RZ1FVT2d5WnRhMDdnWU5HbVBxa01GZVVtbzBwcEZGUXYtclY5dE5vZzJ4QjV6ZFE?oc=5",
+      "source": "매일경제",
+      "published": "2026-12-09T09:00:47+09:00",
+      "category": "스크랩 추적",
+      "description": "상하이 홀린 K패션…무신사 팝업에 3만5000명 몰렸다 매일경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "a1eb608d9c6b00",
+      "title": "전기차 보급만으론 부족…국내 생산·공급망 경쟁력 키워야 - 에너지신문",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByaW5ncDZ2bGNGOHp3dF9XSUtlWlVyVXR4T2lDOHFEMjhFYUZPMWYyRnJVc1ZMeDJjdkUyeHM1dE44ZURCdmNibWV2UnNvWENMcW5YWWVpNXRqU09oSFI3QUhiRHk2QWljaFNfcHE0RFVzQQ?oc=5",
+      "source": "에너지신문",
+      "published": "2026-12-09T08:59:41+09:00",
+      "category": "자동차",
+      "description": "전기차 보급만으론 부족…국내 생산·공급망 경쟁력 키워야 에너지신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3e860b29a68fcc",
+      "title": "간통죄 폐지 11년, 그동안 아이들은 보호받았나 - 한국공공정책신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBxUk1pcHFNN29WSlVIQXhSZF84S0owUkhZY2ZrMlFlME5JSGYyQ2FQY2JsVW5fSTZkMDZMX0l5Umx2NFE?oc=5",
+      "source": "한국공공정책신문",
+      "published": "2026-12-09T08:57:43+09:00",
+      "category": "국내 주요 사건",
+      "description": "간통죄 폐지 11년, 그동안 아이들은 보호받았나 한국공공정책신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9a69edc00b2da1",
+      "title": "美·EU 환경규제 완화에 자국 산업 지원 “韓도 국내 생산 연계해야” - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xTFZjanpzQkdJc2E0b08tYzFiUVM3WmE1X2xydXdJdjhtbHRsVTE2UUNZWWRiUEJuang5bnBuV251R3hkamdEck5nOWljRVVvZUtHeQ?oc=5",
+      "source": "이투데이",
+      "published": "2026-12-09T08:54:00+09:00",
+      "category": "자동차",
+      "description": "美·EU 환경규제 완화에 자국 산업 지원 “韓도 국내 생산 연계해야” 이투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4f61663e55e0ea",
+      "title": "수입차에 내주고 해외로 옮기고…좁아지는 내년 한국 자동차산업의 입지 - 지피코리아",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05eHJtR1ZlNzdkeE1xRUpVenRQUmZpbm9SMTNlaEp3bEZ2eV9EcUJfbTE5OEVxejcyQnBSQlNxQjFnNDRiRE80Y3FfcmY5TWpsMC1oaXp6ZC1icHQ0TklRQk13N1I3dEFxRmfSAW5BVV95cUxPbWZFam5yRDc1Smc5TUtic1FjdHRRWlpSNF9Ib1JFaXZnMTFoaFZQLTFlcWctRG9TNnJNN3RhNzhZOG1KNUVrSjVNazJTYkh6YXB0amZWNlFnS1EyeE9wTU80d0EtMW1lYTZseDZ5Zw?oc=5",
+      "source": "지피코리아",
+      "published": "2026-12-09T08:49:01+09:00",
+      "category": "자동차",
+      "description": "수입차에 내주고 해외로 옮기고…좁아지는 내년 한국 자동차산업의 입지 지피코리아",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3eba14fbb7b3b9",
+      "title": "[車산업 HOT 뉴스] 내년 韓 자동차 ‘내수 반등·수출 주춤’…연산 400만대 사수 시험대 - 비즈월드",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nLVJ6bGtVZ05IQndhQ2M4ZnBOZXprZFBOUmhqdWowNjllbmdyb0NtTGI4b1M3TkFWa0VPUHBkeXdWNkY1MlV4bWp1UkVfS3drOUYzMjF5Y0JTdkFHOTNuX3lMT0FDTy1NRExF?oc=5",
+      "source": "비즈월드",
+      "published": "2026-12-09T08:25:00+09:00",
+      "category": "자동차",
+      "description": "[車산업 HOT 뉴스] 내년 韓 자동차 ‘내수 반등·수출 주춤’…연산 400만대 사수 시험대 비즈월드",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "31653e7c95212c",
+      "title": "껴안고, 올라타고… 法 \"메이드카페 풍기문란 행위 영업정지 정당\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtTTNMdkF2bm9XUHlPem1iNHQ5ZnZFZ1lXRzNCTmNMTGUyc1FpUFNmNGpTR1lIZ3BYRDF5ZFNpeVRNVGFVQXk0V2dXZVRBQ1dXck01alNxdVp5d0pGa1JRYzdpbjYzYkNFZVBQQ1930gFzQVVfeXFMTWNMSktydmtoNVZnbmVmc3dJUzF1QmVXd0Jlc3MzSy00amZXRUt4WGh2RjJIcURGTmM0Y0pYdHp3Tmpoc08zVldpbk5ZZ3pVb3lzZ0Jjdm5oNW1vZktiTmM4UUdkd2lYTW9ZRGZicHhRaUN1SQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-09T08:13:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "껴안고, 올라타고… 法 \"메이드카페 풍기문란 행위 영업정지 정당\" 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "c71738db3c5c30",
+      "title": "[분석] 글로벌 자동차 환경규제 ‘산업경쟁력 중심’ 재편…국내 생산·공급망 연계해야 - 에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCR3VJNHpVbXk0ck03SnVySVZWeXpya0UyRUFnRTczM2o4WG9PUUtady1CQ1g1MjlsMEhrV0pMZXVqRjRPLUFQTHNKVlM4aFJMbWpEQllsRjJvTUR1RTNLR1JkSEJya1ptNGNrb0pQbTVRQQ?oc=5",
+      "source": "에너지데일리",
+      "published": "2026-12-09T08:12:01+09:00",
+      "category": "자동차",
+      "description": "[분석] 글로벌 자동차 환경규제 ‘산업경쟁력 중심’ 재편…국내 생산·공급망 연계해야 에너지데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8efd5b34d58987",
+      "title": "Technology Will Decide the Future Auto Race. Can Hyundai and Kia’s Sales-Driven Leadership Still Win? - 인사이트코리아",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2MnlpZlVteFpQazJENllaNjRaQzdwdW5MUmlYV2wtcVR1WENJWTkzQW9GMVd4U3J6Yi1GQzR0Zmxudjkzd191MnZ2YVI0YU9jRjcyR0NSNUxNeEJSbDh6aHczUGFlTWVJem9fUHpoS2JURUnSAXdBVV95cUxPTDQ0dnB0Y2l6ZTEtc2hyTVV2SEgyTldNMDhWTkhIS2g2VjdVRnhaaWtkc0R2QzJxcW9KYmxBYkdTdWUyanVuaENSclJXaGZfVmtDa09hWEhKaEdhR0JZQktnM3hxUnpoLTBocFczdjRYbFNwZDAybw?oc=5",
+      "source": "인사이트코리아",
+      "published": "2026-12-09T08:08:49+09:00",
+      "category": "자동차",
+      "description": "Technology Will Decide the Future Auto Race. Can Hyundai and Kia’s Sales-Driven Leadership Still Win? 인사이트코리아",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "5c4adeb256d3d1",
+      "title": "환율 변동이 경제와 물가 및 개인 자산에 미치는 영향 총정리 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fbi1rMm53d1VPYkpfbnB6R0l1ZnlCMl9hUlV0V1JHYnZhVlZZU3lMYzNnUXNfcnZ4R1ctMWJLelNzSmxqekNaRHpONA?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-09T07:53:00+09:00",
+      "category": "경제·금융",
+      "description": "환율 변동이 경제와 물가 및 개인 자산에 미치는 영향 총정리 재경일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "fd237ebf9fe310",
+      "title": "트럼프, 정부 셧다운 시 한국 등에 줄 돈 없다 발언 - 시사매거진",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjOU52YkRxbjlSWXVzSXhRWjllVEpJbzdJWWtoM25nSjBCU0lxZG5LWUtPS3c5b2VmQnJGOUkzblMxWGpXTWlCdFJ2WnF5Y01YMTJYVHVMdl9YNkVWR0w2bThKTWl3Ukd3em1MXzJrVzIzdVljc3BFeGtYZw?oc=5",
+      "source": "시사매거진",
+      "published": "2026-12-09T07:45:44+09:00",
+      "category": "정치·정책",
+      "description": "트럼프, 정부 셧다운 시 한국 등에 줄 돈 없다 발언 시사매거진",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6b1f65b22438f9",
+      "title": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘 밤 미국 금리 결정 주목 - 업코리아",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FMmpfZVYtTEducFhER1dyZXNIUnVBdEwzaVotX3U5bXo1S040NHhOdHVEaFJxQmlVX0ZWQ0hvNjNJR09kVXQtZ0Vlcm5BZkJEcGhia2EycFBMSEthSnJqcHZrYlNMcjJoU2RLd0dB?oc=5",
+      "source": "업코리아",
+      "published": "2026-12-09T07:17:41+09:00",
+      "category": "경제·금융",
+      "description": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘 밤 미국 금리 결정 주목 업코리아",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1de4b8750ebe37",
+      "title": "독일 극우 AfD, 주 정부 집권…80년 정치 금기 깨졌다 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWcxbEFCTzlxa0NGREVadkhZdkFMbzdTbjVwTWlldFh6X1NWOVlkaHEyZERYN0VEbjlVUUYwaEVBVEJVTkdQNnhIcTVGQVl2WG4xclV0TjEyUEdFdGdLVEwzZERuZGpleng5WmhzR2RUYWdKaUdCU3hGRVdKdlJZSg?oc=5",
+      "source": "이데일리",
+      "published": "2026-12-09T07:13:54+09:00",
+      "category": "정치·정책",
+      "description": "독일 극우 AfD, 주 정부 집권…80년 정치 금기 깨졌다 이데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "5f6bab4878510c",
+      "title": "“퇴직연금은 시간의 힘에 투자하세요” - 한경매거진",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6TV8tY3NnTG5hbzd2bjdZdV9nbVdFb0pyaWRTQnBvU3pLM1lsWVpDeEhPV3ZtT1hqY1pMRjdxQ0NzM2ROaHppUkJmRE5La3lwR0tWeWhQWVlLZDFjQjJJWTFfMFY5Sy1S?oc=5",
+      "source": "한경매거진",
+      "published": "2026-12-09T06:00:00+09:00",
+      "category": "경제·금융",
+      "description": "“퇴직연금은 시간의 힘에 투자하세요” 한경매거진",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "5c31c9b3dc1cbe",
+      "title": "AfD, 전후 독일 최초로 주 총리직 장악—작센안할트주 표결이 흔든 극우 방어선 - https://www.didimkorea.net/",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xRHJndkpncGE5SjAtVmZLa0Fna1JPYmRaRzlidm5pLTlfYnVXZFF1aFcxNVRycEUwdTZReTNQd29La3RvS1oxM3JPYW5nZzQ?oc=5",
+      "source": "https://www.didimkorea.net/",
+      "published": "2026-12-09T04:54:40+09:00",
+      "category": "정치·정책",
+      "description": "AfD, 전후 독일 최초로 주 총리직 장악—작센안할트주 표결이 흔든 극우 방어선 https://www.didimkorea.net/",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "ef83ca023b0896",
+      "title": "한국 금융권은 데이터 유출 사태로 계속해서 흔들리고 있다. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYTFJaWtfRFdSZDJfUjZuM3BBYzdmMS1FRG1YeERFMjdsSi00NTA1VUJLUFdtU2NSYXJJVVlOQ3RUYmw2NzhGRWFXWW5VZzhXU01CcEFrUFZKd2stb01BTkN6OG5pdHZYbkhIVWxYUGtNOUhzNnIwV3JwTFhVeGNySk1HdVQtbmc3NG5fVDB4bXJ5TjBiUW1iMQ?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-09T04:05:04+09:00",
+      "category": "국내 주요 사건",
+      "description": "한국 금융권은 데이터 유출 사태로 계속해서 흔들리고 있다. Vietnam.vn",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "62243d68939ed0",
+      "title": "플래닛 그린 홀딩스, 신규 IR 자료 공개…락토페린 사업·미국 진출 전략 제시 - 데이터투자",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GT2thMzZLa21SNWZZc3VvSmxjMkhpeTQ2YlNYLW5QRk1zOHRrVExZWUhqODV3d2dVRGROakd6WlpsSFpGX1lkdTRzdUtqZE5mbDdyYWJBS1VMc2xyaHE5c3luTW02RXJSNEpKcXpjMHE2YkE?oc=5",
+      "source": "데이터투자",
+      "published": "2026-12-08T20:16:59+09:00",
+      "category": "스크랩 추적",
+      "description": "플래닛 그린 홀딩스, 신규 IR 자료 공개…락토페린 사업·미국 진출 전략 제시 데이터투자",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "454813e785ebc1",
+      "title": "19년 만에 찾아온 역대급 엔저…100엔당 800원선 무너질까 - 더브리프뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OekxkaHlhNGQ1Ql9qNEZhUV9HTmxLcTRFOFRuUGU3TVRsZmY0M2ZTdVFVTTFjcW0tTXpueXN5aGltT0N2dTBwQ0ZjXzdlZXhlamk5Wk9Na2FvV2xqM2UzOW53bzRBVnlfa3p30gFvQVVfeXFMT2xaMWl0VlNQU0lCZGh6RUM3Vm9KMjNfWkl2M01VLWRvZjB3dVMyWFh0TW9uSzBjdXByZG55aU9QNndNNVVhZWVSckJMMHZGZzBJNnFsM1YwQjhCMVhsUEE5WmxGUTRnODdfdzFNUVZZ?oc=5",
+      "source": "더브리프뉴스",
+      "published": "2026-12-08T18:57:21+09:00",
+      "category": "경제·금융",
+      "description": "19년 만에 찾아온 역대급 엔저…100엔당 800원선 무너질까 더브리프뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3dd8810bf1a699",
+      "title": "코닥어패럴, 日 패션 중심지 꿰찼다···1년 반 만에 5개 권역 진출 - 이뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hMl9SQ3p1SVUzX0xncjZuekplQm0yQ2JNM0c3a2Y5NVEycnB3aF9NaXE0WHRIYWltZGhRQXNlT2xxYnl1N1pvcFotVC1SS2FxdEF1SEMyNnZFMldsckpWTmRDVHYyazAzc1IzdTJ6NlLSAXRBVV95cUxOLTYwUXhSQVZkOTZuWUVHUTRIbDJDSXJ4SFliTFJGUnVpemNMRGVtRnVOanNrb3V5RF9Oa1h2NmZfVkludk0zWnM1cE82Z2VUN3BsMDUxb2NWcW80MXlIZmJ3WEptSDkyWjFQcnNRd3Q3ZkhJNQ?oc=5",
+      "source": "이뉴스투데이",
+      "published": "2026-12-08T14:40:00+09:00",
+      "category": "스크랩 추적",
+      "description": "코닥어패럴, 日 패션 중심지 꿰찼다···1년 반 만에 5개 권역 진출 이뉴스투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "034895a8b0059b",
+      "title": "씨어스, 심전도 분석 ‘모비케어’ 호주 품목허가 취득…북미 이어 오세아니아 진출 - 더스탁(The Stock)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tWDFKeU9CSHRpRjB6bFU2cl9ZMUZYcHJydWpyQnZwQmU4U0hNN2FsTmJocUJucnVlYmNMcXFDVEJscUR1QnFCTXNSaGFpT3dDam9TLWRGNklMUnVORGJKZTg4OGdJcmtoV0E?oc=5",
+      "source": "더스탁(The Stock)",
+      "published": "2026-12-08T14:33:32+09:00",
+      "category": "스크랩 추적",
+      "description": "씨어스, 심전도 분석 ‘모비케어’ 호주 품목허가 취득…북미 이어 오세아니아 진출 더스탁(The Stock)",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6042bc55299bf2",
+      "title": "영주시, 중앙부처 향우와 정책협력 강화 - 경상매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqUnZkeXVybU9XVXd6MGtfVUlvOHc4Sy02WW9QRHpqX00yQ2xMLVYwbVN2SXFYR2RyRUg0VmhYNE55eUFGVlMtSXN4OW9CellaRzlSLUZLRW5LZnlDeFhz?oc=5",
+      "source": "경상매일신문",
+      "published": "2026-12-08T14:21:03+09:00",
+      "category": "정치·정책",
+      "description": "영주시, 중앙부처 향우와 정책협력 강화 경상매일신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "5cdb2402896823",
+      "title": "그레인온, '파로' 유래 식이섬유 소재 美 FDA 통보 절차 완료…미국 시장 진출 추진 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DNzhJWEZka0twNTJZMVhfam5wbkE5anVKMXoxRDdoTUo2R0NKYUVaVV93Wk90Z1pYbWo4ZFBlNUFUSWJfR3IzdXg3YzhFXzNBYjFHRkZSR21tQQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-08T11:25:22+09:00",
+      "category": "스크랩 추적",
+      "description": "그레인온, '파로' 유래 식이섬유 소재 美 FDA 통보 절차 완료…미국 시장 진출 추진 한국경제",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "58c9d52fa897b9",
+      "title": "씨어스, '모비케어' 호주 의료기기 허가 획득.. 760억원 시장 정조준 - 글로벌경제신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XbmxKN1puVGNqR0Z3QjZtUi1mYTRoRHM4VFZTVHg4TlZ3bExaa2pOVEJoNXFRRDJfLWQ4Q3Y5R2RfeE13YVJGRkhuOWs1Vk9GM3ctQjJJck5FSWhuNjU1X1FwN044RzNPUnAtQ9IBcEFVX3lxTE9mMFgtUW5IVnItTlJ4ajViZjZVVlpobEFhM2ZfdFFXRF9VY2pKMllsaFZHdm5wT2tSb25jQVU3OVgtZk02Z2IxY1Z5M0V3UFl4WE1qX0ZaaXNhOXdVN2RWMkFnUDVkRVBDX1c3ZnM5SUI?oc=5",
+      "source": "글로벌경제신문",
+      "published": "2026-12-08T09:56:49+09:00",
+      "category": "스크랩 추적",
+      "description": "씨어스, '모비케어' 호주 의료기기 허가 획득.. 760억원 시장 정조준 글로벌경제신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "733e149707cb1e",
+      "title": "친환경차 중심 내수·수출시장 개편 가속화 - 인사이트에너지뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XX24zUnBobXRHb0xKNDFYbTZzdGxfcUF2azRCMTZ2dEVWNU0wcG9tUzhrTVBUOXU4SlhXSk5nZjhDVUhDbHdza2o5SHhoWk9qTFhrYlN4UGFla0VwbEN1ZjBqalNfeXfSAWtBVV95cUxPamt5MHJSNkhtcjg5amJBYk03NFZ2cUdxbVZITWwyMFJpdTM1NjA4ZWoxS1owaGIxajJTODg0eG82dGhnWjhnTUQtc29zVlRfWWhDLXBtMHppTXdrUkl6SHV1UG91X3hlVEhRQQ?oc=5",
+      "source": "인사이트에너지뉴스",
+      "published": "2026-12-08T09:56:12+09:00",
+      "category": "자동차",
+      "description": "친환경차 중심 내수·수출시장 개편 가속화 인사이트에너지뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "af8e602e62bd54",
+      "title": "내년 자동차 수출·생산 감소 전망…해외 생산 확대 영향 - 전파신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HSDdHOHQ4V0NCb0pXWGdxR05TUFFZSlpRZmVLeTdCTlN0dDNnVTlFWGVfbXJrX3pmZFpURFVheDJVU0djdEJ4ck5ibWpsMXhoc2xyZE02UV94WDdyT3VLaU51NUVRWlZYWHc?oc=5",
+      "source": "전파신문",
+      "published": "2026-12-08T09:13:00+09:00",
+      "category": "자동차",
+      "description": "내년 자동차 수출·생산 감소 전망…해외 생산 확대 영향 전파신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "c2450d06715ab4",
+      "title": "BBQ, 싱가포르 진출 일주일 만에 2호점 개점 - 푸드투데이",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tdF9ZcHhvejdQNWttaGlxR3UxX2M0TXNaMWNGVzdBYk5iaUlyTUhSLXNTNU41X3ZPcVBSTTkxSWRJbnM4YW5DNjFWUURQeW12YTl1ZGRKZHlHLWxmSFBjNXV5WXVNdw?oc=5",
+      "source": "푸드투데이",
+      "published": "2026-12-08T09:00:58+09:00",
+      "category": "스크랩 추적",
+      "description": "BBQ, 싱가포르 진출 일주일 만에 2호점 개점 푸드투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "08fa6d57a6cd2f",
+      "title": "한국과학영재학교 학생이 교내서버 해킹⋯ 기말고사 예정대로 - 국민일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuUHpUbDdpYTQ2d20wRVRYY2dvNWJRSXJXSmVOMERsbFZpQjQ0TjEwbnU5eGJoLWRfNnRpaHVkRnVvaWVTc3R1djc4TW5aSnh1aHZxb3hIRVA?oc=5",
+      "source": "국민일보",
+      "published": "2026-12-08T06:27:54+09:00",
+      "category": "국내 주요 사건",
+      "description": "한국과학영재학교 학생이 교내서버 해킹⋯ 기말고사 예정대로 국민일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6f51c2846ed275",
+      "title": "2027년 정부 예산 825조 원 확정··· 반도체·AI 투자 키우고, 일자리·서민금융·주거 지원도 확대 : 네이버 블로그 - Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1d1NE1HV0pWTi0ydENXNmk0a0xYemx1T2djRWM0Vzg3NWwzLUdxV2dRYnNmZlBXR29KOWRjVVRTd1FDeWJVMmVrMGV2Z1pwWFBUbmMzYWc4bE50aFgwVnNSOTVneXQ4UGdZTkc1bEdIZ1VNcUlZbkJidnNYaXNPNElwZl84YUZCNFZPQlJR?oc=5",
+      "source": "Naver Blog",
+      "published": "2026-12-07T23:25:59+09:00",
+      "category": "정치·정책",
+      "description": "2027년 정부 예산 825조 원 확정··· 반도체·AI 투자 키우고, 일자리·서민금융·주거 지원도 확대 : 네이버 블로그 Naver Blog",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "82a7563cd4e9b1",
+      "title": "中 지리자동차그룹, 올해 해외 판매 100만대 돌파 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qNlo5Z2t2UnZrVElFMHZicWRYYVhmX1FOZV92LWJLVW5jbkJ3cXRIM1dhNjNWWGJwR1YtajYxbXAxMWttSE5pcDB1UXN2dmtoVVN3VWRrMUs4dVU0dVE2NGdWak0?oc=5",
+      "source": "매일일보",
+      "published": "2026-12-07T17:35:11+09:00",
+      "category": "스크랩 추적",
+      "description": "中 지리자동차그룹, 올해 해외 판매 100만대 돌파 매일일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3e1f1c0917acec",
+      "title": "WIC위원회, ‘2026 WIC GLOBAL TOP 10’ 발표… 세계 96개국·지역 100인 선정 - 한국인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fNE9LTzQ4SUpwamo0a3RSSjg4aUVnLXVYWnlTckpuekZPa2x5Y1V2M2dfY1VxWGRYLXMweU1OTjRYb1dZYjdaOUJzUU1xaXNuZWhiU1J0ZVNNeWlvdFU0aVlvVjlzODNqUnp0Ng?oc=5",
+      "source": "한국인포맥스",
+      "published": "2026-12-07T17:06:00+09:00",
+      "category": "국제·외교",
+      "description": "WIC위원회, ‘2026 WIC GLOBAL TOP 10’ 발표… 세계 96개국·지역 100인 선정 한국인포맥스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "668e9016f3a60d",
+      "title": "코스피, 美 금리 결정·AI 불확실성에 하락…5,223.94 마감 - 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FckUwNXBhQi05Y0M5b3gyV19YV0ZrMVE0Uk1BVmtUcFpWRTNZZTUxVFdieGJ0Ymt5TVZkOWVrUDV0bWotMURvMW5uSFl5dTNZWVUwbEo1UVEtZGU5akVOTXRtNlZvY2hSa25UWXdBMGw?oc=5",
+      "source": "산경투데이",
+      "published": "2026-12-07T16:47:58+09:00",
+      "category": "경제·금융",
+      "description": "코스피, 美 금리 결정·AI 불확실성에 하락…5,223.94 마감 산경투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "40d7e8be3c74d6",
+      "title": "'더 떨어진다' 달러 하락에 베팅…하루아침에 날벼락 맞았다 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydFRDUU9tS3JnRXRKYXJRY3RJNEdLdVliYnp6Y3dxOFNkaEowYlYxcXkwd3lYSnlxaU9tLWdhbDVkY20xekhJdXpyRDBMcVc3dFdXbG00VEV0QQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-07T15:31:14+09:00",
+      "category": "경제·금융",
+      "description": "'더 떨어진다' 달러 하락에 베팅…하루아침에 날벼락 맞았다 한국경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "0afa3da71008b0",
+      "title": "비나우 바디케어 ‘노크’, 출시 1년 만에 누적 매출 100억 돌파 - 서울경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjRnVkMWRXM0IweVF2WWsyVHVfY1dFMGxyQ1ppOFNlUl96UndFRTEtcXNwM1ozZkMxaTJGQjJySjNCMFNPRzMyXzBUV2FWY1Zwb3VDSldOX2FpTE9neGtyQk8zYWU?oc=5",
+      "source": "서울경제TV",
+      "published": "2026-12-07T14:52:33+09:00",
+      "category": "스크랩 추적",
+      "description": "비나우 바디케어 ‘노크’, 출시 1년 만에 누적 매출 100억 돌파 서울경제TV",
+      "priority_markets": [],
       "source_link_status": "rss_only"
     }
   ]

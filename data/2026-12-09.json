@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T06:47:23.170498+09:00",
-  "article_count": 1,
+  "updated_at": "2026-12-09T11:47:23.327459+09:00",
+  "article_count": 2,
   "ai_enabled": true,
   "articles": [
     {
@@ -40,6 +40,44 @@
       "integration_signature": "531094a177b3d608",
       "image_url": "",
       "persistent_event_id": "95fe28a2c0427683"
+    },
+    {
+      "id": "a79fbddd5aea0a",
+      "title": "현대차 인도법인, '자본시장 스킨십 확대' 푸네공장 투자자 초청 행사 - 더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50Qk9fekI3UjZadk5mVDdROHppREpCQTRvcnJ3elkwV1BmMUlKdklqV2hPekJMUHRveV94dlpacV91VzBkTGxjSHJjS1ZENHJJTnhVZ0lQTktFVnFMb3Z4bTF5cw?oc=5",
+      "source": "더구루",
+      "published": "2026-12-08T08:50:50+09:00",
+      "category": "자동차",
+      "description": "현대차 인도법인, '자본시장 스킨십 확대' 푸네공장 투자자 초청 행사 더구루",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch40-n010",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "현대차 인도법인이 푸네 공장 가동과 관련하여 투자자 초청 행사를 개최하며 자본시장과의 소통을 강화했습니다. 이는 인도 시장 내 생산 거점 확대에 대한 시장의 신뢰를 확보하려는 행보입니다.",
+      "impact": "인도 시장 내 대규모 투자에 대한 투자자들의 우려를 해소하고, 현지 생산 거점의 가동 효과를 홍보하여 기업 가치 제고를 도모하고 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "현대차의 인도 시장 20조 원 투자 및 푸네 신공장 가동 본격화.",
+        "key_points": [
+          "현대차 인도법인, 푸네 공장 투자자 초청 행사",
+          "자본시장 스킨십 확대 및 투자 신뢰 확보"
+        ],
+        "what_to_watch": "푸네 공장의 실제 가동률 및 인도 시장 내 수익성 개선 여부.",
+        "fact_check": "투자자 초청 행사 개최 사실 확인."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "57494dfce7e3d951",
+      "image_url": "",
+      "persistent_event_id": "58d24b14fd4f1412"
     }
   ]
 }
