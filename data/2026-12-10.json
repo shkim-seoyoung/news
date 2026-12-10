@@ -1,7 +1,165 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T06:47:26.168478+09:00",
-  "article_count": 0,
-  "ai_enabled": false,
-  "articles": []
+  "updated_at": "2026-12-10T11:47:24.514152+09:00",
+  "article_count": 2,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "998c2147d527ce",
+      "title": "현대차, 인도서 제네시스 생산 시동 [H-EXCLUSIVE] - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Uel96cnpSWW1vUzl6N2ZMU3RIMVd1WjRmY2pLSW02YjlNWFJNa0hQVVhYNDk5N08wTkduZzhrbGc5emdRUU5DODlzN1Y3OVdteFlfd2lR?oc=5",
+      "source": "헤럴드경제",
+      "published": "2026-12-10T11:18:07+09:00",
+      "category": "자동차",
+      "description": "현대차, 인도서 제네시스 생산 시동 [H-EXCLUSIVE] 헤럴드경제",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 95,
+      "event_cluster": "batch0-n002",
+      "related_articles": [
+        {
+          "title": "[단독] 제네시스 ‘메이드 인 인디아’ 가속…첸나이 생산 앞두고 韓실무통 파견 - 헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9meEZzZU0xYWhiZ0Rxbk9qMTBKbGlrc1g0NExYNlUxd2phTUZWdk9fTlFCNWttcE95R2V5eDNmdUcxb05tYmFYV1gzb2FpVEQycVc4YUxDSQ?oc=5",
+          "source": "헤럴드경제",
+          "published": "2026-12-10T09:00:00+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "현대차가 인도 첸나이 공장에서 제네시스 브랜드 차량을 생산하기 위한 준비에 착수했습니다. 이를 위해 한국의 실무 인력을 파견하는 등 현지 생산 체계 구축을 가속화하고 있습니다.",
+      "impact": "제네시스의 인도 현지 생산은 프리미엄 시장 점유율 확대 전략의 일환으로, 향후 인도 내 럭셔리 세그먼트 경쟁이 심화될 것으로 예상됩니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "현대차의 인도 시장 프리미엄 라인업 강화 전략",
+        "key_points": [
+          "제네시스 '메이드 인 인디아' 추진",
+          "첸나이 공장 생산 예정",
+          "생산 준비를 위한 한국 실무진 파견"
+        ],
+        "what_to_watch": "제네시스 인도 현지 생산 모델의 종류 및 구체적인 양산 시점",
+        "fact_check": "제네시스 인도 생산 추진 사실 확인"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "8d01653bf0cc0b18",
+      "image_url": "",
+      "persistent_event_id": "8d433642e19b30e3"
+    },
+    {
+      "id": "f82419e53ac353",
+      "title": "현대차그룹, 인도에 9300억원 투자해 신규 R&D 센터 구축...글로벌 연구개발 거점 육성 - 중앙이코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ycG9XLW5wY0VKT0Q1UzM3MllsbVNvazF4NlVUdmdBMzNDTHNNYWRLLXpDWW82LVBCNlFibU4xLW1wRVFwMG83TWctUURqOWVMX2lSZXVBd2tLZjFkUGlYMkpoMFdzQmNBMkZWVXhDSHlJZw?oc=5",
+      "source": "중앙이코노미뉴스",
+      "published": "2026-12-10T10:59:09+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 인도에 9300억원 투자해 신규 R&D 센터 구축...글로벌 연구개발 거점 육성 중앙이코노미뉴스",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 95,
+      "event_cluster": "batch0-n001",
+      "related_articles": [
+        {
+          "title": "현대차그룹, 인도에 7억 달러 투자… 글로벌 연구개발 거점 구축 - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUd00tN3lBX2NqRE8xakVmeXEwaDdhUjlFWGRhOFVvc1FTNThMUzFySDVMZjJaZVJEcE1rZTQ2eDV2TEVaYTZSdVRHYUVvNzc5WWZIOEpsMTQwRkxrZ0V2VmlDRFU5VzNxVWFmc2Juc2dyQmFwS3BUNm1rOTFLTEHSAZMBQVVfeXFMTWJRM003cUpHaW5nYTJTUGttR0IyQ29WNWlxeXhoSERhZUZTc3RDZTJoallfcGdlR3BoRmdFWXY2UG1YdEFRei1VcFVqVklWNjl2NzFqVTQxVHVldVcwajhxMU15ZFdZbTBjY0NtbVVocEZlUWRrTDVkd2F6S2hheFVHVUF3X015aXlrc0NKbnJLMXFj?oc=5",
+          "source": "Chosunbiz",
+          "published": "2026-12-10T11:02:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차그룹, 인도에 7억달러 투자해 신규 R&D센터 짓는다 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUjVkdFlCOUE3ODRjcXVBcVgxSG8tR0Zlbl9HcmRWbXlfeDd5c3R2ZlVOQ09NMF81NWV0bGR2Y3FDM2RCOXJmY1FnQlZLdUw0ZnZVNGs1bllxbkHSAWBBVV95cUxOdlRpMjdFdEUtQVh5eGU0b0JCOGQ4RzNpR0JZUFRCY3lBTC1LbjRmSzlwWS1EVVY2NjZjX2JTUjFuNlpUeGFtZU4tbmdrS1dNdUFlb19HdldYOGNUZEIxeUo?oc=5",
+          "source": "연합뉴스",
+          "published": "2026-12-10T10:09:20+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차, 인도에 글로벌 R&D 거점 구축…2028년 말 가동 목표 - PRESS9",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPNnZfVkpxcFBIaWU3ZXQ3S0dBNWllVkNmZzdSYk95S1ljRlFMUlF2X3Ewdy0xa1RDWHlEekUzR2hLUWU2VXFKNVpfcXBPaTBjenp3MjBWRGRvTXBWTl9SanEtTHY?oc=5",
+          "source": "PRESS9",
+          "published": "2026-12-10T11:20:54+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차그룹, 인도에 9천억원 투자해 연구개발 강화 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoa0pfVHkxSUlLcEVpcjgyWEdJT0pJN0FzMmtiNUhlVVBmbDJRTFd6ZDE3UXhrZU1SN3B6X0k4SEY4ZUFHX1lhb0xobw?oc=5",
+          "source": "재경일보",
+          "published": "2026-12-10T10:21:45+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차그룹, 인도에 9300억원 규모 신규 R&D 센터 착공…2028년 말 운영 개시 목표 - 컨슈머타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oQ3dfcU5UcENfTGJLOFJCeWhXSFRFbnYwbG8yRDVhdzllLWFmd1VPemRlck9JRW81NThYUnMyRHpMbi1KYm4zSUJzRzlvVlloMXMyazBad3hMTzJHcnhrWW9LUm12cE14VHc?oc=5",
+          "source": "컨슈머타임스",
+          "published": "2026-12-10T11:16:24+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "'1조원 투입' 현대차그룹, 인도 자히라바드에 초대형 주행시험장·R&D 거점 구축 - 더구루",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BRFNEYU1tT093blVRVkFpaHR3R1M1eW9LanRaMWJzanVLQndReC1NbVoyOW5LZWR4dG1saGtIaU9kQ3d0V2stTTBDUDhkamlFY0ZJSDhFVzBhV25LY2l2UA?oc=5",
+          "source": "더구루",
+          "published": "2026-12-10T11:12:50+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차그룹, 인도에 9200억 R&D센터 착공…글로벌 거점 키운다 - 뉴스톱",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtWjg5QnMtYm11N0h3YldKZFZ5ZWFUb1l0WWxRYm5EQlFSMVVPdlFlMVJZVXd0d3ZxQ3d6OExUSVFCS2wwR1dmR3pGVnpMZFBvaEtKdlJuNWFxaE5MOHc?oc=5",
+          "source": "뉴스톱",
+          "published": "2026-12-10T11:14:20+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차그룹, 인도 텔랑가나에 678에이커 R&D센터 착공…남인도 연구 거점 확장 - 글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXMyTzgwVWZoUVByWk9EUElKdXdNY1B6RWp6bGEwQ2lINjgtaGRvTWdhSkY1WUkwR2ZXWmV3Sl9HVHhYNkJTUFJLRm1xTlBrR3hLSURaZERVU0FzdUY0VjZnUXg3UEx6cm1zMXBiX1VfMnZEU1dFSHo1RlFHZUJSZmhB?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "2026-12-10T06:37:43+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "[분석] 7억달러 R&D 센터 착공…정의선 회장의 '155억달러' 인도 승부수 - 파이낸셜포스트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBURFd1VVI3UjVrdU9IWWVnZ2xqUDVfb2praThYM2ZMT2M0TTFGYVJLMGZURGIzUFRBeFM5MGFKeWVrT1k3MjRmcUhLNThIU21fNkZCS0pIbFZSdFVPNTJKbVcwY0EtVGVlMDdaVzZ0SzR4R3ho?oc=5",
+          "source": "파이낸셜포스트",
+          "published": "2026-12-10T11:06:54+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "현대차그룹이 인도에 약 9,300억 원(약 7억 달러) 규모를 투자하여 신규 R&D 센터를 구축합니다. 2028년 말 가동을 목표로 하며, 인도를 글로벌 연구개발 및 수출의 핵심 거점으로 육성할 계획입니다.",
+      "impact": "인도 시장이 단순 생산 기지를 넘어 글로벌 R&D 허브로 격상됨에 따라, 향후 현지 맞춤형 차량 개발 및 전동화 기술 고도화가 가속화될 전망입니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "현대차그룹의 인도 시장 155억 달러(약 21조 원) 투자 계획의 일환",
+        "key_points": [
+          "인도 신규 R&D 센터 착공",
+          "투자 규모 약 9,300억 원(7억 달러)",
+          "2028년 말 운영 개시 목표",
+          "글로벌 연구개발 거점 육성"
+        ],
+        "what_to_watch": "R&D 센터 구축에 따른 현지 엔지니어링 역량 강화 및 신차 개발 속도",
+        "fact_check": "투자 금액 및 가동 목표 시점 확인"
+      },
+      "new_information": "현대차그룹이 인도에 9,300억 원을 투자하여 신규 R&D 센터를 구축하며, 2028년 말 가동을 목표로 함.",
+      "source_comparison": "투자 금액이 9,200억~9,300억 원 및 7억 달러로 보도되었으나, 대규모 R&D 거점 구축이라는 핵심 내용은 일치함.",
+      "news_relation": "후속보도",
+      "follow_up": {
+        "date": "2026-10-16",
+        "title": "Hyundai Motor Group to Invest $15.5 Billion in India Over Seven Years, Expands Production Capacity to 1.43 Million Vehicles - 알파경제",
+        "summary": "현대차그룹이 인도 시장에 향후 7년간 약 21조 원(155억 달러) 규모의 대규모 투자를 단행합니다. 이번 투자를 통해 생산 능력을 143만 대까지 확대하고, 인도를 단순 생산 기지를 넘어 개발 및 수출의 핵심 거점으로 육성할 계획입니다.",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwSmt4Wm1aSHFVUXVfcHhYbzNKcGxkT01oUTRTTUxhYVpGWkp2SlFKU1l4ZEQ0dDl5OGdDdkx5TEVKMkMxd2pYM3V4aE5vUkp0ZUpXUVR3VGs5aW5zcWg4ZndxRlJyZml5SktUSGhR?oc=5"
+      },
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "bb90b9fa121ae15d",
+      "image_url": "",
+      "persistent_event_id": "f4aba8874c6f96ad"
+    }
+  ]
 }
