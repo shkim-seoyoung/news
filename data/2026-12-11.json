@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T06:47:22.308166+09:00",
-  "article_count": 3,
+  "updated_at": "2026-12-11T11:47:24.256498+09:00",
+  "article_count": 6,
   "ai_enabled": true,
   "articles": [
     {
@@ -70,6 +70,42 @@
       "persistent_event_id": "3c2f92e71b632666"
     },
     {
+      "id": "62fd5421bc2df7",
+      "title": "EU 회원국, 韓부품 등 '메이드 인 유럽' 합의 불발 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2T2o3WGpjYnBuMUYxRGRrLU1oVHkyRWNyOUQwX2QydXdkeWk0ck5yX2RVbURIN1BUQUVjUDFBa0tiUHpGTUlCdVhtNW84UQ?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-10T09:50:19+09:00",
+      "category": "CKD·물류",
+      "description": "EU 회원국, 韓부품 등 '메이드 인 유럽' 합의 불발 전자신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch40-n005",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "EU 회원국들이 한국산 부품 등을 포함한 '메이드 인 유럽' 규정 적용에 대한 합의에 이르지 못했습니다. 관련 규제 논의가 지속될 것으로 보입니다.",
+      "impact": "유럽 내 생산 및 부품 조달 관련 규제는 현지 진출 기업의 공급망 전략에 영향을 줄 수 있으므로 관련 정책 변화를 지속적으로 확인해야 합니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "EU 내 산업 보호 및 공급망 자립을 위한 '메이드 인 유럽' 관련 규제 논의.",
+        "key_points": [
+          "EU 회원국 간 한국산 부품 포함 여부 합의 불발",
+          "향후 유럽 내 부품 조달 정책의 불확실성 지속"
+        ],
+        "what_to_watch": "EU의 향후 관련 법안 수정 및 최종 합의안 도출 여부.",
+        "fact_check": "제공된 RSS 정보 외 추가 확인된 원문 발췌 없음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "5eb3037a8360f048",
+      "image_url": "",
+      "persistent_event_id": "aa930b937d7d373f"
+    },
+    {
       "id": "6c124cbc9e6adf",
       "title": "이 대통령, G20 참석차 방미… 한미 정상회담 추진 - 한국일보",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zRDcxMzVNeTZlSTFLSzRLMTlzand1WUMzeXFHc1QtcHozREFTVFc1Z1RxRlF6ald1RXQ3cVcwLVVuZzdPUDA4T1RPQUdVQUlVY3h6ckxKbnVoODNjUmEwd0lvMXZWM3I2ZVFFV3Zn0gFzQVVfeXFMTVVZdkhGTlYwQVBvQ0FobkU4dWpyZkh4M1lvTXdIRmVBUmRzV2VwRGlMTmU5OXoxOHp3eHh4QzUycHoxRHduSkd0SWhRVXVjNkR1Z0FpQzgxRUVjem4xRXBnNUpiQTl1Tm5CdkpCeHRlU1BTSQ?oc=5",
@@ -113,9 +149,7 @@
       "published": "2026-12-10T13:53:24+09:00",
       "category": "정치·정책",
       "description": "정부, 美 금리 인상에 시장안정조치 점검…증안펀드 가동 준비 전자신문",
-      "priority_markets": [
-        "미국"
-      ],
+      "priority_markets": [],
       "source_link_status": "rss_only",
       "section": "일반 뉴스",
       "editorial_score_ai": 60,
@@ -199,6 +233,147 @@
       "integration_signature": "6a4afa157623eff6",
       "image_url": "",
       "persistent_event_id": "7dcb379638e8c798"
+    },
+    {
+      "id": "839692ba296780",
+      "title": "美 연준, 기준금리 4.00~4.25%로 인상…내년 두 차례 추가 인상 시사 - 대한데일리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zUndtVm9VUVZzRWlGNFF1TUVBMkk4UVZUX08tSGZWY1FXM1AtZS13bzlROU12bzQ5Mzg0VUxmSjFRVUpmczVJV0s0TkdSV3BXTTIwQ0xTRmlxR3hmSG1yMTlQMEJIMmVBMVdr?oc=5",
+      "source": "대한데일리",
+      "published": "2026-12-10T09:08:54+09:00",
+      "category": "경제·금융",
+      "description": "美 연준, 기준금리 4.00~4.25%로 인상…내년 두 차례 추가 인상 시사 대한데일리",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch40-n002",
+      "related_articles": [
+        {
+          "title": "美 기준금리 오늘 새벽 결정…인상 유력, 한국 경제에 어떤 파장 미치나 - 데일리25",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iSFFYeXFfdWdKd0VNM3FVdHZsajZPRGJnTlM5ZzJ5TjVxeThxZVRoTXVwaldITVM4NDdZX0RiZFpNQk9wdjZGNzJMTW5aN3pHSl9TWVZjNEV5WVJUbFVLeGg4anVoMmFWMy1vNGZB?oc=5",
+          "source": "데일리25",
+          "published": "2026-12-10T01:18:42+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "미국 금리 인상에도 코스피는 반등 : 웃는 증시와 달리 한국은행은 고민 깊어졌다 - 허프포스트코리아",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mRHR3TndJdVNHRlZtQmRxWkdEYXBKSEJ6ZlBJNlNWTzZPdWxJTGZ0OFFSMlhEeHlZalpjR1R1bmc5U1hXZzdBS0hmc0RtXzQ0WDE5blJ5NA?oc=5",
+          "source": "허프포스트코리아",
+          "published": "2026-12-10T10:42:47+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "“美 소비는 ‘미래를 갖다 쓴’ 착시…저축률 3% 바닥났다” 12월 FOMC 이후 연준 추가 인상 멈출 것 - 한국경제TV",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ScHpFWnpDQ3BjLVFxd1U3aEhqak12SDBjbmxGbnFsUDhqRWFOaERnN0lhcGU4dUdpc1B4MFdFT051d3BsTFdsdTlfaGFONGQtWkcyRmNFWGl3ZTRIZ0s3dXpVRGJORXo5RFl2dDhIdzVYQ1c0dENF?oc=5",
+          "source": "한국경제TV",
+          "published": "2026-12-09T18:47:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "한·미 금리차 1%p로 확대…美 두 차례 추가 금리 인상 시사에 한은 추가 긴축·내수 부담 시험대 - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0ZuWTRRVW1Mc0NhTG9nVHRlUmw2bE1IUnJwZnNSZUo5VWptZmVYWkNVSms5cEtQM09Wd01qVjNDbk1LSkJIMXR3RE8yNXg4WVFnSDVQd2dLTjhDYnk4LUlpSUYzN0QzaUFQS2VGNUNsTUpvbVYzQ1YtbHFtVlZWT1l2MGgyWXdVMHlV?oc=5",
+          "source": "조선일보",
+          "published": "2026-12-10T08:39:31+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "금리 올린 Fed 의장의 시장 달래기…코스피 3%대 급등 출발 - 한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNOVNsRjVxbWxQdTVuMHExR0VlbFRmWFpKLVB1WWhKOVRDNHdQWG1kdFBTbWdqRTl1eXhxXzNZY0tVNVZCRG45R3IwTTZieVp0c0lMdm9fclBrdw?oc=5",
+          "source": "한국경제",
+          "published": "2026-12-10T09:18:21+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "Fed Raises Rates Unanimously, Signals Two More Hikes Next Year - Seoul Economic Daily",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2ZUMmY3bzJJVDE2Ui16MzBBc3FHQlJ6b3BCbi1lZ0Y0aGZrM0dqZnpNeVhETE1ub2x3UnZtQXJtcmVQR2pSeVZJa0VmNXM2Qi1QMmhHZUhjMkdMUmlKVy0tbWUyVl9WOXh4c2V6YTl0c3MzeTBUdHV5SmJ3MlZaYlE2c3pBaTJtRkVSQUF5bndSWGdHRUxSSThrR3FzQ1k?oc=5",
+          "source": "Seoul Economic Daily",
+          "published": "2026-12-10T09:21:47+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "Warsh Says Rate Hike Not Late, Vows Action on Inflation - Seoul Economic Daily",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa2lOSUJick5TN0EtMkd2RWItVnFKbmY5bW43b0FCcEM3bncycTVoMnZEWi0wekxOcnJ4cF84S003dUh2WWx6Tkk5QTRGZUl6cE0ySnhaaXhRYmhlWWVaWWZLOWhpZFRoMTB4cU43Y0JGN3ZyZDZkTVUxN2x4RzhCNHIzOUdmNWc5LXdKQkpDd2Y4QmFZMjk5X2ZR?oc=5",
+          "source": "Seoul Economic Daily",
+          "published": "2026-12-10T06:07:49+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "12월 FOMC, 금리 인상…韓美 금리차 확대에 환율·금리 부담 - 스트레이트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tTlduN0l0bUk5LWE4Tm9JU0ZGaG9VbExvWW1pVjV1XzlzV09mWmFTUXRmckRHTzBiaU82dUFBbk95a0VoVWo2RmR5QnRPa3hpVnpvZVh6bGx0OW9Gc3JIU29pcnZzUE43b0c0Vkc0RlpCM2s?oc=5",
+          "source": "스트레이트뉴스",
+          "published": "2026-12-10T04:53:21+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "美 연준 12월 금리 인상 전망 우세…국내 증시·한은 통화정책 영향은 - 한양경제",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxVGxlZFB3eWZZNmRhUG55eFp2MFdMcHhoMDBXaUhfUGJLZ1BMTk41dFRLMTg3XzloQzNNTHlEM3BnSWVjbDVMUTJzamxqUmY4UVFIS3hSYVpidWRiSlk0a1hwb09yT3JWYzNkanNVYUtCdw?oc=5",
+          "source": "한양경제",
+          "published": "2026-12-09T22:56:50+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "미국 연준의 기준금리 인상 및 향후 추가 인상 시사에 따른 국내 경제 영향이 보도되었습니다. 한미 금리차 확대에 따른 금융 시장의 긴장감이 지속되고 있습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "미국 연준의 12월 FOMC 금리 결정 및 향후 통화정책 방향.",
+        "key_points": [
+          "기준금리 4.00~4.25% 인상",
+          "내년 추가 인상 시사",
+          "한미 금리차 확대에 따른 국내 경제 부담"
+        ],
+        "what_to_watch": "국내외 금융 시장의 반응 및 한국은행의 금리 결정.",
+        "fact_check": "제공된 RSS 정보 외 추가 확인된 원문 발췌 없음."
+      },
+      "new_information": "",
+      "source_comparison": "id 44c6cefb214f4d와 동일한 사건을 다루고 있으며, 내용상 중복됨.",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "b5cd024b77ab3b66",
+      "image_url": "",
+      "persistent_event_id": "b7bf6f778f3aaf87"
+    },
+    {
+      "id": "1fadf045aa0db1",
+      "title": "Brazil: Central bank likely to hold Selic at 13.75% - Societe Generale - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYVRmYjFWTVRrZWVla21MSjBmYTFydFlmT1JhWjlUTG54NlF6WmxBVmNXckVwbWhmWU9XY0NBcnNmVVZGWm11LW9JWnZwcTJLQkVtNjJNMlhyeVJKOXFJM3lYNzA3SlhicjNFdE12UTQxNTJjTUh0dkd1U3hzcU9CWkVxXzBfQ1ZhOXVGbXhhQWw5aW1CTWl0WEdXY2Z6eFQyZnM1Zm1fRFFPZEFMMzZlYzBYWEk0TUlZTmFQMDFVdHV3c2pidVdkak5maw?oc=5",
+      "source": "tmgm.com",
+      "published": "2026-12-09T23:27:12+09:00",
+      "category": "경제·금융",
+      "description": "Brazil: Central bank likely to hold Selic at 13.75% - Societe Generale tmgm.com",
+      "priority_markets": [
+        "브라질"
+      ],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 55,
+      "event_cluster": "batch40-n011",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "소시에테 제네랄은 브라질 중앙은행이 기준금리인 셀릭(Selic) 금리를 현행 13.75%로 동결할 것으로 전망했다. 인플레이션 압력과 경제 상황을 고려한 통화 정책 결정이 예상된다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "브라질 중앙은행의 통화 정책 결정은 현지 경제의 인플레이션 통제와 직결되며, 자동차 산업을 포함한 소비재 시장의 할부 금융 금리에 직접적인 영향을 미친다.",
+        "key_points": [
+          "소시에테 제네랄, 브라질 기준금리 13.75% 동결 전망",
+          "인플레이션 대응을 위한 긴축 기조 유지 가능성"
+        ],
+        "what_to_watch": "브라질 중앙은행의 실제 금리 결정 발표 및 향후 금리 인하 시점과 관련된 통화 정책 위원회(Copom)의 성명서 내용.",
+        "fact_check": "원문 발췌가 없는 RSS 기반 정보로, 금리 동결 전망은 분석 기관의 예측치임."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "7d2f02b649e084f7",
+      "image_url": "",
+      "persistent_event_id": "624ae19730e6c8ac"
     }
   ]
 }
