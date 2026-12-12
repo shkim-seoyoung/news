@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T06:47:22.335256+09:00",
+  "article_count": 1,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "424d4c12f1ce85",
+      "title": "Chinese New Year Changes Far East Asia to Europe Services - Data Portuaria",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMl9ob3pQN2Znem90ZHJmZUtKbWhDZzZZOUx6M0NZX3ZRTFJudEMwUXlQY2tnY1dTcEJnTnFIdXVhVERVcTY0aDdaeHJoVXA3S3YyaDVPeEFlWHkySENRbWdoSEMtdjQ2cENLaW9aajBEbFpCaUdtamN3cm1aWmJUUENGeGNBRTF4MmNDTWNMLTFLYm9YcmZadVhzM24tUW1nOXRwSWRSeUQyY19SdDdqaWdValp3dkk?oc=5",
+      "source": "Data Portuaria",
+      "published": "2026-12-11T19:00:07+09:00",
+      "category": "CKD·물류",
+      "description": "Chinese New Year Changes Far East Asia to Europe Services Data Portuaria",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 95,
+      "event_cluster": "batch0-n012",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "중국 춘절 기간을 맞아 극동아시아에서 유럽으로 향하는 해상 운송 서비스의 일정 변경이 예상됩니다. 물류 공급망의 일시적인 변동 가능성에 대비가 필요합니다.",
+      "impact": "해상 운송 일정 변경은 CKD 부품의 유럽 현지 공장 입고 시점에 영향을 줄 수 있으므로, 물류 경로 및 선적 스케줄의 실시간 모니터링이 필요합니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "매년 춘절 기간 발생하는 중국 내 공장 가동 중단 및 물류 병목 현상에 따른 정기적인 서비스 조정.",
+        "key_points": [
+          "춘절 기간 극동-유럽 노선 서비스 일정 조정",
+          "물류 공급망의 일시적 지연 가능성"
+        ],
+        "what_to_watch": "주요 선사들의 구체적인 운항 스케줄 변경 공지 및 유럽행 물동량의 적체 여부.",
+        "fact_check": "제공된 RSS 정보 외 추가 확인된 사실 없음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "27fcc44324391235",
+      "image_url": "",
+      "persistent_event_id": "54deaf906e8d540c"
+    }
+  ]
+}
