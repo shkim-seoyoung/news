@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13T06:47:22.335256+09:00",
-  "article_count": 1,
+  "updated_at": "2026-12-13T11:47:20.731138+09:00",
+  "article_count": 3,
   "ai_enabled": true,
   "articles": [
     {
@@ -39,6 +39,80 @@
       "integration_signature": "27fcc44324391235",
       "image_url": "",
       "persistent_event_id": "54deaf906e8d540c"
+    },
+    {
+      "id": "e20abea2b15502",
+      "title": "EU 의회 ‘유럽산’ 차 부품 잠정 합의... 체코 현대차·슬로바키아 기아 숨통 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWVTVWs0ZjdkOXoxR1hxZzhwWjNLbFp6QnowUUhhcUMwbE9HQTJyUnF1SmVBdFFPRFRwNTZsNFFJdmRMNXpSb1JPcWRLRThzX2NHU2xsaTFpeW54VTF1dVZWOV9WdkhKSWNTMmozaEFQeUR1V3paY3pGTGhxR042WVBn?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-13T06:08:33+09:00",
+      "category": "자동차",
+      "description": "EU 의회 ‘유럽산’ 차 부품 잠정 합의... 체코 현대차·슬로바키아 기아 숨통 글로벌이코노믹",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n007",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "EU 의회가 유럽산 자동차 부품 사용 요건에 대해 잠정 합의했습니다. 이번 합의는 유럽 내 생산 기지를 둔 현대차 체코 공장과 기아 슬로바키아 공장의 부품 조달 및 수출 경쟁력에 긍정적인 영향을 미칠 것으로 보입니다.",
+      "impact": "유럽 현지 생산 거점의 부품 조달 규제 완화는 현대차·기아의 유럽 내 생산 효율성을 높이고, CKD 물량 및 부품 공급망 운영에 긍정적 요인으로 작용할 전망입니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "유럽연합의 자동차 부품 원산지 규정 및 공급망 정책 변화",
+        "key_points": [
+          "EU 의회, 유럽산 부품 사용 요건 잠정 합의",
+          "현대차 체코·기아 슬로바키아 공장의 규제 대응 부담 완화",
+          "유럽 내 생산 거점의 가격 경쟁력 확보 기대"
+        ],
+        "what_to_watch": "최종 법안 확정 및 세부 이행 지침",
+        "fact_check": "EU 의회 합의 사실 확인"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "2f65df36c3fb161c",
+      "image_url": "",
+      "persistent_event_id": "5da56fee075c4944"
+    },
+    {
+      "id": "5b16ec11cc5fd4",
+      "title": "플라스틱 경질 IBC 시장 2035년 전망: 화학·식품 공급망 수요가 성장 견인 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV0w1R242ME1zY1dqdVlmaXFha3M4TkM1OEVKeHRzV0ItM0szTmVwVnpCdVFscHBxZmx2elFCdVZpM3EwTE5TRndyYldCdExYeGdUOUN3ZUdTTGgtS2VaZzhDaUNBUllKdXNOZ0RPQjc2VEQ0S3hlNkNMVHVxNTItX0tBUUlZbERkeHBRSVpsWlJINlB5NGliRkFsSXFyb00tX1EzVnAzYll5ZkFwQXpkSTkxN0IwYnY4b3oxS1M0eUF6X01DWVNodg?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-11T22:46:06+09:00",
+      "category": "자동차",
+      "description": "플라스틱 경질 IBC 시장 2035년 전망: 화학·식품 공급망 수요가 성장 견인 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n019",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "플라스틱 경질 IBC(중간 벌크 컨테이너) 시장이 화학 및 식품 공급망 수요 확대에 힘입어 2035년까지 지속적인 성장이 전망됩니다. 산업용 포장재 수요 증가는 물류 효율화 및 공급망 최적화 트렌드와 맞물려 있습니다.",
+      "impact": "산업용 포장재 시장의 성장은 물류 인프라 및 포장 솔루션의 고도화와 관련이 있습니다. CKD 물류 현장에서의 포장재 효율성 및 규격화된 컨테이너 활용 전략 수립 시 참고할 수 있는 산업 동향입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "화학 및 식품 산업의 글로벌 공급망이 확장되면서 효율적인 액체 및 분말 운송을 위한 IBC 컨테이너 수요가 증가하고 있습니다.",
+        "key_points": [
+          "2035년까지 플라스틱 경질 IBC 시장의 지속적 성장 예상",
+          "화학 및 식품 산업이 주요 수요처로 시장 견인",
+          "공급망 효율화 요구에 따른 포장재 시장의 변화"
+        ],
+        "what_to_watch": "산업용 포장재의 기술 표준화 및 친환경 소재 도입 여부",
+        "fact_check": "원문 발췌가 없는 RSS 기반 정보로, 시장 전망치는 IndexBox의 분석 보고서에 근거함"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "b13e12c75b8e8c25",
+      "image_url": "",
+      "persistent_event_id": "05c337b75f64e806"
     }
   ]
 }

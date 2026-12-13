@@ -10,7 +10,33 @@
       "category": "자동차",
       "description": "EU 의회 ‘유럽산’ 차 부품 잠정 합의... 체코 현대차·슬로바키아 기아 숨통 글로벌이코노믹",
       "priority_markets": [],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n007",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "EU 의회가 유럽산 자동차 부품 사용 요건에 대해 잠정 합의했습니다. 이번 합의는 유럽 내 생산 기지를 둔 현대차 체코 공장과 기아 슬로바키아 공장의 부품 조달 및 수출 경쟁력에 긍정적인 영향을 미칠 것으로 보입니다.",
+      "impact": "유럽 현지 생산 거점의 부품 조달 규제 완화는 현대차·기아의 유럽 내 생산 효율성을 높이고, CKD 물량 및 부품 공급망 운영에 긍정적 요인으로 작용할 전망입니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "유럽연합의 자동차 부품 원산지 규정 및 공급망 정책 변화",
+        "key_points": [
+          "EU 의회, 유럽산 부품 사용 요건 잠정 합의",
+          "현대차 체코·기아 슬로바키아 공장의 규제 대응 부담 완화",
+          "유럽 내 생산 거점의 가격 경쟁력 확보 기대"
+        ],
+        "what_to_watch": "최종 법안 확정 및 세부 이행 지침",
+        "fact_check": "EU 의회 합의 사실 확인"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "2f65df36c3fb161c",
+      "image_url": "",
+      "persistent_event_id": "5da56fee075c4944"
     },
     {
       "id": "f69a1bf729bbaf",
@@ -685,7 +711,33 @@
       "category": "자동차",
       "description": "플라스틱 경질 IBC 시장 2035년 전망: 화학·식품 공급망 수요가 성장 견인 IndexBox",
       "priority_markets": [],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n019",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "플라스틱 경질 IBC(중간 벌크 컨테이너) 시장이 화학 및 식품 공급망 수요 확대에 힘입어 2035년까지 지속적인 성장이 전망됩니다. 산업용 포장재 수요 증가는 물류 효율화 및 공급망 최적화 트렌드와 맞물려 있습니다.",
+      "impact": "산업용 포장재 시장의 성장은 물류 인프라 및 포장 솔루션의 고도화와 관련이 있습니다. CKD 물류 현장에서의 포장재 효율성 및 규격화된 컨테이너 활용 전략 수립 시 참고할 수 있는 산업 동향입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "화학 및 식품 산업의 글로벌 공급망이 확장되면서 효율적인 액체 및 분말 운송을 위한 IBC 컨테이너 수요가 증가하고 있습니다.",
+        "key_points": [
+          "2035년까지 플라스틱 경질 IBC 시장의 지속적 성장 예상",
+          "화학 및 식품 산업이 주요 수요처로 시장 견인",
+          "공급망 효율화 요구에 따른 포장재 시장의 변화"
+        ],
+        "what_to_watch": "산업용 포장재의 기술 표준화 및 친환경 소재 도입 여부",
+        "fact_check": "원문 발췌가 없는 RSS 기반 정보로, 시장 전망치는 IndexBox의 분석 보고서에 근거함"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "b13e12c75b8e8c25",
+      "image_url": "",
+      "persistent_event_id": "05c337b75f64e806"
     },
     {
       "id": "debe990696a0ab",
@@ -1520,6 +1572,575 @@
       "published": "2026-12-11T07:00:05+09:00",
       "category": "경제·금융",
       "description": "[오늘 증시 전망] 코스피 5,350선 회복했지만 뉴욕증시 급락…11일 외국인 수급·반도체주 시험대 업코리아",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "030264763b3a13",
+      "title": "현대차·기아, 인도서 첫 연간 판매 90만대 돌파…SUV 전략 통했다 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51OTdyWloxX0VwMC02aTVpb3NVQ3locGoydUcwN2lBWEV5TW9jaTdLTmNEXzl4cmRrUFNZWldKNEFaZXNNOUxwbHhEdEdrVWY0RUMzbVZmR3RIUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-13T11:32:04+09:00",
+      "category": "스크랩 추적",
+      "description": "현대차·기아, 인도서 첫 연간 판매 90만대 돌파…SUV 전략 통했다 파이낸셜뉴스",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "09e4c84b833191",
+      "title": "현대차·기아 인도서 첫 연간 판매 90만 대 돌파, SUV 앞세워 역대 최다 판매 - 비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGWHFEV1dfaVhiZEs5U3V4TG1tR3l5V1FjSFpGeEdDLTcwZXNLekloTXU3MVVYd0VNbkZQZi1jWk9QdVJ3OFVWaWdkV1podGdic3hMSlNwemRkZzFkdjRxcW9mRFE2V01NZWNxQ3JBakdGLW8?oc=5",
+      "source": "비즈니스포스트",
+      "published": "2026-12-13T11:31:07+09:00",
+      "category": "자동차",
+      "description": "현대차·기아 인도서 첫 연간 판매 90만 대 돌파, SUV 앞세워 역대 최다 판매 비즈니스포스트",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "c0d49ea68da8de",
+      "title": "현대차·기아, 인도 연간 판매 90만대 돌파…진출 30년 만에 달성 - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zQTFQQ0RJMU9PVlk3czh5Nktqd0dvTzZFUU9yaGtkdUdEM1hFSUN4MG5FalBzVXN2cnh0ZkZwalk0NHp5UHRmclRvQnFfY0ZWRDNaMC13VE1uOHpja2xRR3JmSnVCZk9XZE15S21SclE?oc=5",
+      "source": "신아일보",
+      "published": "2026-12-13T11:18:02+09:00",
+      "category": "자동차",
+      "description": "현대차·기아, 인도 연간 판매 90만대 돌파…진출 30년 만에 달성 신아일보",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9d484701aeacdb",
+      "title": "BOK Checks Prices as Micron Earnings Draw Focus - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRVFVc05yMk5jeXZIZU1aSUpteWZlN3Z4cG04Z1hJRkNPMTNiRnJRaTNlS0h4Q3lveEU3YU45SWpTY2hTRnVQLUFBUmQ5Y3RMOHdmUzVtR1FzQ3NhaVlYVXVkT0QyU0lHZ3Vwa3l1R2ZHdzZzczIwSjd5LXppU1Q4dnlCcVBLZWsxLV9oMnRScXA2NktKNklN?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-13T11:12:12+09:00",
+      "category": "경제·금융",
+      "description": "BOK Checks Prices as Micron Earnings Draw Focus Seoul Economic Daily",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "72bdc31a9bf438",
+      "title": "서울 아파트값 2주 연속 하락에도 정부는 ‘신중’…홍지선 “안정 판단 이르다” - https://www.sisaworld.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PaV9abE5ldUtOTzdjZDBtY0lDWWc4Z0xGR1N2UGU3RVQ5dnNYM3BZMVR5enVPeG5nWU5FeVhxbkdWWjlSdVhjSl8zaC01WXR2YnhhQkZpQ3dvemRXb2UxTTZqMVRjMmk1cFE?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "published": "2026-12-13T11:06:57+09:00",
+      "category": "정치·정책",
+      "description": "서울 아파트값 2주 연속 하락에도 정부는 ‘신중’…홍지선 “안정 판단 이르다” https://www.sisaworld.kr/",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "fc74077ab56e31",
+      "title": "반도체에 원화 ‘나홀로 강세’… 1200원대 환율 전망도 나와 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yakpSNTdwWnNpVFBZeFF4b3Z3Yi1mNG5KLXQ0SWxpXzhqTDFKU25Pb2EwZjdvd1VkaVd0NGhOT2lIQ0szRlRvNFpsekNGZ2lxTVFuTUdXa05JOHBTT3JTSklOem1PQ2Q1Unc?oc=5",
+      "source": "천지일보",
+      "published": "2026-12-13T11:03:02+09:00",
+      "category": "경제·금융",
+      "description": "반도체에 원화 ‘나홀로 강세’… 1200원대 환율 전망도 나와 천지일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "f0ea2240535201",
+      "title": "현대차·기아, 핵심시장 인도서 첫 연간판매 90만대 돌파... 진출 30년 만 - 스포츠월드",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVREg4Y3ZxRUFfYlUwYjVTZVNRLVBTUWFDdHdJWkdXbTV0d1lnTDQxNENfNE1kc2NfV2NodW1GeTRBUmxTcDE3TTVDdFVpeWNjS2ZWWjRFZ2FaalpJV0N1N0tn?oc=5",
+      "source": "스포츠월드",
+      "published": "2026-12-13T11:03:00+09:00",
+      "category": "스크랩 추적",
+      "description": "현대차·기아, 핵심시장 인도서 첫 연간판매 90만대 돌파... 진출 30년 만 스포츠월드",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b7b13504bfabfe",
+      "title": "탄핵정국서 주목받은 정치 테마주 '코나아이' [급등주 지금은] - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nNUU4T1F1NjNuVzY2ZGVJOHpUTG4wZXhMQUhoLTZzNkxYMEdUOFZOVmJ4eFpIeXhBWmIxc193ZWhXMHI3X25feUNfendPWEh1bE1OTGhvOXNkTTlIdFpjONIBeEFVX3lxTE9Fci00SEJNQTFkaUlHemlOX0NFYjhQdHFJM215U0ZqeldHbVJKcnJGV1JBRWdlUmxGZUlEQXdQcy1UUnd4Y1ZEUnplRXAtM1g5eFlnLXF2SXFoT2NWNWpoYjVVZVNDeUVibW52N3pYQmh3QmE0RktiMA?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-13T11:00:00+09:00",
+      "category": "정치·정책",
+      "description": "탄핵정국서 주목받은 정치 테마주 '코나아이' [급등주 지금은] 뉴시스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "bd9b27ec8f2a05",
+      "title": "성일종 \"이재명 정부, 대한민국 3축 흔들어…반드시 심판해야\" - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JUHcxVVlUSkVVY3FXVVgyb0lCYlE1WWNmZUhEWC04SU50Z1dKODdiRFMtbDJDV0k3dW4wTmRndUU4dHdrXzg2cVBsdy10S05TUE11UEVwZENZXzF4OHhDZw?oc=5",
+      "source": "뉴스1",
+      "published": "2026-12-13T10:39:34+09:00",
+      "category": "정치·정책",
+      "description": "성일종 \"이재명 정부, 대한민국 3축 흔들어…반드시 심판해야\" 뉴스1",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "a8824369073694",
+      "title": "현대차·기아, 인도 진출 30년 만에 첫 연간 90만대…현대차는 ‘점유율 숙제’ - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93bk9FU2xjRko5VEJHWTJJUjVRVmhmX3dXcDRaN01XdjRfdUhpbnZUTmxRRW5iNjUwNnN1VWVxVGhKTGlZVFI0ZUZvREpmZ1VBYkdCSzdRZmJJeEFxckFr?oc=5",
+      "source": "경향신문",
+      "published": "2026-12-13T10:23:00+09:00",
+      "category": "스크랩 추적",
+      "description": "현대차·기아, 인도 진출 30년 만에 첫 연간 90만대…현대차는 ‘점유율 숙제’ 경향신문",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b36ec238ab1d67",
+      "title": "한국마사회 노사, 과천경마공원 이전 추진에 뜻 모아…수도권 동반 이전 공감 - 뉴시안",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xMlM2dmcwWGJjYXVTajlrSlJDT0MzYzJXM3VBVkphand1cFZaUVZoQm5lZlhYbHg2U0FBVHRIRUpkM1hvUFVCTV9BR3FHM2MwQ2FvTThhb01FWW5zSEJjUkFkZWpSR1JpM0FWcA?oc=5",
+      "source": "뉴시안",
+      "published": "2026-12-13T10:19:03+09:00",
+      "category": "정치·정책",
+      "description": "한국마사회 노사, 과천경마공원 이전 추진에 뜻 모아…수도권 동반 이전 공감 뉴시안",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "d05d0d4fc6bdee",
+      "title": "이스라엘 정치의 새로운 장: 기회와 도전. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYzJQOThyM1R1UjIyX0FvdXIwUFlSX2FSaVE0U1RfS0t0a2l1NXRhNTJVRmVVdmFCQllMQURjUXJkRXRZNGNzTGh1LTZGS2diVkI2S1M2WDBjQmxNT3JiQzgwUW1Pc25IUWI0NlNaY1o5bHdfTzdHYVBJN0NTTFA3OGZwbW1Sb2EyUXA1SUJ3?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-13T10:16:47+09:00",
+      "category": "정치·정책",
+      "description": "이스라엘 정치의 새로운 장: 기회와 도전. Vietnam.vn",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "019f0c24d71b5e",
+      "title": "현대차·기아, 인도 진출 30년 만에 연간 판매 90만대 돌파 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3YtZEZTVVJCU2tCMUs3dExIVDQzWG1Nc1hTcjRtYnRWazNFekU0YlhEMVZvZERjMUcyaHduZnlraGtVRWl3N1BxTEtpTXpNWmdBblRDUWRkdlVUc0h0VndYZHZnSHIteUZZajFpcjRja3BsNE5vWmw3dVFzNUVzWDRHUzU?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-13T10:03:43+09:00",
+      "category": "스크랩 추적",
+      "description": "현대차·기아, 인도 진출 30년 만에 연간 판매 90만대 돌파 글로벌이코노믹",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b202928e7020e2",
+      "title": "손기정 베를린 올림픽 제패 90주년…한국체육사학회 기념 학술대회 열려 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40M3hqbzNoWXhicUVwTFotOGVqejBUWnhCYnVfVFJRdzYtR1gycmJZT0ZEeHB4NlhCOVhMMTNvZGFBdmprT25tUDZKX1pyb3pDWHJLZnBYcnU3NmtLdVBneXpOVm13a29OQmJqV0ViajA1Zw?oc=5",
+      "source": "톱스타뉴스",
+      "published": "2026-12-13T10:02:37+09:00",
+      "category": "국내 주요 사건",
+      "description": "손기정 베를린 올림픽 제패 90주년…한국체육사학회 기념 학술대회 열려 톱스타뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "120cb869b3b30c",
+      "title": "현대차·기아, 인도서 첫 연간 90만대 돌파…SUV 강세로 ‘역대 최대 판매’ - 뉴스로드",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mcHF0MmdkbHZXT2lrdnRyRFBlTTFQelB2UlV4ak5mOFExVkxCQVpNbVd1Ulhxa1JjOWpMbzk3M0dqWTFBQWlmcENzYzJKNjJrMVhVTWM5ZUtzY29oOWlQMUFPeXN2ejJ4MWFn0gFvQVVfeXFMUFdzZVlQNXZ5MndVSHYzY0JzeDJrcDdIcDR2ZjRpWGJ2OHBkSUFPVXgwRTlsZHFwNmpscDhCWmNlN1hXTDVGQUxWMV9lTUdzMEo2bzIwa3czRjZEajdibV9JS1FZRGNTVVRzdW1Pbld3?oc=5",
+      "source": "뉴스로드",
+      "published": "2026-12-13T10:00:00+09:00",
+      "category": "자동차",
+      "description": "현대차·기아, 인도서 첫 연간 90만대 돌파…SUV 강세로 ‘역대 최대 판매’ 뉴스로드",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "006ba5fa8b9c07",
+      "title": "바트 더 베버 벨기에 총리 사임, 예산 갈등이 무너뜨린 유럽 연립정치의 현실 - 유스연합",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzd1pFN2t1NTZvbF9VUWR3eTFvTlJ6Q01HdzZIU1JaN0o1UllNS0dfNTB1cmhEeUtzb0taMlZzejBBakNEa0dfUmQ5cHl0UWRwMDBV?oc=5",
+      "source": "유스연합",
+      "published": "2026-12-13T09:57:46+09:00",
+      "category": "정치·정책",
+      "description": "바트 더 베버 벨기에 총리 사임, 예산 갈등이 무너뜨린 유럽 연립정치의 현실 유스연합",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "329648d96380bd",
+      "title": "현대차·기아, 인도서 90만대 신기록…SUV 전략 통했다 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1c0tUM21lNU9lRnFTbDkzTlhrT0ZWWE1tUWVTQThPcGhYV1FJR1lkalhUN3NXT3lBSEJCS25uSUdXSS1WcGRfRTdrQ05NX1B1bXhpXzVOek1DMGVxd1YwVS1weHNsSDJIdGZsNDNRWdIBb0FVX3lxTFB1c0tUM21lNU9lRnFTbDkzTlhrT0ZWWE1tUWVTQThPcGhYV1FJR1lkalhUN3NXT3lBSEJCS25uSUdXSS1WcGRfRTdrQ05NX1B1bXhpXzVOek1DMGVxd1YwVS1weHNsSDJIdGZsNDNRWQ?oc=5",
+      "source": "한스경제",
+      "published": "2026-12-13T09:55:55+09:00",
+      "category": "자동차",
+      "description": "현대차·기아, 인도서 90만대 신기록…SUV 전략 통했다 한스경제",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "517e58e39ed0fd",
+      "title": "지식재산처, NYT 정부 광고에 ‘대한민국 대통령’ 대신 ‘남한 대통령’ 표기 논란 - 이슈밸리",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HZnAxZWRTZXB1NWRFak5SdkpIUmotSzloRE1HQXl5dlo1WThqVDVuZ1VSOTUtM0JLdDVDSnpHS1pta1FkQ3RwNVV2TUhCX2lwSGdCaHJkeWd2ZTQtS1VrZkttSHNiMUtPZFhBVkdR?oc=5",
+      "source": "이슈밸리",
+      "published": "2026-12-13T09:50:29+09:00",
+      "category": "정치·정책",
+      "description": "지식재산처, NYT 정부 광고에 ‘대한민국 대통령’ 대신 ‘남한 대통령’ 표기 논란 이슈밸리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "47bc717c925b75",
+      "title": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없이 마켓] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zZERFcC1ISktoOEVydjZsVnFnZUlCckR2cHVNRmxJdWdZUHlTVW5DRXFkRUNjX3h2djdsZ1prdVNVZUtfOE5WMVBFRDV2aXR0MEhPbVMzSUFSUQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-13T09:49:20+09:00",
+      "category": "경제·금융",
+      "description": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없이 마켓] 한국경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "06dc6777e982bc",
+      "title": "中 공세 속 인도서 돌파구…현대차·기아, 첫 90만대 판매 - www.dt.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UMDYtamdJaVBIb0RSb1B3RGJ6aHBpeEptcGpHUHFSOUF4eWZ3QWVOb1o0WWVfQlBmTEtMczB0RlA2RVlNUXdHYXBtRE0yQQ?oc=5",
+      "source": "www.dt.co.kr",
+      "published": "2026-12-13T09:43:47+09:00",
+      "category": "자동차",
+      "description": "中 공세 속 인도서 돌파구…현대차·기아, 첫 90만대 판매 www.dt.co.kr",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "bc61fa2a256e3f",
+      "title": "현대차·기아, 올해 인도서 90만대 판매…현지 진출 30년 만에 최대 - 뉴스락",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xQU1PY2pybXdpd000cFBSMFRDYTR0MkY0TGc1ajMxdXdtbTY0b0p6OThGZGZwanRvNXhVVU9ic3BBZ0E0LVByVWNkX3J2VUlxNjR1X3QtRUY2dlZYUi1pWnVVOVU0RG8yWTk3QQ?oc=5",
+      "source": "뉴스락",
+      "published": "2026-12-13T09:39:22+09:00",
+      "category": "스크랩 추적",
+      "description": "현대차·기아, 올해 인도서 90만대 판매…현지 진출 30년 만에 최대 뉴스락",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "116d83df45ff22",
+      "title": "현대차·기아, 인도서 연간 판매 첫 90만대 돌파 - SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KcjROc0huZU5nSnpFUm8xTGN3SFZzQl9YMzZscVQ3WjhUNm4wSzJfbTZwZThIcjI4WjhEVldFYndHd1hZY0wtWVNuWlpVTUlCNUdZ0gFYQVVfeXFMT094WmRGMjNNUFhtT3hVa2xrUjZVZDVWNzZpUzNNZjk0d0RFUTZocFVqdUxqMDdBYmdJeFd2akNNUTlweUhTSWNHYXRuUlFlUUlnV1dwR3ZUNA?oc=5",
+      "source": "SBS Biz",
+      "published": "2026-12-13T09:28:00+09:00",
+      "category": "자동차",
+      "description": "현대차·기아, 인도서 연간 판매 첫 90만대 돌파 SBS Biz",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "0f50d21a467891",
+      "title": "하정우·차정원 오늘 결혼…청첩장에 담긴 '10년 인연' 눈길 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DcGpiejdKdi02WXM4dDRBTEZsRHBGV0R2TFN6R2pkU2pRWnRWVVdiSmZ5ZE1CLW1zOUd1Mmd0VEFPbm55MU9WQnJVVWQxb2FXaWxINUlOOFlOQmw0MlA4b29Udjcta0x2eHdxWFpn0gFzQVVfeXFMTzlNUW9LcTFmSWN1X1RJSnN4dTI0d0pQM3BHcEFfMTBiMUwwaFM1dHBHclBRcTU3SmRRVm1YQ2xtMU5TQXRETVpJYUVjNnBRdnJrUk9ISUNIZWtyZmhWanNsN2UzRFlacmR4c25sUFdaYk9IZw?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-13T09:24:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "하정우·차정원 오늘 결혼…청첩장에 담긴 '10년 인연' 눈길 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "08bc576f79ebcf",
+      "title": "SUV 앞세운 현대차·기아, 인도 진출 30년 만에 연간 판매 90만대 돌파 - 직썰",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13WTBpaFR0aFZ4N3FQd3pfRE42a2FlQkpka3ZjLTN4bDU2dFlfMjF2VERkZlR1WjNFbzlTQmJ6NlR5dG44cHRibVRJZVgyNHE2OTNpWjFneDcxRWsyTjZ6eUM3Z21iR2V2?oc=5",
+      "source": "직썰",
+      "published": "2026-12-13T09:16:44+09:00",
+      "category": "스크랩 추적",
+      "description": "SUV 앞세운 현대차·기아, 인도 진출 30년 만에 연간 판매 90만대 돌파 직썰",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "580599693dca3c",
+      "title": "[기획] 주민주권 마케팅 행정 ①(하) 주민주권을 외치는 행정, 주민은 무엇을 결정하는가 - 세계중심나주뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xXzFrVmpmc2Z1cW9qNGpEWldLUlZ3OXpjRXBLU2NmMUNYR3V6WktYZzlNcjFndVV6NjhVVFZITEJHaVlkTUQyRHMweG95akdpUE15SzVtcElBZ1NZWUwxUm5VUHZqYW9Ec1E?oc=5",
+      "source": "세계중심나주뉴스",
+      "published": "2026-12-13T09:00:27+09:00",
+      "category": "정치·정책",
+      "description": "[기획] 주민주권 마케팅 행정 ①(하) 주민주권을 외치는 행정, 주민은 무엇을 결정하는가 세계중심나주뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "44ba193b1fd638",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsQXlsVmtFQzNXQzNXenFTUk9MZmRMeXlWSG50RXVTX2pxenc3VHI4emdTdFhIY0x0c3owaDNOUVFpMFdHc011X0QxWWs?oc=5",
+      "source": "다나와 자동차",
+      "published": "2026-12-13T08:59:19+09:00",
+      "category": "자동차",
+      "description": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "d692e0e868918e",
+      "title": "美트럼프 리조트서 G20 내일 개막…시험대 오른 다자주의 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLWtCZVVlSVRNOEVaamdubHVCYkdoUTFpdVN6aHRra09WTFB5MTFEZUpudzh2ekxHWENySnZISTU0QjJ0Rzg3d0dzeWJ0R1IyZlllVUhvZ2hoRlBoU3JhbVR6dnhKVFJxaUJ5bnZXTnA1bkVtZk42T3ZUVG8tdnhnNg?oc=5",
+      "source": "이데일리",
+      "published": "2026-12-13T08:38:30+09:00",
+      "category": "국제·외교",
+      "description": "美트럼프 리조트서 G20 내일 개막…시험대 오른 다자주의 이데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "818d30e09ced40",
+      "title": "복합 가죽 유연제 시장 2035년 전망: 자동차용 가죽 수요가 연평균 3.2% 성장 견인 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRC05YkNEY2xlSGtNaENTTG5DQ0ltaU9nYVBWUC1mLWNGQW1fSTgwaXY1X3ljeUlvZzJEYmkyd1hHQmtMX3d5REpEUEVjMUFSNVQ5Q2lLd05LcTVrUDZWRlFQQUNKbG12OW04NjFFbVdsMzlYZVJVdkZUTFdsM0pjX0hmOG1MV2tMVk9oRmI3UWYtSDU4MXMtS2xEUl9xWDFDY3hrZXF4ZEwzMnBsVWRLNEkxenhBYUpkTFE?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-13T08:01:06+09:00",
+      "category": "자동차",
+      "description": "복합 가죽 유연제 시장 2035년 전망: 자동차용 가죽 수요가 연평균 3.2% 성장 견인 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "941c36367f17e1",
+      "title": "[다음 주 증시 전망] 반등 열쇠 쥔 '외국인·환율'…연말 배당·저PBR 순환매 새 변수 - 톱뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UblFRdlZxSnVTcU9BRnNHZVBORlZxQ2N6UlVReFdkU1IycnNmYVQ5djNRNkhORHZyc0NXVENTdzh1QXFoV0EtWHNYUk5sMUVtRlV0bUs5N0dlS291bFlQa2pJNFpmY2k4R19FRERQZw?oc=5",
+      "source": "톱뉴스",
+      "published": "2026-12-13T07:50:20+09:00",
+      "category": "경제·금융",
+      "description": "[다음 주 증시 전망] 반등 열쇠 쥔 '외국인·환율'…연말 배당·저PBR 순환매 새 변수 톱뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8c63e481c8f213",
+      "title": "현대차·기아, 인도서 새 역사⋯SUV 타고 90만대 돌파 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FYm4xUC10LW1rYmZ0WjlQTW9yaHEtQVh4WDQ2eW5CY2NWbVdxZThxc29LWGJMWEgyV3BhT05YUkFUVHdnbElCOHNfTFkzbEFiVUd6dw?oc=5",
+      "source": "이투데이",
+      "published": "2026-12-13T07:44:00+09:00",
+      "category": "스크랩 추적",
+      "description": "현대차·기아, 인도서 새 역사⋯SUV 타고 90만대 돌파 이투데이",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8ee69f41fc7b43",
+      "title": "농심·삼양·오뚜기, ‘60조 라면시장’ 판도 바꾼다…‘K라면’ 연 5.8% 고성장 - 더구루",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuanptdWdza1JDaVRXcTVrLVQxdGdpam53eVVoVTZwS2hxYnk5YnR0WmtDU1BoSEI0LU5iRFN5V25VVGdIanFLUXZkRU1NNVpUYlFCaGgxeTUwVkI2Q1E?oc=5",
+      "source": "더구루",
+      "published": "2026-12-13T07:30:00+09:00",
+      "category": "자동차",
+      "description": "농심·삼양·오뚜기, ‘60조 라면시장’ 판도 바꾼다…‘K라면’ 연 5.8% 고성장 더구루",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "858d49767d55ca",
+      "title": "SUV 수요 잡은 현대차·기아, 인도 연간 판매 첫 90만대 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qLU5XanNPWEZ2RWhFRVZORUphWXlzN0JieUxKT3pCVmlXQ0w5NklGQmtxTFZ3SXFlRDFsdHViUlBaRFVwYUdmWlpBNA?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-13T07:13:00+09:00",
+      "category": "스크랩 추적",
+      "description": "SUV 수요 잡은 현대차·기아, 인도 연간 판매 첫 90만대 재경일보",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1966ec4f4ac484",
+      "title": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RN2FTMXI4MzhzeUVZenVOMnVWaE9pNWxDWGNDcGN5N1VBQlQ1aHdqdnpoQ0pWNi1yb0pvZTRWa1ducm82ZUNyd0l0MUVBdGpocG9HcW1FUzNweGt4bjRnc9IBYEFVX3lxTE5RN2FTMXI4MzhzeUVZenVOMnVWaE9pNWxDWGNDcGN5N1VBQlQ1aHdqdnpoQ0pWNi1yb0pvZTRWa1ducm82ZUNyd0l0MUVBdGpocG9HcW1FUzNweGt4bjRncw?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-13T07:01:00+09:00",
+      "category": "자동차",
+      "description": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파 연합뉴스",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4fa2973a674ee4",
+      "title": "[최연혁 교수의 정치분석] ⑤말과 권력: 78년 한국 국회 담론의 궤적 - 4편 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZSWh3cnF3eDkyWVBUNHFXVHB1czZ4MkNGZDhlUjdITXRhQ1NIbXREUXJBNWZwbS1lNEFUcjRlWFI1V1NNUGNJanhTWGF3Z1Rlb2NMQXljdEpzcTR4?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-13T07:00:00+09:00",
+      "category": "정치·정책",
+      "description": "[최연혁 교수의 정치분석] ⑤말과 권력: 78년 한국 국회 담론의 궤적 - 4편 뉴스핌",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "2f4b820ada63f8",
+      "title": "30대가 된 '원조 이대남'…8년 사이 달라진 민주당 지지율 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nSXBaN2ZxUERBRzdybXRnekNjYWEtZXdCTXpGQUVJcEFDSmxxSndMX0RYaWJIOVZnWnhSS193R1B2NmZ6WTNXcXJOeXRZVkpkMGFwMW1wYzNFV1NKWkVsdDBDSXVXdWNvN1RabjRNUk5NVlAyYTcxQk1B?oc=5",
+      "source": "조선일보",
+      "published": "2026-12-13T05:00:00+09:00",
+      "category": "정치·정책",
+      "description": "30대가 된 '원조 이대남'…8년 사이 달라진 민주당 지지율 조선일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "d93af8fbe6758e",
+      "title": "2035년 자동차 틴팅 필름 시장: OEM 열관리 통합과 세라믹 전환이 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVHpGUXlQUHNLM29BZDYzbzNfeWRCcVM4YlI0M2d2MkVFTmdNbTdMSWphd0E0TFB0VTJHR1IydFRtQ3BWYmgwZTJWUzVQOHZXejVBTnJFd1B6M2U1dm5YRmlZcWJ3eVBQUDV4ZXpidDh1TnhnUmloRFZleldJR1h4N0M5dm9Oa21VU0IzUU84NGNmeHRMTkJMTlJLOGd6Qy1aUjEwb2w2YkZvRFh4dlpoY3RENW1KQkVSamRJNXNxdmh5dG1iRnl3eFFCVDF0UEw3?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-13T01:11:05+09:00",
+      "category": "자동차",
+      "description": "2035년 자동차 틴팅 필름 시장: OEM 열관리 통합과 세라믹 전환이 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "276d203a845ade",
+      "title": "트럼프의 금리 인하 압박에도…연준 이사는 ＇삭제 버튼＇ - 한국경제TV",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xanc4SHdFZEt0WEU0UE1FOXY3VTd6cFdEM2VJYV9SRHJJZHgwcU9IVHdVQmw4bU1ISzQ4UVFPbTNmWVBScEVFbTBOWnRzQkNkMHlZbWQxYzZKZzZ0RDN1NGVPWDNwVFY4QW9GWVhWVXZMMWQtLW53?oc=5",
+      "source": "한국경제TV",
+      "published": "2026-12-12T19:22:00+09:00",
+      "category": "경제·금융",
+      "description": "트럼프의 금리 인하 압박에도…연준 이사는 ＇삭제 버튼＇ 한국경제TV",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b01ccd304d52ca",
+      "title": "李대통령 지지율 35%·민주당 34%…현 정부 출범 이후 동반 최저치 - https://www.ppss.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPcl9Gc0VKNm9ER1pvdWRIQ0ZhRE1Dcnp2b01TT0RqTVhvRXhXTTVZZWUxdXMzV2FvYnE0WDk1V0R5bXdrWjlqVjNIYUZUdkRCVENnQm9rNEhjOUtNTkxFdHQ2bnI?oc=5",
+      "source": "https://www.ppss.kr/",
+      "published": "2026-12-12T18:43:44+09:00",
+      "category": "정치·정책",
+      "description": "李대통령 지지율 35%·민주당 34%…현 정부 출범 이후 동반 최저치 https://www.ppss.kr/",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e91871de519914",
+      "title": "“내가 사라지면 이 아이는 누가”… 4살 아들의 울음소리가 멈춰 세운 비극, 3년 전 ‘그날’과 닮았다[듣는 그날의 사건현장] - www.twig24.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ieUN2bXpza2dyclJxUnpOWDZYQ2s4Qi1DYUcyM1lXQ1FRemJNRXNpUE1FX0VLSE9ka2t5YlhlVzFkYXFUTUJjd1Q5anliUjRVTHZ0bmdLeGJCbnhscnpKR2tvY3E1NG95enNXZHc1NjVVMGFEUkVqUg?oc=5",
+      "source": "www.twig24.com",
+      "published": "2026-12-12T13:31:15+09:00",
+      "category": "국내 주요 사건",
+      "description": "“내가 사라지면 이 아이는 누가”… 4살 아들의 울음소리가 멈춰 세운 비극, 3년 전 ‘그날’과 닮았다[듣는 그날의 사건현장] www.twig24.com",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "d14873ce75a0ae",
+      "title": "[숏폼뉴스] 2026년 12월 둘째주, 시장과 상품 변화율 - 기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tOF85MEFmQTZZTzFvWHpENjVKako4SjlfNVdzSG9PeU5sNF9Ga3l6TGxWeHA3bmxUeGE3LVVvbHpZbUFMU3FNYUxBRnBWRlZnWjVnUWwxekRzVFIyNDRVVW16RXJpVENQcHJLb3k5aw?oc=5",
+      "source": "기호일보",
+      "published": "2026-12-12T10:11:16+09:00",
+      "category": "경제·금융",
+      "description": "[숏폼뉴스] 2026년 12월 둘째주, 시장과 상품 변화율 기호일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "384d993467a7f7",
+      "title": "[다음 주 증시 전망] 코스피 5,064선 후퇴 속 ‘오라클·마이크론·주요국 금리’ 슈퍼위크 시험대 - 톱뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91UUVMYUNQejJUdUUycGZ2cUhvUlc2VlhJd1ZRTzZiNDhGbVFTU2lXRDZ3anJhRXA1VW1ZS21wX0FsZVZYdFBvWHFhVUdyOUYwUWtCdXFfOTY4cVJrZEozVDNqRDlqZE5BUG1NOWJSaw?oc=5",
+      "source": "톱뉴스",
+      "published": "2026-12-12T08:10:42+09:00",
+      "category": "경제·금융",
+      "description": "[다음 주 증시 전망] 코스피 5,064선 후퇴 속 ‘오라클·마이크론·주요국 금리’ 슈퍼위크 시험대 톱뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "13227ffa3cca8b",
+      "title": "[최연혁 교수의 정치분석] ④말과 권력: 78년 한국 국회 담론의 궤적 - 4편 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FaUk5NWpJcUxRUHc1WHZ4blVRYzJha3ZkQkpDM3BiYzFrYnJEbkNzWmloYXc0YkhMVlBSMFVTeUEzVVllTkgycnZsWkVPc0QtMHhZWUpBZWtnLV9M?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-12T07:00:00+09:00",
+      "category": "정치·정책",
+      "description": "[최연혁 교수의 정치분석] ④말과 권력: 78년 한국 국회 담론의 궤적 - 4편 뉴스핌",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "033204fa5d512f",
+      "title": "미 11월 CPI 둔화의 이면 — 에너지 착시와 서비스 물가의 끈질김 - 한국공공정책신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBxd25GTENUWVNFdnBXYTlGMXdDVXJWM0tTQkRBaW9yVTRUM3Z3dUJSSWpLWm13ZWpwVFc4SjRnbzdlUDQ?oc=5",
+      "source": "한국공공정책신문",
+      "published": "2026-12-12T05:42:48+09:00",
+      "category": "경제·금융",
+      "description": "미 11월 CPI 둔화의 이면 — 에너지 착시와 서비스 물가의 끈질김 한국공공정책신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9cd278916f9b99",
+      "title": "공포에 휩싸인 금융시장…통화긴축, 얼마나 지속될까 - 노컷뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40elkyY2NsbmFENGhpYWtBOVRWM3RmNjFQaVhvTXdhdTJBVk5LZ3JzODNCMkI4TTZxZFc2bUUyZ1ZXOHIwVFNoWmpqTWJ3YjRXYkE?oc=5",
+      "source": "노컷뉴스",
+      "published": "2026-12-12T05:00:00+09:00",
+      "category": "경제·금융",
+      "description": "공포에 휩싸인 금융시장…통화긴축, 얼마나 지속될까 노컷뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "0b021ada198673",
+      "title": "외환｜네고·롱스탑 유입에 원·달러 1,320원대 복귀 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQy1jVGhOTmxpT0FDYlBKakJoZkRfS1U2ZV9Ga3c5cmR2Z0l5dzh6NllUSVZ4ZEM0LVlSTllPUWN0cDBOWlZsbGswVDJacGtER3dkTTdjZm9MQ01MTkkzSGRqMWZ3b1RnQVE?oc=5",
+      "source": "OBC 뉴스",
+      "published": "2026-12-11T23:26:48+09:00",
+      "category": "경제·금융",
+      "description": "외환｜네고·롱스탑 유입에 원·달러 1,320원대 복귀 OBC 뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6e8971c0c05012",
+      "title": "\"北 '적대적 두 국가론', 자신에게 유리한 통일 구도 조성 의도\" - 주간조선",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtTTV2aUhRVWRCbFczWndqNVJHcTFLVGdReFNNNmQ2LVBUWHBEUE4zeEJPNTd2NkgwaFk3MWY1b0tqSkM0b1Z5d0FfYWxFV0hyYVlrZzJfN1VLRTE0QnFUb0p3X210c28wUENR?oc=5",
+      "source": "주간조선",
+      "published": "2026-12-11T18:00:00+09:00",
+      "category": "정치·정책",
+      "description": "\"北 '적대적 두 국가론', 자신에게 유리한 통일 구도 조성 의도\" 주간조선",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3bab3c1f03f2f7",
+      "title": "[증시 레이더] 코스피 5.36% 급락⋯美 긴축·AI 자금난에 아시아 '검은 금요일' - 포커스온경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4MXRVREpuLVo1b09wN1JjQnd2UVpHVThLQXdwSWEyVGYwUHhfd3NBQS13U0hMNkkxa3Yzbzd5U0pBXzF1U2o5LTZXNWdGQjFBQk5LdU11d1A4ellMSkdLWA?oc=5",
+      "source": "포커스온경제",
+      "published": "2026-12-11T15:57:19+09:00",
+      "category": "경제·금융",
+      "description": "[증시 레이더] 코스피 5.36% 급락⋯美 긴축·AI 자금난에 아시아 '검은 금요일' 포커스온경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "348ac718f0a2ff",
+      "title": "학교 안전 강화 방안 브리핑 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZNC0zNVVoMkl3WFZtTDJiTTB1czBVYWU2cll3dndRS1N3aFFyOFpLNW02bWduSVdQVnE1MVd3WjcxSmFMTU5DZThEQTExYnFNdWk4bk11Tml5U1VXeWNrbDJzdE82ZWdfMGVpSEpTbmd3MF9DZ3U0?oc=5",
+      "source": "대한민국 정책브리핑",
+      "published": "2026-12-11T13:09:49+09:00",
+      "category": "국내 주요 사건",
+      "description": "학교 안전 강화 방안 브리핑 대한민국 정책브리핑",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "74d3d5100ecba7",
+      "title": "외국인 지난달 152억달러 빼갔다…수출 달러에 환율은 내려 - 아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWNFNwT0ZDNWJGLW5BVDFHdy00UE1lcUlYOGk3SHk3NzBHazBCR1RQZ1R0aE5Wc3Vzd1o4a0c2MGlzRFo0VDJzTlJrSnE0VHhQM29ENTdaT3d1d9IBWEFVX3lxTE1QMnRSbUtMalNkLVp2NDRaaWktVE93Zkl4OXJaQV9BOFJyNlJoblVJMGpyX2xqOHJHU2NMMHFoUk9hakJXbjFONjJObmtmUXpObHlMM3V4T0U?oc=5",
+      "source": "아주경제",
+      "published": "2026-12-11T12:30:19+09:00",
+      "category": "경제·금융",
+      "description": "외국인 지난달 152억달러 빼갔다…수출 달러에 환율은 내려 아주경제",
       "priority_markets": [],
       "source_link_status": "rss_only"
     }
