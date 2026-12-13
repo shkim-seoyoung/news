@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T06:47:24.457723+09:00",
+  "article_count": 1,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "253f943a22697a",
+      "title": "U.S. Flags \"Laundering\" of Chinese Parts, Putting Korean Automakers on Alert - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOXEyOF9KeWk5QXhGMnJCQlg4OUhjZTVJODZMejgtakUxcDNyeWgwekFYUWItMzZoM3VUUWt6eHI0SzgteThIRTl1ME1yQUhtbVNwZWhjTlJJOXRZXzk2TDhJNzJtdmhTZHhWRTJ4NDBNb1BPRjFKQWEyMXFTWVFLZHdKNmx0dGl2N25kU2lTa3lvc3hNNWE5YXFR?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-13T15:41:41+09:00",
+      "category": "전동화",
+      "description": "U.S. Flags \"Laundering\" of Chinese Parts, Putting Korean Automakers on Alert Seoul Economic Daily",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n005",
+      "related_articles": [
+        {
+          "title": "美 “중국산 부품 출처 세탁” 지적에…車업계 원산지 규제 강화 촉각 - 서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96amptZ2I4R2F4YmZCdV8xS0RBNTZoZTh6RmU5MEh1WVpRM0ppenZLMndkZ3RnV0VjRDgtOVRyaGdUQzZ6MVFnamFUZm5LZVFBQVHSAVNBVV95cUxOTHd0Zm0wYVdwa0JUYUIwaHhIMUpoUU9adlpDSncwN2VxN0pKMzVUVHowenI4TGF1ZjdFQUYzWU81TDRRYVpNS3NDZ21SUzA0c3J1dw?oc=5",
+          "source": "서울경제",
+          "published": "2026-12-13T15:41:35+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "미국 정부가 중국산 부품의 원산지를 세탁하여 우회 수출하는 행위에 대해 강력한 규제를 예고했습니다. 이에 따라 글로벌 공급망을 운영하는 한국 완성차 업계는 부품 공급망 점검 및 원산지 규제 강화에 촉각을 곤두세우고 있습니다.",
+      "impact": "중국산 부품 의존도가 높은 공급망에 대한 미국의 제재 강화는 향후 CKD 수출 및 현지 생산 부품 조달 시 원산지 증명 요구 수준을 높일 가능성이 있습니다. 공급망 내 중국산 부품 비중을 재점검하고, 대미 수출 차량의 부품 소싱 전략을 재검토할 필요가 있습니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "미국은 중국산 부품이 제3국을 거쳐 우회적으로 미국 시장에 유입되는 것을 차단하기 위해 원산지 규제를 강화하고 있습니다.",
+        "key_points": [
+          "미국 정부의 중국산 부품 우회 수출(세탁) 단속 강화",
+          "한국 완성차 업계의 공급망 리스크 관리 필요성 증대",
+          "원산지 규제 강화에 따른 부품 소싱 전략 변화 가능성"
+        ],
+        "what_to_watch": "미국의 구체적인 부품 원산지 증명 요구 수준 및 제재 대상 범위",
+        "fact_check": "원문 발췌가 없는 RSS 기반 정보로, 구체적인 제재 조치 내용은 확인되지 않음"
+      },
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "6bbef8527017e420",
+      "image_url": "",
+      "persistent_event_id": "7b1cf3daaec86381"
+    }
+  ]
+}
