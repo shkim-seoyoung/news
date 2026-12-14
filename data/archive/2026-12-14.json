@@ -664,7 +664,153 @@
       "priority_markets": [
         "인도"
       ],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n006",
+      "related_articles": [
+        {
+          "title": "현대차·기아, 핵심시장 인도서 첫 연간판매 90만대 돌파... 진출 30년 만 - 스포츠월드",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVREg4Y3ZxRUFfYlUwYjVTZVNRLVBTUWFDdHdJWkdXbTV0d1lnTDQxNENfNE1kc2NfV2NodW1GeTRBUmxTcDE3TTVDdFVpeWNjS2ZWWjRFZ2FaalpJV0N1N0tn?oc=5",
+          "source": "스포츠월드",
+          "published": "2026-12-13T11:03:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 첫 연간 90만대 돌파…SUV 강세로 ‘역대 최대 판매’ - 뉴스로드",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXc2VZUDV2eTJ3VUh2M2NCc3gya3A3SHA0dmY0aVhidjhwZElBT1V4MEU5bGRxcDZqbHA4QlpjZTdYV0w1RkFMVjFfZU1HczBKNm8yMGt3M0Y2RGo3Ym1fSUtRWURjU1VUc3VtT25Xd9IBb0FVX3lxTFBXc2VZUDV2eTJ3VUh2M2NCc3gya3A3SHA0dmY0aVhidjhwZElBT1V4MEU5bGRxcDZqbHA4QlpjZTdYV0w1RkFMVjFfZU1HczBKNm8yMGt3M0Y2RGo3Ym1fSUtRWURjU1VUc3VtT25Xdw?oc=5",
+          "source": "뉴스로드",
+          "published": "2026-12-13T10:07:04+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 90만대 고지 넘었다…SUV 현지화 전략 통했다 - 아시아타임즈",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pT2JsR0FrVFM0Vk9nN21GcGc2dGhHZTByU3NwdHpxYVlMQjJYR1NRZ0N5TXMwZ3Z5S1FqdENFanRXbDFfTkpxZ3VHN0lwQlBSZjJkbkVZcEtjd0NJa3c?oc=5",
+          "source": "아시아타임즈",
+          "published": "2026-12-13T13:15:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 첫 연간 판매 90만대 돌파…SUV 전략 통했다 - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51OTdyWloxX0VwMC02aTVpb3NVQ3locGoydUcwN2lBWEV5TW9jaTdLTmNEXzl4cmRrUFNZWldKNEFaZXNNOUxwbHhEdEdrVWY0RUMzbVZmR3RIUQ?oc=5",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-13T11:32:04+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, SUV 앞세워 인도 연간 판매 90만대 시대 개막 - 글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3YtZEZTVVJCU2tCMUs3dExIVDQzWG1Nc1hTcjRtYnRWazNFekU0YlhEMVZvZERjMUcyaHduZnlraGtVRWl3N1BxTEtpTXpNWmdBblRDUWRkdlVUc0h0VndYZHZnSHIteUZZajFpcjRja3BsNE5vWmw3dVFzNUVzWDRHUzU?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "2026-12-13T10:03:43+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 연간 판매 90만대 돌파…진출 30년 만에 달성 - 신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zQTFQQ0RJMU9PVlk3czh5Nktqd0dvTzZFUU9yaGtkdUdEM1hFSUN4MG5FalBzVXN2cnh0ZkZwalk0NHp5UHRmclRvQnFfY0ZWRDNaMC13VE1uOHpja2xRR3JmSnVCZk9XZE15S21SclE?oc=5",
+          "source": "신아일보",
+          "published": "2026-12-13T11:18:02+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 판매 90만대 돌파…현지화 전략 성과↑ - 위키리크스한국",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxVHNlSDN3c1NiZE4xcWF5RzdxdUN3bVp0VDRLMWFyMUJtSFl6VTF2QXRqLXpqd1BTaVV2M0F2ang1MUc2RkhVbFJaMHI1MnR5VERES2lXeWVPQXNEdFhQOW5ZQkJsMDFXc21YYUdQcFQ?oc=5",
+          "source": "위키리크스한국",
+          "published": "2026-12-14T10:09:42+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 연 90만대 판매… 글로벌 거점 키운다 - 아시아투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aV1pnd1gzSWFIbHJXemFtWkJhczEzS19uNk9XMGd4eGJrWFYzajJvMGhfMll3THA3VFZkRmFiTUNLenh2YkVDekpoSlVKTHVsTE9qRnltdG9RU2QwcnJ2UEtQNW0wMnNjSzA0RjJ3?oc=5",
+          "source": "아시아투데이",
+          "published": "2026-12-13T17:17:58+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 진출 30년 만에 연간 판매 90만대 돌파 - 산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xZ3RscWZ1TjIzaWVEM0ZXQzQxZmZKMFo4dVI4VEJ5RW9CVTg1UEtCWXNjSnJWT0hGUERueE40VUo4MUFaaUlwREt5YUxKdENyNFBsalpQZUpRUVc5TGxIS0Y0aDFEclZCeHhEcGVwX1pvcFhQ0gF0QVVfeXFMTjFndGxxZnVOMjNpZUQzRldDNDFmZkowWjh1UjhUQnlFb0JVODVQS0JZc2NKclZPSEZQRG54TjRVSjgxQVppSXBES3lhTEp0Q3I0UGxqWlBlSlFRVzlMbEhLRjRoMURyVkJ4eERwZXBfWm9wWFA?oc=5",
+          "source": "산경투데이",
+          "published": "2026-12-13T12:16:40+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 진출 30년 만에 첫 90만대 판매 기록 - 딜라이트닷넷",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sZ1BWQmtUYWhyTXBWYjBZNl9kdXVaMnUtZHU0UDFIdm13RTlwWlVyTWtPRVVRNmFnZ1A4bE9BeTM2TVZpTDdSQWlNRGRMMDRLLW9UTFBxbnU4dlYyTVFVd1pTeXFmQUZMa1RUclVn0gFyQVVfeXFMTm81SDdWTXMzUGg4YmUxYkJHV25GVE9ONDhhS1dSeWZscERPYXJxMTM1WFd1T3RwdTZzcFNaV19QZG1McHZUUlY0SGwwTzBPTFBrUVRyc1FsSmp4LTV3UUw3UFR5MWZweUZXeEF3MXJTdThB?oc=5",
+          "source": "딜라이트닷넷",
+          "published": "2026-12-13T11:58:38+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeHpzajhxNV9uSm9KeHM4cXo5NTRYYlpuUVAtb1NiOUU4TkxHbm1EcWk2dF9ST2pRbTJBR2dCdUpxbmxwYVJWSU55NFVNVHJ0ZlpNUFFyR2doRDTSAWBBVV95cUxOUTdhUzFyODM4c3lFWXp1TjJ1VmhPaTVsQ1hjQ3BjeTdVQUJUNWh3anZ6aENKVjYtcm9Kb2U0VmtXbnJvNmVDcndJdDFFQXRqaHBvR3FtRVMzcHhreG40Z3M?oc=5",
+          "source": "연합뉴스",
+          "published": "2026-12-13T07:01:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "인도 진출 30년만에…현대차·기아 첫 연간판매 90만대 돌파 - 서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQZzBPWkhaU1IzbVVjOFVHMGxsaXB5NXJtMFhIOXBIa0lEbDJwelJPczhVUF9TaFc2Y0FnVWJCOTNVR2ktSEUxVDcyVU1fcThGN0HSAVNBVV95cUxQX0ZwYWdKRndKdmhxajk2N2RKSUNPUldsZUxLX0VuRVFGNm4yVTU3NFhCM1hVTWtrOWE3bVAwLUhOQ1RIN2RjRXlwUmkxcEYxaTROSQ?oc=5",
+          "source": "서울경제",
+          "published": "2026-12-13T18:07:24+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 연간 판매 90만대 첫 돌파 - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc3A1SEdXRHFPZEtoOWVoMURESExZSmVnYVduVkFUQmtRSXhzR3FIdXpVNmU2Sk13Z3oteVIzbVpuaVg1aWlSandkMmx2ZTBsaEd1bl9yLU5peFRHMXNGLVltXzljelBRRGM5NG9RejAyeFpuSlRZeXpZOW80bXpnWENEQmhKenFyMzBhaE9hc3RSeGpNNUllbtIBmAFBVV95cUxOc3A1SEdXRHFPZEtoOWVoMURESExZSmVnYVduVkFUQmtRSXhzR3FIdXpVNmU2Sk13Z3oteVIzbVpuaVg1aWlSandkMmx2ZTBsaEd1bl9yLU5peFRHMXNGLVltXzljelBRRGM5NG9RejAyeFpuSlRZeXpZOW80bXpnWENEQmhKenFyMzBhaE9hc3RSeGpNNUllbg?oc=5",
+          "source": "Chosunbiz",
+          "published": "2026-12-13T14:45:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 연간 판매 90만대…“진출 30년만” - IT조선",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TVkl4SExnNmY5UTNFNnU1RUktMU02b0UwZ2R0d0pRUHU5RWdfd25wNTFYem5ENkJrcjZreWVESkxlSVRRSDlXVUFRRmpRQnNUYmFQa2R5NlBOcmRqQ1l2ZFpmaFNNdy1USWpxOGFnNGdsRURJ0gF0QVVfeXFMTVNWSXhITGc2ZjlRM0U2dTVFSS0xTTZvRTBnZHR3SlFQdTlFZ193bnA1MVh6bkQ2QmtyNmt5ZURKTGVJVFFIOVdVQVFGalFCc1RiYVBrZHk2UE5yZGpDWXZkWmZoU013LVRJanE4YWc0Z2xFREk?oc=5",
+          "source": "IT조선",
+          "published": "2026-12-13T12:02:04+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 진출 30년만에 90만대 돌파…SUV·전동화 전략 주효 - 파이낸셜포스트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZZnlkdlJ6RVpaeV92THhUaTVoenNXalRWTThvMndWaGFhdFVLaGxLanZYcjNRQVRzc2d5Mzhwd3B3aUtfSTlHT2VELVhneGo5b3pVbEMyTDVnNWRCbksxUnRRXzlZQnFEaU1KUmI0WV8yZUs0?oc=5",
+          "source": "파이낸셜포스트",
+          "published": "2026-12-13T13:31:06+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 진출 30년 만에 첫 연간 90만대…현대차는 ‘점유율 숙제’ - 경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93bk9FU2xjRko5VEJHWTJJUjVRVmhmX3dXcDRaN01XdjRfdUhpbnZUTmxRRW5iNjUwNnN1VWVxVGhKTGlZVFI0ZUZvREpmZ1VBYkdCSzdRZmJJeEFxckFr?oc=5",
+          "source": "경향신문",
+          "published": "2026-12-13T10:23:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행 - 매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VcGNieThHTGVnWDFlMnRHekpDX0NVSExKaUlfb25xTnZaY1pjZWpSRHVIWEtwdFdfVE1DYXR1MmU5WFJscmN2UjdRT0x4T01CUkhxWGVPaVhGTnJpcVFtbDVIcWo?oc=5",
+          "source": "매일일보",
+          "published": "2026-12-13T18:34:02+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "현대차와 기아가 인도 진출 30년 만에 연간 판매량 90만 대를 돌파했습니다. SUV 중심의 현지화 전략이 성공하며 역대 최대 판매 실적을 기록했습니다.",
+      "impact": "인도 시장 내 판매량 증가는 현대차그룹의 글로벌 생산 거점으로서 인도의 중요성을 재확인시켜 줍니다. 향후 생산 능력 확대에 따른 부품 공급망 최적화 및 물류 효율화가 중요해질 전망입니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "현대차와 기아는 인도 시장에서 SUV 라인업 강화와 현지 맞춤형 전략을 통해 꾸준히 점유율을 확대해 왔습니다.",
+        "key_points": [
+          "인도 연간 판매 90만 대 돌파",
+          "SUV 중심의 판매 호조",
+          "진출 30년 만의 성과"
+        ],
+        "what_to_watch": "90만 대 돌파 이후 100만 대 달성을 위한 추가 생산 설비 증설 및 현지 부품사 협력 강화 여부",
+        "fact_check": "연간 판매 90만 대 돌파는 이번에 확인된 새로운 사실임"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "8928a77b5a61452e",
+      "image_url": "",
+      "persistent_event_id": "b69435fbf702754e"
     },
     {
       "id": "c0d49ea68da8de",
@@ -1492,6 +1638,654 @@
       "published": "2026-12-12T07:00:00+09:00",
       "category": "정치·정책",
       "description": "[최연혁 교수의 정치분석] ④말과 권력: 78년 한국 국회 담론의 궤적 - 4편 뉴스핌",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "88a6437e1d8904",
+      "title": "李대통령, 美 CNBC 인터뷰서 \"한국 증시 저평가, 지금 가장 저렴\" - 대경일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pa0RFS3ZyazkzVDhaVEYxTXA1bHBEclFVTXBQdHo3MEg2OElBZFJLTE00bXF2My1hZUpVY3hjOHhjTXNMb21HMkNJcWE1QVVGVGpFUmVWTXZaVGtDdnB5RzNyU0tqLU82?oc=5",
+      "source": "대경일보",
+      "published": "2026-12-14T11:37:10+09:00",
+      "category": "정치·정책",
+      "description": "李대통령, 美 CNBC 인터뷰서 \"한국 증시 저평가, 지금 가장 저렴\" 대경일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "a14f77fa876b50",
+      "title": "전기안전 점검부터 화재예방·제설제까지… 쪽방촌 겨울 재난 막는‘가가호호’안전망 가동 - 아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0eldleUxSWHJEMkZ5U01RRVR2aFJ0bFVKUmttRGZkWmxIRllsR1IxQllDSW5jMS1IdWpueWJOaG55bzFnNk81bEppSVJWRkM5ZnNDOVNneTV3RXRU?oc=5",
+      "source": "아시아뉴스통신",
+      "published": "2026-12-14T11:33:57+09:00",
+      "category": "국내 주요 사건",
+      "description": "전기안전 점검부터 화재예방·제설제까지… 쪽방촌 겨울 재난 막는‘가가호호’안전망 가동 아시아뉴스통신",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4b610c8cadf6f7",
+      "title": "“제주 제2공항, 박근혜 정부 시절 발표로 소극적인가” - 제주환경일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Jbk8yV0pxaEpTWC1rdE5fX3J5UjgwMExKMkdERHBTaEtKMDdOeXBZSnBweko5eTh0bnkyMTR1THhTZ2ZuUVZmQnFxTUd1VGE5V2JZbVlRNXRxdjNXaDM5cjY1ZXgzTmhs?oc=5",
+      "source": "제주환경일보",
+      "published": "2026-12-14T11:27:01+09:00",
+      "category": "정치·정책",
+      "description": "“제주 제2공항, 박근혜 정부 시절 발표로 소극적인가” 제주환경일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4465174e501e17",
+      "title": "'기저효과' 속 해외건설 수주 40.6%↓…삼성E&A·쌍용건설은 '약진' - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWjhQcVNxbWh4YnNGYXJZdXhYYWtLX05yMUhIQ08xQ1VuUjUtbG11bVZmQ295YXRYNVZ6WHMwdE83WVV3aW1obWhISGRlckw5VTdZeUtaOE51RW9MVkIxMnI3dEpxUWpKMGp0Y2JKRkJ6MTNBZmt4a21adlo2Q2EzcnNiNVE?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-14T11:26:30+09:00",
+      "category": "스크랩 추적",
+      "description": "'기저효과' 속 해외건설 수주 40.6%↓…삼성E&A·쌍용건설은 '약진' 글로벌이코노믹",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4db902e5b2b9ac",
+      "title": "[더존비즈온 사태] 12월14일 현황... 대성건설·한국나가세·대우에스티 등 3곳 유출 의심 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBET2liZ2tWRW5LSmpOTWpxVTJDclItQzF4ZkJDcGVVNnA2aGVic3BYajlUUGNBLXQ3amJxZ2pMbWV2U0V3YjNiRzhpR21kbzlCMml4V1hBcWVHdUtQZXNEY0g5aF9mS3Y1TGxV?oc=5",
+      "source": "보안뉴스",
+      "published": "2026-12-14T11:23:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "[더존비즈온 사태] 12월14일 현황... 대성건설·한국나가세·대우에스티 등 3곳 유출 의심 보안뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e7ea77ecf34db0",
+      "title": "[애널픽] 실리콘투, 유럽 물류망 확충·중남미 선점효과 기대 - 뷰어스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fVzFvY2Z6d3ZBUE9UNW9WcDcwRW1mQjU2QndVUUN2TGxicnQtX0FtNkQ3cEtKOU5qQWJReXZISS1UeGg4b1JMX09EZGwzcXJtMF9vNDJLckc?oc=5",
+      "source": "뷰어스",
+      "published": "2026-12-14T11:09:56+09:00",
+      "category": "스크랩 추적",
+      "description": "[애널픽] 실리콘투, 유럽 물류망 확충·중남미 선점효과 기대 뷰어스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "2f083f276bc110",
+      "title": "현대차·기아, 전기차 세액공제 계기로 국내 생산·협력사 지원 강화 - PRESS9",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLcEZfVVF0QlM2QVFpWmpFMDRsUVRBRXlMdnhnMjBTek5obldKckIyX1U4Xzdtb2cxcjhnNjItZkxBeE4wSGMycmZ0cVgzanZZay1NMnNhMHJraTRBN3I0dTg0RXdDUQ?oc=5",
+      "source": "PRESS9",
+      "published": "2026-12-14T11:08:17+09:00",
+      "category": "자동차",
+      "description": "현대차·기아, 전기차 세액공제 계기로 국내 생산·협력사 지원 강화 PRESS9",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "10bba2c0a4f9e4",
+      "title": "Government Cuts EV Taxes, Urges Hyundai Motor to Ease Consumer Burden - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWkd5LUpERVRIRlZNSTY1emtHRDZ5aEEwV3FyRXJ1QlEzd2VNU1VlQVNPd1J3UG1TOGZKSy1Zdl8yQXZVMVpMcHdZNmk4eENWajNZRUNENVk0ZE1OX0xFY3FaeXFXNkJfd1VaX3RqdnQ5cWM5Q20zWkxRcFhZREtzTVdhY1JyZW95UEt2RDVpZW5Wcm9LMk5maUxn?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-14T11:02:26+09:00",
+      "category": "전동화",
+      "description": "Government Cuts EV Taxes, Urges Hyundai Motor to Ease Consumer Burden Seoul Economic Daily",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "44fa0da8fe0eb0",
+      "title": "Hyundai Motor, Kia to Share EV Tax Credit Gains With Customers, Suppliers - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT3ZzVk5lelAzN1hDQjVENkNMX3ptWEF3bmxWbGtrVHcycWNuOGxTeUJWMGVYN0Z5MlQ1X3lJYmQxM29ocm4xYXNsYmFJZmtmR3VjTHNMMUw5c0EydS0yQTZMeEFLMUVLQWx6UzMtb2VoYzUtSEhpUXNwOWpXU2NTa09DanpoOXJVeFpXZHJ6czFEU19KT3hiYllB?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-14T11:00:20+09:00",
+      "category": "자동차",
+      "description": "Hyundai Motor, Kia to Share EV Tax Credit Gains With Customers, Suppliers Seoul Economic Daily",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3770b96a10f0bc",
+      "title": "이재명 대통령 \"한국 증시 저평가, 지금이 가장 싼 매수 시점\" - 스페셜타임스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5bUxJSE12STV2YzBmS0ZTZEJkUHF1UkhNQXRKc0Q5VGZnQ3JiZmp4eHRBcDFKMEtMQUhvMlhHRDZ3ckh5Q3FvUUw1emVpSzBtbnBSWHU0UzNLRGVZc1gwdGp0cjZyVGJyYW1YcEhRS3E0SHc?oc=5",
+      "source": "스페셜타임스",
+      "published": "2026-12-14T10:59:45+09:00",
+      "category": "정치·정책",
+      "description": "이재명 대통령 \"한국 증시 저평가, 지금이 가장 싼 매수 시점\" 스페셜타임스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "aa8f0fe8d01273",
+      "title": "전북 4개 시군 자살예방 우수 지방정부 선정 - 전북제일신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OQUs1OGFBMU42WDNGb2JXY0tsSS00SHRvamo2Q1llMFZReUVMRmY5T1VWMmdncVlJbEtVSjdxZUNhbUFkd0hUTHFNakU1Qkczd29BNUNsVlVrODNUUFNjMXg5UkVna1ZSbnc?oc=5",
+      "source": "전북제일신문",
+      "published": "2026-12-14T10:56:25+09:00",
+      "category": "정치·정책",
+      "description": "전북 4개 시군 자살예방 우수 지방정부 선정 전북제일신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "a56813ef8abb28",
+      "title": "미스코리아 출신 배우 4인방 한자리에… 고현정·염정아·김성령·오현경 포착 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZX0V1NWg4YmZsM29RdjF1NzBHeFBWRGtiTURjT3Y4bVVLMU5zT1hZbHlqaXlSeDgxcjRJc3FtRVo3MnkzTFdyd18zT3lhNVozWVpJM0dJUm9zY29HUjNOcTBORTBUZm5QaEptSmtB0gFzQVVfeXFMTjdwc2RGX28tc2dZTUExaVlRaDVUX0ozZkhrbUUxYkNHT1F5dnZpUG9vVld1WEU2d2t3U1pGczRXaFhhcXpRSjEtRUJ0YWxUYlFKQm8tbVpOV2hDZkE4NmFBd3FRN2tfdkVkcTNwOS1MWXhNdw?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-14T10:55:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "미스코리아 출신 배우 4인방 한자리에… 고현정·염정아·김성령·오현경 포착 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4eea68af54738a",
+      "title": "[환율 전망] 강달러 대미지 누적된 원화 - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BUXRhTGd3UFhIdmNWWlR1YnlSSER0WTdvbWVLbHY0Qjl5X0xxZVBJWU5PbHdxRXlGaEY4WEY2UUZjOV9XRTl0WDN1aDM5UjRsMnZaUm83a25vMTJZQ3B2UQ?oc=5",
+      "source": "KB Think",
+      "published": "2026-12-14T10:53:02+09:00",
+      "category": "경제·금융",
+      "description": "[환율 전망] 강달러 대미지 누적된 원화 KB Think",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "fa45b5282ffbad",
+      "title": "지방공항, 지역관광 활성화 거점으로 육성…정부·국회 협력 강화 - 파이낸셜신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45UWtRU3MxaVJkdFZqUGdLYzI1aGFvOG5qdFN0dTVudG5GRUlRRHd3b0FCb280aTYyZUxCUGU5QmFWQkt6aW1IaTJHMmhGUHVfM1V1dXp2cktSY18ySFdLSEZWQTlrTGlRLWV3?oc=5",
+      "source": "파이낸셜신문",
+      "published": "2026-12-14T10:51:39+09:00",
+      "category": "정치·정책",
+      "description": "지방공항, 지역관광 활성화 거점으로 육성…정부·국회 협력 강화 파이낸셜신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "098fe1ef24f2f0",
+      "title": "가정폭력 조사받은 40대 남편, 아내 살해 혐의로 체포 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lQ01HQU5GZnJEQmdIWXlxREI4bnN2cTNjS2N3bE9JYjYtV3M0VGNWdUpuYnNUZnNESjU2ZXJxWXR4bktjN3VFYzZoeXlxSGU0QldDQXBvXzhrLXVEdFZPTl9nczZ2aTZhTmJlUVZ30gFzQVVfeXFMTVNkWjJRLXN0bVJxMTQ0TklfaXN2dGxKb3lWc0J4WFlBZ3Y3TGs2N0pnYldhTkk5ZWNwb1ZRUnBVamU4bVpuZkFzeW1iTVBUUlF5b3U0X1ZGMW9aYzlJaXdfS2xoNTFDQVNYdlFHRjVNS19FWQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-14T10:39:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "가정폭력 조사받은 40대 남편, 아내 살해 혐의로 체포 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "7d8baf0839c8c7",
+      "title": "李대통령 \"한국 주식, 여전히 저평가...지금이 가장 저렴\" - KBC광주방송",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UTF9TYjB2OVFTNGlRRmVqeWhod2tyZG1WSjNIdHIyc1dZd3NmdEpHR1Z6bHV2SHByeG5VOG5mY0dJMzJTWlpkMElacFRSR21FOElhZnRQTjZidG11dnZTUw?oc=5",
+      "source": "KBC광주방송",
+      "published": "2026-12-14T10:30:01+09:00",
+      "category": "정치·정책",
+      "description": "李대통령 \"한국 주식, 여전히 저평가...지금이 가장 저렴\" KBC광주방송",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "0365887cce36b2",
+      "title": "[이준호의 N잡러칼럼] 대한민국, 권력에서 경제로(1). 대한민국은 동물농장인가?, 권력의 독점과 기득권의 역설, 무너지는 공정과 국민경제의 위기 - 경인매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wcjNjZEJCMXN1SXBCMGdlVXBiRkhwenNGVmw2SkIzempEb09CTDltQ1pLVU1LbHg0aHAza2k2UWVuaWpYb1l0VC03UDk1TXA1d01HbkE4cDhHVUFYRkIyc3VrMnFSbkJr?oc=5",
+      "source": "경인매일",
+      "published": "2026-12-14T10:28:15+09:00",
+      "category": "정치·정책",
+      "description": "[이준호의 N잡러칼럼] 대한민국, 권력에서 경제로(1). 대한민국은 동물농장인가?, 권력의 독점과 기득권의 역설, 무너지는 공정과 국민경제의 위기 경인매일",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "a306ab1289c7c3",
+      "title": "이대통령 \"지금이 韓 주식 가장 쌀 수도…얼마나 오를지는 상상에 맡기겠다\" - 주간조선",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kNkc1X0RJQWdNWFJjWFVCZU53dTduS1FoWXdZXzF6Rjk2ZDEwMEJXbE5PbDJHaHRkeVRxQVZxakREVzFDSVBvaWVHMEMta0liR09DVzExelF4MzNGdzhESndrMTFwTThQREFF?oc=5",
+      "source": "주간조선",
+      "published": "2026-12-14T10:14:19+09:00",
+      "category": "정치·정책",
+      "description": "이대통령 \"지금이 韓 주식 가장 쌀 수도…얼마나 오를지는 상상에 맡기겠다\" 주간조선",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4721e4578ed3c1",
+      "title": "마이애미 G20 정상회의 14일 개막…트럼프·시진핑 올해 네 번째 회동, 미·중 무역 휴전 연장 주목 - 한국공공정책신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9hYjVnanZSTHowSmxPWVlSOWx3RGdEM0tYUm5NVnlBTmN3OEZxUWYxU2JsVHdVWHpOdUdyWW01Sng5WmM?oc=5",
+      "source": "한국공공정책신문",
+      "published": "2026-12-14T10:12:15+09:00",
+      "category": "국제·외교",
+      "description": "마이애미 G20 정상회의 14일 개막…트럼프·시진핑 올해 네 번째 회동, 미·중 무역 휴전 연장 주목 한국공공정책신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "838ab924d54e44",
+      "title": "이재명 \"한국 주식, 얼마나 상승할지 여러분 상상에 맡기겠다\" - 펜앤마이크",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKaXNaWmdtay11emItX0xKY0MySkFxejJPeDJDalQ2akhjc3ZLZzROZVhDYk9zVzMzeVZwa0N3ZG5XNlBQMGFVRnBrQlVILU9iY1d6UTVpbUZ2Qi1Sa2FpZURpbF9MZ3dRVDJ30gFvQVVfeXFMTW5Yei16RF9NaVJnZWF0N0VPRy02Wk01aW5jNWQyR1lybEJ4MTJCRTdfU2Z3d0U3TXhka1NkRmJTbGlYV1lSbW1wOEZkNHFUTHVJTndDTGI3V09QZWlhSjdZSGl0bTFqZEhueVdsSGlz?oc=5",
+      "source": "펜앤마이크",
+      "published": "2026-12-14T10:10:24+09:00",
+      "category": "정치·정책",
+      "description": "이재명 \"한국 주식, 얼마나 상승할지 여러분 상상에 맡기겠다\" 펜앤마이크",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "40533c9f8c8d83",
+      "title": "현대차·기아, 인도 판매 90만대 돌파…현지화 전략 성과↑ - 위키리크스한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxVHNlSDN3c1NiZE4xcWF5RzdxdUN3bVp0VDRLMWFyMUJtSFl6VTF2QXRqLXpqd1BTaVV2M0F2ang1MUc2RkhVbFJaMHI1MnR5VERES2lXeWVPQXNEdFhQOW5ZQkJsMDFXc21YYUdQcFQ?oc=5",
+      "source": "위키리크스한국",
+      "published": "2026-12-14T10:09:42+09:00",
+      "category": "자동차",
+      "description": "현대차·기아, 인도 판매 90만대 돌파…현지화 전략 성과↑ 위키리크스한국",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "0e5eec3c5350d0",
+      "title": "Euro gains ground on ECB rate hike odds - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0NnbGY0SEdwdUh6dDJqRHZ0Z1loeERRNFdsWkZ5U3J4SnlkZGJQUXUwRVY3LU5pcWEzOWY3SERfVUhSRVpVaVRlaFcxUU5SZVFjMmlVQ2VHQUNZdUluMnhfZjlFU0lyaHcyckhMSFJiRHNGX1NNd0I2R3o2TGlnOHhHM0hHR1BOTVpsUFBIQ3NrRmVwdzR1b3VxUE9WdFByQVduLTg3SUo?oc=5",
+      "source": "tmgm.com",
+      "published": "2026-12-14T10:01:39+09:00",
+      "category": "경제·금융",
+      "description": "Euro gains ground on ECB rate hike odds tmgm.com",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "91f8cb060c344a",
+      "title": "[속보] 李대통령 \"한국 주식시장 여전히 저평가…지금이 가장 저렴\" - 경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YUmo1YlVYaE5UeVQ0eFFTbHV3Q1BZWlZ3VVF1TmhGdXhTZmVwcmg1Vm5yd1Awc2NUQjdFYXgwYWxIanlrOEliZnR1UGtQU1lERHFLZ2g3OVBYRGM?oc=5",
+      "source": "경기일보",
+      "published": "2026-12-14T09:49:53+09:00",
+      "category": "정치·정책",
+      "description": "[속보] 李대통령 \"한국 주식시장 여전히 저평가…지금이 가장 저렴\" 경기일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "eab74746d127f6",
+      "title": "[속보] 이 대통령 “한국 증시 여전히 저평가…지금이 가장 저렴한 시점” - 강원도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xWi1TN0ZIYnZ5LWo3ajk2dlQ1Vy1oTTJnVnBiWTR6RjZCUUVDS3hSV0hzWmc1RDNQaVBNUXp6MXFwZ2U0eUpHRzhzN3lLbmpjOWhKTWltWXVQbDRXZFRlSmlhcEM3NEo2?oc=5",
+      "source": "강원도민일보",
+      "published": "2026-12-14T09:49:02+09:00",
+      "category": "정치·정책",
+      "description": "[속보] 이 대통령 “한국 증시 여전히 저평가…지금이 가장 저렴한 시점” 강원도민일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "c16a44c570d4a2",
+      "title": "李 \"한반도 비핵화 포기 못 해\"… 한국 증시엔 \"지금이 가장 저렴\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqMnhocjZtR0lJcTBtU01SQVVYUk82MGFVT2twZ1F4eTdILTVJOXd0OWV3QTY0QW4tY2k1TV8tSU93YjZHaE1iMFBscHdRSHIxbEFMN1hnMGxyWFA4NFYyYVR0cjFmRGZXcTZkaC130gFzQVVfeXFMT243bHBNS0M2YUppeFFpb0dYTUhQUU9UV3hnYkk4VVYyTmFteGJlQUgtTThnV1Zoa3VTNV9hTUJjVFl2SFBOUzFrYmQxM19mRnVDRHZRb2J2bmNvMzVicklnUk01YzFFZko2YXFvYVhUZDNsRQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-14T09:49:00+09:00",
+      "category": "정치·정책",
+      "description": "李 \"한반도 비핵화 포기 못 해\"… 한국 증시엔 \"지금이 가장 저렴\" 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "938095280767a9",
+      "title": "국제유가 '뚝', 먹거리 물가 '들썩'…엇갈린 신호 속 장바구니 비상 - 대한데일리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92Rkt4VDZZdlZ0cGcwYTFpUVoxVEhzd0dvYnY1NVdMYzN6OTVlbWgzX1R1dGFiVWJCb3lyUDlOREEzdjZuSlZ4TFFTYm4yTjc5VEFTYkZEbk5ydmQtSldvbWdVczRKTEh4TmVn?oc=5",
+      "source": "대한데일리",
+      "published": "2026-12-14T09:47:58+09:00",
+      "category": "경제·금융",
+      "description": "국제유가 '뚝', 먹거리 물가 '들썩'…엇갈린 신호 속 장바구니 비상 대한데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1b950811bbf7c6",
+      "title": "李대통령 “한국 증시 여전히 저평가…지금이 매수 적기일 수 있어” - 전국매일신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15UFY3Zm9EUk1ydmVGcjRWeDl2WHl5a1Q2bE05bE9hUWNGMEpFWUhZeHRVZE5tN0hneThPa0E1QzJ5dWpQaXlwQUVIWURSSEwzY0NqVGFYR3JwZzZya3dtdU1IR3loNVEwX0VYcDRR?oc=5",
+      "source": "전국매일신문",
+      "published": "2026-12-14T09:46:34+09:00",
+      "category": "정치·정책",
+      "description": "李대통령 “한국 증시 여전히 저평가…지금이 매수 적기일 수 있어” 전국매일신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6d6b317867c497",
+      "title": "아이엘, 스텔란티스 램프 수주…2027년 자동차·로봇 '쌍끌이 성장' 본격화 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVSG50QW45MHo3Vkd3UGhqZE5TRFlrMEFSd01HdWlzU0VzOEFieWdMWjJ3TnB5NGVwMGgxR3cxaW02bVk3RmZqOXhWMmEyT3Zvc3FMRThGVm5kSzdI?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-14T09:45:00+09:00",
+      "category": "자동차",
+      "description": "아이엘, 스텔란티스 램프 수주…2027년 자동차·로봇 '쌍끌이 성장' 본격화 뉴스핌",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8adc113a6059ce",
+      "title": "AI 데이터센터 '돈줄' 우려에 뉴욕증시 혼조 마감 - 네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10MER0VnJRUXFnN3VpdDR2Z0s2Q1o3a0YtV2Q1bWdwa2RzZzJ2azhsNE4zVV9lbkU3TFpyTEZsY3RoYzlBdzdocy1MUG1lTU9EejB4cWwyajQ?oc=5",
+      "source": "네이버페이 머니스토리",
+      "published": "2026-12-14T09:33:31+09:00",
+      "category": "경제·금융",
+      "description": "AI 데이터센터 '돈줄' 우려에 뉴욕증시 혼조 마감 네이버페이 머니스토리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "0aeec92a4c6eb6",
+      "title": "BBQ, 대한민국 100대 브랜드 21위…11년 연속 프랜차이즈 1위 - 푸드투데이",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxVnlnakM1WGZDYndJR2lyTkE5Z3dtZC01cHpyWmQ4U3NqZHNZRHdlQTl6VGxqVzZNQzZzWWhWRDh2bmRXeE9WNDBTU3BLTHJMc3VDNzM1MEtJN2JRaXkzeVpIc0V2Zw?oc=5",
+      "source": "푸드투데이",
+      "published": "2026-12-14T09:31:58+09:00",
+      "category": "스크랩 추적",
+      "description": "BBQ, 대한민국 100대 브랜드 21위…11년 연속 프랜차이즈 1위 푸드투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "a7863aebb599b3",
+      "title": "현대차, 인도에 축구장 384개 규모 주행 시험장 조성... 글로벌 거점 구축 - 오토헤럴드",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nWklja0pGUTBrWEFPN1lnNzV0MThEZDRqaDhEaE5IRlU1VFdWNXIwTTVfT083bFRtdG9jdGlCbXZCbUVXLVNDaVFWdmZqb2VlaC1USVp3RGpwSVZQMVJGQWdoTVBpOHYzOXF1UXA3SzVIZ9IBckFVX3lxTE1nWklja0pGUTBrWEFPN1lnNzV0MThEZDRqaDhEaE5IRlU1VFdWNXIwTTVfT083bFRtdG9jdGlCbXZCbUVXLVNDaVFWdmZqb2VlaC1USVp3RGpwSVZQMVJGQWdoTVBpOHYzOXF1UXA3SzVIZw?oc=5",
+      "source": "오토헤럴드",
+      "published": "2026-12-14T09:19:12+09:00",
+      "category": "자동차",
+      "description": "현대차, 인도에 축구장 384개 규모 주행 시험장 조성... 글로벌 거점 구축 오토헤럴드",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "632a95db246e5e",
+      "title": "출범 5년 만에 누적 100만 대…지커, 르노와 손잡고 남미 시장 공략 가속 - 오토헤럴드",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12ekEyZ0dDMU04QXpiZ3k0QUhLMHExd0dNSWE1UzM5Q0JrVEdLdzY5YkNBOTYxV2wzVlB0eDRiMmFIYnhqNExGQ2NHa2NkM3VFazVEQWFvUEliZWdzWkN3NkJiMzFxNWNZYTZSX1B3Vk4xd9IBckFVX3lxTE12ekEyZ0dDMU04QXpiZ3k0QUhLMHExd0dNSWE1UzM5Q0JrVEdLdzY5YkNBOTYxV2wzVlB0eDRiMmFIYnhqNExGQ2NHa2NkM3VFazVEQWFvUEliZWdzWkN3NkJiMzFxNWNZYTZSX1B3Vk4xdw?oc=5",
+      "source": "오토헤럴드",
+      "published": "2026-12-14T09:19:12+09:00",
+      "category": "스크랩 추적",
+      "description": "출범 5년 만에 누적 100만 대…지커, 르노와 손잡고 남미 시장 공략 가속 오토헤럴드",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "87d8a648a3a9ce",
+      "title": "원·달러 환율 하루 새 7.2원 올라 1,326원…달러 강세에 원화 약세 - 한국IT산업뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nemFOSTlpRUw1N3hDMVltbExjMzl4RmpVRmxxcDNMckhfZ1kwVnBJOEtlQ3V5cy0yc051NHl0ZF9hRm9CMmJtR0NQeFpLdw?oc=5",
+      "source": "한국IT산업뉴스",
+      "published": "2026-12-14T09:14:10+09:00",
+      "category": "경제·금융",
+      "description": "원·달러 환율 하루 새 7.2원 올라 1,326원…달러 강세에 원화 약세 한국IT산업뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "da785416395ea3",
+      "title": "주가 좀 오르나 했는데…산타랠리 꿈꾸던 개미들 '당혹' - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJc2FvYzN5ZnUtcXdycGlObDRDQnNJUW9MRk4wczNDM0twQTF1OWFDYjhEbFg1UUdtV2lIcVdvbXRvTGNnc1pLZXBCN2JJclpTZ1pUUkJ0b29qdw?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-14T09:03:38+09:00",
+      "category": "경제·금융",
+      "description": "주가 좀 오르나 했는데…산타랠리 꿈꾸던 개미들 '당혹' 한국경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9177370db239a5",
+      "title": "李대통령 \"지금이 韓주식 가장 싸게 살 때일 수도…여건 개선 확신\" - 청주일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YZGo4X2ZIUTgyVGhYcGJJWVhyTWg3dEFUWV91eng0OUhJU0VmYTU5N2hlb3FyNzM2ZTIwbnlvbWJFaTZiUEVndFBtQk1PM2t1MG0wcUF6Q191RGE4ZEl0OUh4VFBob3ZtZEE?oc=5",
+      "source": "청주일보",
+      "published": "2026-12-14T09:02:03+09:00",
+      "category": "정치·정책",
+      "description": "李대통령 \"지금이 韓주식 가장 싸게 살 때일 수도…여건 개선 확신\" 청주일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "712dfba00d98ba",
+      "title": "155억달러 투자에 생산·연구개발까지⋯현대차그룹, 인도를 글로벌 성장축으로 - 엠투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YaDVQRTRQSVUtM0M1X0Jqc203Q3RSMXFuTUxHTDZBdHphQTdxOUdSNWVxbHFHR3hSTFR1SE9fMnFHeXo1aTNaMXJZMm8zTURBWEdDOXlYc3NtWnZpY3I1UllvVm9PZ2l3VTEzVEFBQQ?oc=5",
+      "source": "엠투데이",
+      "published": "2026-12-14T08:05:00+09:00",
+      "category": "자동차",
+      "description": "155억달러 투자에 생산·연구개발까지⋯현대차그룹, 인도를 글로벌 성장축으로 엠투데이",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "06c94a904cf6ec",
+      "title": "\"연말 코스닥, 코스피와 격차 좁힐 전망\"…로봇·반도체 주목 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01ZUNTRm16SENtSGU1d1ZDdXhLQ3A5OFNESDhFdk9YWDE5THdNaFZBN05EVjJWSXJNRlRVNGdMUVBDRjd0ekgyOVdnMW1HWlBlc2JFd21TdTVQZw?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-14T08:04:54+09:00",
+      "category": "경제·금융",
+      "description": "\"연말 코스닥, 코스피와 격차 좁힐 전망\"…로봇·반도체 주목 한국경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "7eb69879932025",
+      "title": "캐나다의 반숭미 신외교정책을 주목하라 - 현장언론 민플러스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94d0h2LW9uM0NLZktsZVVZemMzYnc5NmthbFhFeUdxamFqUmt5U3FKOWRXemZMRVpWUDAtZW1kX3N4b1B5NVF6QW42MlltTG94Yk9iSlcxUVM4b0RhTS10eE5RcjNaaExJck5EWmhB?oc=5",
+      "source": "현장언론 민플러스",
+      "published": "2026-12-14T07:38:00+09:00",
+      "category": "정치·정책",
+      "description": "캐나다의 반숭미 신외교정책을 주목하라 현장언론 민플러스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "24d7758eee1ca7",
+      "title": "4K HDMI 케이블 시장 2035년 전망: 게이밍·홈시어터가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ0h4amlJTk9kcXBTMmJON0g1U3ZjMjFCS185dzI0eGxScGlUcGxYd3g2cDd6RnRBVktVWGZEOHZQa0JGeEk0dGduMlZiRkhMRlozTEpYTGg2U2xBSGlDNGRDeFNBUFNRMnpadXRNdlhzMDdlTWo3UEdJNXZoOXN4SGtXTDhKcEhPVDR0UThnRDZQdl9IaGFyb2Z2V3NxcHdBbF9VcTV6eGtpSWY1cEVpeVVhWlY3WGdzQUE?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-14T07:36:12+09:00",
+      "category": "자동차",
+      "description": "4K HDMI 케이블 시장 2035년 전망: 게이밍·홈시어터가 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b2e1a8c3e1d911",
+      "title": "美 증시, 유가 급락 속 기술주 반발매수 유입-[글로벌 마감 시황] - 한국경제TV",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uTUMtcE9IVnpfbm5ob0hyM3NiOVFQVGxmOUtQaTlQeU1RcWh4Y0tPRlliUHhDVjVvNHVKNGdoZ3A1ZjVNajlkZ2VXZUN0QmNycUJHNVMzT1M2X0ZzSU1TdGo1V3V2cG5acVhQYnZHRTN1dW1ZUGhV?oc=5",
+      "source": "한국경제TV",
+      "published": "2026-12-14T07:00:00+09:00",
+      "category": "경제·금융",
+      "description": "美 증시, 유가 급락 속 기술주 반발매수 유입-[글로벌 마감 시황] 한국경제TV",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "056f8f8ba2e37d",
+      "title": "사라진 환 쿠션…서학개미도 환헤지 필수 - 한경매거진",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iZmQ1bkJZS3hRRFNwZmJKVWotcDNJMGluMlBNLXhydHdLV2ttVzBrV0RvQXhvaXpNWlUzeFJHR1hEODFia1RDTFB3RHRZYVIzYlRweWppSGdld19zek5NRWlFMkhBU1Vt?oc=5",
+      "source": "한경매거진",
+      "published": "2026-12-14T06:00:00+09:00",
+      "category": "경제·금융",
+      "description": "사라진 환 쿠션…서학개미도 환헤지 필수 한경매거진",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "c2c75e1252a66e",
+      "title": "Korea Gold Prices Plunge 24% in Worst Year Since KRX Market Opened - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGJOTTNLLURwQkF1ck9CUU84VERPR2lXTE93Ul9QYjBVUi1NbTZ4Y1JnZERNS01Uai1nSE9FS2xwaHE2MVpaN3hvRlZkRGZoM1BMcThoZVlHaTVpUDlaMjFMYkN4MFA4RC1TRlY5VXZ6RTIwQXVrQjFMVmdSWWlmQWREMTU3dVZjdUZ2NngyOHhRa21vMlROQzR3N1lBOFRZNzNv?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-14T05:49:37+09:00",
+      "category": "경제·금융",
+      "description": "Korea Gold Prices Plunge 24% in Worst Year Since KRX Market Opened Seoul Economic Daily",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b21c880a94df23",
+      "title": "2035년 플라스틱 기어 시장: 경량화·소형화가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1lIRG56NFZUbUYxZ2tic2dQelFUTXhoalBtelF3aDJyUjRZVGRWTmtndDM4WUZQVDZSTW9EZi1FM18yeDNMTDhOMVZQemVlN0puUEEtUW9OM3pJV1h3T2QxNmNNbk1ZUHY0MDdjSjdFa3hQS3RHWDFGaW5Gb0w0ZlpqSWRncF9iM1FLcVdibGY5bGduRGdqRUctcmsxbzVqNXJhWFA2a183OHFJS0tXUDA4NmEzUQ?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-14T03:06:08+09:00",
+      "category": "자동차",
+      "description": "2035년 플라스틱 기어 시장: 경량화·소형화가 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "bb9a046c2a96dc",
+      "title": "탄소섬유 라미네이트 시트 시장 2035년 전망: 항공우주 수요가 이끄는 7~9% 성장 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd1JPcGI1VUNwaUlHVWlMQW5tRlY0U3VVUEJwTGdfS3B5Y09sQng1OVR0X1o5dlB6OTk4dkFZMzBwZ1VHZUZHa2FQMlZCVHR2S0ZjWVYzZVU5d1JIWC1GOHhqMjFCTmI1bFRETjU3X3pWODN5cXFGMHFZeGJ4RHQyWDlKdEk3VVVua09OUzRSTmRQMU1ZcldFWE5xYlk4X0pzY3Q0R0xsMEZCTThiNXdtMDRqWFZmbDBpMmc?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-14T02:11:07+09:00",
+      "category": "자동차",
+      "description": "탄소섬유 라미네이트 시트 시장 2035년 전망: 항공우주 수요가 이끄는 7~9% 성장 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "d14376139d3ce0",
+      "title": "필터 미디어 시트 시장 2035년 전망: 규제 강화가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSm11N3hCLUc2bzg4SmZnNXJ4Uk9YbmxIMU5DbUppZDlTWDhwWEdhSFF0OU44VGpfajR6Nk9paXdIUUpHd1M1UmtPNXNzcmVMTUtEWFY1N0xJX0V5YlEySFpBQ2RMZjBYY0I4SFowMWxnNHktSDkxamRsM1U4ODUya3dfRVphQTFQWlEzemRYTlcyRGVrVGppb2xBd05CcVlCd1AxWjc1TW51Y0I4S2ZVOTZ0NzBvVnRCdE14YndMRWtJM3JlcUFZYU1pcWhCWWphZlE?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-14T00:16:05+09:00",
+      "category": "자동차",
+      "description": "필터 미디어 시트 시장 2035년 전망: 규제 강화가 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "07424eb3f670e5",
+      "title": "이온 전도성 분리막 시장 2035년 전망: 배터리 수요가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMmpSWTAwMXFxQmFqcGRfeTVpUHFYWGJXQVhHUUlRRjFCaGtzdXJ0cXZkcktRZGczMDZpSzFXRTRfMTZjTG1tU3l4ZHpvYWRLbGZfOXVIeDRac1kwbkUzeVFsTExkaFJnRWpzUUZxT2N3SnB2S1pVR0YzX25SZUJrU2NhU09ObGJPTEtad0RPbmktaEhid1pFb3o4RWp2N2hrd2dfY0NtNzVPWDYzT3hXcFM3MURWRFdMNWZscw?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-13T23:11:06+09:00",
+      "category": "자동차",
+      "description": "이온 전도성 분리막 시장 2035년 전망: 배터리 수요가 성장 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "ac2536fb99e1dd",
+      "title": "폴리에테르아미드-이미드 수지 시장 2035년 전망: 항공우주 금속 대체와 전동화가 연평균 6~9% 성장 견인 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSDdBR2dNQno4RmVMUndqaE5QLV9ISDhEXzRxNmZ5ZW9MTTBVLU1STjc1Wm1YLW1yODVvcTJCWmlYUGZrQmVOMzdnQ0hMV1FBTHJseFVKOTdVZGRJZDNHUWRqOWZVc0pocW5qYVpIN255QlQyNnRVei1tX0tPdW1kY0VwTUFSRlhpWElId1pIcS1fWHhRZDhuZlVHS3NWcXpWQm1DMkV3RmE2NHZhcGRRZXppeDFQNEpnejF3Rnd1SC1hOHFucW85X1F6bGxaUUF4eDJETTVxcEJ4ZV95TkUwTQ?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-13T21:36:12+09:00",
+      "category": "자동차",
+      "description": "폴리에테르아미드-이미드 수지 시장 2035년 전망: 항공우주 금속 대체와 전동화가 연평균 6~9% 성장 견인 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e2ce488205b97c",
+      "title": "'서울 20년 평가' 백서…박원순 정비구역 해제, 43만 호 공급 기회 놓쳐 - 시사연합신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQNVhVZlowVjRJTVJzcEQyODhQakpaeEhKQkR2RGFZOGpqRENVYlFyT3AzV1dVUnNEeWIwci1PYWF6WHIxT2V1eTkycFpxdG0tN2huampVYXMxdVpPSUd6UGo3dVNYRHBXREVRcFctdznSAXRBVV95cUxOdS16VFpadk9qc29WWS15RXp2bHdCaGN4TTBsaVhVcTFIMWN3NlpFNmRLVnpoN25xSGowT2IyV2ZseHB3dUpnZ2FMN2tTelczUmVWN1o1emZ5OElvbDlLbWJvTnQ3N2FfYkRGXzlpN1ItN2ZEWA?oc=5",
+      "source": "시사연합신문",
+      "published": "2026-12-13T19:55:55+09:00",
+      "category": "정치·정책",
+      "description": "'서울 20년 평가' 백서…박원순 정비구역 해제, 43만 호 공급 기회 놓쳐 시사연합신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e8f2902840e408",
+      "title": "고온용 케이블 시장 2035년까지 성장 가속…에너지 전환·산업 전동화가 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlNSakw4UDNBcVo1X3pnR2RWNWFqV1hCdjlISmdfOENneW5NcEdoVjA1T3ZkUjFCeGRwNFdfYVVielZKQ0wzS0FBczN5cWxOOVkxWnNpeElJS3NMeFE4ZUJhcjM0SHRMb19VN1I0eFNzdV9fWE9NVkdKQWU0ZjVaak9ONDBkVWVpVXpreXlsMDNGRWZkTEg5NG5wWnZERUo0RUZoS1dFT0w1ZGQ4SF9ESHBrQkNzQlNZQkJFWjJtMHkxTmo0SGpFR2I3ZVpxaTEzU2J3azdsSjktNmZt?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-13T19:16:09+09:00",
+      "category": "자동차",
+      "description": "고온용 케이블 시장 2035년까지 성장 가속…에너지 전환·산업 전동화가 견인 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "7747e4c6b1ddc9",
+      "title": "현대차·기아, 상암 무인택시 호출부터 관제까지 맡는다 - 스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXeHdueWhzVHhTczZyeHNyeWNrOXBUOEw5aUdCVmk1dG9oWDlaRUpNR1kyaWdHd0haSnZPTXlNSGwtUXBPN3V4WUxKWVZGZ0FMTjlhcDVEUkUxQ0FNMExUQWQ4Qm1lWjFKN0lpSA?oc=5",
+      "source": "스페셜경제",
+      "published": "2026-12-13T16:51:02+09:00",
+      "category": "자동차",
+      "description": "현대차·기아, 상암 무인택시 호출부터 관제까지 맡는다 스페셜경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "c4516c1cd15fde",
+      "title": "“자유의견엔 지켜야할 선 있다” 정치 명운 건 與, 曺탄핵 전방위 방어 돌입 - 국민일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4NzJaMzRqOUNOalZKVWFybjF4a2tLZ0NZOW1yZGg3N3pYMUJZbDd1X25nMlV2MFZGUnVxc1VHUEtUemxiblRRTGxOY0ZFYXdQUEg4eU9oeHQ?oc=5",
+      "source": "국민일보",
+      "published": "2026-12-13T16:17:30+09:00",
+      "category": "정치·정책",
+      "description": "“자유의견엔 지켜야할 선 있다” 정치 명운 건 與, 曺탄핵 전방위 방어 돌입 국민일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3605ed0c4f6f58",
+      "title": "중국의 간부 육성 체계와 한국의 정치 현실 - 인터내셔널포커스",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iR3ZnOWN0VTlTMExvRkk0M2Vrai13bm02ZFZHN3R2ZlE1MXpBSFhuTVZaOXh3OW9GVjZDakRjU0hvTU5XeHJqZ0h2RnE2M0RYdlhPbGlR?oc=5",
+      "source": "인터내셔널포커스",
+      "published": "2026-12-13T15:08:37+09:00",
+      "category": "정치·정책",
+      "description": "중국의 간부 육성 체계와 한국의 정치 현실 인터내셔널포커스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e1d2132cbfaa80",
+      "title": "[주간 세계정상들] 트럼프·시진핑 무역 담판 예고…이스라엘 정권 교체, 우크라이나 종전 압박 - 전국시민의소리",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sVHFjWUt2RjdoeU5IakxyNGQzUFFWemc3OTZSVmMyQ3dWRVpmV2IyZnFlR2h0UWJpRTlkUXZObU0talk0LVdlREdfT2VsQl81WFYtZzI2RHZZWDNxa3A4WXJ1cDEyZ0hnS1JJZ2dn?oc=5",
+      "source": "전국시민의소리",
+      "published": "2026-12-13T13:13:01+09:00",
+      "category": "국제·외교",
+      "description": "[주간 세계정상들] 트럼프·시진핑 무역 담판 예고…이스라엘 정권 교체, 우크라이나 종전 압박 전국시민의소리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3247bb53293b76",
+      "title": "[이번주 환율] AI 불안·강달러에 제동 걸린 원화 강세…日·유럽 금리 결정 주목 - 오피니언뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vVi0zLVJHWjM4R093ZjFUNjFDc2ZDa1p1VnFKMGx6Yk1lQ0ZRaUlzczdFSnJvYXRRbzhfLVFiOFYxbzJJYk1BaFRIWVZWUmZsY3c0NEJVTzRqaDNacWwwTUkzZkpJTWt2b1lhbGJHWjd1Zw?oc=5",
+      "source": "오피니언뉴스",
+      "published": "2026-12-13T11:08:22+09:00",
+      "category": "경제·금융",
+      "description": "[이번주 환율] AI 불안·강달러에 제동 걸린 원화 강세…日·유럽 금리 결정 주목 오피니언뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "d914433f86320c",
+      "title": "현대차·기아, SUV 앞세워 인도 연간 판매 90만대 시대 개막 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3YtZEZTVVJCU2tCMUs3dExIVDQzWG1Nc1hTcjRtYnRWazNFekU0YlhEMVZvZERjMUcyaHduZnlraGtVRWl3N1BxTEtpTXpNWmdBblRDUWRkdlVUc0h0VndYZHZnSHIteUZZajFpcjRja3BsNE5vWmw3dVFzNUVzWDRHUzU?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-13T10:03:43+09:00",
+      "category": "스크랩 추적",
+      "description": "현대차·기아, SUV 앞세워 인도 연간 판매 90만대 시대 개막 글로벌이코노믹",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8ee69f41fc7b43",
+      "title": "농심·삼양·오뚜기, ‘60조 라면시장’ 판도 바꾼다…‘K라면’ 연 5.8% 고성장 - 더구루",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuanptdWdza1JDaVRXcTVrLVQxdGdpam53eVVoVTZwS2hxYnk5YnR0WmtDU1BoSEI0LU5iRFN5V25VVGdIanFLUXZkRU1NNVpUYlFCaGgxeTUwVkI2Q1E?oc=5",
+      "source": "더구루",
+      "published": "2026-12-13T07:30:00+09:00",
+      "category": "자동차",
+      "description": "농심·삼양·오뚜기, ‘60조 라면시장’ 판도 바꾼다…‘K라면’ 연 5.8% 고성장 더구루",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "7cb28c3b31b4f1",
+      "title": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeHpzajhxNV9uSm9KeHM4cXo5NTRYYlpuUVAtb1NiOUU4TkxHbm1EcWk2dF9ST2pRbTJBR2dCdUpxbmxwYVJWSU55NFVNVHJ0ZlpNUFFyR2doRDTSAWBBVV95cUxOUTdhUzFyODM4c3lFWXp1TjJ1VmhPaTVsQ1hjQ3BjeTdVQUJUNWh3anZ6aENKVjYtcm9Kb2U0VmtXbnJvNmVDcndJdDFFQXRqaHBvR3FtRVMzcHhreG40Z3M?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-13T07:01:00+09:00",
+      "category": "자동차",
+      "description": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파 연합뉴스",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "96a0389401559d",
+      "title": "래칫 세트 키트 시장 2035년 전망: 전기차 정비와 DIY 수요가 이끄는 성장 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb3lZeEUyV293SGF3NXhZT3VjNkJQdkd5cHdyZEFFSS1HRFRkMGphQlpDU1pBUldjQXI4R2M4MUpzRVkzY0FfQWxyZzYtOE95cFd4TTIzNXJZLTE2UkFiVk1DS09tWDUycjgtZHNxVUsySk9xOEdrVGFmREZSMWtXRXJlQ0Y1QzZtOUg1eGlfa3dlbUpoenhCZXdXVS01dlZ6TXhCUjNkc0VCV0gtanhSS2xlV0lpV0VhSjZzMmNQbw?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-13T04:41:05+09:00",
+      "category": "자동차",
+      "description": "래칫 세트 키트 시장 2035년 전망: 전기차 정비와 DIY 수요가 이끄는 성장 - 뉴스 및 통계 IndexBox",
       "priority_markets": [],
       "source_link_status": "rss_only"
     }

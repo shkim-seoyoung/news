@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14T06:47:24.457723+09:00",
-  "article_count": 1,
+  "updated_at": "2026-12-14T11:47:21.973769+09:00",
+  "article_count": 2,
   "ai_enabled": true,
   "articles": [
     {
@@ -49,6 +49,165 @@
       "integration_signature": "6bbef8527017e420",
       "image_url": "",
       "persistent_event_id": "7b1cf3daaec86381"
+    },
+    {
+      "id": "09e4c84b833191",
+      "title": "현대차·기아 인도서 첫 연간 판매 90만 대 돌파, SUV 앞세워 역대 최다 판매 - 비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGWHFEV1dfaVhiZEs5U3V4TG1tR3l5V1FjSFpGeEdDLTcwZXNLekloTXU3MVVYd0VNbkZQZi1jWk9QdVJ3OFVWaWdkV1podGdic3hMSlNwemRkZzFkdjRxcW9mRFE2V01NZWNxQ3JBakdGLW8?oc=5",
+      "source": "비즈니스포스트",
+      "published": "2026-12-13T11:31:07+09:00",
+      "category": "자동차",
+      "description": "현대차·기아 인도서 첫 연간 판매 90만 대 돌파, SUV 앞세워 역대 최다 판매 비즈니스포스트",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n006",
+      "related_articles": [
+        {
+          "title": "현대차·기아, 핵심시장 인도서 첫 연간판매 90만대 돌파... 진출 30년 만 - 스포츠월드",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVREg4Y3ZxRUFfYlUwYjVTZVNRLVBTUWFDdHdJWkdXbTV0d1lnTDQxNENfNE1kc2NfV2NodW1GeTRBUmxTcDE3TTVDdFVpeWNjS2ZWWjRFZ2FaalpJV0N1N0tn?oc=5",
+          "source": "스포츠월드",
+          "published": "2026-12-13T11:03:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 첫 연간 90만대 돌파…SUV 강세로 ‘역대 최대 판매’ - 뉴스로드",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXc2VZUDV2eTJ3VUh2M2NCc3gya3A3SHA0dmY0aVhidjhwZElBT1V4MEU5bGRxcDZqbHA4QlpjZTdYV0w1RkFMVjFfZU1HczBKNm8yMGt3M0Y2RGo3Ym1fSUtRWURjU1VUc3VtT25Xd9IBb0FVX3lxTFBXc2VZUDV2eTJ3VUh2M2NCc3gya3A3SHA0dmY0aVhidjhwZElBT1V4MEU5bGRxcDZqbHA4QlpjZTdYV0w1RkFMVjFfZU1HczBKNm8yMGt3M0Y2RGo3Ym1fSUtRWURjU1VUc3VtT25Xdw?oc=5",
+          "source": "뉴스로드",
+          "published": "2026-12-13T10:07:04+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 90만대 고지 넘었다…SUV 현지화 전략 통했다 - 아시아타임즈",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pT2JsR0FrVFM0Vk9nN21GcGc2dGhHZTByU3NwdHpxYVlMQjJYR1NRZ0N5TXMwZ3Z5S1FqdENFanRXbDFfTkpxZ3VHN0lwQlBSZjJkbkVZcEtjd0NJa3c?oc=5",
+          "source": "아시아타임즈",
+          "published": "2026-12-13T13:15:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 첫 연간 판매 90만대 돌파…SUV 전략 통했다 - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51OTdyWloxX0VwMC02aTVpb3NVQ3locGoydUcwN2lBWEV5TW9jaTdLTmNEXzl4cmRrUFNZWldKNEFaZXNNOUxwbHhEdEdrVWY0RUMzbVZmR3RIUQ?oc=5",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-13T11:32:04+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, SUV 앞세워 인도 연간 판매 90만대 시대 개막 - 글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3YtZEZTVVJCU2tCMUs3dExIVDQzWG1Nc1hTcjRtYnRWazNFekU0YlhEMVZvZERjMUcyaHduZnlraGtVRWl3N1BxTEtpTXpNWmdBblRDUWRkdlVUc0h0VndYZHZnSHIteUZZajFpcjRja3BsNE5vWmw3dVFzNUVzWDRHUzU?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "2026-12-13T10:03:43+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 연간 판매 90만대 돌파…진출 30년 만에 달성 - 신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zQTFQQ0RJMU9PVlk3czh5Nktqd0dvTzZFUU9yaGtkdUdEM1hFSUN4MG5FalBzVXN2cnh0ZkZwalk0NHp5UHRmclRvQnFfY0ZWRDNaMC13VE1uOHpja2xRR3JmSnVCZk9XZE15S21SclE?oc=5",
+          "source": "신아일보",
+          "published": "2026-12-13T11:18:02+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 판매 90만대 돌파…현지화 전략 성과↑ - 위키리크스한국",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxVHNlSDN3c1NiZE4xcWF5RzdxdUN3bVp0VDRLMWFyMUJtSFl6VTF2QXRqLXpqd1BTaVV2M0F2ang1MUc2RkhVbFJaMHI1MnR5VERES2lXeWVPQXNEdFhQOW5ZQkJsMDFXc21YYUdQcFQ?oc=5",
+          "source": "위키리크스한국",
+          "published": "2026-12-14T10:09:42+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 연 90만대 판매… 글로벌 거점 키운다 - 아시아투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aV1pnd1gzSWFIbHJXemFtWkJhczEzS19uNk9XMGd4eGJrWFYzajJvMGhfMll3THA3VFZkRmFiTUNLenh2YkVDekpoSlVKTHVsTE9qRnltdG9RU2QwcnJ2UEtQNW0wMnNjSzA0RjJ3?oc=5",
+          "source": "아시아투데이",
+          "published": "2026-12-13T17:17:58+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 진출 30년 만에 연간 판매 90만대 돌파 - 산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xZ3RscWZ1TjIzaWVEM0ZXQzQxZmZKMFo4dVI4VEJ5RW9CVTg1UEtCWXNjSnJWT0hGUERueE40VUo4MUFaaUlwREt5YUxKdENyNFBsalpQZUpRUVc5TGxIS0Y0aDFEclZCeHhEcGVwX1pvcFhQ0gF0QVVfeXFMTjFndGxxZnVOMjNpZUQzRldDNDFmZkowWjh1UjhUQnlFb0JVODVQS0JZc2NKclZPSEZQRG54TjRVSjgxQVppSXBES3lhTEp0Q3I0UGxqWlBlSlFRVzlMbEhLRjRoMURyVkJ4eERwZXBfWm9wWFA?oc=5",
+          "source": "산경투데이",
+          "published": "2026-12-13T12:16:40+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 진출 30년 만에 첫 90만대 판매 기록 - 딜라이트닷넷",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sZ1BWQmtUYWhyTXBWYjBZNl9kdXVaMnUtZHU0UDFIdm13RTlwWlVyTWtPRVVRNmFnZ1A4bE9BeTM2TVZpTDdSQWlNRGRMMDRLLW9UTFBxbnU4dlYyTVFVd1pTeXFmQUZMa1RUclVn0gFyQVVfeXFMTm81SDdWTXMzUGg4YmUxYkJHV25GVE9ONDhhS1dSeWZscERPYXJxMTM1WFd1T3RwdTZzcFNaV19QZG1McHZUUlY0SGwwTzBPTFBrUVRyc1FsSmp4LTV3UUw3UFR5MWZweUZXeEF3MXJTdThB?oc=5",
+          "source": "딜라이트닷넷",
+          "published": "2026-12-13T11:58:38+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeHpzajhxNV9uSm9KeHM4cXo5NTRYYlpuUVAtb1NiOUU4TkxHbm1EcWk2dF9ST2pRbTJBR2dCdUpxbmxwYVJWSU55NFVNVHJ0ZlpNUFFyR2doRDTSAWBBVV95cUxOUTdhUzFyODM4c3lFWXp1TjJ1VmhPaTVsQ1hjQ3BjeTdVQUJUNWh3anZ6aENKVjYtcm9Kb2U0VmtXbnJvNmVDcndJdDFFQXRqaHBvR3FtRVMzcHhreG40Z3M?oc=5",
+          "source": "연합뉴스",
+          "published": "2026-12-13T07:01:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "인도 진출 30년만에…현대차·기아 첫 연간판매 90만대 돌파 - 서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQZzBPWkhaU1IzbVVjOFVHMGxsaXB5NXJtMFhIOXBIa0lEbDJwelJPczhVUF9TaFc2Y0FnVWJCOTNVR2ktSEUxVDcyVU1fcThGN0HSAVNBVV95cUxQX0ZwYWdKRndKdmhxajk2N2RKSUNPUldsZUxLX0VuRVFGNm4yVTU3NFhCM1hVTWtrOWE3bVAwLUhOQ1RIN2RjRXlwUmkxcEYxaTROSQ?oc=5",
+          "source": "서울경제",
+          "published": "2026-12-13T18:07:24+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 연간 판매 90만대 첫 돌파 - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc3A1SEdXRHFPZEtoOWVoMURESExZSmVnYVduVkFUQmtRSXhzR3FIdXpVNmU2Sk13Z3oteVIzbVpuaVg1aWlSandkMmx2ZTBsaEd1bl9yLU5peFRHMXNGLVltXzljelBRRGM5NG9RejAyeFpuSlRZeXpZOW80bXpnWENEQmhKenFyMzBhaE9hc3RSeGpNNUllbtIBmAFBVV95cUxOc3A1SEdXRHFPZEtoOWVoMURESExZSmVnYVduVkFUQmtRSXhzR3FIdXpVNmU2Sk13Z3oteVIzbVpuaVg1aWlSandkMmx2ZTBsaEd1bl9yLU5peFRHMXNGLVltXzljelBRRGM5NG9RejAyeFpuSlRZeXpZOW80bXpnWENEQmhKenFyMzBhaE9hc3RSeGpNNUllbg?oc=5",
+          "source": "Chosunbiz",
+          "published": "2026-12-13T14:45:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 연간 판매 90만대…“진출 30년만” - IT조선",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TVkl4SExnNmY5UTNFNnU1RUktMU02b0UwZ2R0d0pRUHU5RWdfd25wNTFYem5ENkJrcjZreWVESkxlSVRRSDlXVUFRRmpRQnNUYmFQa2R5NlBOcmRqQ1l2ZFpmaFNNdy1USWpxOGFnNGdsRURJ0gF0QVVfeXFMTVNWSXhITGc2ZjlRM0U2dTVFSS0xTTZvRTBnZHR3SlFQdTlFZ193bnA1MVh6bkQ2QmtyNmt5ZURKTGVJVFFIOVdVQVFGalFCc1RiYVBrZHk2UE5yZGpDWXZkWmZoU013LVRJanE4YWc0Z2xFREk?oc=5",
+          "source": "IT조선",
+          "published": "2026-12-13T12:02:04+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 진출 30년만에 90만대 돌파…SUV·전동화 전략 주효 - 파이낸셜포스트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZZnlkdlJ6RVpaeV92THhUaTVoenNXalRWTThvMndWaGFhdFVLaGxLanZYcjNRQVRzc2d5Mzhwd3B3aUtfSTlHT2VELVhneGo5b3pVbEMyTDVnNWRCbksxUnRRXzlZQnFEaU1KUmI0WV8yZUs0?oc=5",
+          "source": "파이낸셜포스트",
+          "published": "2026-12-13T13:31:06+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도 진출 30년 만에 첫 연간 90만대…현대차는 ‘점유율 숙제’ - 경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93bk9FU2xjRko5VEJHWTJJUjVRVmhmX3dXcDRaN01XdjRfdUhpbnZUTmxRRW5iNjUwNnN1VWVxVGhKTGlZVFI0ZUZvREpmZ1VBYkdCSzdRZmJJeEFxckFr?oc=5",
+          "source": "경향신문",
+          "published": "2026-12-13T10:23:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행 - 매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VcGNieThHTGVnWDFlMnRHekpDX0NVSExKaUlfb25xTnZaY1pjZWpSRHVIWEtwdFdfVE1DYXR1MmU5WFJscmN2UjdRT0x4T01CUkhxWGVPaVhGTnJpcVFtbDVIcWo?oc=5",
+          "source": "매일일보",
+          "published": "2026-12-13T18:34:02+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "현대차와 기아가 인도 진출 30년 만에 연간 판매량 90만 대를 돌파했습니다. SUV 중심의 현지화 전략이 성공하며 역대 최대 판매 실적을 기록했습니다.",
+      "impact": "인도 시장 내 판매량 증가는 현대차그룹의 글로벌 생산 거점으로서 인도의 중요성을 재확인시켜 줍니다. 향후 생산 능력 확대에 따른 부품 공급망 최적화 및 물류 효율화가 중요해질 전망입니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "현대차와 기아는 인도 시장에서 SUV 라인업 강화와 현지 맞춤형 전략을 통해 꾸준히 점유율을 확대해 왔습니다.",
+        "key_points": [
+          "인도 연간 판매 90만 대 돌파",
+          "SUV 중심의 판매 호조",
+          "진출 30년 만의 성과"
+        ],
+        "what_to_watch": "90만 대 돌파 이후 100만 대 달성을 위한 추가 생산 설비 증설 및 현지 부품사 협력 강화 여부",
+        "fact_check": "연간 판매 90만 대 돌파는 이번에 확인된 새로운 사실임"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "8928a77b5a61452e",
+      "image_url": "",
+      "persistent_event_id": "b69435fbf702754e"
     }
   ]
 }
