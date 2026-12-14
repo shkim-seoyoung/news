@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T06:47:31.363938+09:00",
+  "article_count": 3,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "2529e4e00b7452",
+      "title": "Korea's EV Golden Time Is Only 2-3 Years, Even 50% Share at Risk - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbFJ1S3pUMHZJSERxYlV5ZkxydW1rZEY4MWVRWkMzTzVwTjNCbTZ6QmpJRzFTM3AzSzk3U0tNZV9BNVFkX2RvTzctdkJfNi15MHFxbXpocktqLVFlVmc4elZ1cURsVnlQWThJNF9JRk9oOC0tS1YzTS1UcVFFM19UQnZFR2l1YlZZOHdMdUthQlVjeGI3Z0p0eExuak5OV1ctTlA4?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-14T16:09:34+09:00",
+      "category": "전동화",
+      "description": "Korea's EV Golden Time Is Only 2-3 Years, Even 50% Share at Risk Seoul Economic Daily",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n001",
+      "related_articles": [
+        {
+          "title": "Korea Has 2-3 Years to Save Its EV Industry, Government Says - Seoul Economic Daily",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUQ4eTlfaE1sRlBhdVZWWVlReEg2RTNfLUFIdDdLdGxKU3pGcWZyVWFQRG5ZaEllVkRTck14bXdNMXRaVnpRSktrZ0dFQ1Y1OGstcldGZ2c3bU5ldGQ1Z045SnhpVGRZTTZrc2RIeTFwa1hzazZVdFluN1liM2IxVl8yUm11MWUzLTNQS0UzMHhrUjE0R0xKc1RDbGJxS0xPUi1j?oc=5",
+          "source": "Seoul Economic Daily",
+          "published": "2026-12-15T06:03:05+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "한국 전기차 산업의 경쟁력이 향후 2~3년 내에 위기를 맞을 수 있다는 경고가 제기되었습니다. 정부는 국내 전기차 산업의 생존을 위해 골든타임 내 대응책 마련이 시급하다고 강조했습니다.",
+      "impact": "국내 전기차 산업의 성장 둔화 및 글로벌 경쟁 심화는 향후 완성차 업체의 생산 전략과 부품 공급망 재편에 영향을 미칠 수 있는 산업 동향입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "글로벌 전기차 시장의 수요 정체와 중국 업체의 공세로 인해 한국 전기차 산업의 입지가 좁아지고 있다는 우려가 지속되고 있습니다.",
+        "key_points": [
+          "전기차 산업의 골든타임 2~3년으로 평가",
+          "시장 점유율 50% 유지 위기론 대두",
+          "정부 차원의 산업 보호 및 육성 필요성 강조"
+        ],
+        "what_to_watch": "정부의 구체적인 전기차 산업 지원 정책 및 완성차 업계의 대응 전략",
+        "fact_check": "정부의 공식 발표 여부 및 구체적인 지원책 확인 필요"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "9075c14789410683",
+      "image_url": "",
+      "persistent_event_id": "fb5c2385b150d2b0"
+    },
+    {
+      "id": "4603b25aa57868",
+      "title": "현대차, 3700억 들인 튀르키예 공장서 '바이온' 양산…유럽 정조준 - 한국신용신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xNkVfNHhuRlBoOUpVWkczZC1fTThVcDdmbUZSaUtPVzYxNmZFRnpQMjVralhpY3hjNjYtS3JqQ2dEendjZno5VWRSVnpKX2syUXFRTThoMEExSW1oU0VMNktEZjZ1ellsVHVN?oc=5",
+      "source": "한국신용신문",
+      "published": "2026-12-14T17:56:00+09:00",
+      "category": "자동차",
+      "description": "현대차, 3700억 들인 튀르키예 공장서 '바이온' 양산…유럽 정조준 한국신용신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch0-n008",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "현대자동차가 3,700억 원을 투자한 튀르키예 공장에서 신규 모델 '바이온'의 양산을 시작하며 유럽 시장 공략을 강화합니다. 이번 생산은 유럽 시장 내 점유율 확대와 현지 생산 거점의 효율성을 높이기 위한 전략의 일환입니다.",
+      "impact": "현대차의 유럽 생산 거점인 튀르키예 공장의 가동 본격화는 유럽향 CKD 물량 및 부품 공급망 운영에 영향을 줄 수 있습니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "현대차는 글로벌 생산 거점 최적화 전략에 따라 각 지역별로 현지 생산 모델을 다변화하고 있습니다.",
+        "key_points": [
+          "튀르키예 공장 3,700억 원 투자",
+          "신규 모델 '바이온' 양산 돌입",
+          "유럽 시장 공략을 위한 생산 거점 활용"
+        ],
+        "what_to_watch": "바이온 모델의 유럽 시장 판매 실적 및 튀르키예 공장 가동률 변화",
+        "fact_check": "3,700억 원 투자 및 바이온 양산 사실 확인"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "d6af72e57f17d7c4",
+      "image_url": "",
+      "persistent_event_id": "8a4485fb49cfdf22"
+    },
+    {
+      "id": "9add46828c9deb",
+      "title": "中 견제 나선 EU…韓 자동차·배터리도 현지화 압박 - 포쓰저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hbmtldWpjc0FyT3B6SlViMVYxblR5cGowRVZRQlpLU0p0alhpZDI0Mi1NcFdVVUZ3NHdsNHdSdjNVUEVjWEloazlVcUJDcDkzUGxBcWk5SGt0aEpROXVlRGxoMW4?oc=5",
+      "source": "포쓰저널",
+      "published": "2026-12-14T14:13:00+09:00",
+      "category": "CKD·물류",
+      "description": "中 견제 나선 EU…韓 자동차·배터리도 현지화 압박 포쓰저널",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch0-n014",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "유럽연합(EU)이 중국산 제품에 대한 견제를 강화하면서 한국 자동차 및 배터리 기업들에게도 현지화 압박이 거세지고 있습니다. 이는 글로벌 공급망 재편 과정에서 한국 기업들이 직면한 새로운 통상 리스크로 평가됩니다.",
+      "impact": "유럽의 현지화 요구는 한국 자동차 및 배터리 업체의 유럽 내 생산 전략과 공급망 현지화 비중을 재검토하게 만드는 산업 동향입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "EU는 역내 산업 보호와 공급망 자립을 위해 외국 기업들에 대한 현지 생산 및 부품 조달 요건을 강화하는 추세입니다.",
+        "key_points": [
+          "EU의 중국 견제 정책 강화",
+          "한국 자동차·배터리 기업의 현지화 압박 증대",
+          "글로벌 통상 환경 변화에 따른 대응 필요성"
+        ],
+        "what_to_watch": "EU의 구체적인 규제안 발표 및 한국 기업들의 현지 생산 비중 조정 여부",
+        "fact_check": "EU의 현지화 압박 관련 구체적 정책 내용 확인 필요"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "d66ed89d3671e590",
+      "image_url": "",
+      "persistent_event_id": "68ae365d6697d021"
+    }
+  ]
+}
