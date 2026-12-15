@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T06:47:31.363938+09:00",
-  "article_count": 3,
+  "updated_at": "2026-12-15T11:47:30.263519+09:00",
+  "article_count": 6,
   "ai_enabled": true,
   "articles": [
     {
@@ -48,6 +48,82 @@
       "integration_signature": "9075c14789410683",
       "image_url": "",
       "persistent_event_id": "fb5c2385b150d2b0"
+    },
+    {
+      "id": "f5f1d53e2e0bde",
+      "title": "U.S. Opens Security Probe Into Chinese Batteries as Beijing Blasts Car Ban - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMEtTeXJsWmRSbGI3cUNIT0w2Q2FSbDctdW9RZ1ZfOW5qckphdlUtSm5JZ2lsc2wzaWhBUkprUVRKYlduMWl1S25EemtweHEtV0pQZEVGdnhTSTY5NjBlZ0hna2JfQVF5YWRqdkYtanZ4VWl6XzdTNFdyTThMellDRzhpamRWQzJLWXhTdEhHb3g4c05SakE0eUlFQ2Q2QQ?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-13T17:41:29+09:00",
+      "category": "전동화",
+      "description": "U.S. Opens Security Probe Into Chinese Batteries as Beijing Blasts Car Ban Seoul Economic Daily",
+      "priority_markets": [
+        "미국",
+        "중국·북경"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n022",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "미국 정부가 중국산 배터리에 대한 보안 조사에 착수했습니다. 이에 대해 중국 정부는 자국 내 자동차 시장에서의 중국산 배터리 탑재 차량 금지 조치 등에 대해 강하게 반발하고 있습니다.",
+      "impact": "글로벌 공급망 내 중국산 배터리 규제 강화는 향후 완성차 업체의 배터리 소싱 전략 및 CKD 물류 공급망 구성에 영향을 미칠 수 있는 산업적 변수입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "미·중 간 무역 갈등 및 공급망 안보 강화 기조",
+        "key_points": [
+          "미국, 중국산 배터리 보안 조사 착수",
+          "중국, 자국 내 자동차 시장 규제 관련 반발"
+        ],
+        "what_to_watch": "미국의 조사 결과에 따른 배터리 공급망 재편 및 완성차 업체의 대응",
+        "fact_check": "원문 발췌 없음"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "f293a433810e09e7",
+      "image_url": "",
+      "persistent_event_id": "8eb27e07f30cf2fb"
+    },
+    {
+      "id": "a8375ddae3344f",
+      "title": "현대차 태국 공장 SUV 추가 조립 검토 : 수입 전기차 증세는 기회, 내수 부진은 부담 - 허프포스트코리아",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSYlJXbmZlX19IcjlXaHVQa1JZRnlVNlFhMGM4X3dCUkYwR3ZJMy1haE50dTNDYW9RSkRQczhiU3R5WjRCem5UN21JNXlpSVdwcGhBc0hHNA?oc=5",
+      "source": "허프포스트코리아",
+      "published": "2026-12-13T15:53:41+09:00",
+      "category": "자동차",
+      "description": "현대차 태국 공장 SUV 추가 조립 검토 : 수입 전기차 증세는 기회, 내수 부진은 부담 허프포스트코리아",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n023",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "현대차가 태국 공장에서 SUV 모델의 추가 조립 생산을 검토하고 있습니다. 태국 정부의 수입 전기차 관세 인상 정책은 현지 생산을 추진하는 현대차에 기회 요인이 될 수 있으나, 태국 내수 시장의 부진은 부담으로 작용하고 있습니다.",
+      "impact": "동남아시아 시장의 생산 거점 다변화 전략의 일환으로, 향후 태국 공장의 생산 품목 확대 시 CKD 물량 및 공급망 재편 가능성을 확인할 필요가 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "현대차는 동남아시아 시장 공략을 위해 현지 생산 거점을 확보하고 있으며, 태국은 주요 전략 국가 중 하나입니다.",
+        "key_points": [
+          "태국 공장 SUV 추가 조립 생산 검토",
+          "수입 전기차 관세 인상에 따른 현지 생산의 전략적 가치 상승",
+          "태국 내수 시장 부진에 따른 생산 효율성 고민"
+        ],
+        "what_to_watch": "태국 공장 SUV 생산 확정 여부 및 구체적인 생산 물량",
+        "fact_check": "태국 내 관세 정책 변화와 현대차의 대응 전략을 다룸"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "465139515101a7da",
+      "image_url": "",
+      "persistent_event_id": "3d5e81ac8d8b1372"
     },
     {
       "id": "4603b25aa57868",
@@ -122,6 +198,42 @@
       "integration_signature": "d66ed89d3671e590",
       "image_url": "",
       "persistent_event_id": "68ae365d6697d021"
+    },
+    {
+      "id": "8e1bbbaaa7f703",
+      "title": "美 이어 유럽·영국·일본도 금리 인상 예고…세계경제 다시 긴축의 시대로 - 지이코노미",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTVZaeXVTd3hsSnVEZ1RWMzhhTF9OU1prUFAxX1ZjZWxuQmVOdmR3ZGY0U1Q0Qk9zdEs3RjRtRGdGdFVtYWIwS296MHppS0JLLVRVWXF2OW51TmtnLWM1TEtBMkJUcWM?oc=5",
+      "source": "지이코노미",
+      "published": "2026-12-14T06:11:13+09:00",
+      "category": "경제·금융",
+      "description": "美 이어 유럽·영국·일본도 금리 인상 예고…세계경제 다시 긴축의 시대로 지이코노미",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n021",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "미국에 이어 유럽, 영국, 일본 등 주요국 중앙은행들이 금리 인상을 예고하며 글로벌 경제가 다시 긴축 기조로 전환될 가능성이 제기되었습니다. 이는 전 세계적인 유동성 축소와 경기 둔화 우려를 심화시키고 있습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "주요 선진국들의 인플레이션 대응을 위한 통화 긴축 정책 강화 움직임.",
+        "key_points": [
+          "미국, 유럽, 영국, 일본의 금리 인상 예고",
+          "글로벌 경제의 긴축 시대 재진입 가능성"
+        ],
+        "what_to_watch": "각국 중앙은행의 실제 금리 결정 및 이에 따른 글로벌 환율 및 원자재 가격 변동.",
+        "fact_check": "RSS 기반 정보로, 각국 중앙은행의 구체적인 인상 폭이나 시점은 확인되지 않음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "6cc374f32cca7b87",
+      "image_url": "",
+      "persistent_event_id": "3313b225ed8308ff"
     }
   ]
 }
