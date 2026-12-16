@@ -1,7 +1,92 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T06:47:21.258423+09:00",
-  "article_count": 0,
-  "ai_enabled": false,
-  "articles": []
+  "updated_at": "2026-12-16T11:47:21.590628+09:00",
+  "article_count": 2,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "143ad3b5622c38",
+      "title": "현대차, 내년 1월부터 인도 전 차종 가격 인상…원자재 부담에 최대 인상 폭 3.75배 - 더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lX25ick5GTFBycGhINF9obFpJRllwOFh5eDRVZWVzUU96YVl6dGNLdzI2RmxwOFZzaDBGY2lvMXp0eFZtT1R5Ym15dFdickJuT1g3ZVlMUXdETmdHWEtkczdWVQ?oc=5",
+      "source": "더구루",
+      "published": "2026-12-15T11:14:40+09:00",
+      "category": "자동차",
+      "description": "현대차, 내년 1월부터 인도 전 차종 가격 인상…원자재 부담에 최대 인상 폭 3.75배 더구루",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n032",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "현대차가 원자재 가격 상승에 따른 비용 부담을 이유로 내년 1월부터 인도 판매 전 차종의 가격을 인상합니다. 이번 조치는 수익성 방어를 위한 결정으로 풀이됩니다.",
+      "impact": "인도 시장 내 판매 가격 인상은 수익성 개선에는 긍정적이나, 가격 민감도가 높은 인도 시장에서의 판매량 추이에 미칠 영향을 모니터링할 필요가 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "현대차 인도법인은 최근 매출 성장에도 불구하고 원가 상승으로 인해 마진율이 하락하는 어려움을 겪고 있습니다.",
+        "key_points": [
+          "내년 1월부터 인도 전 차종 가격 인상",
+          "원자재 가격 상승에 따른 수익성 방어 목적"
+        ],
+        "what_to_watch": "가격 인상 이후 인도 시장 내 현대차의 점유율 변화 및 경쟁사들의 가격 정책 대응.",
+        "fact_check": "더구루 보도를 통해 내년 1월 가격 인상 계획이 확인됨."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "77f9eb1c3b62febd",
+      "image_url": "",
+      "persistent_event_id": "98528ab3c2870bc3"
+    },
+    {
+      "id": "d54bcdf97526ef",
+      "title": "Hankook & Company to Supply 12V Batteries to U.S. Slate Auto - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHNkSnlQWlRXMkI5MkhnbEVUU21IQWhqX1ZmWTJmQjUxdnFzcGE4NUt1NFdQa1BaQVA1TmdNY1RleGNPVDQ4WndEYWV1TVUtajRpTGxULUtwUFVzc0ZOeXNpNGp5dHJndWczbHNWdVRKaVljVjBUcXh4a1VoaHBIb2c1MEtKbXNoeVViSjVKUEtnYjM1V1BtVFJtdXVzdFJJ?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-15T14:13:01+09:00",
+      "category": "전동화",
+      "description": "Hankook & Company to Supply 12V Batteries to U.S. Slate Auto Seoul Economic Daily",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n028",
+      "related_articles": [
+        {
+          "title": "한국앤컴퍼니, 美 슬레이트 오토 첫 12V 배터리 공급사 선정…전기 픽업트럭에 AGM 탑재 - 카매거진 CAR MAGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lem1oZUNxT0QySDBIenNhX2xSNHZzamdUR2tGazlLNG5qU1Ywck55M0hmQXFyYVhRWWtzUUhKTEdhTHZMVU4wUmxadG1HZ2FSWTQwV2EyLXluU2JsTE9vLVpRMl85UQ?oc=5",
+          "source": "카매거진 CAR MAGAZINE",
+          "published": "2026-12-15T14:28:06+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "한국앤컴퍼니가 미국 전기차 스타트업 슬레이트 오토(Slate Auto)의 첫 12V 배터리 공급사로 선정되었습니다. 해당 배터리는 슬레이트 오토의 전기 픽업트럭에 탑재될 예정입니다.",
+      "impact": "한국앤컴퍼니의 북미 전기차 시장 공급망 확대 사례로, 향후 글로벌 전기차 업체 대상 배터리 공급 확대 가능성을 시사합니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "한국앤컴퍼니는 AGM 배터리 기술력을 바탕으로 글로벌 완성차 업체 및 전기차 스타트업과의 협력을 강화하고 있습니다.",
+        "key_points": [
+          "미국 슬레이트 오토에 12V 배터리 공급",
+          "전기 픽업트럭용 AGM 배터리 탑재"
+        ],
+        "what_to_watch": "슬레이트 오토의 전기차 생산량 확대에 따른 공급 물량 증가 여부.",
+        "fact_check": "서울경제 및 카매거진을 통해 공급 사실 확인됨."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "684718961c1df96f",
+      "image_url": "",
+      "persistent_event_id": "0dcdc231ebbe0bce"
+    }
+  ]
 }
