@@ -1,9 +1,268 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T06:47:21.498177+09:00",
-  "article_count": 3,
+  "updated_at": "2026-12-17T11:47:39.335988+09:00",
+  "article_count": 10,
   "ai_enabled": true,
   "articles": [
+    {
+      "id": "d05e59e81e8731",
+      "title": "지프·램 재고 6개월치 쌓였다...스텔란티스, 북미 공장 9곳 가동 중단 - 생생비즈플러스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfdEtsZVZna1JLZkRsbDJxaFB0N1ZrQXNWQkYyV1Jiazd5TFc2SU11Wm9nUkhnOXdyaDVDTW5qcGdNMzlsUFA3TFlpM2VSMlhWamV6NDdnVkYyLVh2dllESC1XUGhwYVFkbzJQNw?oc=5",
+      "source": "생생비즈플러스",
+      "published": "2026-12-16T16:50:52+09:00",
+      "category": "스크랩 추적",
+      "description": "지프·램 재고 6개월치 쌓였다...스텔란티스, 북미 공장 9곳 가동 중단 생생비즈플러스",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n015",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "스텔란티스가 북미 지역의 지프 및 램 브랜드 재고가 6개월치까지 쌓임에 따라 북미 공장 9곳의 가동을 일시 중단했습니다. 재고 조정 및 수익성 개선을 위한 조치로 풀이됩니다.",
+      "impact": "북미 완성차 업체의 재고 누적에 따른 가동 중단은 현지 부품 공급망 및 물류 흐름에 일시적인 영향을 줄 수 있습니다. 향후 해당 공장의 가동 재개 시점과 생산량 조정 여부를 모니터링할 필요가 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "북미 자동차 시장의 수요 둔화와 재고 관리 이슈",
+        "key_points": [
+          "지프·램 브랜드 재고 6개월치 도달",
+          "북미 공장 9곳 가동 중단 결정"
+        ],
+        "what_to_watch": "스텔란티스의 향후 생산 재개 일정 및 북미 시장 수요 회복 여부",
+        "fact_check": "공장 가동 중단이 일시적인지 혹은 장기적인 생산 축소로 이어질지 확인 필요"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "0424e66826a62317",
+      "image_url": "",
+      "persistent_event_id": "2a5a7859e5567647"
+    },
+    {
+      "id": "046341a956f1ff",
+      "title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uOEI1T0d6TmpERkNTXzJjU3lmN0F0aE5JQmJyc0FuNURtbnlILTZGZ05MLWVMUHBBMGswRm5iRmUyelhpSElsWUliN0M2U3NFbExhR3pTdVRfWXRtajZuZDFIUlBoMHliRWJ30gFwQVVfeXFMTUVlZ1docWNQLTRNSm5qOXBoM3RScWU1ZExqUTU4N09OeG9qdWg4NkxmN1hjNmFfeDhCcFVBREluOVE0WkotNTloblV4cEhLeTVrdEx4N0xwSlRPQUE5VGJTTFRyZ2FFd1NvamNPZ1lVVA?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "CKD·물류",
+      "description": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 머니투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n002",
+      "related_articles": [
+        {
+          "title": "상생무역금융 외화대출까지 확대…해외 진출 車협력사에 4000억원 지원 - 아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2azBkTG12UDZtc1Zzd3VDRkdfU1ljWWNxelc3MHJXVW5uc1ZxdXNMU1ZJNnNUTzg4ckc3RklZNWpKM1RwQmpKcm5ZMl96SjQ0WUlSN24tMnZzZ9IBWEFVX3lxTE9UVmY0UnhJQnhjXzhWZzRQN3BlOTJ2ZHN1bjdOY0FkX0ZEZDBYZ2Zac2xGZDhZaEFFdDdQSC1IaFhsZl9xcWVteGtIR1JBQndNazhxT1JGSkM?oc=5",
+          "source": "아주경제",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아 협력사 해외법인에 4000억 우대보험…상생금융 첫 외화대출 - 아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4S1ZrNVVvYzZ4SDFaNllUNnpNRDh6d3FuVjdIcVpKc0ZHTkFrSnEyYjBYZG5vcC13eFRibnplVS1SX1BxWHpEaFRfQQ?oc=5",
+          "source": "아이뉴스24",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "상생금융 해외로 뻗는다…자동차 협력사에 현지자금 4000억원 지원 - 데일리안",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNemNKc3dLUUozaXlQUU5LM0lsZVB6T2Z5dk50NklvU0ltY0QwQVMtZ3ZGUW9BMFc1X3ZQX0F6VnR3LWhTNVhjelFLa2tKYi0xOGI5WWVKc1VSUWVRVTZxS1N1ZUVtbXh6TkF2TkFVLU9kOUk5c2c0UHdJcUxQVS1IZVQ2T1FycDkzV283TFEtN19tVVAzcWVoYjdqOU9IVndOMnRuMm1HandWeVhQMUo3VkY5Yl9DLTlXeUNMLXlOSUgyNWxKV1FTendEMTRJT3JHc2h3VTE0U3Brc0lYM1ZCQzF5SnFRU2FqZzFyZmpSZDJzaFRtWGpmcGg0NTFPQm5SbVZJb09QMTdhRWlCN2JmeWxzSExoUVczNUNHRzdPcHZvdw?oc=5",
+          "source": "데일리안",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차 따라 해외 나간 협력사 자금난 던다…4000억 금융 지원 - 서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XX3J3ZmNXcmJGNmY2TEFWQlNOS0NwZjZYdm9zZjlfN3A2Ni0zeHBESWxKOENoUTVrdENjdXZtWUN6N2pVTXBzbERjSGxaQWpQM2fSAVNBVV95cUxPaFdOVFh0V1l4UTUxa3pHMFZGZVl6WEZabk5LZFhmSlhGeFNPbVMwTm9PVFdsRlY5c1Z2Z0VVZU1xajh5WkFJdTVnNk1ob2d1Qi1rTQ?oc=5",
+          "source": "서울경제",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "자동차 협력사 해외 자금난 덜어준다…4000억원 금융지원 - 에너지신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KRFFYa19tTmtISmJfcTkyMVNvNXVPaVVjNDIxLV9hVHJPQVlrenNnUHdXVWwyMF9zSkU2LWpCWXUtVGtVMXlYakJ2MXRiVXJBZkdMZVM5MWhxXzM0NTJBaDlLN1lvby1FWHdBX3ZYdng?oc=5",
+          "source": "에너지신문",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "외화대출에도 상생금융 첫 적용⋯車협력사 현지자금 4000억 지원 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzT0FrM1BsaERteEQyNld3WFhsaWozRTg0bUt4dzUwZS1yNjdCWU1rMHAza0JrdVFxYnhKZEpOa2xYcHQ0ZjdfQ0RWcDJJVnZtVVA1Yg?oc=5",
+          "source": "이투데이",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "현대차·기아와 무역보험공사가 협력해 해외에 진출한 자동차 부품 협력사를 대상으로 4,000억 원 규모의 금융 지원을 실시한다. 이번 지원은 상생금융 프로그램의 일환으로, 해외 현지 법인의 자금난 해소를 위해 외화대출을 포함한 우대 보험 상품을 제공한다.",
+      "impact": "해외 진출 협력사의 자금 안정화는 글로벌 생산 거점의 공급망 유지에 긍정적이나, 직접적인 CKD 물량이나 포장 인프라 변화와는 무관함. 협력사의 현지 운영 안정성이 현대차그룹의 해외 생산 효율성에 미치는 영향을 모니터링할 필요가 있음.",
+      "importance": "보통",
+      "detail": {
+        "background": "해외 진출 자동차 부품 협력사들의 고금리 및 자금 조달 어려움을 해소하기 위한 민관 협력 금융 지원책.",
+        "key_points": [
+          "4,000억 원 규모의 무역보험 및 외화대출 지원",
+          "현대차·기아 협력사 해외 법인 대상",
+          "상생금융 프로그램 최초로 외화대출 적용"
+        ],
+        "what_to_watch": "실제 협력사들의 자금 조달 신청 규모 및 현지 생산 안정화 효과.",
+        "fact_check": "원문 발췌 없음, RSS 제목 기반 작성."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "b40df4700edb4c6e",
+      "image_url": "",
+      "persistent_event_id": "243bf004db0743bc"
+    },
+    {
+      "id": "ef651a3a8d2633",
+      "title": "Indian auto component exporters may face further US tariffs amid excess capacity probe: ACMA - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUmZfakNKRDZ5azF3UXhaVGo5WGhPYzQzUV9Fb0hTdy1XTkUxR21sdi1YbHVfQXhBX0tsaG5ibW4xWEN3QW56TFlPMFNmMHdrVEIxVzNFZGt0cEdDcUVVQWlSeDBYRW5FM0RnakFMWUdOVUc3S2VXREFGZ2M1MXVVZnVHcmI1QVptaHpjejRiNFQ2SUVhS1MwVk1VTHRkRTFoYzJFVlk3QkJZMWRYQnFRU0U0T09IOWhYaXVZWHhER1poT05ZM0VWNXpfUTdvOFlvV09pR3JfNXRzQ3IwSTNfTGJTNkNCdk00UTdwQmhWR19qWEl1U3ExbEszekF6UdIBgwJBVV95cUxOQUc5a0U2aFhJNVhNMU1EVVJ6ZGVfRGNSamVraDg0bzVmM1JhRGNDcWd1aWM0aE9QVFY0REF4OE9DV2psZ3ZzYXJORG43YnZ5ZTAyQV9IS01IeVU3Z2tRdDgzaU1KRVB2d3JvazFQazhEeXh3WUlGWjBUVWxKc3ZadXdDTUVwMWtfbm9fanc4RmU0dVRpSXJKNWxCRlVrdllGX0NmT2UxeUFHVXE5MHRUY0dtOWJ1US1MYmk2WkptTFNxZXR0ZUZwcVl6Rk1hdmpFWG9PREFQR0o4bTVsSnB5aGtOaXQ2bWRhdDdKTV9xS1h5S3hvdUxwbjRXa1FjU1FJaE9r?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-17T00:03:50+09:00",
+      "category": "CKD·물류",
+      "description": "Indian auto component exporters may face further US tariffs amid excess capacity probe: ACMA The Economic Times",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n005",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "인도 자동차 부품 수출업체들이 미국의 과잉 생산 조사 및 추가 관세 부과 가능성으로 인해 수출 타격 우려에 직면했습니다. 인도 자동차부품제조협회(ACMA)는 이에 대한 대응책을 고심하고 있습니다.",
+      "impact": "인도발 자동차 부품의 대미 수출 환경이 악화될 경우, 인도 내 생산 거점을 둔 글로벌 완성차 업체의 공급망 전략에 변화가 생길 수 있습니다. 관세 부과 여부가 인도 현지 부품 생태계에 미칠 영향을 주시해야 합니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "미국의 글로벌 공급망 과잉 생산 조사 및 보호무역주의 강화",
+        "key_points": [
+          "인도 자동차 부품업계 대미 추가 관세 우려",
+          "미국의 과잉 생산 조사 본격화"
+        ],
+        "what_to_watch": "미국 정부의 실제 관세 부과 여부 및 인도 정부의 대응",
+        "fact_check": "관세 부과 대상 품목 및 구체적인 조사 범위 확인 필요"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "801b05e061c8ee0c",
+      "image_url": "",
+      "persistent_event_id": "08a19726f0d92236"
+    },
+    {
+      "id": "252efeb3c6a241",
+      "title": "韓부품은 되고 완성차는 안된다…현대차 유럽 전기차 70% '역외산' - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpcFhPWkMyaWlYZzJMVUhMamJWYlJmSi10bmtZaWpiSlNPczBLZjlQM3p1WHBoemgzNG1WdE8xNnU3Z2hIUW1ENGRRRnpQcFhBZzlnUm5UNV9FSG1uc29SeHhNNEd4R2txb3pjUNIBckFVX3lxTE55Q21KcGpva05JWUc5WXVNLWFaZFRVV1R1MUxXT08xMENjNkhFMThPNi11QUMyZ0NGcDk1VlhkcEJ6YnhDakRZS3hMYXkwSzBPTzJrWE45YkRHelpPbnc0ZFZ5dEh0ZmNGUzZ1R2ZTMzlUdw?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-16T18:10:00+09:00",
+      "category": "CKD·물류",
+      "description": "韓부품은 되고 완성차는 안된다…현대차 유럽 전기차 70% '역외산' 머니투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n013",
+      "related_articles": [
+        {
+          "title": "한국산 車부품은 인정, 완성차·배터리는 제외…현대모비스·현대차·LG엔솔 희비 - 녹색경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PVDJzd1lmeG1xU3NwSGVmNjVWa3NMLWNWRUdBWHZJOC0wblRuYVZFRVVBTGhuSkVUd1Y3bG41YXJNSnFpa1RmMXlKeUxZNFI4MUM5ajdmd2dCVXlaVXJUYXQ2OE5HSVVo?oc=5",
+          "source": "녹색경제신문",
+          "published": "2026-12-16T11:51:53+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "EU, 한국산 자동차 부품 우대…완성차·배터리 제외 - 스페셜경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kaVhONWQ1dnIxc1hiZkFRRVF1c2xlQ0tpODVnNHFvZzdmSVRjSjBZWEpwdWtOMGhTbV9MSDYweG9YMmI4SFJzamR4RS1mcEM3TEF2SmdoN2tzekVfZDNoWVpMREdLTmNXSEZYRg?oc=5",
+          "source": "스페셜경제",
+          "published": "2026-12-16T10:42:33+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "유럽연합(EU)이 한국산 자동차 부품에 대해서는 우대 정책을 유지하지만, 완성차와 배터리는 제외하는 정책 기조를 보이고 있습니다. 이로 인해 현대차의 유럽 내 전기차 판매 전략에 차질이 예상됩니다.",
+      "impact": "유럽 시장 내 완성차 및 배터리 규제는 현대차의 유럽 현지 생산 전략 및 수출 물량에 직접적인 영향을 미칩니다. 부품은 우대받으나 완성차는 제외되는 상황에서 현지화 전략 재검토가 요구됩니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "EU의 역외산 제품에 대한 통상 규제 및 공급망 정책",
+        "key_points": [
+          "한국산 자동차 부품은 우대 유지",
+          "완성차 및 배터리는 규제 대상 포함",
+          "현대차 유럽 전기차의 높은 역외산 비중 문제"
+        ],
+        "what_to_watch": "EU의 추가적인 통상 규제 발표 및 현대차의 유럽 대응 전략",
+        "fact_check": "규제 적용 범위 및 한국산 완성차에 대한 구체적인 관세율 확인 필요"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "3fd4f3ea56e735b0",
+      "image_url": "",
+      "persistent_event_id": "35ac00b164f1cfc1"
+    },
+    {
+      "id": "54c5b0fe0a3924",
+      "title": "인지컨트롤스, 북미 수주 확대에 생산능력 확충...\"미국 법인 1000만달러 증자\" - 팍스경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkWmtVU2NhYUtnckVtSEppLVJtNllQdEdIOTUtajVEaS02V1k5cXlKXzFKRlo0UjBWQ3R6SWJlRXZqaVh5STY4ZmZvbEQ5SUJSQlhpYUh4SVNFc25CMnZBb1M3WDBjQnM?oc=5",
+      "source": "팍스경제TV",
+      "published": "2026-12-16T08:58:14+09:00",
+      "category": "자동차",
+      "description": "인지컨트롤스, 북미 수주 확대에 생산능력 확충...\"미국 법인 1000만달러 증자\" 팍스경제TV",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch40-n003",
+      "related_articles": [
+        {
+          "title": "인지컨트롤스, 美 앨라배마 법인에 133억원 출자 - 뉴스타운",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HcWhtUHlRWl9zaEwxcWZsRjU5cWdQNWhQSzhwaG5KcVhQRmx6WkJGYXgzNWdpcUhJRUdvT2ZzNDdOdFQ4RlVobWF3QlBYTzA4c1dSTVFJR0VxMUdBYk1aTmFuRmc2aXNEZ1VLN0hn?oc=5",
+          "source": "뉴스타운",
+          "published": "2026-12-16T08:54:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "인지컨트롤스, 美 현지법인 133억원 규모 자본증자 결정 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96Xy1RUnBreFBkdjhuY1hhbTdaa2Jtak1HcXBZR2p1WW81NTFmNkJrUTc0TEFQSnpNanNjdDJiRTRZcm9fU0w5d2lkRnpaOXdQb0ViSDZ5dTl3eFRN?oc=5",
+          "source": "뉴스핌",
+          "published": "2026-12-16T08:35:00+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "인지컨트롤스가 북미 지역 수주 확대에 대응하기 위해 미국 앨라배마 법인에 1,000만 달러(약 133억 원) 규모의 자본 증자를 결정했습니다. 이번 투자는 현지 생산 능력 확충을 위한 것입니다.",
+      "impact": "국내 부품사의 북미 현지 생산 거점 투자는 현대차·기아의 북미 생산 확대와 연계된 공급망 강화 전략으로 해석됩니다. 현지 생산 능력 확충에 따른 부품 공급 물량 변화를 추적할 필요가 있습니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "북미 자동차 시장 내 수주 물량 증가에 따른 생산 거점 강화",
+        "key_points": [
+          "미국 앨라배마 법인 1,000만 달러 증자",
+          "북미 수주 확대에 따른 생산 능력 확충"
+        ],
+        "what_to_watch": "증자 자금의 구체적인 설비 투자 집행 시기",
+        "fact_check": "증자 목적이 신규 라인 증설인지 기존 설비 보강인지 확인 필요"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "b6b2673e452f9827",
+      "image_url": "",
+      "persistent_event_id": "9e51b7d170c1e6c4"
+    },
     {
       "id": "d455106d969d5b",
       "title": "기아, 中 옌청공장 누적 생산 700만대 돌파, 글로벌 수출기지 변신 - 뉴스핌",
@@ -77,6 +336,102 @@
       "integration_signature": "11acad84fc99f2c5",
       "image_url": "",
       "persistent_event_id": "aef5e0da886f1a9f"
+    },
+    {
+      "id": "7db94407e71ba9",
+      "title": "Euro hits 21-month low as upbeat US economic data reinforces hawkish Fed outlook - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSHR5TWNiaFpUSnVaVndaS1dkajBwTzdXSXRoMi1ya0NzTEotMC11bFVGU2ZwNGlDNUgyb05aclppMTdJYncyVFI2ZDBuV3dhMU9vdGc2cURVUzZpSE4yMUlTVkZ6VXBRN0dfcWRkcVRBMFAzTUYwaVZTOEZKVFpndDAxLVpoZUsyTzVfdkFhSFlfLTVVbms2bTZUeFNrU2E1UGFDd1pjb29RVVVqZ1p4NElPdkdVZ3RwZjVCU2lmTmdsTUZYUFJpcktqekZUcUZXejFvbUd5bjBBdVRNXzFR?oc=5",
+      "source": "tmgm.com",
+      "published": "2026-12-16T23:10:18+09:00",
+      "category": "경제·금융",
+      "description": "Euro hits 21-month low as upbeat US economic data reinforces hawkish Fed outlook tmgm.com",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n006",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "미국의 경제 지표가 예상보다 견조하게 나타나면서 연방준비제도의 매파적 기조가 강화되고 있습니다. 이로 인해 유로화 가치가 21개월 만에 최저 수준으로 하락했습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "미국 경제의 회복세가 연준의 금리 인하 속도 조절 가능성을 높이며 달러 강세를 유도하고 있습니다.",
+        "key_points": [
+          "미국 경제 지표 호조로 인한 연준의 매파적 통화정책 전망 강화",
+          "유로화 가치 21개월 만의 최저치 기록",
+          "달러 강세에 따른 주요 통화 약세 현상 심화"
+        ],
+        "what_to_watch": "향후 발표될 미국 고용 및 물가 지표와 이에 따른 연준의 금리 결정 방향성",
+        "fact_check": "원문 발췌가 없는 RSS 기반 정보로, 환율 수치 및 시장 반응은 보도 시점의 시장 상황을 반영함"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "7a8dc3c8bdaa943c",
+      "image_url": "",
+      "persistent_event_id": "96cf77dec0c643a7"
+    },
+    {
+      "id": "6f050a2660424e",
+      "title": "트럼프 대통령과 주요국 정상의 외교적 관계 변화(上)…전통적인 동맹외교에서 정상 간 직접 협상과 거래적 실리외교로 - 시사프리즘",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Mb0xaMWR6Mzk2ZUJzU2ZmOGU3dUdhajJQVmxrMklWcHR1RTFkbUUyYXlBbFV1U3RRNkdGYml3bGZuNkt3SjI5bmtwWVNlQjRhbzVGRmdaMndrbHZRTUM1YWc0aE45WUxj?oc=5",
+      "source": "시사프리즘",
+      "published": "2026-12-16T08:23:00+09:00",
+      "category": "국제·외교",
+      "description": "트럼프 대통령과 주요국 정상의 외교적 관계 변화(上)…전통적인 동맹외교에서 정상 간 직접 협상과 거래적 실리외교로 시사프리즘",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch40-n001",
+      "related_articles": [
+        {
+          "title": "‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Sb09GVXlTeHNkRmFVYTJSa0pVUTRkNWtsalVXLWpJTEg4cGlxaTIyakZjTUJ3c1YybGNQU1FER09qM1NveEE?oc=5",
+          "source": "매일경제",
+          "published": "2026-12-16T10:13:15+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "트럼프의 도랄 선언...우크라이나도 기후위기도 빠진 '선언' - OBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfLWlQUGpfcW5TOHRrbUJqSmNaYUoyRktUMXhPYVhXeDRWTzNkeTdOb053WXFvTWM0NnRtRjdIclNUSnF5OFNXa2gwQkJUUDBJalQ1SXR0TlY1VGVRNWt1SEdQTlA2ZkRJN3c?oc=5",
+          "source": "OBC 뉴스",
+          "published": "2026-12-16T08:09:16+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "‘트럼프의 거래시장’ 된 G20…세계 곳곳서 비판 - OBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jWUpFX0czX0J0ZmJxZDZUYXlsM1JfenZBS0NLQ2lmdm1nVk05SF9DbkptRmFPNGdfaExMTmx1bDhCcFNFdXpSY3BvRVVUQzBZVzVpbHpDWjB4b0RjZHpEdGtvRUU0bHBpRlE?oc=5",
+          "source": "OBC 뉴스",
+          "published": "2026-12-16T08:23:11+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "트럼프 대통령의 외교 정책이 전통적인 동맹 중심에서 정상 간 직접 협상과 거래적 실리 외교로 전환되고 있다는 평가가 나오고 있습니다. 최근 G20 정상회의 등에서 나타난 이러한 변화는 다자간 합의 도출의 어려움과 국제적 비판을 동시에 야기하고 있습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "트럼프 행정부의 외교 기조가 다자주의에서 양자 간 거래 중심으로 이동하며 국제 사회의 기존 질서와 충돌하고 있습니다.",
+        "key_points": [
+          "전통적 동맹 외교에서 거래적 실리 외교로의 전환",
+          "G20 정상회의에서 만장일치 외교의 붕괴 및 비판 제기",
+          "우크라이나 문제 및 기후 위기 등이 배제된 '도랄 선언'에 대한 국제적 우려"
+        ],
+        "what_to_watch": "미국의 외교 정책 변화가 향후 글로벌 통상 규제 및 관세 정책에 미칠 영향",
+        "fact_check": "정치적 평가가 포함된 보도이므로 특정 주장의 사실 여부보다는 외교적 기조 변화의 흐름으로 파악함"
+      },
+      "new_information": "",
+      "source_comparison": "시사프리즘은 외교적 관계 변화의 구조적 측면을, 매일경제와 OBC 뉴스는 G20 회의에서의 구체적인 비판 사례와 '도랄 선언'의 한계를 중심으로 보도함.",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "9b966cd7c9f70d0b",
+      "image_url": "",
+      "persistent_event_id": "9874c8247afc33c9"
     },
     {
       "id": "2d5653bc7ecc56",

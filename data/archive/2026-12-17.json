@@ -100,7 +100,32 @@
       "priority_markets": [
         "인도"
       ],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n005",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "인도 자동차 부품 수출업체들이 미국의 과잉 생산 조사 및 추가 관세 부과 가능성으로 인해 수출 타격 우려에 직면했습니다. 인도 자동차부품제조협회(ACMA)는 이에 대한 대응책을 고심하고 있습니다.",
+      "impact": "인도발 자동차 부품의 대미 수출 환경이 악화될 경우, 인도 내 생산 거점을 둔 글로벌 완성차 업체의 공급망 전략에 변화가 생길 수 있습니다. 관세 부과 여부가 인도 현지 부품 생태계에 미칠 영향을 주시해야 합니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "미국의 글로벌 공급망 과잉 생산 조사 및 보호무역주의 강화",
+        "key_points": [
+          "인도 자동차 부품업계 대미 추가 관세 우려",
+          "미국의 과잉 생산 조사 본격화"
+        ],
+        "what_to_watch": "미국 정부의 실제 관세 부과 여부 및 인도 정부의 대응",
+        "fact_check": "관세 부과 대상 품목 및 구체적인 조사 범위 확인 필요"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "801b05e061c8ee0c",
+      "image_url": "",
+      "persistent_event_id": "08a19726f0d92236"
     },
     {
       "id": "a5f8cd999d49e6",
@@ -122,7 +147,33 @@
       "category": "경제·금융",
       "description": "Euro hits 21-month low as upbeat US economic data reinforces hawkish Fed outlook tmgm.com",
       "priority_markets": [],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n006",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "미국의 경제 지표가 예상보다 견조하게 나타나면서 연방준비제도의 매파적 기조가 강화되고 있습니다. 이로 인해 유로화 가치가 21개월 만에 최저 수준으로 하락했습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "미국 경제의 회복세가 연준의 금리 인하 속도 조절 가능성을 높이며 달러 강세를 유도하고 있습니다.",
+        "key_points": [
+          "미국 경제 지표 호조로 인한 연준의 매파적 통화정책 전망 강화",
+          "유로화 가치 21개월 만의 최저치 기록",
+          "달러 강세에 따른 주요 통화 약세 현상 심화"
+        ],
+        "what_to_watch": "향후 발표될 미국 고용 및 물가 지표와 이에 따른 연준의 금리 결정 방향성",
+        "fact_check": "원문 발췌가 없는 RSS 기반 정보로, 환율 수치 및 시장 반응은 보도 시점의 시장 상황을 반영함"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "7a8dc3c8bdaa943c",
+      "image_url": "",
+      "persistent_event_id": "96cf77dec0c643a7"
     },
     {
       "id": "d6a66676ba8be0",
@@ -366,7 +417,48 @@
       "category": "CKD·물류",
       "description": "韓부품은 되고 완성차는 안된다…현대차 유럽 전기차 70% '역외산' 머니투데이",
       "priority_markets": [],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n013",
+      "related_articles": [
+        {
+          "title": "한국산 車부품은 인정, 완성차·배터리는 제외…현대모비스·현대차·LG엔솔 희비 - 녹색경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PVDJzd1lmeG1xU3NwSGVmNjVWa3NMLWNWRUdBWHZJOC0wblRuYVZFRVVBTGhuSkVUd1Y3bG41YXJNSnFpa1RmMXlKeUxZNFI4MUM5ajdmd2dCVXlaVXJUYXQ2OE5HSVVo?oc=5",
+          "source": "녹색경제신문",
+          "published": "2026-12-16T11:51:53+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "EU, 한국산 자동차 부품 우대…완성차·배터리 제외 - 스페셜경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kaVhONWQ1dnIxc1hiZkFRRVF1c2xlQ0tpODVnNHFvZzdmSVRjSjBZWEpwdWtOMGhTbV9MSDYweG9YMmI4SFJzamR4RS1mcEM3TEF2SmdoN2tzekVfZDNoWVpMREdLTmNXSEZYRg?oc=5",
+          "source": "스페셜경제",
+          "published": "2026-12-16T10:42:33+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "유럽연합(EU)이 한국산 자동차 부품에 대해서는 우대 정책을 유지하지만, 완성차와 배터리는 제외하는 정책 기조를 보이고 있습니다. 이로 인해 현대차의 유럽 내 전기차 판매 전략에 차질이 예상됩니다.",
+      "impact": "유럽 시장 내 완성차 및 배터리 규제는 현대차의 유럽 현지 생산 전략 및 수출 물량에 직접적인 영향을 미칩니다. 부품은 우대받으나 완성차는 제외되는 상황에서 현지화 전략 재검토가 요구됩니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "EU의 역외산 제품에 대한 통상 규제 및 공급망 정책",
+        "key_points": [
+          "한국산 자동차 부품은 우대 유지",
+          "완성차 및 배터리는 규제 대상 포함",
+          "현대차 유럽 전기차의 높은 역외산 비중 문제"
+        ],
+        "what_to_watch": "EU의 추가적인 통상 규제 발표 및 현대차의 유럽 대응 전략",
+        "fact_check": "규제 적용 범위 및 한국산 완성차에 대한 구체적인 관세율 확인 필요"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "3fd4f3ea56e735b0",
+      "image_url": "",
+      "persistent_event_id": "35ac00b164f1cfc1"
     },
     {
       "id": "3efbfd0b929775",
@@ -509,7 +601,32 @@
       "category": "스크랩 추적",
       "description": "지프·램 재고 6개월치 쌓였다...스텔란티스, 북미 공장 9곳 가동 중단 생생비즈플러스",
       "priority_markets": [],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n015",
+      "related_articles": [],
+      "content_status": "rss_only",
+      "summary": "스텔란티스가 북미 지역의 지프 및 램 브랜드 재고가 6개월치까지 쌓임에 따라 북미 공장 9곳의 가동을 일시 중단했습니다. 재고 조정 및 수익성 개선을 위한 조치로 풀이됩니다.",
+      "impact": "북미 완성차 업체의 재고 누적에 따른 가동 중단은 현지 부품 공급망 및 물류 흐름에 일시적인 영향을 줄 수 있습니다. 향후 해당 공장의 가동 재개 시점과 생산량 조정 여부를 모니터링할 필요가 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "북미 자동차 시장의 수요 둔화와 재고 관리 이슈",
+        "key_points": [
+          "지프·램 브랜드 재고 6개월치 도달",
+          "북미 공장 9곳 가동 중단 결정"
+        ],
+        "what_to_watch": "스텔란티스의 향후 생산 재개 일정 및 북미 시장 수요 회복 여부",
+        "fact_check": "공장 가동 중단이 일시적인지 혹은 장기적인 생산 축소로 이어질지 확인 필요"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "0424e66826a62317",
+      "image_url": "",
+      "persistent_event_id": "2a5a7859e5567647"
     },
     {
       "id": "faeaf97867d327",
@@ -1263,7 +1380,47 @@
       "priority_markets": [
         "미국"
       ],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch40-n003",
+      "related_articles": [
+        {
+          "title": "인지컨트롤스, 美 앨라배마 법인에 133억원 출자 - 뉴스타운",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HcWhtUHlRWl9zaEwxcWZsRjU5cWdQNWhQSzhwaG5KcVhQRmx6WkJGYXgzNWdpcUhJRUdvT2ZzNDdOdFQ4RlVobWF3QlBYTzA4c1dSTVFJR0VxMUdBYk1aTmFuRmc2aXNEZ1VLN0hn?oc=5",
+          "source": "뉴스타운",
+          "published": "2026-12-16T08:54:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "인지컨트롤스, 美 현지법인 133억원 규모 자본증자 결정 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96Xy1RUnBreFBkdjhuY1hhbTdaa2Jtak1HcXBZR2p1WW81NTFmNkJrUTc0TEFQSnpNanNjdDJiRTRZcm9fU0w5d2lkRnpaOXdQb0ViSDZ5dTl3eFRN?oc=5",
+          "source": "뉴스핌",
+          "published": "2026-12-16T08:35:00+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "인지컨트롤스가 북미 지역 수주 확대에 대응하기 위해 미국 앨라배마 법인에 1,000만 달러(약 133억 원) 규모의 자본 증자를 결정했습니다. 이번 투자는 현지 생산 능력 확충을 위한 것입니다.",
+      "impact": "국내 부품사의 북미 현지 생산 거점 투자는 현대차·기아의 북미 생산 확대와 연계된 공급망 강화 전략으로 해석됩니다. 현지 생산 능력 확충에 따른 부품 공급 물량 변화를 추적할 필요가 있습니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "북미 자동차 시장 내 수주 물량 증가에 따른 생산 거점 강화",
+        "key_points": [
+          "미국 앨라배마 법인 1,000만 달러 증자",
+          "북미 수주 확대에 따른 생산 능력 확충"
+        ],
+        "what_to_watch": "증자 자금의 구체적인 설비 투자 집행 시기",
+        "fact_check": "증자 목적이 신규 라인 증설인지 기존 설비 보강인지 확인 필요"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "b6b2673e452f9827",
+      "image_url": "",
+      "persistent_event_id": "9e51b7d170c1e6c4"
     },
     {
       "id": "7efdf5d9d377d8",
@@ -1342,7 +1499,55 @@
       "category": "국제·외교",
       "description": "트럼프 대통령과 주요국 정상의 외교적 관계 변화(上)…전통적인 동맹외교에서 정상 간 직접 협상과 거래적 실리외교로 시사프리즘",
       "priority_markets": [],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch40-n001",
+      "related_articles": [
+        {
+          "title": "‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Sb09GVXlTeHNkRmFVYTJSa0pVUTRkNWtsalVXLWpJTEg4cGlxaTIyakZjTUJ3c1YybGNQU1FER09qM1NveEE?oc=5",
+          "source": "매일경제",
+          "published": "2026-12-16T10:13:15+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "트럼프의 도랄 선언...우크라이나도 기후위기도 빠진 '선언' - OBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfLWlQUGpfcW5TOHRrbUJqSmNaYUoyRktUMXhPYVhXeDRWTzNkeTdOb053WXFvTWM0NnRtRjdIclNUSnF5OFNXa2gwQkJUUDBJalQ1SXR0TlY1VGVRNWt1SEdQTlA2ZkRJN3c?oc=5",
+          "source": "OBC 뉴스",
+          "published": "2026-12-16T08:09:16+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "‘트럼프의 거래시장’ 된 G20…세계 곳곳서 비판 - OBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jWUpFX0czX0J0ZmJxZDZUYXlsM1JfenZBS0NLQ2lmdm1nVk05SF9DbkptRmFPNGdfaExMTmx1bDhCcFNFdXpSY3BvRVVUQzBZVzVpbHpDWjB4b0RjZHpEdGtvRUU0bHBpRlE?oc=5",
+          "source": "OBC 뉴스",
+          "published": "2026-12-16T08:23:11+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "트럼프 대통령의 외교 정책이 전통적인 동맹 중심에서 정상 간 직접 협상과 거래적 실리 외교로 전환되고 있다는 평가가 나오고 있습니다. 최근 G20 정상회의 등에서 나타난 이러한 변화는 다자간 합의 도출의 어려움과 국제적 비판을 동시에 야기하고 있습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "트럼프 행정부의 외교 기조가 다자주의에서 양자 간 거래 중심으로 이동하며 국제 사회의 기존 질서와 충돌하고 있습니다.",
+        "key_points": [
+          "전통적 동맹 외교에서 거래적 실리 외교로의 전환",
+          "G20 정상회의에서 만장일치 외교의 붕괴 및 비판 제기",
+          "우크라이나 문제 및 기후 위기 등이 배제된 '도랄 선언'에 대한 국제적 우려"
+        ],
+        "what_to_watch": "미국의 외교 정책 변화가 향후 글로벌 통상 규제 및 관세 정책에 미칠 영향",
+        "fact_check": "정치적 평가가 포함된 보도이므로 특정 주장의 사실 여부보다는 외교적 기조 변화의 흐름으로 파악함"
+      },
+      "new_information": "",
+      "source_comparison": "시사프리즘은 외교적 관계 변화의 구조적 측면을, 매일경제와 OBC 뉴스는 G20 회의에서의 구체적인 비판 사례와 '도랄 선언'의 한계를 중심으로 보도함.",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "9b966cd7c9f70d0b",
+      "image_url": "",
+      "persistent_event_id": "9874c8247afc33c9"
     },
     {
       "id": "ac1baf43411b53",
@@ -2321,6 +2526,894 @@
       "published": "2026-12-15T07:00:00+09:00",
       "category": "정치·정책",
       "description": "\"역대 최고령 국회에서 다 '꼰대' 같은 소리만\"…60년 전 생각에 갇힌 한국 정치 스브스프리미엄",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "67824871c76393",
+      "title": "한화비전, 글로벌 ESG 평가 '에코바디스' 골드 등급 획득…상위 5% 도약 - 뉴스워치",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VYm1PaHZGZU5Xa0xuTG4ycmVpRnlzUWF3OUZiM0x2eC11YWU1cEFHS3piOFJ5dk8yUlJJYldxdzJfc0JvWFNVS2tLcVRPblVwdW1JRjM2N2NGNkpXc1FPQWNhNEtSc3B2?oc=5",
+      "source": "뉴스워치",
+      "published": "2026-12-17T11:46:27+09:00",
+      "category": "스크랩 추적",
+      "description": "한화비전, 글로벌 ESG 평가 '에코바디스' 골드 등급 획득…상위 5% 도약 뉴스워치",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9d87ce4467ab75",
+      "title": "현대차그룹, 기술·품질 인재 집중 발탁…미래 신사업 강화 - 톱데일리",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qd0JMNXFEZEpjN3h4ZUVtY0Zfb25MZ1k2VjJJSHl2YWZqWmNIb1JZWXcyQlduT3BzakJRcDFBdnFxVXFHakpMYWNNWDZaZllo?oc=5",
+      "source": "톱데일리",
+      "published": "2026-12-17T11:31:00+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 기술·품질 인재 집중 발탁…미래 신사업 강화 톱데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6fd1d37a5827a7",
+      "title": "천주교정의평화연대, 이재명 정부를 비판하는 일부 정치세력과 논객들을 향해 책임 있는 정치적 행보를 촉구 - 정경시사 FOCUS",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wRVVoRXlzTXU0Rnk4c3hXdEFkRG80RHc3U1VIUEUySEtZWURJYlNMN2o3Qkx5MU9PTHU3R2xkRi1Ld3V4UWRnVWJGc2daWUZHWWkzeGFySVROTVptYnJBbnRKaXBBV1lQ?oc=5",
+      "source": "정경시사 FOCUS",
+      "published": "2026-12-17T11:24:29+09:00",
+      "category": "정치·정책",
+      "description": "천주교정의평화연대, 이재명 정부를 비판하는 일부 정치세력과 논객들을 향해 책임 있는 정치적 행보를 촉구 정경시사 FOCUS",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b8a8be2b5bbdd1",
+      "title": "현대차그룹, 정기 임원인사 232명…기술 경쟁력·미래사업 강화 - 시사포커스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VNWJnUS1DLWR6WmpLRnRDMEx4bmpYNzJBQnZqMzlFYzRSUWxiUWxkZ3FJMV9DTVF4dDR3SFlWazduNk5EQ3BCSF9WZWZZTW9oT1JNM3NUZGVqUWVkSldhLXBNVHZfZXhta1J1YThxTQ?oc=5",
+      "source": "시사포커스",
+      "published": "2026-12-17T11:23:53+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 정기 임원인사 232명…기술 경쟁력·미래사업 강화 시사포커스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "f4da024c9ee980",
+      "title": "‘경영 안정’ 방점…“본업은 기술·품질, 신사업은 실행력 강화” [현대차그룹, 임원 인사] - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hSGpaMEpHTThaQUVvSVRtLTNGT3BxdVpZa0ZDZFZkblhYRUlucFY5Y3RNS3Qxanl6STBnczN3Q2QtM0c3VTh6YnJuaWRfSUJFS0xKWDZB?oc=5",
+      "source": "헤럴드경제",
+      "published": "2026-12-17T11:21:10+09:00",
+      "category": "자동차",
+      "description": "‘경영 안정’ 방점…“본업은 기술·품질, 신사업은 실행력 강화” [현대차그룹, 임원 인사] 헤럴드경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "7e0008b8433375",
+      "title": "전남경찰청, 서해지방해양경찰청과 수사협력간담회 개최 - 한국시사경제",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rWmZ2TGJ4NGlvb3ZLQ1ZMeGZOQ1MtOXkyMGZseWV0VzdlX2ZQbW9rMzlsVF90NUNIc200eGJ0X09qX3QtTXVkRDRoY3J1Y1Z3ZDEtNkkwWDdNdHVZWDN4RFRiaEQwOW1nSUE?oc=5",
+      "source": "한국시사경제",
+      "published": "2026-12-17T11:11:19+09:00",
+      "category": "국내 주요 사건",
+      "description": "전남경찰청, 서해지방해양경찰청과 수사협력간담회 개최 한국시사경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "0d37582ae58216",
+      "title": "지난달 자동차 수출·내수 동반 감소…생산은 증가세 유지 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RTHNmWjJpZlNsYUZRb2NFcmhicEdKZm1uNFF4bnR6UXBQX1VJNnI1N1NiRFc5TlpPemdxU0RHYkU5aDZvZURXeG1kS21zR0p4eENabXBVWVpRU3hvMWdr?oc=5",
+      "source": "뉴스1",
+      "published": "2026-12-17T11:08:26+09:00",
+      "category": "자동차",
+      "description": "지난달 자동차 수출·내수 동반 감소…생산은 증가세 유지 뉴스1",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "cc3e3a89b49747",
+      "title": "Kolon Industries Showcases Eco-Friendly High-Performance Materials at U.S., China, Germany Expos - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYUgxQUh1bFVfamlTMWtHdEQ1Vi1jeVF6VnRXakstNjVhTEVvMFRXcEQ3N0NSTDFJX1BVME5NWVIxbHFDVUxBWmZOWDhYZnR4cTJGOUpXRnlLVjJlQ2V1SXJVVHVHUGNnb1JBTS1mcTVYdXo2dlRvZ05Ub0VWOXd1bEw0dlRGblpVYXFiOUw5bDFpRjZmT1NwbXliczRycGFf?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-17T11:07:57+09:00",
+      "category": "전동화",
+      "description": "Kolon Industries Showcases Eco-Friendly High-Performance Materials at U.S., China, Germany Expos Seoul Economic Daily",
+      "priority_markets": [
+        "미국"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4b2e823f483abc",
+      "title": "[오늘 증시 전망] 반도체가 되살린 5,039선…'금리 슈퍼위크'와 마이크론이 방향 가른다 - 톱뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Zm9EOHhoZFNjVUQyci1sNjBDeWVtLVFMb1JJTTJ0ZjkyUl8yWThBQ1YtbXpvQXBwZkRoMlpLbWJuLUxxQnh3ZkY5a2QwMXVKazdYNEtTdkNTUDlyRHl5LW5VWmxSRVR0ekxaQ3N2UQ?oc=5",
+      "source": "톱뉴스",
+      "published": "2026-12-17T11:05:00+09:00",
+      "category": "경제·금융",
+      "description": "[오늘 증시 전망] 반도체가 되살린 5,039선…'금리 슈퍼위크'와 마이크론이 방향 가른다 톱뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "d3dbcba9235c99",
+      "title": "11월 자동차수출 2.8% 감소…친환경차 23% 증가 '버팀목' - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTWWJPQWMydkJ4ZnV0a3hrcDBJckxoZ3VDWDFLeDg5UWR6SnRvdHBfSTBTRjZoMHVxNi1pdFcwVmtNOVVVS3RPN1p6a3ZvdU5fTU5jUzlJZ1VRYjBR?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "자동차",
+      "description": "11월 자동차수출 2.8% 감소…친환경차 23% 증가 '버팀목' 뉴스핌",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b8015f96cb3db6",
+      "title": "車수출 2.8% 줄었지만…친환경차는 11개월 만에 작년 실적 추월 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LS3YyV0hrczRsZW01RUc2WlBscHVObXR3eEdQNFlfUGJlVzVFdkJWRklSdnFDamdORHlVck5FWTJOMW56dEF4aWdkeGl2aFZpdEY4eFZVeDFLd1NNc0pDaQ?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "자동차",
+      "description": "車수출 2.8% 줄었지만…친환경차는 11개월 만에 작년 실적 추월 뉴시스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "185b168872c4fd",
+      "title": "자동차 수출액 2.8% 줄었지만 친환경차는 역대급 선전…11개월 만에 작년 실적 추월 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vRkJ4X3BoR09EdW9WUGRVQ091bnJ3cTljNmJWWkRIaERlX25xd2ZsMVZJT0JoVld0OUhuNkFDSHljOG01TVpKUkZNbkNfUFhrd0lZ?oc=5",
+      "source": "데일리안",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "자동차",
+      "description": "자동차 수출액 2.8% 줄었지만 친환경차는 역대급 선전…11개월 만에 작년 실적 추월 데일리안",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "046341a956f1ff",
+      "title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uOEI1T0d6TmpERkNTXzJjU3lmN0F0aE5JQmJyc0FuNURtbnlILTZGZ05MLWVMUHBBMGswRm5iRmUyelhpSElsWUliN0M2U3NFbExhR3pTdVRfWXRtajZuZDFIUlBoMHliRWJ30gFwQVVfeXFMTUVlZ1docWNQLTRNSm5qOXBoM3RScWU1ZExqUTU4N09OeG9qdWg4NkxmN1hjNmFfeDhCcFVBREluOVE0WkotNTloblV4cEhLeTVrdEx4N0xwSlRPQUE5VGJTTFRyZ2FFd1NvamNPZ1lVVA?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "CKD·물류",
+      "description": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 머니투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n002",
+      "related_articles": [
+        {
+          "title": "상생무역금융 외화대출까지 확대…해외 진출 車협력사에 4000억원 지원 - 아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2azBkTG12UDZtc1Zzd3VDRkdfU1ljWWNxelc3MHJXVW5uc1ZxdXNMU1ZJNnNUTzg4ckc3RklZNWpKM1RwQmpKcm5ZMl96SjQ0WUlSN24tMnZzZ9IBWEFVX3lxTE9UVmY0UnhJQnhjXzhWZzRQN3BlOTJ2ZHN1bjdOY0FkX0ZEZDBYZ2Zac2xGZDhZaEFFdDdQSC1IaFhsZl9xcWVteGtIR1JBQndNazhxT1JGSkM?oc=5",
+          "source": "아주경제",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차·기아 협력사 해외법인에 4000억 우대보험…상생금융 첫 외화대출 - 아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4S1ZrNVVvYzZ4SDFaNllUNnpNRDh6d3FuVjdIcVpKc0ZHTkFrSnEyYjBYZG5vcC13eFRibnplVS1SX1BxWHpEaFRfQQ?oc=5",
+          "source": "아이뉴스24",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "상생금융 해외로 뻗는다…자동차 협력사에 현지자금 4000억원 지원 - 데일리안",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNemNKc3dLUUozaXlQUU5LM0lsZVB6T2Z5dk50NklvU0ltY0QwQVMtZ3ZGUW9BMFc1X3ZQX0F6VnR3LWhTNVhjelFLa2tKYi0xOGI5WWVKc1VSUWVRVTZxS1N1ZUVtbXh6TkF2TkFVLU9kOUk5c2c0UHdJcUxQVS1IZVQ2T1FycDkzV283TFEtN19tVVAzcWVoYjdqOU9IVndOMnRuMm1HandWeVhQMUo3VkY5Yl9DLTlXeUNMLXlOSUgyNWxKV1FTendEMTRJT3JHc2h3VTE0U3Brc0lYM1ZCQzF5SnFRU2FqZzFyZmpSZDJzaFRtWGpmcGg0NTFPQm5SbVZJb09QMTdhRWlCN2JmeWxzSExoUVczNUNHRzdPcHZvdw?oc=5",
+          "source": "데일리안",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "현대차 따라 해외 나간 협력사 자금난 던다…4000억 금융 지원 - 서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XX3J3ZmNXcmJGNmY2TEFWQlNOS0NwZjZYdm9zZjlfN3A2Ni0zeHBESWxKOENoUTVrdENjdXZtWUN6N2pVTXBzbERjSGxaQWpQM2fSAVNBVV95cUxPaFdOVFh0V1l4UTUxa3pHMFZGZVl6WEZabk5LZFhmSlhGeFNPbVMwTm9PVFdsRlY5c1Z2Z0VVZU1xajh5WkFJdTVnNk1ob2d1Qi1rTQ?oc=5",
+          "source": "서울경제",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "자동차 협력사 해외 자금난 덜어준다…4000억원 금융지원 - 에너지신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KRFFYa19tTmtISmJfcTkyMVNvNXVPaVVjNDIxLV9hVHJPQVlrenNnUHdXVWwyMF9zSkU2LWpCWXUtVGtVMXlYakJ2MXRiVXJBZkdMZVM5MWhxXzM0NTJBaDlLN1lvby1FWHdBX3ZYdng?oc=5",
+          "source": "에너지신문",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        },
+        {
+          "title": "외화대출에도 상생금융 첫 적용⋯車협력사 현지자금 4000억 지원 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzT0FrM1BsaERteEQyNld3WFhsaWozRTg0bUt4dzUwZS1yNjdCWU1rMHAza0JrdVFxYnhKZEpOa2xYcHQ0ZjdfQ0RWcDJJVnZtVVA1Yg?oc=5",
+          "source": "이투데이",
+          "published": "2026-12-17T11:00:00+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "현대차·기아와 무역보험공사가 협력해 해외에 진출한 자동차 부품 협력사를 대상으로 4,000억 원 규모의 금융 지원을 실시한다. 이번 지원은 상생금융 프로그램의 일환으로, 해외 현지 법인의 자금난 해소를 위해 외화대출을 포함한 우대 보험 상품을 제공한다.",
+      "impact": "해외 진출 협력사의 자금 안정화는 글로벌 생산 거점의 공급망 유지에 긍정적이나, 직접적인 CKD 물량이나 포장 인프라 변화와는 무관함. 협력사의 현지 운영 안정성이 현대차그룹의 해외 생산 효율성에 미치는 영향을 모니터링할 필요가 있음.",
+      "importance": "보통",
+      "detail": {
+        "background": "해외 진출 자동차 부품 협력사들의 고금리 및 자금 조달 어려움을 해소하기 위한 민관 협력 금융 지원책.",
+        "key_points": [
+          "4,000억 원 규모의 무역보험 및 외화대출 지원",
+          "현대차·기아 협력사 해외 법인 대상",
+          "상생금융 프로그램 최초로 외화대출 적용"
+        ],
+        "what_to_watch": "실제 협력사들의 자금 조달 신청 규모 및 현지 생산 안정화 효과.",
+        "fact_check": "원문 발췌 없음, RSS 제목 기반 작성."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "b40df4700edb4c6e",
+      "image_url": "",
+      "persistent_event_id": "243bf004db0743bc"
+    },
+    {
+      "id": "4b40f1421855df",
+      "title": "현대차·기아 협력사 해외법인에 4000억 우대보험…상생금융 첫 외화대출 - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4S1ZrNVVvYzZ4SDFaNllUNnpNRDh6d3FuVjdIcVpKc0ZHTkFrSnEyYjBYZG5vcC13eFRibnplVS1SX1BxWHpEaFRfQQ?oc=5",
+      "source": "아이뉴스24",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "CKD·물류",
+      "description": "현대차·기아 협력사 해외법인에 4000억 우대보험…상생금융 첫 외화대출 아이뉴스24",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "5dc8be2c3cbf88",
+      "title": "현대차 따라 해외 나간 협력사 자금난 던다…4000억 금융 지원 - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XX3J3ZmNXcmJGNmY2TEFWQlNOS0NwZjZYdm9zZjlfN3A2Ni0zeHBESWxKOENoUTVrdENjdXZtWUN6N2pVTXBzbERjSGxaQWpQM2fSAVNBVV95cUxPaFdOVFh0V1l4UTUxa3pHMFZGZVl6WEZabk5LZFhmSlhGeFNPbVMwTm9PVFdsRlY5c1Z2Z0VVZU1xajh5WkFJdTVnNk1ob2d1Qi1rTQ?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "CKD·물류",
+      "description": "현대차 따라 해외 나간 협력사 자금난 던다…4000억 금융 지원 서울경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "16062c5902f35b",
+      "title": "외화대출에도 상생금융 첫 적용⋯車협력사 현지자금 4000억 지원 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzT0FrM1BsaERteEQyNld3WFhsaWozRTg0bUt4dzUwZS1yNjdCWU1rMHAza0JrdVFxYnhKZEpOa2xYcHQ0ZjdfQ0RWcDJJVnZtVVA1Yg?oc=5",
+      "source": "이투데이",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "CKD·물류",
+      "description": "외화대출에도 상생금융 첫 적용⋯車협력사 현지자금 4000억 지원 이투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "5feab33967cce4",
+      "title": "자동차 협력사 해외 자금난 덜어준다…4000억원 금융지원 - 에너지신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KRFFYa19tTmtISmJfcTkyMVNvNXVPaVVjNDIxLV9hVHJPQVlrenNnUHdXVWwyMF9zSkU2LWpCWXUtVGtVMXlYakJ2MXRiVXJBZkdMZVM5MWhxXzM0NTJBaDlLN1lvby1FWHdBX3ZYdng?oc=5",
+      "source": "에너지신문",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "CKD·물류",
+      "description": "자동차 협력사 해외 자금난 덜어준다…4000억원 금융지원 에너지신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4fd83fd39acc3f",
+      "title": "상생무역금융 외화대출까지 확대…해외 진출 車협력사에 4000억원 지원 - 아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2azBkTG12UDZtc1Zzd3VDRkdfU1ljWWNxelc3MHJXVW5uc1ZxdXNMU1ZJNnNUTzg4ckc3RklZNWpKM1RwQmpKcm5ZMl96SjQ0WUlSN24tMnZzZ9IBWEFVX3lxTE9UVmY0UnhJQnhjXzhWZzRQN3BlOTJ2ZHN1bjdOY0FkX0ZEZDBYZ2Zac2xGZDhZaEFFdDdQSC1IaFhsZl9xcWVteGtIR1JBQndNazhxT1JGSkM?oc=5",
+      "source": "아주경제",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "CKD·물류",
+      "description": "상생무역금융 외화대출까지 확대…해외 진출 車협력사에 4000억원 지원 아주경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b796ff28446115",
+      "title": "상생금융 해외로 뻗는다…자동차 협력사에 현지자금 4000억원 지원 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNemNKc3dLUUozaXlQUU5LM0lsZVB6T2Z5dk50NklvU0ltY0QwQVMtZ3ZGUW9BMFc1X3ZQX0F6VnR3LWhTNVhjelFLa2tKYi0xOGI5WWVKc1VSUWVRVTZxS1N1ZUVtbXh6TkF2TkFVLU9kOUk5c2c0UHdJcUxQVS1IZVQ2T1FycDkzV283TFEtN19tVVAzcWVoYjdqOU9IVndOMnRuMm1HandWeVhQMUo3VkY5Yl9DLTlXeUNMLXlOSUgyNWxKV1FTendEMTRJT3JHc2h3VTE0U3Brc0lYM1ZCQzF5SnFRU2FqZzFyZmpSZDJzaFRtWGpmcGg0NTFPQm5SbVZJb09QMTdhRWlCN2JmeWxzSExoUVczNUNHRzdPcHZvdw?oc=5",
+      "source": "데일리안",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "CKD·물류",
+      "description": "상생금융 해외로 뻗는다…자동차 협력사에 현지자금 4000억원 지원 데일리안",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "596c0d570b00e2",
+      "title": "한국 음식에 담긴 역사적 관계들 [글로벌 칼럼] - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XS0tTT3QxWDJCbmVRb1lXaWttRE1yY0I3S28zYWQ0UUlsWTlzMFZJQVJ3RDBwenNfeXRNbFZsVm5Ib05YSU9kWnhOZmVjbXZub2todVk1MDRlREd3NHotNENsWWJ1X1dmMmNrRUd30gFzQVVfeXFMTnVoVE05S0x5NTE1T1F4ZERqVWEzV0s5REZVakFEaEJqYjExdjZSeEdaOEZkUXZfZDEtRXh3alRCbUpSYmVuTks2c3NMNWNvMkF3cXhJVTItNG5wQUV3elhmaGswQ1pUWm9BU1dkUWZ1MGlzTQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "한국 음식에 담긴 역사적 관계들 [글로벌 칼럼] 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8db0bc08f7d8ac",
+      "title": "현대차그룹, 임원 232명 승진·선임...R&D 엔지니어 전진 배치 - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LM1ltOXBId2tGaGZCczlaLVpsX1pNWkFWdWpoWHpTa1kzdkF0eU1fZERIZ0tHQTBGUXd1UHpFWGZJOHR3M2JQSnlIOWNyUy1TblHSAVNBVV95cUxOTVZueFlzdVhDZ05ES3hrT19seERFSWhZVlVGX09iYTdaaEdMQjV6OU5RWE1IM1BzMkNUNnF2em42SEVVUjB6ZTJyWjhwY19oOGRWdw?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-17T10:52:08+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 임원 232명 승진·선임...R&D 엔지니어 전진 배치 서울경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3d615bfcb8c22b",
+      "title": "한준호 행안장관 “시급한 과제 100일 내 해결…문제의 답은 현장에” - 경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uVkVDMEhGcUd3X3cwMDVNcE1MN1E5UjM1b3ZVcTRHa3U5V3pqWmp6VXB3aG5xTFpoOGQtdGlHZklhR2ljZ1VZLVg5RGNJVjdFenE1Zk80UG5sYVk?oc=5",
+      "source": "경기일보",
+      "published": "2026-12-17T10:44:43+09:00",
+      "category": "정치·정책",
+      "description": "한준호 행안장관 “시급한 과제 100일 내 해결…문제의 답은 현장에” 경기일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "758bfa44f37f77",
+      "title": "현대차그룹, 임원 232명 인사…기술·품질 인재 48명 발탁 - PRESS9",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UYWxvcU5fTFNQZWVFOTVXUmwzcUJQVHlqNGZaNnNNeWlHYlRnWEhNalZEUmFZUnVBdHdRcG4xSTV5VFQ1T3dPRkwzQlViYTZUbTNjNWRiaVJwMVFfLWpWRm1HMlFjQQ?oc=5",
+      "source": "PRESS9",
+      "published": "2026-12-17T10:43:21+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 임원 232명 인사…기술·품질 인재 48명 발탁 PRESS9",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3d1c4932b8a051",
+      "title": "현대차그룹, 부사장·전무 승진 13명 늘렸다…R&D·품질 전진 배치 - 더트래커",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZZVNsck1UMk85WEpGWFFCVXY1bjQ4Z1l5UmFKWGNyUGl1V3QtVGdBZ05JbUg0c1drRUJYa2l6YUFJTjN0UlllUDYySVQ2TmVWNDVObVVpRXU?oc=5",
+      "source": "더트래커",
+      "published": "2026-12-17T10:40:00+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 부사장·전무 승진 13명 늘렸다…R&D·품질 전진 배치 더트래커",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "85b4df692416e8",
+      "title": "현대차그룹, 임원 232명 승진·선임⋯연구개발. 생산기술 중용 - 엠투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Mc1ZhLXNCVTdaS25VQUVmazVQNlJKTFNKU1hjMWk3YmNnMzNxZTdlcGprWWdXeGpMR3ZZOERCX1RXM3lTbjRtRzUwOGh2MUJTMVFkNms2MlFlVi16akpIdkRGYUZnXzlxTkswUk42NA?oc=5",
+      "source": "엠투데이",
+      "published": "2026-12-17T10:39:18+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 임원 232명 승진·선임⋯연구개발. 생산기술 중용 엠투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "13e6cb13cab096",
+      "title": "현대차그룹, 임원 232명 인사…부사장·전무 승진 확대하고 기술인재 중용 - 서울타임즈뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uQVcxRjc5d2JCOW1fVV9BanhZU2pzWEt1WkhuaFJ2ajdLbEowU0NZdDBFOVN4RkQwLTB2d2RzUWJNN2JpamZaUlJsdl9EeFVWQ0ZDU3JBaXpleHlpaUhhcWZONXlCYTBxck1z?oc=5",
+      "source": "서울타임즈뉴스",
+      "published": "2026-12-17T10:38:43+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 임원 232명 인사…부사장·전무 승진 확대하고 기술인재 중용 서울타임즈뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "60740001784fbb",
+      "title": "BOK Declares Relocation \"Absolutely Impossible,\" Union Warns of Legal Action - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXJYdWZhc0FuTnB6UnBRRkRHZzRuNlNPT2E0RnZFZExNclJaVy1jTkw0SVhMUFlPN1MxNUp1bl9LS0hXYXNXZnlfY0FmN1BRQ3lpcmM0cDdXbGhkMm1OQnp3MjdReHU0NHZiSDlERWFTb012dVR0Ym40aHpfaVpHUHVxbzZod2N0Wms4M2ZWM01PUlpZMzd2ZUtDajEyOXpL?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-17T10:38:33+09:00",
+      "category": "경제·금융",
+      "description": "BOK Declares Relocation \"Absolutely Impossible,\" Union Warns of Legal Action Seoul Economic Daily",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "911dfc65d2ea21",
+      "title": "현대차그룹, 232명 임원 인사···전무 승진자 56% 늘리고 개발·품질 책임자 중용 - 스마트비즈",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jV2ppSmxiSW4tTFg3U0pvd0lFeVFKc1BWM2ZqRVphZkdhSThlTk1VTWRxQV9HOGNOY2FQWGpOS1dYQVpuNXRHNFpKNW5Pam5fdU92LU9EaFA0UU9tYk5SdDFELWpIUlE1V3poLQ?oc=5",
+      "source": "스마트비즈",
+      "published": "2026-12-17T10:36:10+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 232명 임원 인사···전무 승진자 56% 늘리고 개발·품질 책임자 중용 스마트비즈",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8eef84a973d0ee",
+      "title": "현대차그룹, 임원 인사 단행…삼성 출신 AI 전문가 영입 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLU1yQzlnM2VGeGhJTnp4YW15cmhyX2daMGl0Y2NtZnpYMEtiel9RZ24yUDJCZXNKQWhjdjF4ZnQ4TlphY0xuRDEyY3RNOWpweDhyVHhpazhtdw?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-17T10:30:46+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 임원 인사 단행…삼성 출신 AI 전문가 영입 한국경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "036fb7f84ebcdf",
+      "title": "현대차그룹, 2027 임원인사…車 기술 인재 중용·AI 전문가 영입 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSklGUXdSOUZlaVpXYUR6MmVGTWtCWk0zNmxISXkySFVHMmZqZzAzTGZLT0k3Y0swWTdvZkU3ZU1OVEdPVERZVXNfajhvbG5aR2QwZVhzVy1BOExMZXUzOHNEQjhmbnFzeGZLQmpaSEFkZTBRbmNmS0MyZjQwS2plSFB5T3p2NHMzeVc2ZWRpSk1TNnF5WVliV2c1dWIxaXFUMUZ4dUtVdVdiV1JTU0x3NFFGRkJtTVItVTl6TlVaMmJNcDRsVDRWZGloRkRTbWd0RkF6VkdTLWcyWVhuNU5iZDBkZ18zZGRsV2xGNm16ZzY0U1Z0ZnZ3?oc=5",
+      "source": "데일리안",
+      "published": "2026-12-17T10:29:00+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 2027 임원인사…車 기술 인재 중용·AI 전문가 영입 데일리안",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "bc09fe7c2fb486",
+      "title": "[단독] “한쪽만 택하라” 묻자…모두의 AI 87%가 진보답변 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyNnR3ZzVKU1hOWGxPTENCN0MzanAwZUgwRmhaeGdOUVZKcW9OVWloY1Z6eUMtb3VXWmpOMTNIY1p3b20zMkdldEFNWllHVFJVMGd5cXRn?oc=5",
+      "source": "중앙일보",
+      "published": "2026-12-17T10:26:22+09:00",
+      "category": "정치·정책",
+      "description": "[단독] “한쪽만 택하라” 묻자…모두의 AI 87%가 진보답변 중앙일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "08fd9ac63e7b8f",
+      "title": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEejlfeWlGTUQ0ekdyU0FyUTlSTzctRnY5bGh1WXpTbU16UTE2Z2RCRE9FSzRFU2tMMVZ0UTBsTklfTVBwaUJFUkNrbFVZemhYT1duMDNZUlRtc03SAWBBVV95cUxOZ1JFZ19EUVc0VTBOOXBDb2R3SWdxZ2RsVXgzYkxFMkNhYlY5NWhsMFFGaU04cjVDNldRM2JRVUhVNWc0UHhkU0ZRT2c2S0JKVTJrZThuWFlMNTlZcnlldng?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-17T10:25:47+09:00",
+      "category": "정치·정책",
+      "description": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\" 연합뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e1193d63a5738d",
+      "title": "현대차그룹, 부사장·전무 승진 33% 확대...완성차 기술·미래사업에 힘 싣는다 - 중앙이코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15Q19kOXBTbTNTWVRjT0VmYkd0UDc4WVZnQ2JmNVdWMWFjV0VTVWI4bUFEdV9TR2dVRjJFRE52Vmp1QTFLV1NQeE1uWGl2RVdCZk55WmZEalFWNEJXdlcyODJZMXVtaUdKWFZkbnZ1cy1Udw?oc=5",
+      "source": "중앙이코노미뉴스",
+      "published": "2026-12-17T10:22:19+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 부사장·전무 승진 33% 확대...완성차 기술·미래사업에 힘 싣는다 중앙이코노미뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "1dd5bb31f5760c",
+      "title": "기아 셀토스, 마힌드라·타타 제치고 '2027 인도 올해의 차' 수상 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHSjJDeGdncGVMemdRdUtTSzBPTmJOSmRENVpKSDAxTUQ4UWs4Q1E1Z3dVa2F6ZjkxdE94N0UwdFNzbnhoeVVFd3RnWGtrMlhtRl8wWlFjRnlFb2hn?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-17T10:12:00+09:00",
+      "category": "자동차",
+      "description": "기아 셀토스, 마힌드라·타타 제치고 '2027 인도 올해의 차' 수상 뉴스핌",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "ff2d101c0a1a78",
+      "title": "레볼루션 커뮤니케이션즈, 국내 광고제서 본상 3개 수상 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tdmtFWkN3VHdyQVdIeGVpemtJWnZ1dXpuVFVyb1ZlVUc0WW9QR240RjQwYnhLaWJpMTFTc3MwdGhILUF0emREcHozcWJiaUQ4dTF1b3ktSkxoTEt4WFZGRmZLSGtPOFlGTVNZSEFB0gFzQVVfeXFMTTlMRnZlYzU3dl93T1g0WFEyS0ZWRXZPRlhSZ0pvNDMxM3loN0UtbjhiazBmNFJUcHZvQ3hRclpOR29pMldGaHJCdlF4NWJSdkVCLVJrajJ0bGVHZi13RmFQek1xVUJldTQwc3ZlcTl3M0FfWQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-17T10:07:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "레볼루션 커뮤니케이션즈, 국내 광고제서 본상 3개 수상 한국일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "57fe078bc7a645",
+      "title": "기아 셀토스, 인도서 마힌드라·타타 제치고 '올해의 차' 됐다 - 생생비즈플러스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pcmczSGxLYm82VjhFVTRsbGFyNWNBWDJIWGFBMFRuMUlTb0JyXzVBOTBLdzhTSGNvQUtGU0hLaXpGQ2NHVlNVb2gzX3JHQjE4QkpvY1NKUUdZMjM1ZTczS01iNDEzSGNLMmJ4RA?oc=5",
+      "source": "생생비즈플러스",
+      "published": "2026-12-17T09:58:40+09:00",
+      "category": "자동차",
+      "description": "기아 셀토스, 인도서 마힌드라·타타 제치고 '올해의 차' 됐다 생생비즈플러스",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "016a59a91f4fab",
+      "title": "EU Grants Preferential Treatment to Korean Auto Parts, Excludes Vehicles and Batteries - 스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hNDFieUxweWFiZER6eWRnbTJRWGJzUTBUZXB0YjBwMHRrWXctcVZzQnpEYXFLdl9xVURvY1ZWaURxU1BhVUVzRjVCWnkwREg4VjZ5eHRYQVNFMHAxR1BIZEg0U3l6ZndXM3JjTQ?oc=5",
+      "source": "스페셜경제",
+      "published": "2026-12-17T09:45:54+09:00",
+      "category": "자동차",
+      "description": "EU Grants Preferential Treatment to Korean Auto Parts, Excludes Vehicles and Batteries 스페셜경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "e55755f0794404",
+      "title": "기아 셀토스, 마힌드라·타타·닛산 꺾고 '인도 올해의 차' 정상 등극 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hVzJYbWFnYXZwQk9abFJ2LVhQRjBaeVZEVVB2YWdiWGtaRFVfTkoyVnlCdWdXbDJSZnRxS1RpRG5xLWxFaXhJS0JtU1l6MHRQanZ4V2N3YXNWMnFqTVczVHIxWGdLMnBFdTdRNk1HeVJwSDZDUHZEa9IBeEFVX3lxTE1hVzJYbWFnYXZwQk9abFJ2LVhQRjBaeVZEVVB2YWdiWGtaRFVfTkoyVnlCdWdXbDJSZnRxS1RpRG5xLWxFaXhJS0JtU1l6MHRQanZ4V2N3YXNWMnFqTVczVHIxWGdLMnBFdTdRNk1HeVJwSDZDUHZEaw?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-17T09:39:50+09:00",
+      "category": "자동차",
+      "description": "기아 셀토스, 마힌드라·타타·닛산 꺾고 '인도 올해의 차' 정상 등극 뉴시스",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "74747ce0d17915",
+      "title": "유럽선 별 다섯, 인도선 올해의 차…현대차·기아 글로벌 경쟁력 입증 - 아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkWmc5bEp2UzIzcDN5N3NFSDJnU1VLZ2NxNms5MWhOS1JIVlRpMzZGdndfY0liUWtPV1pzamJCNUpwUmp6dDUzajNwcHN1bmV4Z3RKUE9zNElFQdIBWEFVX3lxTE0wMDN1Z2xvZXJ1LU9pSlVHek9vcmg1bnE3cWgtV2p4TVpvdnk0U2Vwbm5Rc2w4dV9HbzN4TGxDUE9Hdkt2YnlUUWVQTjdFVkFtY1Zmc0M3UHc?oc=5",
+      "source": "아주경제",
+      "published": "2026-12-17T09:23:14+09:00",
+      "category": "자동차",
+      "description": "유럽선 별 다섯, 인도선 올해의 차…현대차·기아 글로벌 경쟁력 입증 아주경제",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "0c51077d6d3a53",
+      "title": "내년 자동차 산업 '지역화·수익성·피지컬 AI' 핵심 - PRESS9",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNM05saV9UbWxoc2JuTVJObzhJTjc2ZFZ4X2FITzBqVjZ3QWJxTWZNSFo3alFPaGl0SGpuRTkxYktaX1hoT0J2R3dfQlJjY1l1cXRHWDNkQnhwLThqbUhzR1B6SFNrQQ?oc=5",
+      "source": "PRESS9",
+      "published": "2026-12-17T09:21:14+09:00",
+      "category": "자동차",
+      "description": "내년 자동차 산업 '지역화·수익성·피지컬 AI' 핵심 PRESS9",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "96c9d65b5971aa",
+      "title": "기아 \"디 올 뉴 셀토스, '2027 인도 올해의 차' 수상\"...과제는? - 초이스경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRcU0tNUVUcmpybXo1eGhzZGQ3MmxiZ3dZN1d0YU53bEF0Q19fbUd4QUxxY1AtMHBTcTdVNTd1c2d5YzE1MHVSWjRtLVVxY2tTV0hTZjdDd1c1d3R2ZldHdV9yUlpVREl0YWViWUxtTGw?oc=5",
+      "source": "초이스경제",
+      "published": "2026-12-17T09:18:37+09:00",
+      "category": "자동차",
+      "description": "기아 \"디 올 뉴 셀토스, '2027 인도 올해의 차' 수상\"...과제는? 초이스경제",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "f582053d45d613",
+      "title": "항공우주 분야의 복잡·경량 부품 수요에 힘입어 2035년까지 성장하는 금속 바인더 젯팅 시장 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbllpUVZuRmZfZUlTbG4zaG1ack5HQndfZGl3VjAtQkhmUEJqdWVWbU9jakxuLTJZWFZVcF9qSkUtLXdjZ242MnczU1NnVnU2Y2RwNTczYzRiRlhubUNzblN5M0FvNEhMY3Z4U2xRY1VKR2JCT0czMmJZdXUyZVFrVUc2dksxV1dMbm91VE03c2dRZ0toVFVrb0NEZk5HQkM3TTZoWHd4THBHU2poVU5pT1hydE80WE1iQ01SMUpkWFc5MUpIRkpKOHRQZTBiUjZHcWgtQ2VmdkdXaHc?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-17T09:16:17+09:00",
+      "category": "자동차",
+      "description": "항공우주 분야의 복잡·경량 부품 수요에 힘입어 2035년까지 성장하는 금속 바인더 젯팅 시장 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "f9b604abd868b2",
+      "title": "폴란드 EMP·대만 폭스콘과 전기차 생산 합작투자 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WM080UUhsM1A0aDhVNktVeWE0WDUzZlpYV0U5YnNyMXRpTnJIYl9QOHJoRDRNS1k1Z3RyeVpoeG5TNnFTUWlZc21KaEN1TVloZVE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-17T09:12:36+09:00",
+      "category": "스크랩 추적",
+      "description": "폴란드 EMP·대만 폭스콘과 전기차 생산 합작투자 매일경제 마켓",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "c1f44ce4552013",
+      "title": "대통령 시간의 1/3은 외교안보의 몫이다 - OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE40UXpabVdWZ0Y4N0d5Z1FpenpIcG1uQkJIOW1kMnZnQmNHVzl3Q2ZOTzFsLXNzc3VKcWd3UUtlYVRiS19Rak1RVlVvaGJPRGFoQTV6MzNpVmM1QS1JQ3lNNllHcHUwdnVmZDVCaG1PMThSS29NR2RKNXlJbDRCVlRNbGNRYjJQTmfSAXRBVV95cUxPdldEU2tXakIxaDRLcFVlaEl1U3VRcm1sdFlPbXF4VVlURlRhNUsySVdUSnJ1NEdsSWU4eXlEV1Juam1GT2ZUby1vYzZmc0ExRzItSnZGM3VWZVhIYjJUdE9Yb3JSRUtjWDNvMDkxdmJQczlDdQ?oc=5",
+      "source": "OhmyNews",
+      "published": "2026-12-17T09:02:00+09:00",
+      "category": "정치·정책",
+      "description": "대통령 시간의 1/3은 외교안보의 몫이다 OhmyNews",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "eb7a2c88a3d7ad",
+      "title": "기아 셀토스, 인도 올해의 차 선정…출시 후 12만5000대 판매 - PRESS9",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mVDc0dlNfZV9UOGl5WHRNeV9sOWdxTlhwTWJYeXdxbDRCbkJNd0pzRzFqU1NFR0RHYkdtdEtQcHRMUklhVE9PTWtZaGxZT2d6cmtkRncySXU0cFZLZUYxOWljRUxJUQ?oc=5",
+      "source": "PRESS9",
+      "published": "2026-12-17T08:54:01+09:00",
+      "category": "자동차",
+      "description": "기아 셀토스, 인도 올해의 차 선정…출시 후 12만5000대 판매 PRESS9",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "886010d4a2bf4c",
+      "title": "美 반도체지수 6% 급등에 코스피 반등 기대…외국인 수급이 관건 - 블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XTmNVdUpFYVI4NU92UG4yRkx4R3htd0pMODJGN0pnTFRnSXUyVjI4ZktkXzM3dkFDbFh1MUtCQUNxNmVwSUEwMWNHQzgwb0xO?oc=5",
+      "source": "블루밍비트",
+      "published": "2026-12-17T08:47:44+09:00",
+      "category": "경제·금융",
+      "description": "美 반도체지수 6% 급등에 코스피 반등 기대…외국인 수급이 관건 블루밍비트",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "d0d7765da2e7a5",
+      "title": "인도네시아, 올해 다섯 번째 금리 인상…루피아 급락 방어 총력 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82TDlPSHNnd010bU5qMjFzWVltdjBwNnd4QTdlTGJTcDRkZUU2ODBtWEk5ZXQ2MXAtQk1aZms5SzFkWGtwY2xSZDBReGpzMVdubXdUb0pXejNfQQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-17T08:41:12+09:00",
+      "category": "경제·금융",
+      "description": "인도네시아, 올해 다섯 번째 금리 인상…루피아 급락 방어 총력 한국경제",
+      "priority_markets": [
+        "인도"
+      ],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6cffc0384afc0d",
+      "title": "[뉴시안 선정 2026 국내 10대 뉴스] 계엄 후폭풍부터 AI 대전환까지…격랑에 휩싸인 대한민국 - 뉴시안",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pZ2J1ZjQ5M1VyWElURmdGRFVkWFV3ejQ1LTMtLWVxRUUzWUl4TmpxalJ6bWwtT0R1bXlla2M1b2ZGT1B0aC01bFhmci1FdkVqZ3N1WVdUdmktY0RBbzVJYkluUXNhZVlSWHo5Tw?oc=5",
+      "source": "뉴시안",
+      "published": "2026-12-17T08:32:49+09:00",
+      "category": "국내 주요 사건",
+      "description": "[뉴시안 선정 2026 국내 10대 뉴스] 계엄 후폭풍부터 AI 대전환까지…격랑에 휩싸인 대한민국 뉴시안",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "25f8f32fca83bc",
+      "title": "한준호 행안부 장관, 재난안전 현장 점검 이어…17일 공식 취임식 - 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xdkwtYjRoaE1HcWY1djNxc1F6YXJsRExTaU9BS3VGZVlrbFNYdlIybWo2T3NmdjZKdVQwSHRLT1ZiNmN2NzJuU01sbG52NUVMT3lPdFh6THA1c2JuNmtnWGdhSG1COEtmQnBOQQ?oc=5",
+      "source": "서울뉴스통신",
+      "published": "2026-12-17T08:20:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "한준호 행안부 장관, 재난안전 현장 점검 이어…17일 공식 취임식 서울뉴스통신",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "2cae9702ec5056",
+      "title": "정부, 23일 2차 공공기관 지역이전 계획 발표…한은노조, 국회·민주당사·청와대 앞 시위 - 주간한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PQlB2bHJsTWtsM2tGRENkRUhpOHhDdjJTbkcyU05ObWJadm5yTExrZjFiSkdJNXJ6bVk4NFpzN1p6V1JpbmptXy1uRWxob0FlUUd5a0lzM3I4dHhsWDdVS00yVmdlalU5UXFoa0VkWHrSAXRBVV95cUxPTU9XX05Bbk9IZlRPS0tBYXJZcVBwWWV1WHdOMnBvZG96RFd4TkZRTWhQYXZfenpwbnFkZ1FVNlg1Q2NhZlh2WnUyZW9rVXZFVE1uZzFyWXNuRC1GV1lkejdXMV9Vd0trOFhqLTJzb3pveUUxVA?oc=5",
+      "source": "주간한국",
+      "published": "2026-12-17T08:15:53+09:00",
+      "category": "정치·정책",
+      "description": "정부, 23일 2차 공공기관 지역이전 계획 발표…한은노조, 국회·민주당사·청와대 앞 시위 주간한국",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "cd2a7a93696511",
+      "title": "\"증시 불안에 투자자 발길 잡아라\"…증권업계, 연말 세미나로 고객 잡기 '동분서주' - 청년일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FME9meGNZTnJmRnlTQnR0dHJtWXdNc2dHRnJ3NVlDWk94ck9iZGpBdkVlQXRyNjY4elNoQnBRY3ZMR1NsZ0FoUnplSkZiMFVtTWZqRlJVVkozVHNWWTY1TE1IcHd0SS1fM1E?oc=5",
+      "source": "청년일보",
+      "published": "2026-12-17T08:00:05+09:00",
+      "category": "경제·금융",
+      "description": "\"증시 불안에 투자자 발길 잡아라\"…증권업계, 연말 세미나로 고객 잡기 '동분서주' 청년일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "12a68867110cbe",
+      "title": "정부, 23일 공공기관 2차 지방이전 계획 발표 … 수도권 잔류 최소화·혁신도시 집적 배치 - Queen 이코노미퀸",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CNXQ0dmlzT1llaWdKcVF2dFlVOFZRVGc4SUZ3UWNRTHZ6TkQtelNaZkFFX2swSGkxMDlmV2pJRG5sLXdtcnBBaGROVkc2dlc0ZG0tRzd3YUQtQWdEaFhVOVNKUkxLN1JTX2c?oc=5",
+      "source": "Queen 이코노미퀸",
+      "published": "2026-12-17T07:50:00+09:00",
+      "category": "정치·정책",
+      "description": "정부, 23일 공공기관 2차 지방이전 계획 발표 … 수도권 잔류 최소화·혁신도시 집적 배치 Queen 이코노미퀸",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "c7f43d3a81fb92",
+      "title": "[2026 방산 결산②] 쌓이는 수주잔고… 글로벌 방산기업은 생산 전쟁 중 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11QkFNTVpZTmktZmhHaGdieUxxM3lwaWRraVk2eXc2bEN1Q0dobmtjZk9GY2JnLUF2aGJnSU9pbklPblktSlVOdkozcXUyb1JDdWZ4WDA1bS1KOThRVHc?oc=5",
+      "source": "뉴스투데이",
+      "published": "2026-12-17T07:38:00+09:00",
+      "category": "스크랩 추적",
+      "description": "[2026 방산 결산②] 쌓이는 수주잔고… 글로벌 방산기업은 생산 전쟁 중 뉴스투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "fcb1ac6d57e2c7",
+      "title": "[오늘의 이슈]반도체지수 6%↑ 뉴욕 반등, 환율은 1350원 - 센트럴경제",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lVTdTS0lqYkJNdnBqSkVJMU1QLTA1eV84Ql9mYm5lZFZNUEFhanlxN0psd2EzMVpRUEQ0Wl9XWHhuZnpoREFSaEZSS1ZoZmdXRGp5SXBIUS1Md2xSX0s5UzQwbXVyd9IBakFVX3lxTE5xWm9PcFBVRXJQRXRrb0pWUzhPckE0THhJSGFZUzZoWF9pdV9RSi1aSnEweGliVzROaHFOb3JfbGV1VFU0VkN3a3VoeTNWQWEtY2diWFcxdTJ2M0o5ZDNUWkNwdGZLWEplNXc?oc=5",
+      "source": "센트럴경제",
+      "published": "2026-12-17T07:29:25+09:00",
+      "category": "경제·금융",
+      "description": "[오늘의 이슈]반도체지수 6%↑ 뉴욕 반등, 환율은 1350원 센트럴경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8059ba2fc03094",
+      "title": "글로벌 성장 궤도 오른 오리온…생산 확대 넘어 투자 성과 입증할까 - CEO스코어데일리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10SXM2eTAwb3NIdkg5bTB1dFRkaDZvb3hISjRqVE5USVNoSm5wWGxXbmFxMFVCY1Vvc085Y1RmWWZhV0FPbU96Q0RkSENEYUotWUNnbWpKby1GU0s2Q0s0dmJOcFFXZ1pyZEp3?oc=5",
+      "source": "CEO스코어데일리",
+      "published": "2026-12-17T07:00:00+09:00",
+      "category": "자동차",
+      "description": "글로벌 성장 궤도 오른 오리온…생산 확대 넘어 투자 성과 입증할까 CEO스코어데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6a7d5839c07da8",
+      "title": "Auto Industry to Face Restructuring, Self-Driving Rollout in 2027 - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHZaMFZNakVyWTRPTGE0YVhDWEtCWkJiSWRZVTJQUnJrVlpVbUd0N2lhbWQyYzVPMm5rRUtlSjY3c1NndDlEc2FqZmlmVmJmQnp4WWx6QVUtTE9kekRwbWZZZlVXMWNGZnE0ejg0RHRZR0tvRmFkb1RtTnZYamgzc3lrcmhfVWEzZG9uZmMtQlJrMVN2cmR3TjNwZ3dRVnJwS0NZ?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-17T06:55:13+09:00",
+      "category": "전동화",
+      "description": "Auto Industry to Face Restructuring, Self-Driving Rollout in 2027 Seoul Economic Daily",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "855d13c0949fd0",
+      "title": "WTI '급등' 속..달러 & 美국채금리 '뛰고', 유로·파운드·엔화 '뚝' - 초이스경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyQi1wZzBKNllmNVFfcVJueWp5UFMxaU9jZC1GVGxuS2NQMUkzMFZoWDUzT3RQQ0hxd2VUVmZqdEtnOGtiUld3eU5IZ2RVNjlFOFJ4dXpwYldIS3BuLUw2aE5nTEtDWHV0OGI0SUk5RXjSAXNBVV95cUxNcThKZ292LTliVVQzR3hnMnBmZjYxcXBPMWVfWGV2dEpnQ0tjTWVUbDZheGN2R1RDNFlyeUJaTGdybTVTTFloYzFpaDlfVXpJaFZaWnRqNU80OWpxdTdHNjNUdld3QldVbnNWNWMzbGN0WkhN?oc=5",
+      "source": "초이스경제",
+      "published": "2026-12-17T06:54:46+09:00",
+      "category": "경제·금융",
+      "description": "WTI '급등' 속..달러 & 美국채금리 '뛰고', 유로·파운드·엔화 '뚝' 초이스경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "7d53a01f751496",
+      "title": "'무역휴전' 발표 없는 미중회담…반도체 협력만 강조? [증시전략] - SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJM1JDYmhWenRuZ2RhcWdMT1N2bEFnM3c5Qm5uYVdNMXl3SzBXSXJiOHVZeV9kRkFxQk9HWTE2S242MXNxMDNncVNETkZQYk42T3Nj0gFYQVVfeXFMT2RCTW1OUTFKYm5ic0RuVk43M1d1YWtUcml1MmRvbE9WX0NfY0NuTGxXRW9kVWlDOVJ1SHF1YnQ3aUlkVF8yMlVGTi1pVjhuMnhhbExhQ1dZRw?oc=5",
+      "source": "SBS Biz",
+      "published": "2026-12-17T06:06:00+09:00",
+      "category": "경제·금융",
+      "description": "'무역휴전' 발표 없는 미중회담…반도체 협력만 강조? [증시전략] SBS Biz",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6e7243585e81ca",
+      "title": "'방한객 3000만 명 목표' 2028년으로 앞당긴다··· 지역 관광 인프라, 콘텐츠 대폭 확충 : 네이버 블로그 - Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON0xKNHJqTVRKSGdjU3c0S2ZuMGpzTzFtbEZibGpRTHJqQmZ3LTNUOEszUmRxSTRvZF9jUUx2UTh0bGcwWDM2ajQ4clZYNTk3MXN0aUlVZjRIdnRNOHZKUWl1aklnR2JGbVFDaWRkcXlfRXE5b0xoWTNwaTFRUnpWYUh0bFprdHB4bEw4d2t3?oc=5",
+      "source": "Naver Blog",
+      "published": "2026-12-17T06:00:24+09:00",
+      "category": "정치·정책",
+      "description": "'방한객 3000만 명 목표' 2028년으로 앞당긴다··· 지역 관광 인프라, 콘텐츠 대폭 확충 : 네이버 블로그 Naver Blog",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "38a64718c7ef72",
+      "title": "美 국채 10년물과 2년물 금리 격차 16bp로 최근 2년새 최저…원화 약세 가능성 우려 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qdUlIQV9OTVE3NHFuaURfVUdyQ01XZDR2LXFTdnJORmU0MmhiclFsbl8wX0hlYTFtTzNSQ2lqdGRoZ2F5cTJJblQzRjRCZkQ4dUprRHV6b3BIY05TREN6QjZ4TnA0ZFV6eHV5cENlQQ?oc=5",
+      "source": "전남일보|진일보",
+      "published": "2026-12-17T00:00:00+09:00",
+      "category": "경제·금융",
+      "description": "美 국채 10년물과 2년물 금리 격차 16bp로 최근 2년새 최저…원화 약세 가능성 우려 전남일보|진일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "496ed72683f266",
+      "title": "[데일리 정치 브리핑] (12월 16일) 대통령 지지율 20%대 하락, 탄핵 여론전 격화 속 국정 돌파구 모색 - 미디어피아",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83Z1ZsWGVCTjdodVlRQWhKRm1VNDBfLU13STJobmZwMVVNeUlmd1JxZ2p6cjAzUDh1UXRHem1taTFLZURXWVk1aGpUVGZMaW9GRXRhdVZsTDk4djExQjEwWnozWmc3NnlIVmZxWmlR?oc=5",
+      "source": "미디어피아",
+      "published": "2026-12-16T23:20:53+09:00",
+      "category": "정치·정책",
+      "description": "[데일리 정치 브리핑] (12월 16일) 대통령 지지율 20%대 하락, 탄핵 여론전 격화 속 국정 돌파구 모색 미디어피아",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9f0c92ad1fe80c",
+      "title": "주담대 금리 7% 뚫을까? 2년 11개월 만에 최고치 찍은 코픽스 - 네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sZ3diQ1hkcVlTR014S04zd1NNX1NBQ0M1UHB6ZVAwUVZtb19veTVMWjZvWmczck9lbGlqdExncDBnY0pxNmJVMWcxYVBqUnVGa2RkOHJOU1U?oc=5",
+      "source": "네이버페이 머니스토리",
+      "published": "2026-12-16T18:09:27+09:00",
+      "category": "경제·금융",
+      "description": "주담대 금리 7% 뚫을까? 2년 11개월 만에 최고치 찍은 코픽스 네이버페이 머니스토리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "aa80c46d457700",
+      "title": "'한국 축구 사령탑' 모레노 감독 입국…18일 취임 기자회견 준비 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TWkpkSG5EWEtTTjYwY1Mzc1JJQzNKZkJZVElEZGpJTVRFTkJsRy01WUxOMjRDclBtcEkzUWJ1eTZVaDhKNkdYdGtKaDBPYUpwQWR1SFF5MzdnUmUxUDZGdDByZHp3d0FIdm12TUlENnpmdw?oc=5",
+      "source": "톱스타뉴스",
+      "published": "2026-12-16T16:02:36+09:00",
+      "category": "국내 주요 사건",
+      "description": "'한국 축구 사령탑' 모레노 감독 입국…18일 취임 기자회견 준비 톱스타뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "738bfe177a88f7",
+      "title": "[송년특집] 오중기 더불어민주당 경북도당 위원장 특별 인터뷰 - 영남경제",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wTUY5QWQ0NWl5ZDVyYTA4ZklMTGNEMlpuN3ZQTEt4X1p5SjE3WENRRUZzYllLTFdEd193MU5kQmZKbkwzNWdpWGt1MUswNkRvR2x1bUR5elNEanZwckU2ZWJscFRNYnc?oc=5",
+      "source": "영남경제",
+      "published": "2026-12-16T15:19:24+09:00",
+      "category": "정치·정책",
+      "description": "[송년특집] 오중기 더불어민주당 경북도당 위원장 특별 인터뷰 영남경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "da626af2928616",
+      "title": "한국은행 노조, \"정부가 중앙은행 강제 지방 이전 시도...해외 어느 나라도 전례가 없어\" 비판 - 비욘드포스트",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sU0dfZ3hMSEFkZF95LTRmTjE3N2N4N1lEaDNrN1FVdkFodktNc0N2N2lxRU9yZUJvTndpRXdZQmdjUl9vRFZCLTlGRmFTbWdoSUY4QzYwM05ocHFqWWVnZVNFcVRHT050ZTNMRW9ranpURDJQSEh5LTBNcUM?oc=5",
+      "source": "비욘드포스트",
+      "published": "2026-12-16T14:48:48+09:00",
+      "category": "정치·정책",
+      "description": "한국은행 노조, \"정부가 중앙은행 강제 지방 이전 시도...해외 어느 나라도 전례가 없어\" 비판 비욘드포스트",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "de384c23b320f6",
+      "title": "[단독] 시민단체, 금감원 전·현직 원장 감찰 고발…\"한국자산신탁 사기 증거 확보하고도 검사 회피\" - 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNelluR1AwRm9zZU81MS1zU3VoRGpxcmFFa1JlbnNxNVNodTJMb2pjc3pfajJRZkw4eGJhVXRnZEtIT2NvUGZFRlhZZ3k2NXE5Wk1EaGkzRDRiT3hmS2ppVHZraDZ5NGNrb1M5YXRLM0ROYWw2Z0otS1ZoX1p5cE9HUGtsR0V2VEoxZWZlRGN0LVUxclJJTzBpLTRvenVOc1luS0FXdElHTWtFampsXzkwd3pBMA?oc=5",
+      "source": "서울뉴스통신",
+      "published": "2026-12-16T11:55:53+09:00",
+      "category": "국내 주요 사건",
+      "description": "[단독] 시민단체, 금감원 전·현직 원장 감찰 고발…\"한국자산신탁 사기 증거 확보하고도 검사 회피\" 서울뉴스통신",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3df872332c79b5",
+      "title": "‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Sb09GVXlTeHNkRmFVYTJSa0pVUTRkNWtsalVXLWpJTEg4cGlxaTIyakZjTUJ3c1YybGNQU1FER09qM1NveEE?oc=5",
+      "source": "매일경제",
+      "published": "2026-12-16T10:13:15+09:00",
+      "category": "국제·외교",
+      "description": "‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만 매일경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "35b4bf44636ec1",
+      "title": "중국 진출 1년 만에 220만명 찾아…무신사, 현지 시장 안착 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fTFVBOUVQbHlWVFRVSHUyQlRVTlRBZ19SRnh4RXZiMkQ3RkxIcnBHNXRtTGFva2ltbXAzanZhR191YnRjdWc4ZHlZS2NaZ252UmdvRHUwZy10QQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-16T09:04:16+09:00",
+      "category": "스크랩 추적",
+      "description": "중국 진출 1년 만에 220만명 찾아…무신사, 현지 시장 안착 파이낸셜뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "de1c7cc23a7fbf",
+      "title": "건물 효율 기준 강화·차량 센서 통합에 기능성 유리 코팅 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYkViZ1pySHJNVjZidmtBbTI3R1Y4U1VTemVjQVRzYlhpTmVLaFdwY2ZIRVpiZlREcFo1TnFlcnlTSzhyYkcyWDFxTWt4VnVkWW1BaTlEYXBmNmJ2eUJUajd1Q2VMeWl5dk5feGJjREVxeEpYb1pZNkFRejR1Y3otVzF3UmVVdjJ2NlZsaklGQ3ROTUU4Z0lqdFQ3Yll5ZnhZenJmOXpWZE1paWliZ2hkYVBzTUVQZE1TdU5XMVhITEZZV1NSUXRMTzE4WGRwOWotUENRaU8wOVNFN3Rsc0FCQVpWdjYtME90V1hF?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-15T21:26:09+09:00",
+      "category": "자동차",
+      "description": "건물 효율 기준 강화·차량 센서 통합에 기능성 유리 코팅 시장, 2035년까지 성장 전망 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b5551b782a0ca3",
+      "title": "가정 수리·아웃도어 활용 확대에 성장하는 글로벌 방수 접착 테이프 시장, 2035년 전망 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYWRUdHlxUXNjX0xzb1ZkV3E3VER6bHEzZGtiTUM5MW9BdnlMQmpKMVdCMkhpTktJWEFGODQ4NXh1Vi1vWC1ZZWRUc2FlZFNmMTYzdm8yaWQtMGFKdWdSc0RMa29WM3p4Rm5DWVUxNnJUM21WUDk0QlRacS1aUUlvZVNiLUhMR0hjTEpkaVk1UExTOHFlWnFlUzd1UjNhOTVxc3IzVVVQeEMwLU8xVFJTU0tpWDd1WllIUkhQUnhlZEU3ck9Zc3k4dFFsTQ?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-15T20:51:16+09:00",
+      "category": "자동차",
+      "description": "가정 수리·아웃도어 활용 확대에 성장하는 글로벌 방수 접착 테이프 시장, 2035년 전망 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "54a0dc4e284a3f",
+      "title": "Port operational updates from around the world (9 - 15 Dec 2026) - Kuehne+Nagel",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUpjM0tha3RkTFZybDdjWU5BajVidEktOElwZHBJLVpOMlE0b2IxNjBKRmNQYlNVdmoyMkFiUDc2ZUdzWUZWZ081LVFyZXB6dlhmZlNZME5wVXhGMjl2eHptRjU5ZkNVV1JKQnVoUDI0Y3RjcGlHY3Q3QlVZdlk5ZkVsVjhPaVlidVdv?oc=5",
+      "source": "Kuehne+Nagel",
+      "published": "2026-12-15T20:06:00+09:00",
+      "category": "CKD·물류",
+      "description": "Port operational updates from around the world (9 - 15 Dec 2026) Kuehne+Nagel",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "ccf740404c9e69",
+      "title": "iM전략 김준영 - 머니터링",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YaVZ2TUhzRmNybGstWnBfMmRlWWh6TGwxLVg1WmZfSXAtRU1PRjdxX3VybG9SMEVHZEFPclY0aTJMZHU0ZjduY215bkR5M0VWMnhfYjRySTY2dHBia2lwTjhlOUtDWVY5cGljS21Oaw?oc=5",
+      "source": "머니터링",
+      "published": "2026-12-15T17:00:00+09:00",
+      "category": "경제·금융",
+      "description": "iM전략 김준영 머니터링",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "20451f124f39db",
+      "title": "신영증권 박소연 - 머니터링",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLNUJzTXlYd3JkNmIzZE40Rlg2S1VxSTBXbUpuMk9ZcXk3TXZMc0xXdndZRkFFRW14RVRYTndFTFlNbTJWTkRlZld6X1RvOVlGM1A3THFJc3FfZTRCTFltZTRUckZEOUVnYmpHUHRDdFNkUHRzNVNZZFFnWFAxWGc?oc=5",
+      "source": "머니터링",
+      "published": "2026-12-15T16:00:00+09:00",
+      "category": "경제·금융",
+      "description": "신영증권 박소연 머니터링",
       "priority_markets": [],
       "source_link_status": "rss_only"
     }
