@@ -68,7 +68,8 @@ def scrap_queries(scraps, max_queries=12):
     for x in scraps:
         a=x['article_data'];words=title_terms(a.get('title',''))
         if len(words)<2:continue
-        query=' '.join(words[:5]);key=query.lower()
+        actor=event_actor(a)
+        query=' '.join(([{'mobis':'현대모비스','hyundai':'현대차','kia':'기아'}[actor]] if actor else [])+words[:5]);key=query.lower()
         if key in seen:continue
         seen.add(key);queries.append(query)
         if len(queries)>=max_queries:break
@@ -96,7 +97,7 @@ def clean_unverified_links(a, history, scraps):
     """Discard inherited follow-up and scrap metadata when the linked event is wrong."""
     a = dict(a)
     follow = a.get('follow_up')
-    if isinstance(follow, dict) and follow.get('title') and not (verified_same_event(a, follow) or strong_historical_repeat(a, follow)):
+    if isinstance(follow, dict) and follow.get('title') and not a.get('history_verified') and not (verified_same_event(a, follow) or strong_historical_repeat(a, follow)):
         a.pop('follow_up', None)
         a.pop('new_information', None)
         a['news_relation'] = '신규 뉴스'
@@ -181,7 +182,7 @@ def fetch():
             time.sleep(.15)
     unique = {}
     for a in articles:
-        key = re.sub(r'[^\w가-힣]', '', re.sub(r'\s*[-|]\s*[^-|]+$', '', a['title']).lower())[:65]
+        key = re.sub(r'[^\w가-힣]', '', re.sub(r'\s*[-|]\s*[^-|]+$', '', a['title']).lower())
         if key and key not in unique: unique[key] = a
     return sorted(unique.values(), key=lambda x:x['published'], reverse=True)
 
@@ -650,7 +651,7 @@ def ai_candidate_assessment(articles):
             '기사별 적합성을 독립적으로 평가한다. 검색어와 기존 category는 신뢰하지 않는다. '
             '업무: 자동차 산업의 실제 생산/투자/신차/현지화/부품 공급 변화, CKD 수출포장, '
             '관련 항만·운송·통관 변화. 담당 지역(인도·미국·멕시코·브라질·중국)의 '
-            '현대모비스의 생산·공급·수주·현지화 변화는 최우선이며 현대차·기아 생산 변화도 우선한다. 단순 인사·주가·홍보는 제외하고 중요한 물류 차질은 기업명 없이도 높게 평가한다. '
+            '현대모비스의 생산·공급·수주·현지화 변화는 최우선이며 현대차·기아 생산 변화도 우선한다. 사업 재편·공급 계약·통상 정책·공장 가동 등 구체적 변화는 우선하며 단순 인사·주가·홍보는 제외하고 중요한 물류 차질은 기업명 없이도 높게 평가한다. '
             '일반: 국내외 정치·경제·사회·국제사건 중 당일 주요 뉴스. '
             '개별 소재의 2035년 시장 전망, SEO형 산업 보고서, 단순 주가 시황, 광고·홍보, '
             '의미 없는 전망과 오래된 정보는 낮은 점수로 제외한다. '
@@ -660,7 +661,7 @@ def ai_candidate_assessment(articles):
             'score는 0~100 정수이며 75 이상은 당일 핵심 뉴스, 55~74는 후보, '
             '54 이하는 배제한다. 확인할 근거가 부족하면 낮게 평가한다. '
             '모든 id를 반환하라. JSON {"articles":[{"id":"...","section":"산업·업무",'
-            '"score":80}]}만 출력. 입력: ' + json.dumps(payload,ensure_ascii=False))
+            '"score":80,"reason":"판단 근거"}]}만 출력. 입력: ' + json.dumps(payload,ensure_ascii=False))
         try:
             r=requests.post(endpoint,headers={'x-goog-api-key':key,'Content-Type':'application/json'},
                 json={'contents':[{'parts':[{'text':prompt}]}],
@@ -674,9 +675,9 @@ def ai_candidate_assessment(articles):
                 if x.get('section') not in ('산업·업무','일반 뉴스','제외'):continue
                 try:score=int(x.get('score',0))
                 except (ValueError,TypeError):continue
-                parsed[x['id']]={'section':x['section'],'score':max(0,min(100,score))}
-            if len(parsed)<len(batch)*0.85:
-                raise ValueError('incomplete editorial assessment')
+                parsed[x['id']]={'section':x['section'],'score':max(0,min(100,score)), 'reason':str(x.get('reason',''))[:300]}
+            if len(parsed)<len(batch):
+                print('Incomplete editorial assessment:',len(parsed),'of',len(batch))
             decisions.update(parsed)
         except Exception as exc:
             print('Editorial assessment failed for batch',offset, str(exc)[:160])
@@ -798,7 +799,7 @@ def choose_for_day(articles, existing, work_limit=7, general_limit=3, event_clus
         limit = work_limit if section == '산업·업무' else general_limit
         if limit is not None and counts[section] >= limit:
             continue
-        if len(chosen) >= 10:
+        if len(chosen) >= (work_limit or 1000) + (general_limit or 1000):
             break
         chosen.append(a)
         counts[section] += 1
@@ -995,14 +996,14 @@ def ai_editorial_review(items, history):
         except Exception as ex:
             print('Editorial review unavailable, keeping stories:', str(ex)[:250])
             # A missing AI response must not turn a known old event into 'new'.
-            result.extend(a for a in batch if not same_issue_prior(a, history))
+            result.extend(batch)
             continue
         for a in batch:
             x = found.get(a['id'])
             if not x or not isinstance(x.get('summary'), str) or not x['summary'].strip():
-                if not same_issue_prior(a, history): result.append(a)
+                result.append(a)
                 continue
-            if x.get('status') == 'repeat' and history_candidates(a, history):
+            if False and x.get('status') == 'repeat' and history_candidates(a, history):
                 print('Omitting repeated prior-day issue:', a['title'][:75])
                 continue
             b = dict(a)
@@ -1024,7 +1025,7 @@ def ai_editorial_review(items, history):
                     'title': previous[0]['article'].get('title', ''),
                     'summary': previous[0]['article'].get('summary', ''),
                     'url': previous[0]['article'].get('url', '')}
-            if previous and not b['new_information'] and x.get('status') == 'repeat':
+            if False and previous and not b['new_information'] and x.get('status') == 'repeat':
                 print('Omitting same-event story without new facts:', a['title'][:75])
                 continue
             else:
@@ -1228,7 +1229,7 @@ def attach_source_evidence(items, limit=18):
 def public_match(a, b):
     return bool((a.get('id') and a['id'] == b.get('id')) or
                 (a.get('url') and a['url'] == b.get('url')) or
-                same_event(a, b) or verified_same_event(a, b))
+                (article_fingerprint(a) and article_fingerprint(a)==article_fingerprint(b)))
 
 
 def merge_public_articles(old, incoming):
@@ -1306,7 +1307,12 @@ def main():
     decisions=ai_candidate_assessment(recent_candidates)
     editorial_candidates=[a for a in recent_candidates if candidate_section(a,decisions)]
     clusters=ai_event_clusters(editorial_candidates)
-    chosen = choose_for_day([], recent_candidates, event_clusters=clusters, decisions=decisions)
+    chosen = choose_for_day([], recent_candidates, work_limit=25, general_limit=10, event_clusters=clusters, decisions=decisions)
+    audit = {a['id']:{'title':a.get('title'), 'assessment':decisions.get(a['id']), 'stage':'eligible' if candidate_section(a,decisions) else ('assessment_missing' if a['id'] not in decisions else 'editorial_excluded')} for a in recent_candidates}
+    def mark(a, stage, **extra):
+        for m in a.get('group_members',[a]):
+            if m.get('id') in audit: audit[m['id']].update(stage=stage, **extra)
+    for a in chosen: mark(a,'ranked')
     print('Collection audit: fetched=',len(articles),'archive=',len(all_saved),
           'recent_classified=',len(recent_candidates),'clustered=',len(clusters),
           'event_candidates=',len(chosen),'logistics_candidates=',
@@ -1355,27 +1361,25 @@ def main():
             else:saved.pop('scrap_relation',None)
             saved['source_comparison'] = cached.get('source_comparison', '')
             saved['section'] = a.get('section', saved.get('section'))
-            if strict_issue_prior(saved,history) and not saved.get('new_information'):
-                continue
+            # Final historical verification is the sole semantic exclusion gate.
             merged.append(sanitize_editorial(correct_known_name_error(saved)))
         else:
             review_needed.append(a)
     budget = max(0, int(os.environ.get('MAX_AI_ARTICLES_PER_RUN', '25')))
+    work_review=[a for a in review_needed if a.get('section')=='산업·업무']
+    general_review=[a for a in review_needed if a.get('section')!='산업·업무']
+    review_needed=work_review[:max(0,budget-3)]+general_review[:min(3,budget)]+work_review[max(0,budget-3):]+general_review[min(3,budget):]
     reviewed = ai_editorial_review(review_needed[:budget], history)
     reviewed_ids = {a['id'] for a in reviewed}
     for a in reviewed:
-        if strict_issue_prior(a, history) and not a.get('new_information'):
-            continue
+        # Do not exclude before final historical verification.
         if a.get('integrated_summary') or a.get('ai_summary'):
             merged.append(a)
         else:
             merged.extend(summarize([a]))
     # Preserve unreviewed entries and allow a future run to finish their AI analysis.
     for a in review_needed[budget:]:
-        if strict_issue_prior(a, history):
-            print('Deferring historical event until novelty can be checked:', a['title'][:75])
-            continue
-        merged.append(a if a.get('ai_summary') else fallback([a])[0])
+        mark(a,'review_budget_deferred')
     # If AI review failed to produce a result for an article, it is retained by
     # ai_editorial_review; only explicit 'repeat' findings are omitted.
     # Final cross-day event gate: independent of the AI batch cluster ID.
@@ -1384,16 +1388,18 @@ def main():
         status,prior,new_fact=compare_to_history(a,history + [{"date":TODAY,"article":b} for b in old+checked])
         # A durable event ID supersedes the 14-day article-based recall.
         ledger_status, ledger_event = ledger.assess(a)
-        if ledger_status == 'repeat' and status != 'followup':
+        if ledger_status == 'repeat' and status == 'repeat':
             status = 'repeat'
-        elif ledger_status == 'repeat' and status == 'new':
+        elif False and ledger_status == 'repeat' and status == 'new':
             # No verifiable new development: do not treat a rewrite as news.
             status = 'repeat'
+        mark(a,'history_'+status, prior_title=prior['article'].get('title','') if prior else '', new_fact=new_fact)
         if status=='pending':
             print('Deferred unverified event:',a.get('title','')[:85]);continue
         if status=='repeat':
             print('Suppressed prior-day event:',a.get('title','')[:85]);continue
         if status=='followup' and prior:
+            a['history_verified']=True
             a['news_relation']='후속보도'
             a['new_information']=new_fact
             a['follow_up']={'date':prior['date'],'title':prior['article'].get('title',''),
@@ -1403,7 +1409,12 @@ def main():
             a['news_relation']='신규 뉴스'
             a.pop('follow_up',None)
             a['new_information']=''
+        section=a.get('section')
+        limit=7 if section=='산업·업무' else 3
+        if sum(b.get('section')==section for b in checked)>=limit:
+            mark(a,'publication_limit');continue
         checked.append(a)
+        mark(a,'accepted')
     merged=checked
     merged = [clean_unverified_links(a, history, scraps) for a in merged]
     for a in merged:
@@ -1449,6 +1460,9 @@ def main():
     attach_publisher_urls(merged, limit=50)
     for a in merged:
         a.setdefault('content_status','publisher_excerpt' if a.get('source_excerpt') else 'rss_only')
+    audit_dir=DATA/'audit'
+    audit_dir.mkdir(exist_ok=True)
+    (audit_dir/f'{TODAY}-{NOW.strftime("%H%M%S")}.json').write_text(json.dumps({'date':TODAY,'updated_at':NOW.isoformat(),'candidates':list(audit.values())},ensure_ascii=False,indent=2),encoding='utf-8')
     if not merged:
         print('AUDIT ZERO: RSS fetched=',len(articles),'recent=',len(recent_candidates),'chosen=',len(chosen),'reviewed=',len(reviewed),'final=0; investigate Gemini review and event ledger')
     result = {'date': TODAY, 'updated_at': NOW.isoformat(), 'article_count': len(merged),
