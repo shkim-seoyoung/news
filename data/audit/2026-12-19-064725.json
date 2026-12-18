@@ -1,0 +1,2988 @@
+{
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T06:47:25.108238+09:00",
+  "candidates": [
+    {
+      "title": "EU·인도 車 관세 장벽 허문다…현대차·기아, 득일까 실일까 - 뉴스1",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "EU-인도 관세 장벽 변화는 현대차·기아의 글로벌 생산 및 수출 전략에 직접적인 영향을 미치는 핵심 통상 이슈임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "EU·인도 FTA, 인도산 車 62만 5000대 유럽행…현대차 수출·내수 방어 과제 - 글로벌이코노믹",
+      "new_fact": ""
+    },
+    {
+      "title": "주미대사관 영사부, 성탄절 연휴 24~25일 휴무 - Manna 24",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 영사부 휴무 공지로 업무 관련성이 없음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "특근 이틀 뒤 새벽 폐업 문자⋯ 벼랑 끝 몰린 현대차 하청 - 브릿지경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "현대차 하청업체 폐업은 공급망 안정성 및 생산 차질 가능성을 시사하는 중요한 현장 이슈임."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "입지 좁아지는 중국차…현대차그룹, 현지 경쟁력 확대 기회 - PRESS9",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "중국 시장 내 현대차그룹의 경쟁력 변화는 현지화 전략과 직결되는 중요 사안임."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "[이재윤 칼럼] 위기의 정치를 읽는 6가지 법칙 - 영남일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치 칼럼으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[2026 조선·철강 10대 뉴스] 북미 확장·친환경 전환…파업·분쟁 진통 - 파이낸셜포스트",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "조선·철강 산업 뉴스이며 자동차 관련 내용이 포함되지 않음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[단독] “신혼집 잔금 날리고 파혼”…‘한탕 파산’에 갇힌 대한민국 - 중앙일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "사회 일반 뉴스임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[오늘의 주요일정] 정치·정부 (18일, 금) - 뉴스1",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "단순 일정 안내임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "이란 전쟁이 불붙인 물가… ECB 추가 인상에 국내 증시 '촉각' - 핀포인트뉴스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "거시 경제 환경 변화는 자동차 산업의 물가 및 환율 리스크와 연관됨."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "허성무 의원 , 민주당 국정감사 우수의원 3년 연속 선정 - 시사코리아저널",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치인 홍보성 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "장종태 의원, 올해 국정감사 3관왕 달성 - 뉴스티앤티",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치인 홍보성 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "DHL scales regional support as Asia’s EV and battery manufacturing boom drives demand for specialized logistics - DHL",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "아시아 지역 EV 및 배터리 물류 수요 증가는 자동차 공급망 및 물류 전략에 중요한 참고 자료임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "[사설] 한국은행 지방 이전, 독립성 논란 비화 과하다 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "금융기관 이전 관련 사설임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "테슬라 판매 98%가 모델3·Y…기타 모델 반토막 - 초이스스탁US",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "경쟁사(테슬라)의 판매 모델 변화는 시장 점유율 분석에 유의미함."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "\"반도체·AI 옥석 가리기 불가피…채권 40·턴어라운드 40·AI 20 전략 유효\" - 뉴시스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "일반적인 투자 전략 제언임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "전자제품 품질 보증 수요에 힘입어 글로벌 만능 인장 시험기 시장, 2035년까지 연평균 4~6% 성장 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "2035년 단순 전망 보고서로 실무 활용도가 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Lagarde speech: Headline inflation to remain somewhat above target in 2028 - tmgm.com",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "ECB 통화 정책 전망은 유럽 내 생산 및 수출 환경에 간접적 영향을 미침."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "배터리 양극재 코팅 수요에 글로벌 이산화규소 코팅 분말 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "2035년 단순 전망 보고서임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한은 직원 대상 투표서 참여자 80% \"이전 반대\"… 거세지는 내부 반발 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "금융기관 내부 이슈임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "전남광주시·나주시·TS, ‘사용후 배터리 종합관리센터’ 유치 맞손 - 브레이크뉴스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "사용후 배터리 관리 센터 유치는 친환경차 공급망 및 재활용 생태계와 관련됨."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "반도체로 번 달러, 해외로 빠진다…내년 환율 1200원 vs 1500원 - OBC 뉴스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "환율 변동은 자동차 수출입 수익성에 직접적인 영향을 미침."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "(공시) 한국항공우주, 계약금액 약 7조원으로 감액 - 한국투데이",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "항공우주 산업 공시임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "해외 동반진출 車 중소·중견 부품업체에 현지 자금 4000억원 지원 - 헤럴드경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 90,
+        "reason": "자동차 부품업체 해외 동반진출 지원은 현대차그룹의 현지화 및 공급망 안정화에 핵심적인 정책임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "“국내 원화 넘어 해외 외화대출로”… 산업부·현대차·하나은행·무보, 4,000억 ‘K-자동차’ 글로벌 공급망 지원 - 테크데일리",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 95,
+        "reason": "현대차와 연계된 글로벌 공급망 금융 지원은 실무적으로 매우 중요한 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "재사용발사체 어떻게 회수할까... 착륙 다리 펼쳐 바다 위 바지선에 사뿐히 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "우주 산업 기술 관련 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "파리바게뜨, ‘파란라벨’로 건강빵 시장 석권…‘누적 판매 3800만개’ 신기록 - 비즈월드",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "식품 업종 뉴스임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "항공기 생산 확대에 성장하는 글로벌 유리 섬유 강화 열경화성 수지 시장, 2035년까지 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "항공기 부품 시장 전망으로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "11월 자동차 수출 62.3억 달러 기록…생산량은 4년 연속 400만 대 돌파 기대 - 서남투데이",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "자동차 수출 실적 및 생산량 데이터는 산업 현황 파악의 핵심 지표임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "11월 자동차 수출 62.3억 달러 기록…생산량은 4년 연속 400만 대 돌파 기대 - 서남투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "남해 가볼 만한 곳, 독일마을의 이국적인 건축부터 금산의 절경까지 - 톱스타뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "여행 정보임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "李정부 첫 외교장관 조현 퇴임...\"대한민국 대표 자랑스러워 - 뉴스핌",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "외교관 퇴임 인사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "EU Council Moves to Exclude Korean, Japanese Parts From EV Perks - Seoul Economic Daily",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 95,
+        "reason": "EU의 한국산 부품 배제 움직임은 현대차그룹의 유럽 현지화 및 공급망 전략에 치명적인 통상 리스크임."
+      },
+      "stage": "accepted",
+      "prior_title": "EU 회원국, 韓부품 등 '메이드 인 유럽' 합의 불발 - 전자신문",
+      "new_fact": "아일랜드가 한국과 일본산 자동차 부품을 2030년까지 한시적으로 유럽산과 동등하게 인정하는 절충안을 제시함."
+    },
+    {
+      "title": "勞 정년연장 청구서에…與, 청년 의식해 머뭇 - 매일경제 마켓",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "정년 연장 논의는 자동차 제조 현장의 인력 운영 및 노사 관계에 직접적인 영향을 미침."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "Ulsan to Build Industrial Complex for EV Parts, Suppliers - Seoul Economic Daily",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "울산 내 전기차 부품 단지 조성은 현대차그룹의 국내 생산 거점 강화와 직결됨."
+      },
+      "stage": "ranked"
+    },
+    {
+      "title": "도쿄｜달러당 162엔…금리 올려도 엔저 못 잡는 일본 - OBC 뉴스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "엔저 현상은 일본 자동차 업체와의 가격 경쟁력에 영향을 미치는 요소임."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "법인택시 경력 6개월 이상이면 개인택시면허 양수교육 면제 : 네이버 블로그 - Naver Blog",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "택시 면허 관련 일반 정보임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "European Central Bank set to hike interest rates to 2.75% - tmgm.com",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 60,
+        "reason": "글로벌 금리 인상은 자동차 산업의 금융 비용 및 소비 심리에 영향을 미치는 거시 경제 지표임."
+      },
+      "stage": "ranked"
+    },
+    {
+      "title": "기아 디 올 뉴 셀토스, 2027 인도 올해의 차 수상 - 모터그래프",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "기아의 인도 시장 성과로 현지 판매 및 브랜드 입지 변화를 보여줌."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "상생금융 해외 외화대출 첫 적용…자동차 협력사에 4000억원 지원 - 전자신문",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "자동차 협력사 대상 해외 외화대출 지원은 공급망 안정화 및 현지화 지원과 직결되는 핵심 업무 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "제조업 생산 확대에 압축기 공기 흡입 필터 시장 성장…2035년까지 수요 확대 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 산업 통계 및 2035년 전망 보고서로 업무 연관성이 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "조계종 찾은 강유정 장관…진우스님 “문화의 뿌리는 전통” - BBS불교방송",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 정치/사회 뉴스."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "야간·휴일 정신응급 환자 치료 공백 줄인다··· 급성기 정신질환 집중치료병상 328개 추가 확보 : 네이버 블로그 - Naver Blog",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 보건/사회 뉴스."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "국민의힘 구미시을 당협, 선산5일장서 시국선언…\"보수의 심장 구미가 헌법 수호의 선봉에 서겠다\" - 미디어디펜스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 정치 뉴스."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[현대차·기아 포커스] 기아·제네시스·보스턴다이나믹스, 잇단 성과…수상·G80 출시·아틀라스 공개 - 더밸류뉴스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "현대차·기아의 신차 출시 및 성과를 다루고 있어 생산/판매 동향 파악에 유효함."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "“현대차는 왜 이 좋은 차를 빼놨나”…해외선 쏘렌토 2배 넘게 팔리는 SUV ‘대박’ - 더위드카",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 55,
+        "reason": "해외 시장 차종별 판매 동향을 다루고 있어 참고 가능함."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "정의선 현대차그룹 회장, ‘EU IAA’ 역습에 유럽 전기차 영토확장 '비상' - 인사이트코리아",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "유럽 전기차 시장 전략 및 통상 환경 변화를 다루고 있어 우선순위가 높음."
+      },
+      "stage": "publication_limit",
+      "prior_title": "韓부품은 되고 완성차는 안된다…현대차 유럽 전기차 70% '역외산' - 머니투데이",
+      "new_fact": "EU가 산업 가속화법(IAA)을 통해 튀르키예산 전기차를 정책 지원 대상에서 제외하려는 움직임을 보임에 따라, 현대차의 튀르키예 공장 생산 전략에 차질이 예상됨."
+    },
+    {
+      "title": "전자제품 생산이 견인하는 글로벌 착색 마스터배치 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 산업 통계 및 2035년 전망 보고서."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹 부사장 대거 승진...오토에버 대표는 삼성출신 신계영 - 코리아리포트",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "현대차그룹 핵심 계열사 대표이사 및 부사장급 인사로 경영진 변화에 해당함."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "현대차그룹, 임원 232명 인사…미래차·품질에 힘준다 - 대한데일리",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차그룹 대규모 임원 인사로 조직 방향성 파악에 유효함."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 17일) - 한국경제",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "단순 콘텐츠 다이제스트."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "美채권 쓸어 담은 채권개미…추가 긴축·환차손 이중 부담 - 이데일리",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "거시 경제 환경(환율/금리) 변화로 자동차 산업에 간접 영향 가능."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "자동차 해외 동반진출 협력사 현지자금 4,000억 원 지원 - 기계신문",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "협력사 해외 동반진출 자금 지원은 공급망 현지화 및 생산 안정화와 직결됨."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "Battery Wastewater Turns Resource as BKT, L&F Prove Recycling Tech - Seoul Economic Daily",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "배터리 재활용 기술 및 공급망 관련 내용으로 산업 동향에 포함."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "대통령 표창 받은 류수영, 두 번째 요리책 출간 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 연예/사회 뉴스."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "파리바게뜨 '파란라벨', 론칭 1년 10개월 만에 누적 판매 3800만개 '돌파' - 베타뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "식품 업종 뉴스."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "11월 자동차 수출액 2.8% 감소... 친환경차 선전으로 만회 - 피디언뉴스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "자동차 수출액 및 친환경차 생산 동향을 다루고 있어 우선순위가 높음."
+      },
+      "stage": "history_repeat",
+      "prior_title": "11월 자동차 수출 62.3억 달러 기록…생산량은 4년 연속 400만 대 돌파 기대 - 서남투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "2026년 11월 자동차산업 동향 - 도민연합뉴스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "월간 자동차 산업 동향으로 생산 및 시장 변화 파악에 필수적임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "11월 자동차 수출 62.3억 달러 기록…생산량은 4년 연속 400만 대 돌파 기대 - 서남투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "[2035 NDC, 산업전환에서 답을 찾다]국가녹색기술연구소-기후테크 전문가 좌담회 “저탄소 제품 사줄 시장부터 만들어야” - 전자신문",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반적인 산업 전환 좌담회로 구체적인 생산/공급 변화 정보가 부족함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차·하나은행·무보, 자동차 협력사 해외 자금 4천억 지원 - 피디언뉴스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차의 협력사 해외 자금 지원은 공급망 현지화 및 생산 안정화의 핵심 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "Hyundai, Kia Link Real-Time Crash Data to Car Navigation Systems - Seoul Economic Daily",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "현대차·기아의 커넥티드카 기술 및 데이터 활용은 신차 기능 및 서비스 변화의 핵심임."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "[분석] 친환경차, 자동차산업 성장축으로 부상…수출·내수 동반 확대 - 에너지데일리",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "친환경차 중심의 산업 성장 분석으로 시장 흐름 파악에 유효함."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "인도 SUV 시장, 한·일·토종차 각축전 - 포쓰저널",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "인도 시장 내 경쟁 상황은 현대차·기아의 현지 생산 및 판매 전략에 중요함."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "한미약품 새 대표에 28년 '한미맨' 최인영 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "제약 업종 인사."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[경제쏙] 헤지펀드, 엔비디아 상승에 베팅‥AI 거품론 사라질까? - MBC 뉴스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "AI 시장 전망으로 자동차 산업과 직접적 연관성 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "디지털 검사 확산에 산업용 X선 시스템 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 산업 통계 및 2035년 전망 보고서."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "글로벌 진동 연마기 시장 전망: 2035년까지 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 산업 통계 및 2035년 전망 보고서."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한국안전위기관리協, 안전위기관리 대상에 국민연금공단 수상 - 한국재난안전뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 수상 소식."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "자동차 | 2027년 판매 회복에도 환율·중국 경쟁이 수익성을 좌우 - 네이버 프리미엄콘텐츠",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "환율 및 경쟁 환경에 따른 수익성 분석으로 경영 전략 참고 가능."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "오세훈, '모두의 AI' 정치 편향 논란에 \"'권력 굴종' AI 용납 안 돼\" - 뉴스핌",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치 뉴스."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "산업용 수처리 투자에 힘입어 2035년까지 성장하는 카트리지 필터 시장 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 산업 통계 및 2035년 전망 보고서."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "기아 셀토스, 2027 인도 올해의 차 선정 - 모터피디",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "기아의 인도 시장 성과로 현지 판매 및 브랜드 입지 변화를 보여줌."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "현대차그룹 2026 정기 임원인사, 232명 승진·선임 - 모터피디",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차그룹 임원 인사로 조직 변화 파악에 유효함."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "[2027 업종별 전망] ⑨ 백화점 3사, '소비 부진·환율 급락' 직격탄...증권가 \"반등도 어렵다\" - 오피니언뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "백화점 업종 전망으로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 가격비교 플랫폼 홍보성 정보임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한국승강기안전공단, 정부 국정과제 이행 위한전사적 추진체계 강화 - 전자신문",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "자동차 산업과 무관한 공공기관 업무임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[단독] 현대모비스 램프 매각에 1조6000억 매수청구…철회 기준 7배 - 데일리안",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대모비스의 사업 재편(램프 사업 매각) 관련 구체적 재무 이슈로 핵심 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입 - 데일리안",
+      "new_fact": ""
+    },
+    {
+      "title": "Genesis Launches G80 Hybrid With 1,029 km Range - 조선일보",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "신차 출시 홍보성 기사로 생산/공급망 변화와 거리가 멂."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "CNC 나사 연삭기 시장 분석 보고서: 2026년 1억 2,293만 달러 규모, 성장률 11.55% 전망｜QYResearch - note",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반적인 시장 전망 보고서로 구체적인 산업 변화와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "춘천지법 \"대법원장 탄핵, 사법권 독립 침해 우려\" - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치/사법 이슈로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 2026년 정기 임원인사 단행…성과 중심 인재 발탁 - 조세금융신문",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사로 핵심 경영진 변경에 해당하지 않음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 2026년 정기 임원인사 실시...232명 승진·선임 - 뉴시안",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사로 핵심 경영진 변경에 해당하지 않음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 232명 임원 인사…기술·품질 인재 중용에 AI 전문가 영입 - 더파워",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사로 핵심 경영진 변경에 해당하지 않음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차, 인도 푸네 신공장 가동 \"연 100만대 생산 체제 구축\" - JTBC",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 95,
+        "reason": "현대차 인도 푸네 신공장 가동 및 생산 체제 구축은 최우선 업무 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "현대차 인도법인, '자본시장 스킨십 확대' 푸네공장 투자자 초청 행사 - 더구루",
+      "new_fact": ""
+    },
+    {
+      "title": "현대차그룹, 부사장·전무 승진 33% 늘렸다…AI·보안은 외부 수혈 - 뉴스;트리",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사로 핵심 경영진 변경에 해당하지 않음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[인사] 현대차그룹, 백철승 현대모비스 사장 발탁 - 시장경제신문",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "현대모비스 사장 변경은 핵심 경영진 변경으로 평가 대상임."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "한화비전, 글로벌 ESG 평가 '에코바디스' 골드 등급 획득…상위 5% 도약 - 뉴스워치",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "타 업종의 ESG 평가로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한은 이전 노사 반발에 與 \"선 넘었다\" 불쾌감...정부도 긴급 대응 - 스트레이트뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "금융권 이전 이슈로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹 2026 임원인사, 본업은 기술·품질로 미래는 AI로 - The PR 더피알",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 분석 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 기술·품질 인재 집중 발탁…미래 신사업 강화 - 톱데일리",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 분석 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한은 총재 향해 \"선 넘었다\"... '지방 이전 논란'에 작심 비판한 권칠승 \"연준도 뉴욕에 없어\" - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "금융권 이전 이슈로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한국은행 세종 이전 추진? 신현송 총재·노조가 반발하는 이유 🏦 - 뉴닉",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "금융권 이전 이슈로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 정기 임원인사 232명…기술 경쟁력·미래사업 강화 - 시사포커스",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "‘경영 안정’ 방점…“본업은 기술·품질, 신사업은 실행력 강화” [현대차그룹, 임원 인사] - 헤럴드경제",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹 232명 임원인사 단행…본원 경쟁력·경영 안정 '동시 포석' - 파이낸셜포스트",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "전남경찰청, 서해지방해양경찰청과 수사협력간담회 개최 - 한국시사경제",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "경찰/해경 수사 협력으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Kolon Industries Showcases Eco-Friendly High-Performance Materials at U.S., China, Germany Expos - Seoul Economic Daily",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "타 업종(코오롱인더스트리)의 전시회 홍보임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[오늘 증시 전망] 반도체가 되살린 5,039선…'금리 슈퍼위크'와 마이크론이 방향 가른다 - 톱뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 주가 시황 및 증시 전망임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 2026년 정기 임원인사 실시… 총 232명 승진·신규 선임 - 오토뷰",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "자동차 협력사 해외 자금조달 및 금융 지원은 공급망 안정화와 직결된 중요 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "현대차 따라 해외 나간 협력사 자금난 던다…4000억 금융 지원 - 서울경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차 해외 동반 진출 협력사 금융 지원으로 공급망 관리 측면에서 중요함."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "외화대출에도 상생금융 첫 적용⋯車협력사 현지자금 4000억 지원 - 이투데이",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "자동차 협력사 현지 자금 지원은 현지화 생산 안정성에 기여함."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "현대차그룹, 임원 인사...기술 인재 중용·AI 전문가 수혈 - 한경매거진",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 임원 232명 승진·선임...R&D 엔지니어 전진 배치 - 서울경제",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 임원 232명 인사…기술·품질 인재 48명 발탁 - PRESS9",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 부사장·전무 승진 13명 늘렸다…R&D·품질 전진 배치 - 더트래커",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 임원 232명 승진·선임⋯연구개발·생산기술 중용 - 엠투데이",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "BOK Declares Relocation \"Absolutely Impossible,\" Union Warns of Legal Action - Seoul Economic Daily",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "금융권 이전 이슈로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "차량 정비·인프라 투자가 뒷받침하는 보틀 잭 시장, 2035년까지 완만한 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "단순 시장 전망 보고서로 실질적인 생산/투자 변화와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 232명 임원 인사···전무 승진자 56% 늘리고 개발·품질 책임자 중용 - 스마트비즈",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "일반적인 임원 인사로 핵심 경영진 변경에 해당하지 않음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "강선·관·박 제조업체의 안정적 표면 품질 수요에 글로벌 소둔유 시장 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "자동차 산업과 직접적인 관련이 없는 일반 소재 시장 전망임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 임원 인사 단행…삼성 출신 AI 전문가 영입 - 한국경제",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반 임원 인사 및 외부 영입으로 업무 관련성이 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\" - 연합뉴스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "국내 정치 이슈로 자동차 산업과 직접적 연관성 부족."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "기아 셀토스, 마힌드라·타타 제치고 '2027 인도 올해의 차' 수상 - 뉴스핌",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "기아의 인도 시장 현지화 및 판매 성과를 보여주는 핵심 뉴스."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "[K-소비재 글로벌 리포트] 12월 3주, 해외 진출 확대 - 센머니",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "소비재 중심의 리포트로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "레볼루션 커뮤니케이션즈, 국내 광고제서 본상 3개 수상 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "광고업계 수상 소식으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "기아 셀토스, 인도서 마힌드라·타타 제치고 '올해의 차' 됐다 - 생생비즈플러스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "기아의 인도 시장 현지화 및 판매 성과를 보여주는 핵심 뉴스."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "한은까지 정치 논리에 휘말리나?…지방 이전 추진에 금융 신뢰도 ‘비상’ - 조세일보",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "금융권 이슈로 자동차 산업과 직접적 연관성 부족."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "EU Grants Preferential Treatment to Korean Auto Parts, Excludes Vehicles and Batteries - 스페셜경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "EU의 한국산 자동차 부품 우대 정책으로 통상 정책 및 공급망 변화에 직접적인 영향."
+      },
+      "stage": "accepted",
+      "prior_title": "EU 회원국, 韓부품 등 '메이드 인 유럽' 합의 불발 - 전자신문",
+      "new_fact": "아일랜드가 한국과 일본산 자동차 부품을 2030년까지 한시적으로 유럽산과 동등하게 인정하는 절충안을 제시함."
+    },
+    {
+      "title": "기아 셀토스, 마힌드라·타타·닛산 꺾고 '인도 올해의 차' 정상 등극 - 뉴시스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "기아의 인도 시장 현지화 및 판매 성과를 보여주는 핵심 뉴스."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "건축 에너지 효율 기준 강화에 힘입어 2035년까지 성장하는 글로벌 폼 압출기 시장 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "건축 자재 시장 전망으로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "美 공장 신설하는 LS전선, 유럽 수요까지 품고 퀀텀점프 예고 - Daum",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "LS전선의 미국 공장 신설은 자동차 전장 부품 공급망과 연관 가능성이 있어 후보로 분류."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "기아 \"디 올 뉴 셀토스, '2027 인도 올해의 차' 수상\"...과제는? - 초이스경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "기아 인도 시장 성과 및 향후 과제 분석으로 업무 관련성 있음."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "'파친코' 작가 \"한류는 박정희 정부의 작품\"…\"어불성설\" 논란 - 주간조선",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "문화/사회 논란으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "항공우주 분야의 복잡·경량 부품 수요에 힘입어 2035년까지 성장하는 금속 바인더 젯팅 시장 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "항공우주 분야 부품 시장 전망으로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "기아 셀토스, 인도 올해의 차 선정…현지 판매 12만5천대 - 재경일보",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "기아의 인도 시장 현지화 및 판매 성과를 보여주는 핵심 뉴스."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "폴란드 EMP·대만 폭스콘과 전기차 생산 합작투자 - 매일경제 마켓",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "전기차 생산 합작투자는 생산 및 현지화 전략의 핵심 변화임."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "[미르의 글로벌 레이더]인도네시아, 韓기업에 배터리재활용 투자요청…‘자원넘어 기술’ 확보 나선다 - 미디어펜",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "인도네시아 배터리 재활용 투자 요청은 공급망 및 현지화 전략과 연관됨."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "대통령 시간의 1/3은 외교안보의 몫이다 - OhmyNews",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "일반적인 외교안보 논평으로 산업 관련성 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "원·달러 환율 1,350.0원 마감, 이틀새 27.7원 올라 한 달여 만에 최고…강달러·외국인 순매도 겹쳤다 - ISSUE ON (이슈온)",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 60,
+        "reason": "환율 급등은 수출입 기업의 비용 구조에 영향을 미치는 주요 경제 지표임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "환율, 1340원대 중반까지 올라…美 물가 압력에 긴축 우려 확대 - 뉴스투데이",
+      "new_fact": "원·달러 환율이 1,350.0원으로 마감하며 이틀간 27.7원 급등, 한 달여 만에 최고치를 기록함."
+    },
+    {
+      "title": "기아 셀토스, 인도 올해의 차 선정…출시 후 12만5000대 판매 - PRESS9",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "기아의 인도 시장 현지화 및 판매 성과를 보여주는 핵심 뉴스."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "인도네시아, 올해 다섯 번째 금리 인상…루피아 급락 방어 총력 - 한국경제",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "인도네시아 금리 인상은 현지 사업 환경 변화의 간접적 요인임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "[뉴시안 선정 2026 국내 10대 뉴스] 계엄 후폭풍부터 AI 대전환까지…격랑에 휩싸인 대한민국 - 뉴시안",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "국내 10대 뉴스 결산으로 산업 관련성 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[환율 전망] 역외 달러화 초강세에 1,350원대로 반등 - KB Think",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "환율 전망은 수출입 기업의 비용 구조에 영향을 미치는 주요 경제 지표임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "환율, 1340원대 중반까지 올라…美 물가 압력에 긴축 우려 확대 - 뉴스투데이",
+      "new_fact": "원·달러 환율이 1,350.0원으로 마감하며 이틀간 27.7원 급등, 한 달여 만에 최고치를 기록함."
+    },
+    {
+      "title": "\"증시 불안에 투자자 발길 잡아라\"…증권업계, 연말 세미나로 고객 잡기 '동분서주' - 청년일보",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "증권업계 영업 활동으로 산업 관련성 없음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[2026 방산 결산②] 쌓이는 수주잔고… 글로벌 방산기업은 생산 전쟁 중 - 뉴스투데이",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "방산 분야 생산 이슈로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[오늘의 이슈]반도체지수 6%↑ 뉴욕 반등, 환율은 1350원 - 센트럴경제",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "단순 시황 정보로 업무 관련성 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "글로벌 성장 궤도 오른 오리온…생산 확대 넘어 투자 성과 입증할까 - CEO스코어데일리",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "식품 업종의 해외 사업으로 업무 제외 대상임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[아침 경제 브리핑] 12월 17일…부실징후기업 급증·환율 1350원 돌파·고용 둔화 外 - 재경일보",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "경제 브리핑으로 거시 경제 환경 파악에 참고 가능."
+      },
+      "stage": "publication_limit",
+      "prior_title": "환율, 1340원대 중반까지 올라…美 물가 압력에 긴축 우려 확대 - 뉴스투데이",
+      "new_fact": "원·달러 환율이 1,350.0원으로 마감하며 이틀간 27.7원 급등, 한 달여 만에 최고치를 기록함."
+    },
+    {
+      "title": "Auto Industry to Face Restructuring, Self-Driving Rollout in 2027 - Seoul Economic Daily",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "자동차 산업 재편 및 자율주행 도입 등 산업 구조 변화를 다루는 핵심 뉴스."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "뉴욕증시, 美·中 반도체 훈풍에 상승 마감-[글로벌 마감 시황] - 한국경제TV",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "단순 주가 시황 정보임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[환율 전망] 산타 랠리 기대에 환율 1,340원 전후 등락 - KB Think",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "환율 전망으로 산업 전반에 영향."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차·기아 해외 협력사에 4000억 금융 지원…하나은행, K자동차 글로벌 영토 확장 돕는다 - 테크M",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차·기아 해외 협력사 금융 지원은 공급망 안정화 및 현지화 전략의 핵심."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "유럽車에 빗장 푸는 인도…\"현대·기아차, 안방 경쟁 격화에 유럽 수출 기회\" - 데일리안",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "인도 시장의 정책 변화 및 현대차·기아의 수출 전략 변화를 다룸."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "이한우의 현대건설, 도시정비 수주 사상 첫 15조 돌파…부천 중동역 동측 사업 확보 - 팍스경제TV",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "건설업 관련 기사."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "청소년이 직접 법안 만든다…국회, 첫 대한민국청소년국회 개최 - 한양경제",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "청소년 행사 관련."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "삼성전자·LG전자 AI 냉각 격돌…19조 인수, 3조 수주 - 자본시장뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "가전/공조 시스템 관련 기사."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "경제 헤드라인(12/17): 호르무즈 유조선 기뢰·피격 보도로 유가가 올랐고, 코스피는 반도체 랠리로 2.26% 오른 5,153.66에 마감했습니다 - 네이버 프리미엄콘텐츠",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 60,
+        "reason": "유가 상승은 자동차 물류 및 생산 원가에 영향을 미치는 주요 경제 지표임."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "美 장단기 금리차 축소에 흔들리는 증시, 치솟는 환율과 좁혀지는 금리차 - 내외뉴스통신",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "환율 변동은 자동차 수출입 및 해외 법인 운영에 직접적인 영향을 미치는 거시 경제 요소임."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "현대모비스, 사업구조 재편으로 미래 성장동력 확보 속도 - 위키리크스한국",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대모비스의 사업구조 재편은 핵심 생산 및 공급망 전략 변화와 직결됨."
+      },
+      "stage": "history_repeat",
+      "prior_title": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입 - 데일리안",
+      "new_fact": ""
+    },
+    {
+      "title": "현대모비스, 1조6000억 주식매수청구에도 램프사업 분할…자사주 소각 확대 - 신아일보",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대모비스의 램프사업 분할은 생산 및 공급 체계의 구체적인 변화를 의미함."
+      },
+      "stage": "history_repeat",
+      "prior_title": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입 - 데일리안",
+      "new_fact": ""
+    },
+    {
+      "title": "현대모비스, 램프사업 물적분할 예정대로 추진...자사주 소각으로 주주환원 확대 - 생생비즈플러스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대모비스의 램프사업 물적분할 추진은 핵심 부품 공급망 전략의 변화임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입 - 데일리안",
+      "new_fact": ""
+    },
+    {
+      "title": "현대건설, 정비사업 수주 15조 시대 열었다 - www.ebn.co.kr",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "건설업 관련 뉴스로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[심층분석] 하나은행·현대차그룹, 해외 협력사 금융지원 4,000억원 공급…자동차 수출 공급망의 금융 안전망 확대 - 뉴스밸류",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 90,
+        "reason": "현대차그룹의 해외 협력사 금융지원은 자동차 수출 공급망 안정화에 직결되는 핵심 업무 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "원화 강세에 외국인 돌아올까… 반도체·항공주 희비 갈린다 - 핀포인트뉴스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "환율 변동에 따른 산업 전반의 영향 분석으로 참고 가치가 있음."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "완성차는 미래차로 달리는데…부품업계 연구개발 양극화 심화 - 월요신문",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "부품업계의 R&D 양극화는 향후 공급망 생태계 변화를 시사함."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "[채권/외환] 美 10년물 금리 5% 육박…증시 반등에 달러는 약세 - 뉴스핌",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "미국 금리 및 달러화 추이는 글로벌 자동차 생산 및 투자 환경에 영향을 미침."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "EU·인도 FTA, 인도산 車 62만 5000대 유럽행…현대차 수출·내수 방어 과제 - 글로벌이코노믹",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "인도-EU FTA에 따른 현대차의 수출 전략 및 현지 생산 영향 분석으로 중요함."
+      },
+      "stage": "history_repeat",
+      "prior_title": "EU·인도 FTA, 인도산 車 62만 5000대 유럽행…현대차 수출·내수 방어 과제 - 글로벌이코노믹",
+      "new_fact": ""
+    },
+    {
+      "title": "Fed Officials Say AI-Driven Inflation Outweighs Tariff, Energy Risks - Seoul Economic Daily",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "인플레이션 및 에너지 리스크는 글로벌 자동차 산업의 비용 구조에 영향을 미침."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "[2026 경제 10대 뉴스] 노란봉투법·금융 해킹 '우울', 자대위 ·생산적 금융 '기대감' - 파이낸셜포스트",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "일반적인 경제 결산 뉴스로 구체적인 산업 변화 정보가 부족함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "유럽증시, ECB 금리 인상·영란은행 동결 결정 소화하며 상승… 기술주 3.9%↑ - 뉴스핌",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "유럽 금융 시장 동향으로 참고 수준임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "반도체 웨이퍼 이송 수요에 힘입어 2035년까지 성장하는 글로벌 다축 모션 스테이지 시장 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "2035년 시장 전망 보고서로 당일 업무 연관성이 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "전력망 개선·재생에너지 사업 확대로 글로벌 터미널 포스트 커넥터 시장 2035년까지 성장 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "2035년 시장 전망 보고서로 당일 업무 연관성이 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "\"원·달러 환율 1250원이 적정…막대한 경상흑자가 떠받칠 것\" - 블루밍비트",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "환율 전망은 수출 기업의 경영 환경 판단에 중요함."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "반도체·전기 장비 투자 확대에 세계 고장력 체결구 수요 2035년까지 가속 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "2035년 시장 전망 보고서로 당일 업무 연관성이 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "철도 현대화·산업 자동화에 글로벌 와전류 브레이크 시장 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "2035년 시장 전망 보고서로 당일 업무 연관성이 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 기술 인재에 힘 실었다…삼성 출신 AI·보안 전문가 수혈 - 에너지경제신문",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "현대차그룹의 기술 인재 영입은 미래차 기술 경쟁력 강화와 관련됨."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "현대차그룹, 임원 232명 인사…부사장·전무 승진 확대하고 기술인재 중용 - 서울타임즈뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "일반적인 임원 인사로 핵심 경영진 변경에 해당하지 않음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "WTI '급등' 속..달러 & 美국채금리 '뛰고', 유로·파운드·엔화 '뚝' - 초이스경제",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "유가 및 환율 변동은 자동차 산업의 비용 및 수출 환경에 영향을 미침."
+      },
+      "stage": "publication_limit",
+      "prior_title": "환율, 1340원대 중반까지 올라…美 물가 압력에 긴축 우려 확대 - 뉴스투데이",
+      "new_fact": "원·달러 환율이 1,350.0원으로 마감하며 이틀간 27.7원 급등, 한 달여 만에 최고치를 기록함."
+    },
+    {
+      "title": "[포커스] 연체율 10년 만에 최고…돈 빌려야 사는데 더 어려워져 - 대한데일리",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "경제 전반의 연체율 상승은 자동차 소비 시장에 부정적 영향을 미칠 수 있음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대모비스, 1.6조 주주 청구 감수..램프사업 물적분할 강행 - 한국정경신문",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대모비스의 램프사업 물적분할 강행은 생산 및 공급망 전략의 핵심 변화임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입 - 데일리안",
+      "new_fact": ""
+    },
+    {
+      "title": "“법보다 허술한 시스템과 안일함이 키운 비극”… 2026년 대한민국 뒤흔든 7대 사건 [굿모닝 인천-이승기 변호사의 사건수첩] - 경인방송 뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "사회 사건으로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "이 대통령 국정 지지율 31% 또 최저치…차기 총선 '정부 견제론' 과반 [한국갤럽] - 경북도민일보",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "정치 관련 뉴스로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "풀무원, 중국서 냉동김밥 누적 580만 줄 판매…'K-밥' 사업 확대 - 시사포커스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "식품 업종의 해외 사업으로 업무 제외 대상임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[유통갤러리] 롯데하이마트, 난방가전 특가 판매 外 - 뷰어스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "유통업 관련 뉴스로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[데스크칼럼] 공공 금융기관 이전, 정치보다 원칙이다 - 뉴스투데이",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "공공기관 이전 관련 칼럼으로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "로킷헬스케어, UAE ‘챕터 3’와 AI 장기재생 MOU - 더스탁(The Stock)",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "의료기기/바이오 관련 뉴스로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대건설 이한우 대표, 도시정비·해외서 최대 수주 성과…′H-로드′ 핵심 원전은 과제 - 소셜밸류",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "건설업 수주 관련 뉴스로 자동차 산업과 직접적인 연관성이 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "롯데홈쇼핑, 건강식품 브랜드 ‘그레인온’ 日 독점 수출 - 부산일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "식품 수출 관련 뉴스로 업무 범위에서 제외됨."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "풀무원, 중국 냉동김밥 사업 구조 조정…현지 생산·판매처 확대 - 라이센스뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "식품 사업 구조 조정으로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "‘뿌리는 지혈제’ 플로스탑, 1년 만에 1만8000개 판매하고 미 FDA 인허가 추진 - 경기시사투데이",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "의료기기 관련 뉴스로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "배진석 경북도의원, ‘경북, 지역소멸 해법을 찾는다’ 정책토론회 개최 - 데일리대구경북뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "지역 정치 관련 행사로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "중국인들 아침밥으로 먹더니…2년 새 580만줄 팔린 'K김밥' - 한국경제",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "식품 소비 트렌드 뉴스로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[2026 국회의 선택⑤] 여대야소 1년…국회와 청와대, 정책 주도권은 어디로 - KB Think",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "국내 정치 상황에 대한 일반적인 분석 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "의료기기 실시간 감지 확산에 글로벌 열 모니터링 센서 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시장 전망 보고서로 구체적인 산업 변화 정보가 부족함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "데이터센터·5G 수요에 글로벌 멀티모드 광섬유 피그테일 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시장 전망 보고서로 구체적인 산업 변화 정보가 부족함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 임원 232명 승진·선임…기술 경쟁력 강화·미래사업 속도 - 스포츠조선",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일반적인 임원 승진 인사로 핵심 경영진 변경에 해당하지 않음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "부울경, 수도권 맞설 ‘G2 성장축’ 구축…초광역 경제권 시동 - 인더스트리뉴스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "지역 경제권 구축 관련 일반 경제 뉴스임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차·기아 협력사 해외법인에 4000억 우대보험…상생금융 첫 외화대출 - 아이뉴스24",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차·기아 협력사 대상 해외 금융 지원으로 공급망 안정화와 직결되는 핵심 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "[오늘의 주요일정] 정치·정부(17일, 목) - Queen 이코노미퀸",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 일정 안내로 정보 가치가 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "李대통령 국정 지지율 31%…2주째 하락세 [한국갤럽] - 경기일보",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "국정 지지율 관련 일반 정치 뉴스임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[TD연말결산+] 별들의 이별부터 BTS 귀환, 법정 공방까지…다사다난했던 2026 연예계 - 티브이데일리",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "연예계 결산 뉴스로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "경기도의회 장윤정 의원, 민생경제·노동권 보호 공로 우수의정대상 - 아시아뉴스통신",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "지방 의회 의정 활동으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "박지혜 국회의원, 3년 연속 국정감사 우수의원 선정 - LG헬로비전",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "국회의원 의정 활동으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "삼성물산, 싱가포르서 가스복합화력발전 수주…1.9조원 규모 - 데일리안",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "건설업 수주 뉴스로 자동차 산업과 직접적인 연관성이 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "BMW 신형 iX3 누적 생산 10만 대 돌파…그룹 역사상 가장 빠른 증산 기록 - 유카포스트",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "경쟁사(BMW)의 생산량 증대 및 생산 효율화 관련 중요 산업 정보임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "美 장단기 금리차 축소에 흔들리는 증시, 치솟는 환율과 좁혀지는 금리차 - 내외뉴스통신",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "거시 경제 지표 변화로 자동차 산업의 환율 영향 등 간접적 참고 가능."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "하나은행, 현대차·기아 해외 협력사에 4000억원 금융지원 - SR타임스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차·기아 해외 협력사 금융 지원으로 공급망 안정화와 직결되는 핵심 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입 - 데일리안",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 90,
+        "reason": "현대모비스의 사업 재편(물적분할) 및 주주 대응 관련 핵심 경영 이슈임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입 - 데일리안",
+      "new_fact": ""
+    },
+    {
+      "title": "컨테이너에서 ‘로봇 관절’까지 … 현대모비스 50년의 대변신 - 매일경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "현대모비스의 사업 방향성 변화를 다루고 있어 참고 가치가 있음."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "'한국은행 이전' 거세지는 내부 반발… 투표서 80% \"이전 반대\" - 한국일보",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "국내 공공기관 내부 이슈로 일반 경제 뉴스임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "전력망 개선과 재생에너지 연계 확대로 글로벌 터미널 포스트 커넥터 시장 2035년까지 성장 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시장 전망 보고서로 구체적인 산업 변화 정보가 부족함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "'명령이 아닌 대화' MINI, 아마존 생성형 AI로 음성 제어 진화 - 다나와 자동차",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "차량 내 AI 기술 적용 및 공급망 변화를 시사하는 기술 관련 뉴스임."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "'드디어 도로에 등장한 기아의 전략 모델' EV3 북미 진출 본격 준비 - 다나와 자동차",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "기아의 북미 전략 모델 EV3 진출 본격화는 현대차·기아의 생산 및 현지화 전략과 직결되는 핵심 정보임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "한화비전, 글로벌 ESG 평가 '에코바디스' 골드 등급 획득…상위 5% 도약 - 뉴스워치",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "일반 기업의 ESG 등급 획득으로 업무 관련성이 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "천주교정의평화연대, 이재명 정부를 비판하는 일부 정치세력과 논객들을 향해 책임 있는 정치적 행보를 촉구 - 정경시사 FOCUS",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치적 논평으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "‘경영 안정’ 방점…“본업은 기술·품질, 신사업은 실행력 강화” [현대차그룹, 임원 인사] - 헤럴드경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차그룹 임원 인사 관련 내용으로 경영 방향성 파악에 참고 가능함."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "지난달 자동차 수출·내수 동반 감소…생산은 증가세 유지 - 뉴스1",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "자동차 생산 및 수출입 동향은 물류 및 공급망 관리의 핵심 지표임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "11월 자동차수출 2.8% 감소…친환경차 23% 증가 '버팀목' - 뉴스핌",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "자동차 수출 및 친환경차 생산 비중 변화는 공급망 전략 수립에 필수적임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "車수출 2.8% 줄었지만…친환경차는 11개월 만에 작년 실적 추월 - 뉴시스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "친환경차 수출 실적 변화는 생산 및 물류 계획에 직접적인 영향을 미침."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "자동차 수출액 2.8% 줄었지만 친환경차는 역대급 선전…11개월 만에 작년 실적 추월 - 데일리안",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "자동차 수출액 및 친환경차 실적 분석으로 업무 관련성이 높음."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "자동차 협력사 해외 자금난 덜어준다…4000억원 금융지원 - 에너지신문",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "해외 진출 자동차 협력사 대상 금융 지원은 공급망 안정화와 직결되는 핵심 정보임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "상생무역금융 외화대출까지 확대…해외 진출 車협력사에 4000억원 지원 - 아주경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "해외 진출 협력사 금융 지원 확대는 현지화 생산 안정성에 기여함."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "상생금융 해외로 뻗는다…자동차 협력사에 현지자금 4000억원 지원 - 데일리안",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "자동차 협력사 현지 자금 지원은 글로벌 생산 거점 운영에 중요한 요소임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "한국 음식에 담긴 역사적 관계들 [글로벌 칼럼] - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "식품 및 문화 관련 칼럼으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한준호 행안장관 “시급한 과제 100일 내 해결…문제의 답은 현장에” - 경기일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정부 부처 장관의 일반적인 행보임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 임원 232명 승진·선임⋯연구개발. 생산기술 중용 - 엠투데이",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차그룹 임원 인사 중 생산기술 분야 중용은 생산 전략 변화를 시사함."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "현대차그룹, 2027 임원인사…車 기술 인재 중용·AI 전문가 영입 - 데일리안",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차그룹 임원 인사 및 기술 인재 영입은 미래 생산 역량과 관련됨."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "[단독] “한쪽만 택하라” 묻자…모두의 AI 87%가 진보답변 - 중앙일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "AI 관련 일반 사회 이슈임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 부사장·전무 승진 33% 확대...완성차 기술·미래사업에 힘 싣는다 - 중앙이코노미뉴스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차그룹 임원 승진 확대는 조직 개편 및 미래 사업 추진 의지로 해석됨."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "유럽선 별 다섯, 인도선 올해의 차…현대차·기아 글로벌 경쟁력 입증 - 아주경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "현대차·기아의 글로벌 시장 경쟁력 입증은 해외 생산 및 판매 전략의 성과 지표임."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "내년 자동차 산업 '지역화·수익성·피지컬 AI' 핵심 - PRESS9",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "자동차 산업의 지역화 및 수익성 중심 전략은 향후 공급망 및 생산 계획의 핵심 방향임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "美 반도체지수 6% 급등에 코스피 반등 기대…외국인 수급이 관건 - 블루밍비트",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "일반적인 주식 시장 시황 정보임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한준호 행안부 장관, 재난안전 현장 점검 이어…17일 공식 취임식 - 서울뉴스통신",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정부 부처 장관의 취임식 관련 정보임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "정부, 23일 2차 공공기관 지역이전 계획 발표…한은노조, 국회·민주당사·청와대 앞 시위 - 주간한국",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "공공기관 이전 관련 정치적 이슈임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "\"증시 불안에 투자자 발길 잡아라\"…증권업계, 연말 세미나로 고객 잡기 '동분서주' - 청년일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "증권업계 홍보성 정보임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "정부, 23일 공공기관 2차 지방이전 계획 발표 … 수도권 잔류 최소화·혁신도시 집적 배치 - Queen 이코노미퀸",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "공공기관 이전 관련 정보임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[오늘의 이슈]반도체지수 6%↑ 뉴욕 반등, 환율은 1350원 - 센트럴경제",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "일반적인 경제 시황 정보임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "민주노총 '대한민국 정부 수립 이후 최대규모의 전국적 정치총파업 기념식' 개최 - 전국구직노조신문",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "노동계 정치 행사로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[위클리오늘] 정부, 2027년 AI 반도체에 4256억원 투입…국산 AI 칩 상용화 승부수 - 위클리오늘",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "반도체 산업 정책으로 자동차 생산과 직접적인 연관성이 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Hyundai Motor Chairman Chung Euisun Faces EU IAA Setback in European EV Expansion - 인사이트코리아",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 78,
+        "reason": "현대차그룹의 유럽 전기차 전략 및 시장 대응과 관련된 핵심 경영진의 행보를 다루고 있어, 현대차의 유럽 생산 및 판매 전략 변화를 파악하는 데 중요한 정보로 판단됨."
+      },
+      "stage": "publication_limit",
+      "prior_title": "韓부품은 되고 완성차는 안된다…현대차 유럽 전기차 70% '역외산' - 머니투데이",
+      "new_fact": "EU가 산업 가속화법(IAA)을 통해 튀르키예산 전기차를 정책 지원 대상에서 제외하려는 움직임을 보임에 따라, 현대차의 튀르키예 공장 생산 전략에 차질이 예상됨."
+    },
+    {
+      "title": "백악관, 한미 정상회담 직전 '알래스카 LNG 500억 달러 투자' 재차 거론한 이유는 - 한국일보",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "대규모 에너지 투자 관련 뉴스로, 산업 전반의 통상 환경에 간접적 영향 가능성 있음."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "유럽·중동 8개국 외교장관, 독일서 호르무즈·흑해 안전 논의 - 뉴시스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "호르무즈·흑해 등 주요 물류 경로의 안전 문제는 글로벌 공급망 및 해상 운송에 영향을 줄 수 있음."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "Tredence: Predicting Ship Delays Changes Logistics Costs… AI-ETA Cuts Operating Costs by an Average of 15.5% - 벤처스퀘어",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "물류 지연 예측 및 AI를 통한 운송 비용 절감은 자동차 부품 공급망 효율화와 직결되는 핵심 정보임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "주택은 경기도에 짓고, 계획은 정부가…지역 참여 제도화 목소리 - 경기신문",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "자동차 산업과 무관한 주택 정책 관련 내용임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "일본, 한국에 안보협력 강조하면서 독도 영유권 주장…국가안보전략의 충돌 - 톱스타뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "정치적 외교 갈등으로 자동차 산업과 직접적인 연관성이 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한성숙 국무총리 주재 생명지킴 유공 지방정부 포상 수여식 및 자살예방 우수 지방정부 간담회 - 코리아방송",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정부 포상 관련 행사로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "ECB governors clash over inflation outlook following rate hike - Reuters - tmgm.com",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "ECB의 통화 정책 방향은 유럽 내 생산 기지 운영 및 부품 공급망 비용에 영향을 미침."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "정부, 日 안보 3문서 개정에 \"역내 평화·안정에 기여해야\" - 뉴스핌",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "정치적 외교 사안으로 산업적 영향이 구체적이지 않음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Dry Bulk and Container Freight: Is the Recovery Sustainable? - Global Trade Magazine",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "해상 운임 및 물류 회복세는 자동차 수출입 물류 비용과 직결되는 중요 지표임."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "日, 안보 3문서에 또 '독도는 일본 땅'… 정부, 日 공사·무관 초치 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "정치적 외교 사안으로 산업적 영향이 구체적이지 않음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "자살률 30%대 감소한 제주와 대전에 정부포상 수여 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "지자체 포상 관련 내용으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "컨테이너에서 ‘로봇 관절’까지…현대모비스 50년의 대변신 [기업 리포트] - 매일경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대모비스의 사업 포트폴리오 변화 및 미래 전략을 다루는 핵심 기업 뉴스임."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "日 금리 두 배 뛰었는데…코스피 ＇엔캐리 공포＇ 잠잠한 이유 - 한국경제TV",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 60,
+        "reason": "일본 금리 인상에 따른 엔캐리 트레이드 영향은 금융 시장 및 자동차 부품 수입 비용에 영향을 줄 수 있음."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "한국은행에 “연방준비제도, 워싱턴에 있는데?” 세종시장 - 세종의소리",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치적 발언으로 산업적 영향 없음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Bank of Japan Lifts Rate to 1.5%, Third Hike in a Year - Seoul Economic Daily",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 65,
+        "reason": "일본의 금리 인상은 글로벌 공급망 및 부품 조달 비용에 영향을 미치는 주요 경제 변수임."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "[오늘의 키워드] 나스닥 4.1% 급등에도 코스피 하락…주말 강추위·대통령 지지율 31% - 강릉뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시황 및 정치 지지율 정보로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "조상호 세종시장 \"한국은행 이전 최적지는 행정수도 세종\" - 굿모닝충청",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치적 발언으로 산업적 영향 없음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[교육타파] 서·논술형 수능 개편 진통에 교원 정치기본권 제외 논의…국교위 해체 요구까지 - 전북미래교육신문",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "교육 및 정치 관련 내용으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "반도체에 달린 성장률 3.7%…“내년 금리 최소 1번 더 인상” [서경 2027 경제대전망] - 서울경제",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "내년 금리 전망은 자동차 산업의 투자 및 소비 환경에 영향을 미침."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "EU 보호무역, 한국 차 부품까지 덮치나 - ER 이코노믹리뷰",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "EU의 보호무역 정책은 한국 자동차 부품 수출 및 현지화 전략에 직접적인 타격을 줄 수 있는 핵심 통상 이슈임."
+      },
+      "stage": "accepted",
+      "prior_title": "EU 회원국, 韓부품 등 '메이드 인 유럽' 합의 불발 - 전자신문",
+      "new_fact": "아일랜드가 한국과 일본산 자동차 부품을 2030년까지 한시적으로 유럽산과 동등하게 인정하는 절충안을 제시함."
+    },
+    {
+      "title": "하나은행, 현대차·기아 해외 협력사에 4000억 규모 금융지원 - KPI뉴스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 90,
+        "reason": "현대차·기아 해외 협력사에 대한 금융 지원은 공급망 안정화와 직결되는 매우 중요한 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "도쿄｜일본 금리 1.50%…37년 만에 꺼낸 연 3회 인상 카드 - OBC 뉴스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 65,
+        "reason": "일본 금리 인상 기조는 글로벌 부품 공급망의 비용 구조에 영향을 미침."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "자살 줄인 지자체 첫 정부포상…제주·대전·충북·양산 ‘총리표창’ - BBS불교방송",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "지자체 포상 관련 내용으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[인터뷰] 임오경 의원 “정치는 국민 삶 바꾸는 일...광명 발전 앞당기겠다” - 광명지역신문",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치인 인터뷰로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한국마사회, 서울경마공원 이전 논의 속도…노사 합의 이어 경기도와 협의 - Queen 이코노미퀸",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "마사회 이전 관련으로 자동차 산업과 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "전 세계 무력분쟁 65건, 전쟁은 길어지고 평화는 멀어진다…‘끝없는 전쟁’의 시대 - 시사프리즘",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "글로벌 분쟁 확산은 원자재 공급망 및 물류 차질을 유발할 수 있는 잠재적 위험 요소임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "3 월 자동차 수출 역대 최고 65 억 달러 - 서울Pn",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "자동차 수출 실적은 생산 및 물류 현황을 파악하는 핵심 지표임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "11월 자동차 수출 62.3억 달러 기록…생산량은 4년 연속 400만 대 돌파 기대 - 서남투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "[외환+] 美국채금리 5% 육박에도···환율 이틀째 하락 1330원대 복귀 - 서울파이낸스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 60,
+        "reason": "환율 변동은 자동차 수출입 수익성에 직접적인 영향을 미침."
+      },
+      "stage": "publication_limit",
+      "prior_title": "원/달러 환율 장중 1310원대로 내려와…2년2개월 만에 최저 - 머니투데이",
+      "new_fact": "미국 국채금리가 5%에 육박하는 상황에서도 원·달러 환율이 이틀 연속 하락하며 1,330원대로 복귀함."
+    },
+    {
+      "title": "대법원장 탄핵, 세계가 한국의 민주주의를 되묻는다 - 주간조선",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치적 사안으로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Hana Bank to Provide 400 Billion Won to Hyundai, Kia Overseas Suppliers - Seoul Economic Daily",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 90,
+        "reason": "현대차·기아 해외 협력사 금융 지원은 공급망 안정화와 직결되는 핵심 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "위에다기아, 누적 생산 700만대 달성···옌청 진출 24년 만 - 서울파이낸스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차 중국 생산 법인의 누적 생산량 달성은 현지 생산 현황을 파악하는 중요한 정보임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "기아, 中 옌청공장 누적 생산 700만대 돌파, 글로벌 수출기지 변신 - 뉴스핌",
+      "new_fact": ""
+    },
+    {
+      "title": "2차 세계대전 이후 역대 최다 분쟁…평균 27년, '끝없는 전쟁'의 시대 - 머니투데이",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "글로벌 분쟁 확산은 원자재 공급망 및 물류 차질을 유발할 수 있는 잠재적 위험 요소임."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "신차 부품 매출 12조에 이익률 0.3%···백철승의 현대모비스 과제는 - 시사저널e",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대모비스의 신차 부품 매출 및 경영 과제는 핵심 경영진의 전략 방향을 파악하는 데 필수적임."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "반도체·전자기기 복잡성 증가에 글로벌 번인 챔버 시장, 2035년까지 성장 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "2035년 시장 전망은 너무 먼 미래의 일반적인 산업 보고서로 당일 업무 우선순위에서 낮음."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "AI 해킹이 '사회 마비' 부른다…각국은 재난 대응책 마련 분주 - 지디넷코리아",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "AI 보안 관련 일반 사회 이슈로 자동차 산업과 직접적인 연관성 부족"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "해외 고객사도 장기계약 러브콜…OCI 반도체 소재 잘 나가네 [비즈360] - 헤럴드경제",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "반도체 소재 관련 일반 산업 뉴스로 자동차 공급망 변화와 무관"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "정치 변화가 필요한 때…‘생활비 위기’에 맞서라 - 한겨레",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치 및 사회 일반론으로 업무 관련성 없음"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "이호성 하나은행장, 현대차·기아 동반진출 부품사에 4000억 지원 - CEO저널",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차·기아 협력사 대상 금융 지원으로 공급망 안정화 관련 핵심 뉴스"
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "7대 종단 \"서울 세계청년대회 개최·교황 방한 환영\" - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "종교 및 행사 관련 뉴스로 업무 무관"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "영국 정당, 정책으로 분열 … 한국 정당, 사람으로 분열 - 뉴데일리",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치 평론으로 업무 무관"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "하나은행, 현대차·기아 협력사 해외 자금조달 지원 - 스트레이트뉴스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "현대차·기아 협력사의 해외 자금조달 지원으로 현지화 및 공급망 강화 관련"
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "현대모비스, 6천억 램프사업 매각에 1.6조 자사주 매입⋯분할 강행 - 엠투데이",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 90,
+        "reason": "현대모비스의 사업 재편(램프사업 매각) 및 분할 이슈로 최우선 평가 대상"
+      },
+      "stage": "history_repeat",
+      "prior_title": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입 - 데일리안",
+      "new_fact": ""
+    },
+    {
+      "title": "제약·식품 안전 수요에 글로벌 인라인 필터 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시장 전망 보고서로 실질적인 산업 변화 정보 부족"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "실내 공기질 관심 높아지며 글로벌 탈취제 시장, 2035년까지 성장 전망 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시장 전망 보고서로 실질적인 산업 변화 정보 부족"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "행안부 'AI 정부 실험실' 해킹…개발과제 69개 유출 - 한국경제",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "정부 기관 해킹 이슈로 일반 사회 뉴스에 해당"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한은 지방이전 논란 확산…정부 23일 2차 공공기관 이전계획 발표, 한은 노사 강력 반발 - 스트레이트뉴스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "공공기관 이전 관련 일반 경제/사회 이슈"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "일본 금리 인상에 현대차·기아 웃을까…수출주 판도 바뀐다 - 핀포인트뉴스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "환율 변동에 따른 현대차·기아 수출 영향 분석으로 참고 가치 있음"
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "노래와 춤으로 전한 따뜻한 마음…한국부인회 구미지부, 재능기부 봉사 - 미디어디펜스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "지역 봉사활동으로 업무 무관"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "산업 소음 관리 수요에 힘입어 글로벌 공기 소음기 시장 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시장 전망 보고서로 실질적인 산업 변화 정보 부족"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "李대통령 국정 지지율 31%…3주새 10%p 하락 [한국갤럽] - 경기일보",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "국정 지지율 관련 일반 정치 뉴스"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "산업 현장 누출 차단 수요에 힘입어 흡착성 소크 시장 2035년까지 성장 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시장 전망 보고서로 실질적인 산업 변화 정보 부족"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[TD연말결산+] 별들의 이별부터 BTS 귀환, 법정 공방까지…다사다난했던 2026 연예계 - 티브이데일리",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "연예계 결산으로 업무 무관"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[EV 트렌드] \"전기차 전용 플랫폼에 내연기관 탑재\" 달라지는 전동화 공식 - 오토헤럴드",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "전기차 플랫폼 전략 변화는 생산 및 기술 방향성에 중요한 정보"
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "김주영 의원, 민주당 ‘국정감사 우수 국회의원’에 6년 연속 선정 - 김포신문",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치인 수상 소식으로 업무 무관"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "\"해외진출 車 협력사 지원\"... 하나은행-현대차·기아-무보, 금융 협약 - 디지털포스트",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차·기아 협력사 해외 진출 금융 협약으로 공급망 현지화 지원 핵심 뉴스"
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "'독일 이어 영국까지' 샤오미, BMW·포르쉐 겨냥한 유럽 시장 공략 본격화 - 다나와 자동차",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "경쟁사(샤오미)의 유럽 시장 공략으로 시장 경쟁 환경 변화 확인 필요"
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "＂오늘은 지방이전, 내일은 금리 개입?＂ 부글부글…외신은 ＇환율·금리＇ 짚었다 - 한국경제TV",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "환율 및 금리 관련 거시 경제 이슈"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "하이브리드 연내 사면 100만원 싸게 현대차·기아 HEV 생산 확대에 총력 - 중소기업신문",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "현대차·기아의 하이브리드 생산 확대 전략은 생산 계획 변화의 핵심"
+      },
+      "stage": "publication_limit",
+      "prior_title": "현대차·기아 하이브리드차 EU 공략 빨간불, 수입 상한과 중국업체 현지 생산 확대 '이중고' - 비즈니스포스트",
+      "new_fact": "하이브리드차 구매 시 연내 100만 원 할인 혜택이 제공되며, 현대차·기아가 하이브리드 생산 확대에 집중하고 있음."
+    },
+    {
+      "title": "유럽車에 빗장 푸는 인도…\"현대·기아차, 유럽 수출에 기회될 듯\" - 데일리안",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "인도 시장 관세 변화는 현대차·기아의 현지 생산 및 수출 전략에 직접적 영향"
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "관세청 김은경 주무관, 세계관세기구(WCO) ‘품목분류 인증교관’ 인증 획득 - 조세플러스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 55,
+        "reason": "관세청 인증 관련 정보로 통관 업무에 참고 가능"
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "美 의회, 중국차에 최소 15년 빗장⋯트럼프 서명만 남았다 - 이투데이",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "미국 통상 정책 변화(중국차 규제)는 글로벌 공급망 및 시장 환경에 중대한 영향"
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "방해공작 뚫은 고대...새벽 3시 ‘탄핵 규탄’ 가결 ▐ 주진우 대형사고...’50만 서명’ 전달에 헌재 ‘발칵’ [굿모닝 대한민국] - 펜앤마이크",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치적 사건으로 업무 무관"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "내년 반도체 수출 7천억 달러 시대…AI·선박·바이오 두 자릿수 '질주' - 파이낸셜포스트",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "반도체 등 국가 수출 전망으로 일반 경제 뉴스"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "구자근 국회의원, '2026 대한민국 중소·중견기업 대상' 의정발전 공로상 수상 - 미디어디펜스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치인 수상 소식으로 업무 무관"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "EU·인도 車 관세 장벽 허문다…현대차·기아, 득일까 실일까 - 파이낸셜뉴스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "EU·인도 관세 장벽 변화는 현대차·기아의 글로벌 생산 및 수출 전략에 핵심적 영향"
+      },
+      "stage": "history_repeat",
+      "prior_title": "EU·인도 FTA, 인도산 車 62만 5000대 유럽행…현대차 수출·내수 방어 과제 - 글로벌이코노믹",
+      "new_fact": ""
+    },
+    {
+      "title": "[12/18] 영국은 연 4% 동결, 엇갈린 금리 속 환율은? | 지난밤 베리이지 - YouTube",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "금리 및 환율 관련 일반 경제 뉴스"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[안중열 직썰로 본 2026 경제] ‘코스피 9000’ 축포 쏘았지만…실물·재정은 엇박자 냈다 - 직썰",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 30,
+        "reason": "경제 시황 분석으로 업무 직접 연관성 낮음"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "구미지역 8개 고교 학생 100인 시국선언…\"학교에서 배운 민주주의, 현실에서는 왜 다른가\" - 미디어디펜스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "사회적 시국 선언으로 업무 무관"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "뒷좌석 안전 강화에 완성차 수요 확대…자동차용 에어백 내장형 안전벨트 시장 2035년까지 성장 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시장 전망 보고서로 실질적인 산업 변화 정보 부족"
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "전력망 투자·철도 전철화에 힘입어 GTO 사이리스터 시장 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "2035년 시장 전망을 다룬 일반 산업 보고서로, 당일 자동차 생산 및 공급망 변화와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "포장재 수요가 뒷받침하는 폴리에틸렌테레프탈레이트 시트·필름 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "포장재 시장 전망 보고서로, 자동차 산업의 실제 생산 및 물류 변화와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "김영태 한국결식아동지원협회 회장 “어린 시절의 배고픔, 이제는 아이들의 희망으로 돌려주고 싶다” - https://www.ppss.kr/",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 사회 복지 관련 기사임."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "앞에 난 사고, 내비가 먼저 알려준다...현대차·기아, 경찰과 2차 사고 예방 나서 - 생생비즈플러스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차·기아의 내비게이션 기술을 활용한 안전 서비스 관련 내용으로, 완성차 업체의 기술 적용 사례로서 참고 가치가 있음."
+      },
+      "stage": "eligible"
+    },
+    {
+      "title": "오래된 성벽과 감 와인의 향이 머무는 청도 겨울 여행 - 톱스타뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "여행 관련 콘텐츠로 업무와 무관함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "美채권 쓸어 담은 채권개미…추가 긴축·환차손 이중 부담 - 마켓인",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "거시 경제 및 환율 관련 정보로, 자동차 수출입 환경에 간접적 영향을 줄 수 있으나 직접적인 산업 뉴스는 아님."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "상생금융 해외로 뻗는다 자동차 협력사 현지자금 4,000억원 지원 - 뉴스파이어",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "자동차 협력사 대상 해외 현지 자금 지원은 공급망 안정화 및 현지화 전략과 직결되는 핵심 업무 뉴스임."
+      },
+      "stage": "history_repeat",
+      "prior_title": "자동차 협력사 해외 자금조달 돕는다…4000억원 무역보험 지원 - 머니투데이",
+      "new_fact": ""
+    },
+    {
+      "title": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\"(종합) - 연합뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치권의 단순 공방으로 자동차 산업과 직접적인 연관성이 부족함."
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[THE COMPASS] 램프는 팔고 전동화 출원 줄고…엇갈린 현대모비스 특허 전략 - 한국금융신문",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "현대모비스의 사업 재편 및 특허 전략 변화를 다루고 있어 핵심 경영 전략 파악에 중요함."
+      },
+      "stage": "history_repeat",
+      "prior_title": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입 - 데일리안",
+      "new_fact": ""
+    },
+    {
+      "title": "자동차부터 AI·원전까지…정의선이 짠 새 성장 진용 - 지디넷코리아",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "현대차그룹의 경영진 및 사업 방향성 변화를 다루고 있어 기업 전략 측면에서 참고할 가치가 있음."
+      },
+      "stage": "accepted",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "2026년 11월, 자동차 수출·내수 '줄고' 생산량 '늘고' - 뉴스케이프",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "자동차 생산량 및 수출입 데이터는 산업 현황을 파악하는 기초 자료로서 우선순위가 높음."
+      },
+      "stage": "publication_limit",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\" - 연합뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치권의 단순 공방으로 자동차 산업과 직접적인 연관성이 부족함."
+      },
+      "stage": "editorial_excluded"
+    }
+  ]
+}
