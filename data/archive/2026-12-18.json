@@ -397,7 +397,40 @@
       "category": "경제·금융",
       "description": "European Central Bank set to hike interest rates to 2.75% tmgm.com",
       "priority_markets": [],
-      "source_link_status": "rss_only"
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n011",
+      "related_articles": [
+        {
+          "title": "Lagarde speech: Headline inflation to remain somewhat above target in 2028 - tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZU1NZ0hjUk9XSFQtMERCbHlsZlZLZnVsZVMzeWx5N2JzUjVMenFrVDRFRDNHQmV4UjJhVG5MVjliZVB6UVJvT3JmN0ZMZ0hpeGFkekw2R0dXTVBGY3JrdzdEbXlDcUNrTnFrVVVZejYyM2dySmdOeEhJa19YR01pR3dmeXB2Y2lHUV9VZl9fdjNoT2g0Rkl2X0YtZ2h1R19xNmpXM0UwY2xUU1BUUHhpbUs3YnNnZUR1R2FzaGRWYXRKLXZsMzNlcnRUQ0VNLWtGWnhacGFR?oc=5",
+          "source": "tmgm.com",
+          "published": "2026-12-17T23:06:24+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "유럽중앙은행(ECB)이 기준금리를 2.75%로 인상할 것으로 전망되는 가운데, 크리스틴 라가르드 총재는 2028년에도 헤드라인 물가상승률이 목표치를 상회할 것으로 내다봤습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "유럽 내 인플레이션 억제를 위한 통화 긴축 정책 지속.",
+        "key_points": [
+          "유럽중앙은행 기준금리 2.75% 인상 전망",
+          "2028년까지 물가상승률 목표치 상회 예상",
+          "고금리 기조에 따른 유럽 경기 둔화 우려"
+        ],
+        "what_to_watch": "ECB의 실제 금리 결정 및 유럽 내 자동차 시장 수요 변화.",
+        "fact_check": "금리 인상 전망은 시장 예측치이며, 공식 결정 사항은 아님."
+      },
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "3dfff2a9b266d4fb",
+      "image_url": "",
+      "persistent_event_id": "3af6883baee4c854"
     },
     {
       "id": "0a285606fa1039",
@@ -2875,6 +2908,338 @@
       "category": "자동차",
       "description": "반도체·의료기기 제조 수요에 글로벌 초고속 레이저 시스템 시장, 2035년까지 성장 전망 - 뉴스 및 통계 IndexBox",
       "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "cb88da2f660955",
+      "title": "[포커스] 연체율 10년 만에 최고…돈 빌려야 사는데 더 어려워져 - 대한데일리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQVklLN21oTVF5U2o5QXIxdlhqOElMNXRiY1NlMFdzOVB6bG9HQVRtNVNkTVNJMHh0UzFFd1FkVVhsbWhjVnVmLUhFRzluWFBDUDh0bEgzU1ZfSm1DR0NNVWpSaXh1dUREV3ZF?oc=5",
+      "source": "대한데일리",
+      "published": "2026-12-18T11:26:26+09:00",
+      "category": "경제·금융",
+      "description": "[포커스] 연체율 10년 만에 최고…돈 빌려야 사는데 더 어려워져 대한데일리",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "f3648e286b14ec",
+      "title": "현대모비스, 1.6조 주주 청구 감수..램프사업 물적분할 강행 - 한국정경신문",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2OFRNUlhpYkIyLVpRR19RbXRGSDdWeDY4eWotaVFMS3djUElqUDkxMEw0VHQ0T184NzJodHlIZGc5bTFNbUFPWU91NmxFZUF3Q3c?oc=5",
+      "source": "한국정경신문",
+      "published": "2026-12-18T11:14:00+09:00",
+      "category": "스크랩 추적",
+      "description": "현대모비스, 1.6조 주주 청구 감수..램프사업 물적분할 강행 한국정경신문",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "54142ba2c1496c",
+      "title": "“법보다 허술한 시스템과 안일함이 키운 비극”… 2026년 대한민국 뒤흔든 7대 사건 [굿모닝 인천-이승기 변호사의 사건수첩] - 경인방송 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlZlhvT3VQaDZ6eDZueElaY0dWZkNkVS14UGkzbllKS0Y5YTVsdE9keklIT09HYTFIaS0tdVd3aTZzamQwazQ1OTlBbVR0Q1JnbVNFMHN6cDhvY1JuVnU2ekxuSVbSAWhBVV95cUxNSDFtcGlGWk5WNmZjSXc3ZlUxckZ5NGN1WmJhSEtvRWdWdW0zcTR2Rk5UV254SGVjSzhoZ0pJU05MelpseHRzMnc3anZCd2plTEw3ZEJUdF9lelVfNVZQQ05ITVlNQ2g3LQ?oc=5",
+      "source": "경인방송 뉴스",
+      "published": "2026-12-18T10:49:52+09:00",
+      "category": "국내 주요 사건",
+      "description": "“법보다 허술한 시스템과 안일함이 키운 비극”… 2026년 대한민국 뒤흔든 7대 사건 [굿모닝 인천-이승기 변호사의 사건수첩] 경인방송 뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "24ce233058d8ae",
+      "title": "이 대통령 국정 지지율 31% 또 최저치…차기 총선 '정부 견제론' 과반 [한국갤럽] - 경북도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKVVFEbkxWa2RKRlpwVllEYUtTSTAwZVE2c0RQeFo1Z0FZVGdJS1R6S19FdEFJLWY4emdLZnJ2SEdJQ0pEa0VVRFFIQWdLOGlxSFJGaFZhVjdNNVBmZHFaRnNZWWlDeVdkbkE?oc=5",
+      "source": "경북도민일보",
+      "published": "2026-12-18T10:31:31+09:00",
+      "category": "정치·정책",
+      "description": "이 대통령 국정 지지율 31% 또 최저치…차기 총선 '정부 견제론' 과반 [한국갤럽] 경북도민일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "56702ad1533dfd",
+      "title": "풀무원, 중국서 냉동김밥 누적 580만 줄 판매…'K-밥' 사업 확대 - 시사포커스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBab3FId2J4Q0pKcTBBWFphSHhOVnhjeW5kM1RRSERHamVGWE0zalczWmtZSzlhdXlBc3NWVk53eTQ3M055V0s2ODdHTUFsb2xrdlVVdDVRbnQ1bU41bWZFTExnajNrOUJFSzlxRkV0RQ?oc=5",
+      "source": "시사포커스",
+      "published": "2026-12-18T10:18:08+09:00",
+      "category": "스크랩 추적",
+      "description": "풀무원, 중국서 냉동김밥 누적 580만 줄 판매…'K-밥' 사업 확대 시사포커스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "b951e5cf04739d",
+      "title": "[유통갤러리] 롯데하이마트, 난방가전 특가 판매 外 - 뷰어스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15QkZxeXBZTkpWYjVzVlloVVltODNKeTRKSjhmbDJsWE42Y1c5M0VUckh4cmwyVnhWSnRUR1BHUk5nbVN0WXF6MUJodHpjbUN3SUFUbXpDeVg?oc=5",
+      "source": "뷰어스",
+      "published": "2026-12-18T09:59:55+09:00",
+      "category": "스크랩 추적",
+      "description": "[유통갤러리] 롯데하이마트, 난방가전 특가 판매 外 뷰어스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6f9736819d57aa",
+      "title": "[데스크칼럼] 공공 금융기관 이전, 정치보다 원칙이다 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FQjd1YjF1eVkySnJOLXctajBTZ0djVGNRZGtLdjF6MXMzUnVxQXFxT0ptT2N1czFTNmR6SFVUa05KNElsclk1VHQyU2dNOFZCTGlGN0xBMW1wY25tVGc?oc=5",
+      "source": "뉴스투데이",
+      "published": "2026-12-18T09:56:57+09:00",
+      "category": "정치·정책",
+      "description": "[데스크칼럼] 공공 금융기관 이전, 정치보다 원칙이다 뉴스투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "101c7f75034704",
+      "title": "로킷헬스케어, UAE ‘챕터 3’와 AI 장기재생 MOU - 더스탁(The Stock)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44elI0WTZ1LWVEbnBJZUF5c283TDdKOTF1RUdVSkR6blQwMFhWMUlOenRYTENGSXh3YzBiR2NTYzBiNk1nS1JnSVd2QW1mZURJWGZDRjBwZ3lKR054TWl0NWpYOVlXQlJYRlE?oc=5",
+      "source": "더스탁(The Stock)",
+      "published": "2026-12-18T09:10:44+09:00",
+      "category": "스크랩 추적",
+      "description": "로킷헬스케어, UAE ‘챕터 3’와 AI 장기재생 MOU 더스탁(The Stock)",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "90794875e50dd9",
+      "title": "현대건설 이한우 대표, 도시정비·해외서 최대 수주 성과…′H-로드′ 핵심 원전은 과제 - 소셜밸류",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aX282cGh3MnQzbkR4ZmVId3NLSVBuNGd5a2hZczUxWTh5SDZxZ2FLbU5FWUYzLTg3bm5KOGtMenktdDdNNmlzOWJidEtkOWtCQV9TUDUtVHBSZlZ4UnprUnB3QdIBbEFVX3lxTE9tQXViMm5oOWRqekpPYlY3TjFEQjZUX2NIZktNQkN2S0NhSVh2MUd6bWZwMjY0ZXd4bDl6UDAybWFIeUptTW5QT2xSWnZ0VUpOUmhOVFQxRW9kVmJ4cWJwWFM4VGUydEVMb1hCWA?oc=5",
+      "source": "소셜밸류",
+      "published": "2026-12-18T09:08:48+09:00",
+      "category": "스크랩 추적",
+      "description": "현대건설 이한우 대표, 도시정비·해외서 최대 수주 성과…′H-로드′ 핵심 원전은 과제 소셜밸류",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6ccc0e4dee2edc",
+      "title": "롯데홈쇼핑, 건강식품 브랜드 ‘그레인온’ 日 독점 수출 - 부산일보",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81Y2l3NDUwak1LaTlUSjNheS1FeFpXWG5vOVdzaGFneVJxbzBOTjNKQU9KX1ZSaHowTV8wSzJxQ3lianY4ZWF5UE9OSFdER1RCMm9JSDRqZmJMTFF3YnJLd3hmaTIyVmpJak9XaHd1VWR2TTlDZXptcThBUQ?oc=5",
+      "source": "부산일보",
+      "published": "2026-12-18T09:06:09+09:00",
+      "category": "스크랩 추적",
+      "description": "롯데홈쇼핑, 건강식품 브랜드 ‘그레인온’ 日 독점 수출 부산일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "3820eee1094199",
+      "title": "풀무원, 중국 냉동김밥 사업 구조 조정…현지 생산·판매처 확대 - 라이센스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xbUtEdHgySXVlY1ZQVVZYSEV3dXhjMk8yY3MzdGhpc1RsVEdpYW5tSER5cGlNZnBrcWZZaDBhUkQ1eVFkYWQ0QlZNcGtObTE0aTJxLWhHX2F5dXRXQ3JUNjVURkJmaVhaZmJ3?oc=5",
+      "source": "라이센스뉴스",
+      "published": "2026-12-18T09:02:27+09:00",
+      "category": "스크랩 추적",
+      "description": "풀무원, 중국 냉동김밥 사업 구조 조정…현지 생산·판매처 확대 라이센스뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8c42dd44e74938",
+      "title": "‘뿌리는 지혈제’ 플로스탑, 1년 만에 1만8000개 판매하고 미 FDA 인허가 추진 - 경기시사투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOSW91VGRiYlo1Z2hyMGJzdUpSYjRvOHhsdVpVUFk3SlBmSTJjdW1oWERsTzRwQXNDWUVJZG5rcU42UTBKWWl3STUxeHBfZU9Eb25iOExjTTdiZWZfaHc?oc=5",
+      "source": "경기시사투데이",
+      "published": "2026-12-18T08:57:00+09:00",
+      "category": "스크랩 추적",
+      "description": "‘뿌리는 지혈제’ 플로스탑, 1년 만에 1만8000개 판매하고 미 FDA 인허가 추진 경기시사투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4fa3fe4798c868",
+      "title": "배진석 경북도의원, ‘경북, 지역소멸 해법을 찾는다’ 정책토론회 개최 - 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBdGR1a1FPS2IwaEI5ZjJ5dldlNDQzejdHUnRrUkctWEh6Z00ycnB1ejZnd0tqMEdMdDNuRzZ0ZnRFdG1QMVZKYkpaY05mcnVuZTVRVWlORzNSN2hYS0ZEaVJ0RkpMZw?oc=5",
+      "source": "데일리대구경북뉴스",
+      "published": "2026-12-18T08:41:48+09:00",
+      "category": "정치·정책",
+      "description": "배진석 경북도의원, ‘경북, 지역소멸 해법을 찾는다’ 정책토론회 개최 데일리대구경북뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "7ff501ad2775c9",
+      "title": "중국인들 아침밥으로 먹더니…2년 새 580만줄 팔린 'K김밥' - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GTmJTb1FXVTRYTEVSYXpHVjZ5ek1RczdGMWl3enBRcHhtOWp1ZGdfbmRDMDhad1drY0p3UWhhM2ZTZC1HcVE4RVdEd1NmMU9PdFZkZThWc0M2QQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-18T08:26:09+09:00",
+      "category": "스크랩 추적",
+      "description": "중국인들 아침밥으로 먹더니…2년 새 580만줄 팔린 'K김밥' 한국경제",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "728e8113d89334",
+      "title": "[2026 국회의 선택⑤] 여대야소 1년…국회와 청와대, 정책 주도권은 어디로 - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XbWdoUVBDdmdTaTJXaGpzR2NHOHE0aC1vVms0Snp5Ml9yMFB5Zy1PVVBjWk0tZ0Z5QUZxOFl3R1NibU9JMjlUMGdiT2wwaFRfSTFmdFZGclQ5bG53Y0VwYkhqS1RIVnB0eEY5emFGanFLZw?oc=5",
+      "source": "KB Think",
+      "published": "2026-12-18T08:25:00+09:00",
+      "category": "정치·정책",
+      "description": "[2026 국회의 선택⑤] 여대야소 1년…국회와 청와대, 정책 주도권은 어디로 KB Think",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "382721dedb188f",
+      "title": "의료기기 실시간 감지 확산에 글로벌 열 모니터링 센서 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWkRXeUhOSmRFWkFoTXBNYVg4SFZaa3J5TkZhSklUcEVjVm9FTGhaWG1XVlh1WGp1dTRWSWZKdnJuYVEtRjRkS1VJaFltVGpDOU51andkSXdaVi15Z19Jczh1cEFabUpLTmJaUDA3VXRzbTJTTHU1ZkhUb25XWjVhLUxTM2RYazdzX2lqN2c0YkFzX2h2UE44bGdMTHpERnM4ZU0xQ01JWVh0OGs3TUhkY01ZdkV1bHhOeHBaNWlld0huX0dablB6cE5zeVByUXc?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-18T00:01:10+09:00",
+      "category": "자동차",
+      "description": "의료기기 실시간 감지 확산에 글로벌 열 모니터링 센서 시장, 2035년까지 성장 전망 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "7761b9ccd4eedb",
+      "title": "데이터센터·5G 수요에 글로벌 멀티모드 광섬유 피그테일 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWFdYMFVsTnczSGVyUEh4c3hNdUs2YVpJNzZyVzVPX2xoakN4ekJRQnFCYjVmdi03a2tJLXM1bGt3a3lJbWpnSzctdTZGbE9YWjhaT0xkNjVKTmlVcHlWaFBhSEE4cXR6VmNOVnBISHFCamExRk9NenlrSE9ILXNkOUlhbENjdTZaOTNTUjhLbURuRVhXQnp5UTVjU3BvUkJoVlJueHhiVGdPNTVsaHVoMVRVdnRRbWJaWXNqSFV2RTB2Nkx4QUZDLURXcnA1S3FVSzNfOGZ1LU4xbmlx?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-17T22:01:12+09:00",
+      "category": "자동차",
+      "description": "데이터센터·5G 수요에 글로벌 멀티모드 광섬유 피그테일 시장, 2035년까지 성장 전망 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9ee98428aa46cb",
+      "title": "현대차그룹, 임원 232명 승진·선임…기술 경쟁력 강화·미래사업 속도 - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuVXFUbkhmUzJpcmRrakh0Z0V0UGZBQkpITEFBVl9TT0FHTHRpczhvbmRZV0Vod0FzSWk1OXhXeFZQM2c3M2lDYWx3SjVGSHZYLVdsbDcwTmxSYmdUSGtZQW5EQzlpdWVxVHRlNGZ6WXI5WEg5Xy1FWA?oc=5",
+      "source": "스포츠조선",
+      "published": "2026-12-17T15:57:32+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 임원 232명 승진·선임…기술 경쟁력 강화·미래사업 속도 스포츠조선",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "8abc2099a24879",
+      "title": "부울경, 수도권 맞설 ‘G2 성장축’ 구축…초광역 경제권 시동 - 인더스트리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uYUxDYXdzREk2Mzd2b0pXbnlJUnM5MzNZXzNVbjJCdVc2UEQ5QVl2bG9HcDc5cXVlWHF0cUNXclFPRWRxTFZtUXpWeDMtdWYwNWw4UHZMVHIzamtyU3FUWVppNW9UOHlRNE8taDFfb3Nrdw?oc=5",
+      "source": "인더스트리뉴스",
+      "published": "2026-12-17T12:45:19+09:00",
+      "category": "정치·정책",
+      "description": "부울경, 수도권 맞설 ‘G2 성장축’ 구축…초광역 경제권 시동 인더스트리뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "4b40f1421855df",
+      "title": "현대차·기아 협력사 해외법인에 4000억 우대보험…상생금융 첫 외화대출 - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4S1ZrNVVvYzZ4SDFaNllUNnpNRDh6d3FuVjdIcVpKc0ZHTkFrSnEyYjBYZG5vcC13eFRibnplVS1SX1BxWHpEaFRfQQ?oc=5",
+      "source": "아이뉴스24",
+      "published": "2026-12-17T11:00:00+09:00",
+      "category": "CKD·물류",
+      "description": "현대차·기아 협력사 해외법인에 4000억 우대보험…상생금융 첫 외화대출 아이뉴스24",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "cf35ac7728c62e",
+      "title": "[오늘의 주요일정] 정치·정부(17일, 목) - Queen 이코노미퀸",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzNDZIYVU1Qjg0eFRqUGRwTHM3Mkw0dnVjWEEzZm54QjhXOFdwZGlvMER0R1FoMWNka0RUUVRnSE5zR1o5eXY3WGVoTzFaZlhmUS1DUENCT19JU1JrVWxhVVJ0T0ZZUGEt?oc=5",
+      "source": "Queen 이코노미퀸",
+      "published": "2026-12-17T07:16:54+09:00",
+      "category": "정치·정책",
+      "description": "[오늘의 주요일정] 정치·정부(17일, 목) Queen 이코노미퀸",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "6e7243585e81ca",
+      "title": "'방한객 3000만 명 목표' 2028년으로 앞당긴다··· 지역 관광 인프라, 콘텐츠 대폭 확충 : 네이버 블로그 - Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON0xKNHJqTVRKSGdjU3c0S2ZuMGpzTzFtbEZibGpRTHJqQmZ3LTNUOEszUmRxSTRvZF9jUUx2UTh0bGcwWDM2ajQ4clZYNTk3MXN0aUlVZjRIdnRNOHZKUWl1aklnR2JGbVFDaWRkcXlfRXE5b0xoWTNwaTFRUnpWYUh0bFprdHB4bEw4d2t3?oc=5",
+      "source": "Naver Blog",
+      "published": "2026-12-17T06:00:24+09:00",
+      "category": "정치·정책",
+      "description": "'방한객 3000만 명 목표' 2028년으로 앞당긴다··· 지역 관광 인프라, 콘텐츠 대폭 확충 : 네이버 블로그 Naver Blog",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "ee969e0a826ee9",
+      "title": "차량 경량화·알루미늄 부품 수요 확대에 힘입어 2035년까지 성장하는 다이캐스팅 윤활제 시장 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLXpDbnA0NzVmQlI2a1IyRng4R0dieW5OM2lXd3ROUnR6Y3hMVVFNdDMyM3BIN1pyN0RaWkZfd1Ezd0U2N2lfVW9yS0xNczhXT1c2alZWQ3M1QzVudGpSWks0dXozNWZyTjNhNkNQRzhYQzJPRnRicnBsVGZUTHVhWFByaXBQaEhYY05KRmF0OHdfMDFVMHhyTjdrWFlNeWdmU0ZUZktmSlduaDUxTlQ3TzN1OURmRUlwV1lsWl8tazNPY3hTTEpmc0E3XzdEczk1Z2ZZckxmbGVueGhz?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-17T04:46:10+09:00",
+      "category": "자동차",
+      "description": "차량 경량화·알루미늄 부품 수요 확대에 힘입어 2035년까지 성장하는 다이캐스팅 윤활제 시장 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "38a64718c7ef72",
+      "title": "美 국채 10년물과 2년물 금리 격차 16bp로 최근 2년새 최저…원화 약세 가능성 우려 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qdUlIQV9OTVE3NHFuaURfVUdyQ01XZDR2LXFTdnJORmU0MmhiclFsbl8wX0hlYTFtTzNSQ2lqdGRoZ2F5cTJJblQzRjRCZkQ4dUprRHV6b3BIY05TREN6QjZ4TnA0ZFV6eHV5cENlQQ?oc=5",
+      "source": "전남일보|진일보",
+      "published": "2026-12-17T00:00:00+09:00",
+      "category": "경제·금융",
+      "description": "美 국채 10년물과 2년물 금리 격차 16bp로 최근 2년새 최저…원화 약세 가능성 우려 전남일보|진일보",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "2dd4dcfd474dbf",
+      "title": "내충격 플라스틱 수요에 글로벌 메타크릴레이트 공중합체 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSC0wbGFlT1NzNjk1b3VWUElxcGJlbHlUV0tIRzdWSmdfVHdaZkxfbE1oRzFTMk5UejVWOVpmUWFqWGhMT3hzS3VLMVBOY0preUxidV81YUVHeDMwcVJXZFFfb2tQTjktU3dSdWRJQjZPNWhQanJ4NEU0THozVTlvNGVwZ2xjSGt0d092V09feEVDMVRXdkE4SDBXamQyNWRNQ0JKSnM3OEl2M0ljT2VQb2xQRXhMUEZwUmpZT3ZWd0luZFRVZlZxa3owX1N3NlNQQ0NoMnpn?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-16T20:51:11+09:00",
+      "category": "자동차",
+      "description": "내충격 플라스틱 수요에 글로벌 메타크릴레이트 공중합체 시장, 2035년까지 성장 전망 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "9105e6e6b4bd27",
+      "title": "무신사, \"중국 오프라인 진출 1년 만에 방문객 220만 명 돌파\" - 비즈트리뷴",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ia0I0aGhNdWx0VmF4UUs3YU8zcnZMNDJQbDA1cDk1bXN6OUhLQUZ0WHVDV2x4ZUNIbDdFSEFNblhvOC0yb3FoekdzUTFWWDQybUkzQUhFeHRkUDZ6TUE1WDE4ZlY0anluWWdEVk5CT2o?oc=5",
+      "source": "비즈트리뷴",
+      "published": "2026-12-16T19:56:53+09:00",
+      "category": "스크랩 추적",
+      "description": "무신사, \"중국 오프라인 진출 1년 만에 방문객 220만 명 돌파\" 비즈트리뷴",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "014e15c5cefb25",
+      "title": "무신사, 중국 오프라인 진출 1년 만에 방문객 220만 명 돌파…“초기 시장 안착 넘어 K-패션 세계화 거점으로 도약” - 무신사",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tZVlVa3N1TDN5TC0wYUFQNGZyeGxKZU00c2Q4YmlLdWlHZkRZWEpONTRKWUN2d0NEZG5GUENCZ2VtWXl3OXdHMG95R3Fvd1hWVE9tMnR6LUFTR2RsMk9LYQ?oc=5",
+      "source": "무신사",
+      "published": "2026-12-16T18:42:37+09:00",
+      "category": "스크랩 추적",
+      "description": "무신사, 중국 오프라인 진출 1년 만에 방문객 220만 명 돌파…“초기 시장 안착 넘어 K-패션 세계화 거점으로 도약” 무신사",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "aa80c46d457700",
+      "title": "'한국 축구 사령탑' 모레노 감독 입국…18일 취임 기자회견 준비 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TWkpkSG5EWEtTTjYwY1Mzc1JJQzNKZkJZVElEZGpJTVRFTkJsRy01WUxOMjRDclBtcEkzUWJ1eTZVaDhKNkdYdGtKaDBPYUpwQWR1SFF5MzdnUmUxUDZGdDByZHp3d0FIdm12TUlENnpmdw?oc=5",
+      "source": "톱스타뉴스",
+      "published": "2026-12-16T16:02:36+09:00",
+      "category": "국내 주요 사건",
+      "description": "'한국 축구 사령탑' 모레노 감독 입국…18일 취임 기자회견 준비 톱스타뉴스",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "d95aea3f50ab13",
+      "title": "무신사, 중국 사업 안착 속도…1년 새 오프라인 220만명 찾았다 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QdV9ZeFlYeTRPbllzRWZKeHVWeXpmOFBhbEprZ2hpaDBNQkx5dDY1cWVKVmZpUWxPUnBMX0RzM1B3RzBVejBCazdaLUVmSEdhOUpQaWhUdV9nbEpiTmc?oc=5",
+      "source": "뉴스투데이",
+      "published": "2026-12-16T14:45:00+09:00",
+      "category": "스크랩 추적",
+      "description": "무신사, 중국 사업 안착 속도…1년 새 오프라인 220만명 찾았다 뉴스투데이",
+      "priority_markets": [],
+      "source_link_status": "rss_only"
+    },
+    {
+      "id": "62c49b1f561905",
+      "title": "의성 쌀로 만든 비상식량 ‘전화미복’, 12월 미국 아마존 입점 예정 [인터뷰] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QSkMwTmlpb3g1dnNkVmpaMzdZV2plMXp5a2trU0wtWG94ZTlVcHE4UjdtdUVOV0lFLUp3dDdfaTNFbkhUbmMxdWtXNGlyMEVfQkhNbWxjQTIxUQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-16T14:30:02+09:00",
+      "category": "스크랩 추적",
+      "description": "의성 쌀로 만든 비상식량 ‘전화미복’, 12월 미국 아마존 입점 예정 [인터뷰] 한국경제",
+      "priority_markets": [
+        "미국"
+      ],
       "source_link_status": "rss_only"
     }
   ]

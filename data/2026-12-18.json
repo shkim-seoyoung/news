@@ -1,7 +1,52 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T10:59:50.009931+09:00",
-  "article_count": 0,
-  "ai_enabled": false,
-  "articles": []
+  "updated_at": "2026-12-18T11:47:32.233434+09:00",
+  "article_count": 1,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "9fd00c6466c2bf",
+      "title": "European Central Bank set to hike interest rates to 2.75% - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3dGUDV6amJXUExTSk8ydFB4MnZ1VUdzSkJQU1FfZl9kQ2FkRmRjZHRfd3Vza0ZZUmoxN1NkWEVrSmVOaUVkQ3hkWGlpOHliUVFEcVFhcTBPdVdBS0tnZk9TLVNGMHNHNHQ3QmNYLUpVOXd3NHk5b3F6WlRXYnlsMjJfc2N5XzlDSU5PRnJVcGNCanRaZXgxbkJhUHJwTWxWUWw5MjUtWjQ0cHBLdTZIYXhUNU1yRENWbnl1bTln?oc=5",
+      "source": "tmgm.com",
+      "published": "2026-12-17T17:10:33+09:00",
+      "category": "경제·금융",
+      "description": "European Central Bank set to hike interest rates to 2.75% tmgm.com",
+      "priority_markets": [],
+      "source_link_status": "rss_only",
+      "section": "일반 뉴스",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n011",
+      "related_articles": [
+        {
+          "title": "Lagarde speech: Headline inflation to remain somewhat above target in 2028 - tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZU1NZ0hjUk9XSFQtMERCbHlsZlZLZnVsZVMzeWx5N2JzUjVMenFrVDRFRDNHQmV4UjJhVG5MVjliZVB6UVJvT3JmN0ZMZ0hpeGFkekw2R0dXTVBGY3JrdzdEbXlDcUNrTnFrVVVZejYyM2dySmdOeEhJa19YR01pR3dmeXB2Y2lHUV9VZl9fdjNoT2g0Rkl2X0YtZ2h1R19xNmpXM0UwY2xUU1BUUHhpbUs3YnNnZUR1R2FzaGRWYXRKLXZsMzNlcnRUQ0VNLWtGWnhacGFR?oc=5",
+          "source": "tmgm.com",
+          "published": "2026-12-17T23:06:24+09:00",
+          "source_link_status": "rss_only"
+        }
+      ],
+      "content_status": "rss_only",
+      "summary": "유럽중앙은행(ECB)이 기준금리를 2.75%로 인상할 것으로 전망되는 가운데, 크리스틴 라가르드 총재는 2028년에도 헤드라인 물가상승률이 목표치를 상회할 것으로 내다봤습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "유럽 내 인플레이션 억제를 위한 통화 긴축 정책 지속.",
+        "key_points": [
+          "유럽중앙은행 기준금리 2.75% 인상 전망",
+          "2028년까지 물가상승률 목표치 상회 예상",
+          "고금리 기조에 따른 유럽 경기 둔화 우려"
+        ],
+        "what_to_watch": "ECB의 실제 금리 결정 및 유럽 내 자동차 시장 수요 변화.",
+        "fact_check": "금리 인상 전망은 시장 예측치이며, 공식 결정 사항은 아님."
+      },
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "3dfff2a9b266d4fb",
+      "image_url": "",
+      "persistent_event_id": "3af6883baee4c854"
+    }
+  ]
 }
