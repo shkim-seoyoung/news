@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T06:47:25.459334+09:00",
+  "article_count": 10,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "016b37efdd9225",
+      "title": "현대모비스, 1.6조 매수청구에도 램프 분할 유지…자사주 대부분 소각 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WcVJITWJBZ1hoWW96NnVDVm5yNGwwWHJpeDZqcUhHalI5UzlVRGNIM0VfbXZsYkZUS3Y0UXRYbjVaVFBTd1BfOGFDM0NRLWt4S0pILTFYR0FfZ0UzMGc?oc=5",
+      "source": "뉴스투데이",
+      "published": "2026-12-19T14:50:08+09:00",
+      "category": "스크랩 추적",
+      "description": "현대모비스, 1.6조 매수청구에도 램프 분할 유지…자사주 대부분 소각 뉴스투데이",
+      "priority_markets": [],
+      "editorial_cache_v2": {
+        "section": "산업·업무",
+        "score": 95,
+        "reason": "현대모비스의 사업 구조 재편(램프 분할) 및 자사주 소각은 핵심 경영 전략 변화로 최우선 평가 대상임."
+      },
+      "section": "산업·업무",
+      "editorial_score_ai": 95,
+      "event_cluster": "batch0-n006",
+      "related_articles": [
+        {
+          "title": "현대모비스, 6천억 램프사업 매각에 1.6조 자사주 매입⋯분할 강행 - 엠투데이",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LVWktdlN0SC1iUWxPUnlNU3AwV05oVFE4V01yMU5CaDhJRk9sWWtiV29WeUZSZmV6OU9QYUlEdG5ScGR0M3llN1lReUZ6cVBWTENoel83WHN1LWJnR2hreWFHTzJhbkZyMFhHdnJlaw?oc=5",
+          "source": "엠투데이",
+          "published": "2026-12-18T14:23:56+09:00",
+          "original_url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603135",
+          "source_link_status": "publisher"
+        },
+        {
+          "title": "“현대모비스 40층 얼마만입니까”…시총 4.5% 소각소식에 급등 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WeWdWNG5HN3c3V2V6UnBDTlhSOWw5aWFFdUtYd2tqNURKRnBraS1DU2ZRNnZIOFdGdzJ2cmtvUjRPc2hXR1N6bVQwb21vTTZwSENwaXZ3?oc=5",
+          "source": "매일경제",
+          "published": "2026-12-18T19:10:46+09:00",
+          "original_url": "https://www.mk.co.kr/news/business/12238072",
+          "source_link_status": "publisher"
+        }
+      ],
+      "original_url": "https://www.news2day.co.kr/article/20261218500230",
+      "source_link_status": "publisher",
+      "source_excerpt": "[관련기사] 현대모비스, 1.6조 매수청구에도 램프 분할 유지…자사주 대부분 소각 현대모비스, CES 2027서 로봇 핵심 부품 공개…피지컬 AI로 사업 확장 현대차그룹, 대표이사·사장단 인사…백철승 현대모비스 사장 승진 현대모비스, 유럽·북미서 핵심부품 수주…올해 20조원 전망 현대모비스, 협력사와 3년간 특허 860건…금융지원 5260억원 3분기 제조 흑자...현대모비스, 사상 첫 분기 영업익 1조 전망(종합)",
+      "content_status": "publisher_excerpt",
+      "summary": "현대모비스가 램프 사업 부문 분할을 강행하며 주주 가치 제고를 위해 1조 6천억 원 규모의 자사주 매입 및 대부분 소각을 결정했다. 주식매수청구권 행사에도 불구하고 사업 구조 개편을 유지하며 시장의 긍정적인 반응을 이끌어냈다.",
+      "impact": "현대모비스의 사업 구조 개편 및 자본 정책 변화가 기업 가치에 미치는 영향을 모니터링할 필요가 있음. 직접적인 CKD 물류나 생산 거점 변화와는 무관함.",
+      "importance": "보통",
+      "detail": {
+        "background": "현대모비스의 램프 사업 부문 분할 및 주주 환원 정책 추진 과정.",
+        "key_points": [
+          "램프 사업 부문 분할 계획 유지",
+          "1조 6천억 원 규모의 자사주 매입 및 소각 결정",
+          "주식매수청구권 행사에도 불구하고 사업 개편 강행"
+        ],
+        "what_to_watch": "자사주 소각 이후의 주가 흐름 및 분할 이후 램프 사업 부문의 경영 효율화 성과.",
+        "fact_check": "원문 발췌가 없어 구체적인 분할 일정 및 소각 비율은 확인되지 않음."
+      },
+      "new_information": "현대모비스가 램프 사업부 분할 후 자사주 대부분을 소각하기로 결정함.",
+      "source_comparison": "뉴스투데이와 엠투데이는 분할 유지와 자사주 소각을 중심으로 보도했으며, 매일경제는 이에 따른 주가 상승 반응을 강조함.",
+      "news_relation": "후속보도",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "08bcff09eff3f5e0",
+      "history_verified": true,
+      "follow_up": {
+        "date": "2026-12-18",
+        "title": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입 - 데일리안",
+        "summary": "현대모비스는 램프사업 물적분할에 반대한 주주들의 주식매수청구 규모가 1조 6,000억 원에 달했음에도 분할을 예정대로 추진하기로 했다. 11월 26일 주주총회에서 분할안이 통과된 이후 실제 사업 재편 추진 여부가 구체화된 후속 소식이다. 관련 보도에서는 자사주 소각 확대도 언급됐다.",
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOdmE0VF9sUHZhX01tc1Jqd20yQ0U0MWk0anlTVkdNLVZia2R5bEtwWEtVR19ORHU0UVJzR2hhNDR5WVc0a19vUjZhZlA4RTJGcElPWnZMc3FtNS15WE9XQ2xLMk5tekhfbGxhTVhDaW13ZWlKcDBacU0zTGRwVmNXVDRnUjJUQnpHTWVhSkI5Ui1zR0ZJZW96MThnQ1MtQXBTU2pKcWRMdmJsYmt4RTVESDlGN25CSHdQOVZUd3dDcHBGVFhNY3R5MmVLV2RKLWlxMW83SGkxSnV1RmF3QklIVldmU0Iyci1FODhnSDhWbjBub1lwd2dkVllTMDc1WkRxYmphNXo4Y2pTTHdPUjlkQWpwM2E3TDREeTdxeUFWeU85MUJJblA5U3ROUFN3QQ?oc=5"
+      },
+      "image_url": "",
+      "persistent_event_id": "6f7f2fa029acae5f"
+    },
+    {
+      "id": "62530ced6a19db",
+      "title": "기아, 인니서 카렌스 EV 양산…'현지화 80%' 4년 앞당겼다 - 한국신용신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BdUtYRkFGS0J6cXktTE1KOTZxMFpIM25MWU1NdnpSNm1aVDU3T0htR3BmVDBpZ2FtSURJellUWkFucURmcVRyb3gtZ0V0WjVhbUVBRkw1Ri1NMUNPSi1HZXI1MTh1cl9UU2JF?oc=5",
+      "source": "한국신용신문",
+      "published": "2026-12-18T18:28:00+09:00",
+      "category": "CKD·물류",
+      "description": "기아, 인니서 카렌스 EV 양산…'현지화 80%' 4년 앞당겼다 한국신용신문",
+      "priority_markets": [],
+      "editorial_cache_v2": {
+        "section": "산업·업무",
+        "score": 90,
+        "reason": "기아 인도네시아 현지 생산 및 현지화율 제고로 핵심 업무 뉴스"
+      },
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n014",
+      "related_articles": [],
+      "original_url": "https://www.creditnews.kr/news/articleView.html?idxno=33977",
+      "source_link_status": "publisher",
+      "source_excerpt": "기자명 박헌석 기자 입력 2026.12.18 18:28 수정 2026.12.18 18:50 日本語版 현대차 치카랑 공장 유휴 설비 활용해 위탁 생산 LG엔솔 합작 배터리 탑재로 2030년 목표 조기 달성 기아 광명 EVO 플랜트. /랑펀미디어 AI시스템 생성이미지 기아가 인도네시아에서 자사 첫 현지 조립 전기차인 '카렌스 EV'의 생산을 본격 시작했다. 자체 공장 대신 같은 그룹사인 현대자동차의 현지 공장을 활용해 위탁 생산하는 방식으로, 부품 현지화율(TKDN) 80%를 기록하며 현지 정부의 중장기 목표를 조기 달성하는 성과를 거뒀다. 18일 기아 인도네시아 판매법인(KSI)은 최근 서자바주 치카랑에 위치한 현대차 인도네시아 제조법인(HMMI) 공장에서 카렌스 EV 양산에 돌입했다고 밝혔다. 이 모델은 지난 11월 11일 인도네시아 시장에 공식 출시된 3열 다목적차량(MPV) 형태의 전기차로, 6인승과 7인승 등 총 4개 모델로 구성된다. 눈에 띄는 점은 카렌스 EV가 현지화율 80%를 기록했다는 사실이다. 인도네시아 정부는 전기차 산업 육성을 위해 부품 현지화율 기준을 2026년 40%, 2027년 60%를 거쳐 2030년에 80%로 끌어올린다는 단계별 규정을 세워둔 상태다. 기아는 핵심 부품인 배터리를 현지에서 조달하며 이 기준을 4년 앞당겨 충족했다. 높은 현지화율의 배경에는 현대차그룹과 LG에너지솔루션의 배터리 합작 생태계가 자리 잡고 있다. 카렌스 EV에는 양사의 인도네시아 합작공장인 HLI그린파워에서 생산한 니켈·코발트·망간(NCM) 배터리 셀이 탑재된다. 이를 현대에너지인도네시아(HEI)가 배터리 팩으로 조립해 치카랑 공장으로 공급하는 구조다. 이번 양산은 현대차 현지 공장의 가동률을 끌어올리는 시너지 효과도 낳고 있다. 프란시스쿠스 소에르조프라노토 현대차 인도네시아법인 최고운영책임자(COO)는 연산 15만 대 규모인 치카랑 공장이 현재 절반 수준으로 가동되고 있어, 기아 전기차 위탁 조립이 가동률 향상에 도움을 줄 것이라고 설명했다. 카렌스 EV는 42킬로와트시(kWh) 배터리를 탑재해 1회 충전 시 최대 404km(인도 MIDC 기준)를 달리는 '에어' 모델과 51.4kWh 배터리로 490km를 주행하는 '어스' 모델로 나뉜다. 판매 가격은 3억7900만 루피아(약 3360만원)부터 시작하며, 11월 초기 생산 물량이 모두 판매돼 일부 고객은 내년까지 차량 인도를 대기하고 있다. ※ 이 기사는 랑펀미디어 AI 시스템을 통해 수집된 정보를 바탕으로 작성되었습니다. 저작권자 © 한국신용신문 무단전재 및 재배포 금지 광고안내 제보 박헌석 기자 hspark@langfunmedia.com 다른기사보기 두산·엑스에너지 '3연타'…美 아마존 960MW SMR 12기 추진 4.37억에 美나스닥사 7.7% 취득 완료…퀀티넘, 공동CEO 꿰찼다 페루서 연 1200명 키운다…HD현대중공업 해군 기술센터 가속 기아, 인도 관세당국 꺾었다…82억 추징·25억 벌금·압류 백지화 中 안커, 8400억 유럽 막히자 LG전자·필립스에 무릎…판매 재개 신협전자, 내년 4월 인도 PCB 상업생산…13조 수입시장 뚫는다",
+      "content_status": "publisher_excerpt",
+      "summary": "기아가 인도네시아에서 카렌스 EV 양산을 시작하며 현지화율 80% 달성 시점을 기존 계획보다 4년 앞당겼다. 이는 인도네시아를 거점으로 한 동남아 전기차 시장 공략 가속화를 의미한다.",
+      "impact": "인도네시아 현지 생산 거점의 현지화율 제고는 향후 동남아 지역 CKD 공급망 및 부품 조달 전략에 영향을 줄 수 있음.",
+      "importance": "높음",
+      "detail": {
+        "background": "기아의 인도네시아 전기차 생산 거점 구축 및 현지화 전략.",
+        "key_points": [
+          "카렌스 EV 인도네시아 양산 개시",
+          "현지화율 80% 달성 목표 4년 조기 달성"
+        ],
+        "what_to_watch": "현지화율 80% 달성에 따른 부품 공급망 변화 및 동남아 시장 판매량 추이.",
+        "fact_check": "현지화율 80%의 구체적인 산정 기준 및 부품 조달처는 확인되지 않음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "79bf76538596d9d9",
+      "image_url": "",
+      "persistent_event_id": "46e7ca39f1e7d15e"
+    },
+    {
+      "id": "e8581b55c659f8",
+      "title": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주 거점 확대 - 시사저널e",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IYVZkZGVoWXoxMWFFUC1kak1jZ25CV0llVzdHSTJCVW9yQVc5bUs1ZGF0eGt0WG1PWnoxZ2tDZlZDbENoSE43OTB5ZjN3djdaamItdjJvX3R5Sk1KcmEwQ0xFeFQwVkZFZmJ5MTI1TW9sd9IBdkFVX3lxTE84bDdGQUxkMTE1bnBZTHBMNHpkSTZXYzI1eGp4ckNISzdYZjhSQnd3SFI4eld5bElOUzNFdWIzUGp2dHpDODNab3hyTUMxenFlRmQ4U0VNLTNDTU04MWp1MXhScnEzOHBxME5zbjB1bm16Vmc1Tnc?oc=5",
+      "source": "시사저널e",
+      "published": "2026-12-19T16:49:05+09:00",
+      "category": "스크랩 추적",
+      "description": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주 거점 확대 시사저널e",
+      "priority_markets": [],
+      "editorial_cache_v2": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "미국 통상 압박에 따른 한국 기업의 현지 생산 및 거점 확대는 핵심 업무 뉴스임."
+      },
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n005",
+      "related_articles": [],
+      "original_url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425900",
+      "source_link_status": "publisher",
+      "source_excerpt": "삼성전자·SK하이닉스, 美 반도체 공급망 내 입지 확대 한화 美 함정 수주 성과···HD현대도 현지 조선소 구축 추진 자동차·철강 현지 생산 확대···투자 수익성 확보 관건 이재명 대통령(왼쪽)과 도널드 트럼프 미국 대통령이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 한·미 정상회담을 이어가고 있다. / 사진=연합뉴스 [시사저널e=최동훈 기자] 한국과 미국 정상이 18일(이하 현지시간) 조선 산업 협력 강화와 무역 불균형 해소 방안을 논의한 가운데 국내 주요 기업들의 미국 현지 사업 확대에 탄력이 붙을 전망이다. 미국의 자국 제조업 육성 정책에 대응하는 동시에 현지 수요를 선점하려는 기업들의 움직임이 반도체와 조선, 자동차, 철강 등 주력 산업 전반으로 확산하는 양상이다. 이날 위성락 청와대 국가안보실장은 미국 마이애미 프레스센터에서 언론 브리핑을 열고 한미 정상회담 결과를 발표했다. 위 실장의 브리핑에 따르면 양국 정상은 같은 날 오후 6시께까지 미국 플로리다주 팜비치에서 진행된 회담에서 안보, 경제 등 분야별 협력 방안을 논의했다. 양국은 조선 분야 협력 의지를 재확인하고 한국 기업들의 반도체 투자와 미국산 에너지 구매 확대 등을 무역 불균형 해소 방안으로 논의했다. 두 정상은 미국의 대(對)한국 무역적자 확대 문제에 대해서도 협의를 이어가기로 했다. 산업통상부에 따르면 지난달 한국의 대미 수출액은 262억달러로 전년 동월 대비 153% 증가했다. 같은 기간 대미 무역흑자도 43억달러에서 177억달러로 확대됐다. 위 실장은 이번 회담에서 한미 동맹의 당면 과제를 점검하고 호혜적 발전 방향을 심도 있게 논의했다는 데 의의가 있다고 평가했다. 지난해 10월 경주 정상회담에서 이뤄낸 합의를 구체화하기 위한 이행 작업에 속도를 내도록 양 정상이 독려한 점도 성과로 꼽았다. 미국 텍사스주에 위치한 삼성전자 테일러 팹. / 사진=삼성전자 ◇ 韓 기업, 반도체 수출 호황 속 미국 생산기지 확대 이번 회담을 계기로 한국 기업들의 미국 현지 사업 확대 기회와 투자 부담이 동시에 커질 전망이다. 재정경제부 집계 결과 올해 2분기 전체 해외직접투자액(205억2000만달러) 중 미국이 차지한 비중은 43.2%로 투자 대상국 가운데 가장 높았다. 국내 반도체 업종은 최근 미국 인공지능(AI) 산업의 성장에 따른 수출 확대로 인해 오히려 현지 투자의 필요성이 커진 상황이다. 지난달 한국의 대미 반도체 수출액은 118억9000만달러로 전년 동월 대비 653.1% 급증했다. 삼성전자는 지난 16일 미국 텍사스주 반도체 투자 규모를 기존 370억달러 이상에서 최대 1330억달러로 확대한다고 발표했다. 반도체 생산시설 3곳을 추가로 건설해 고대역폭 메모리(HBM)의 핵심 부품인 베이스 다이 등을 생산하고 첨단 패키징 역량도 강화한다는 구상이다. SK하이닉스도 지난 8월 미국 인디애나주에 40억달러 이상을 투자하는 첨단 패키징 생산시설 건설에 착수했다. 오는 2029년 하반기부터 차세대 HBM을 양산한다는 목표다. 이날 회담 직후 청와대 고위 관계자는 SK가 440억달러 규모의 대미 투자를 추진 중이라고 밝혔다. 다만 구체적인 투자 방식이나 생산 품목 등은 공개되지 않았다. 반도체 업계의 현지 투자는 미국 정부의 통상 압박에 대응하는 수단인 동시에 맞춤형 AI 반도체 시장에서 주요 고객사와의 제품 개발 협력을 강화하는 데 기여할 것으로 예상된다. 삼일PwC 경영연구원은 지난 6월 배포한 보고서에서 반도체 산업의 경쟁 기준이 생산능력과 가격 경쟁력에서 공급 안정성, 현지 생산 기반, 기술 협력 구조 등으로 옮겨가고 있다고 분석했다. 한국 기업들이 대미 투자를 통해 현지 반도체 공급망에 직접 참여하는 사례도 늘어날 것으로 전망했다. 한화 필리조선소가 건조한 해저 암석설치선(SRIV) ‘아카디아(Acadia)’호. / 사진=한화 필리조선소 ◇ 한미 조선 협력, 현지 투자에서 수주 성과로 조선업계에선 미국 현지 생산기지 확보가 새로운 사업 영역의 개척으로 이어지고 있다. 한화그룹은 지난 2024년 미국 필리조선소를 인수한 데 이어 지난해 50억달러 규모의 추가 투자를 발표했다. 올해 10월엔 필리조선소 인수 후 처음으로 미 해군 함정 건조 사업을 수주했다. 계약 규모는 약 2억6900만달러다. HD현대도 지난 10월 미국 건설·엔지니어링 기업 키윗과 조선 합작법인 설립 계약을 체결했다. 오는 2029년 현지 조선소 가동을 목표로 미 해군 군수지원함과 상선 시장 진출을 추진 중이다. 미국 내 조선소를 확보하면 현지 건조 요건 등으로 국내 생산시설만 활용해선 진출하기 어려웠던 시장에 접근할 수 있다. 이번 정상회담을 계기로 양국 간 제도적 협력과 기술 교류가 확대될 경우 국내 조선사들의 미국 내 사업 영역도 한층 넓어질 전망이다. 강혜원 한국해양전략연구소 연구원은 지난 9월 국회도서관 국가전략포털에 등재한 보고서에서 “장기적으로 (미국 같은) 동맹국과 협력 불가피성은 한국에게 많은 기회와 도전을 가져다줄 것”이라며 “한국 기업들은 미국 조선소에 투자해 현지 규제와 시장 수요를 파악하는데 귀중한 경험을 얻어 글로벌 경쟁력을 강화할 수 있다”고 분석했다. 현대차그룹 메타플랜트 아메리카(HMGMA). / 사진=현대자동차 ◇ 자동차·철강 공급망 현지화···수익성 확보는 과제 현대차그룹은 지난해부터 오는 2028년까지 4년간 자동차, 로봇, 철강 등 분야에 260억달러 규모의 대미 투자를 추진 중이다. 현대차·기아는 미국 내 연간 자동차 생산능력을 120만대까지 확대할 방침이다. 현대제철과 포스코 등이 참여하는 58억달러 규모의 루이지애나 제철소 건설에도 지난 9월 착수했다. 자동차 생산부터 핵심 소재 조달까지 현지에서 이뤄지는 공급망을 구축하는 것이다. 현대차그룹이 현지 생산능력 확대를 통해 수익성을 개선할지는 지켜봐야 하는 상황이다. 현대차의 미국 조지아주 메타플랜트 가동률은 올해 1~9월 41.4%로 지난해 같은 기간(68.1%)보다 크게 하락했다. 지난달 현대차·기아의 미국 합산 판매량도 14만5300대로 전년 동월 대비 5.8% 감소했다. 최근 국내 자동차 업계의 북미 지역 수출 실적은 개선됐지만 중장기적으로 현지 생산 물량이 늘어날 경우 국내 생산 차량의 수출 수요가 감소할 가능성도 있다. 산업통상부에 따르면 지난달 북미 지역 자동차 수출액은 33억1000만달러로 전년 동월 대비 4.1% 증가했다. 업계 일각에선 보호무역 기조에 대응하고 현지 수요를 확보하기 위한 한국 기업들의 해외 생산시설 신·증설이 이어질 것이란 전망이 나온다. 자동차 등 일부 산업에선 해외 생산 확대와 수요 부진으로 국내 생산 및 수출이 감소할 가능성도 제기된다. 국내 기업들이 미국의 통상정책 변화에 대응하는 동시에 현지 투자의 수익성을 확보하고 국내외 사업 간 시너지 효과를 창출해야 하는 상황이다. 산업연구원은 지난달 발표한 ‘2027년 경제·산업 전망’에서 “보호무역과 통상 불확실성에 대응한 생산거점 다변화, 현지 수요 대응을 위한 신규 공장 가동과 기존 설비 활용도 제고로 자동차·조선·철강·섬유 등에서 해외 생산 확대가 이뤄질 것”이라고 내다봤다. 이시욱 대한상공회의소 경제연구총괄은 지난달 배포한 보고서에서 한국 기업의 미국 내 사업 참여 분야와 조건, 투자 성과 회수 방안 등을 구체화할 필요가 있다고 강조했다. 이를 통해 대미 투자를 국내 산업과 협력사의 실질적인 사업 기회로 연결해야 한다는 설명이다. 저작권자 © 시사저널e 무단전재 및 재배포 금지 키워드 #한미정상회담 #MASGA #대미투자 금융투자부 최동훈 기자 cdhz@sisajournal-e.com 페이스북 인스타그램 유튜브 이메일(으)로 기사보내기 다른 공유 찾기 기사스크랩하기 관련기사 美 민주당 상·하원 과반···韓 태양광·풍력 수혜 기대, 반도체는 규제 우려 환율로 버틴 현대차···원가 부담에 연간 목표 낮췄다 “美 민주당 우세하면 이차전지·원전 호재”···중간선거의 K증시 여파 ‘촉각’ 트럼프, 韓 알래스카 LNG 투자 압박···“곧 합의 안하면 두 배” 2000억달러 대미투자 본격화···한국 기업 수주 뒤 ‘계약 리스크’는 댓글 내용입력 더보기 비밀번호 닫기 본문 / 400 비밀번호 닫기 내 댓글 모음 닫기",
+      "content_status": "publisher_excerpt",
+      "summary": "미국의 통상 압박이 거세지는 가운데 국내 기업들이 수출 중심에서 벗어나 현지 생산 및 수주 거점을 확대하는 전략을 취하고 있다. 글로벌 공급망 재편에 대응하기 위한 현지화 속도가 빨라지고 있다.",
+      "impact": "글로벌 통상 환경 변화에 따른 국내 기업들의 해외 생산 거점 확대는 CKD 물류 및 포장 인프라 수요에 장기적인 영향을 미칠 수 있음.",
+      "importance": "보통",
+      "detail": {
+        "background": "미국 중심의 보호무역주의 강화와 이에 따른 한국 기업의 대응 전략.",
+        "key_points": [
+          "수출 중심에서 현지 생산·수주 거점으로 전환",
+          "글로벌 통상 압박에 따른 현지화 전략 가속화"
+        ],
+        "what_to_watch": "주요 기업들의 해외 생산 거점별 현지화율 변화 및 물류 공급망 재편 동향.",
+        "fact_check": "특정 기업의 구체적인 투자 계획이나 수주 물량은 명시되지 않음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "fd8917ed26afa099",
+      "image_url": "",
+      "persistent_event_id": "c3c09f5c5e9431f3"
+    },
+    {
+      "id": "d2dddf22034c04",
+      "title": "포스코퓨처엠, 4209억원 음극재 공급계약 체결··· 장인화 회장 \"핵심사업으로 육성\" - 녹색경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55QUhXajc0RzNXMUlyQmg2U3hLVVNpdlhiZklkMlc4ekp1Mm1WYlN5NVVaWUJWd3hLeGwwdmtlbzlSS2l2eWtKS1BDOTg3b3drb3lrdHRvZUFDU1hiTUlram44ZVYzcnRD?oc=5",
+      "source": "녹색경제신문",
+      "published": "2026-12-19T13:15:59+09:00",
+      "category": "자동차",
+      "description": "포스코퓨처엠, 4209억원 음극재 공급계약 체결··· 장인화 회장 \"핵심사업으로 육성\" 녹색경제신문",
+      "priority_markets": [],
+      "editorial_cache_v2": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "배터리 소재(음극재) 공급 계약은 전기차 공급망의 핵심 요소로 중요함."
+      },
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch0-n007",
+      "related_articles": [],
+      "original_url": "https://www.greened.kr/news/articleView.html?idxno=358005",
+      "source_link_status": "publisher",
+      "source_excerpt": "글로벌 배터리사와 흑연 음극재 장기 공급…기존 양극재 계약 전환 올 1~10월 글로벌 시장 22.9% 성장에도 포스코퓨처엠 적재량 5.2% 감소 상위 10곳 중 8곳이 중국 기업…독주 체제 속 포스코, 해외시장 점유율 1.7%→1.3% 하락 등 어려움 직면 장인화 회장 \"그룹 핵심사업으로 육성\"…원료 내재화·베트남 투자로 돌파구 [녹색경제신문 = 박성진 기자] 국내 유일의 흑연계 음극재 양산 기업인 포스코퓨처엠이 글로벌 배터리·완성차 업계와의 협력을 넓히며 사업 경쟁력 강화에 속도를 낸다. 중국 기업들의 시장 장악과 저가 공세로 고전하는 가운데, 주요국의 배터리 소재 공급망 재편을 반전의 계기로 삼겠다는 구상이다. 포스코퓨처엠은 18일 글로벌 배터리 기업과 4209억원 규모의 전기차용 흑연 음극재 장기 공급계약을 체결했다고 밝혔다. 고객사명과 계약기간은 경영상 비밀 유지를 위해 공개하지 않았다. 이번 계약은 지난 2024년 맺은 1조 8454억원 규모의 하이니켈 양극재 공급계약을 변경한 것이다. 고객사의 소재 조달 전략이 달라지면서 양극재 대신 음극재를 공급하기로 했다. 제품 간 판매단가 차이로 전체 계약금액은 줄었다. 포스코퓨처엠 포항 인조흑연 음극재 공장 생산라인 모습. 포스코퓨처엠 제공 커지는 음극재 시장…중국 독주에 좁아진 입지 음극재는 양극재, 분리막, 전해액과 함께 이차전지의 4대 핵심소재로 꼽힌다. 배터리의 충전 속도와 수명을 좌우하며 현재는 흑연계 제품이 주로 쓰인다. 전기차와 에너지저장장치(ESS) 시장의 성장으로 수요는 꾸준히 늘고 있지만 생산 기반은 중국에 쏠려 있다. 국제에너지기구(IEA)에 따르면 2024년 기준 중국은 전 세계 음극활물질 생산능력의 약 97%를 차지했다. 시장조사업체 SNE리서치 집계에서도 이러한 쏠림은 뚜렷하다. 올해 1~10월 글로벌 전기차용 배터리 음극재 적재량은 138만 4000t으로 전년 동기 대비 22.9% 늘었다. 중국을 제외한 시장 역시 54만 8000t으로 32.8% 성장했다. 하지만 성장의 과실은 대부분 중국 기업들이 가져갔다. 글로벌 적재량 상위 10곳 중 8곳이 중국 기업이었고, 이들 모두 전년 동기보다 물량을 늘렸다. 중국 BTR과 샨샨의 합산 점유율만 39.5%에 달한다. 반면 같은 기간 포스코퓨처엠의 음극재 적재량은 1만7900t으로 5.2% 줄었다. 글로벌 시장점유율도 지난해 동기 약 1.7%에서 올해 1.3%로 내려앉았다. 대규모 설비와 원료 조달력, 가격 경쟁력을 앞세운 중국 기업들이 해외시장까지 빠르게 파고들면서 입지가 좁아진 탓이다. 최근 중국 내 음극재 가격마저 약세 압력을 받고 있다. 중국 원자재 시장조사기관 상하이메탈마켓(SMM)은 이달 들어 배터리 소재 수요 둔화와 인조흑연 원료 가격 하락이 맞물리며 음극재 가격의 추가 하락 가능성이 커졌다고 분석했다. 비중국 기업으로서는 원가 절감이 한층 절실해진 셈이다. 장인화 회장 \"투자 축소 없다\"…그룹 차원 공급망 내재화 포스코퓨처엠은 2011년 천연흑연 음극재 생산을 시작한 데 이어 2021년 포항에 인조흑연 음극재 공장을 준공하며 국내 소재 공급 기반을 다져왔다. 장인화 포스코그룹 회장 역시 전기차 시장 둔화 흐름 속에서도 이차전지 소재 사업을 흔들림 없이 키우겠다는 의지를 거듭 강조해 왔다. 장 회장은 2024년 포스코퓨처엠 세종 천연흑연 음극재 공장과 에너지소재연구소를 찾아 \"글로벌 친환경차 시장에서 전기차는 반드시 가야 할 방향이며 그룹 차원의 투자 축소는 없을 것\"이라고 못 박았다. 올해 7월 발표한 그룹 중장기 성장전략 '트리플 코어(Triple Core)'에도 음극재 사업이 핵심 축으로 담겼다. 철강 중심의 산업자원, 리튬·양극재·음극재·희토류 등 전략자원, 액화천연가스(LNG)·신재생에너지 등 에너지자원을 3대 성장동력으로 삼겠다는 청사진이다. 당시 장 회장은 철강과 소재에서 자원으로 영역을 넓혀 국가 산업의 안정적인 공급망을 뒷받침하겠다는 방침을 밝혔다. 이에 맞춰 포스코퓨처엠은 아프리카 등지에서 흑연 원광을 확보해 국내 구형흑연·천연흑연 음극재 생산으로 잇는 수직계열화를 추진 중이다. 인조흑연 역시 원료인 침상코크스부터 최종 제품까지 자체 생산하는 체계를 갖췄다. 포스코퓨처엠 포항 인조흑연 음극재 공장 생산라인 모습. 포스코퓨처엠 제공 공급망 재편을 기회로…베트남 투자·고객 다변화 포스코퓨처엠은 비중국 공급망을 다지는 동시에 중국과의 가격 격차를 줄이기 위한 해외 생산거점 확보에도 속도를 내고 있다. 지난 3월 3570억원을 투자해 베트남 타이응웬성에 인조흑연 음극재 공장을 짓기로 했다. 국내보다 유리한 생산비용과 통상 여건을 활용해 원가 경쟁력을 끌어올리겠다는 전략이다. 지난달에는 현대자동차그룹과 베트남 인조흑연 음극재 사업 협력을 위한 투자의향서(LOI)를 체결했다. 현대차그룹은 1000억원 규모의 지분투자와 음극재 우선구매권 확보를 검토하고 있다. 수주 성과도 이어지고 있다. 포스코퓨처엠은 지난해 10월 글로벌 완성차 기업과 6710억원 규모의 천연흑연 음극재 공급계약을 체결한 데 이어 올해 3월에는 1조149억원 규모의 인조흑연 음극재 장기 공급계약을 맺었다. 최근에는 글로벌 완성차·배터리 기업과 각각 소재 공급 및 개발을 위한 업무협약(MOU)도 성사시켰다. 포스코퓨처엠 관계자는 \"중국발 공세로 어려운 상황이지만 올해 에너지소재 사업 분야가 흑자전환도 하는 등 결과가 나오면서 사명감을 갖고 사업을 이어가고 있다\"고 말했다. 박성진 기자  lycaon@greened.kr ▶ 기사제보 : pol@greened.kr(기사화될 경우 소정의 원고료를 드립니다) ▶ 녹색경제신문 '홈페이지' / '페이스북 친구추가' 저작권자 © 녹색경제신문 무단전재 및 재배포 금지 박성진 기자 다른기사 보기 페이스북 트위터 기사공유하기",
+      "content_status": "publisher_excerpt",
+      "summary": "포스코퓨처엠이 4,209억 원 규모의 음극재 공급 계약을 체결했습니다. 장인화 포스코그룹 회장은 음극재 사업을 그룹의 핵심 성장 동력으로 육성하겠다는 의지를 밝혔습니다.",
+      "impact": "배터리 소재 공급망의 국산화 및 고도화는 국내 완성차 업체의 전동화 전략과 연계될 수 있으나, 본 건은 포스코퓨처엠의 개별 공급 계약으로 직접적인 CKD 물류 영향은 확인되지 않음.",
+      "importance": "보통",
+      "detail": {
+        "background": "전기차 시장의 성장과 함께 배터리 핵심 소재인 음극재의 중요성이 커지고 있음.",
+        "key_points": [
+          "4,209억 원 규모 음극재 공급 계약 체결",
+          "장인화 회장의 음극재 사업 육성 의지 표명"
+        ],
+        "what_to_watch": "해당 음극재가 공급되는 최종 완성차 업체 및 배터리 셀 제조사와의 연계성.",
+        "fact_check": "계약 상대방 및 구체적인 공급 기간은 RSS 정보에 포함되지 않음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "aa6a42d544a2d30a",
+      "image_url": "",
+      "persistent_event_id": "d08ed474b69b7043"
+    },
+    {
+      "id": "5a5cc0134073e5",
+      "title": "3 월 자동차 수출 역대 최고 65 억 달러 - 서울Pn",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LN3FDWXMwRUJqbk90aTh5U2UtVUdxMXpLZVpoOEszMXRwNjZMNXREQlhfN2ZxMVlNUGlaWksyeHFxTVoweV9jcmFFZW9oOUh6NUQyY3R4bUdmOFhxOGdyS0hNdldtc3N3MV9vRVFJLXZZckFjT2UtQ1JzWQ?oc=5",
+      "source": "서울Pn",
+      "published": "2026-12-18T16:24:37+09:00",
+      "category": "자동차",
+      "description": "3 월 자동차 수출 역대 최고 65 억 달러 서울Pn",
+      "priority_markets": [],
+      "editorial_cache_v2": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "자동차 수출 실적은 생산 및 물류 현황을 파악하는 핵심 지표임."
+      },
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch0-n020",
+      "related_articles": [],
+      "original_url": "https://go.seoul.co.kr/news/prnewsView.php?id=306827&section=&page=3414",
+      "source_link_status": "publisher",
+      "source_excerpt": "3 월 자동차 수출 , 역대 최고 65 억 달러 - 자동차 생산 6 년 만에 월 생산 40 만 대 돌파 - - 친환경차 수출 증가로 자동차 수출 2 개월 연속 역대 최고치 경신 - 산업통상자원부에서 집계한 올해 3 월 자동차산업 동향에 따르면 전년 동월 대비 자동차 생산 대수는 35.6%, 국내 판매 대수는 19.6%, 수출 대수는 48.0% 증가한 것으로 나타났다 . 수출액 기준으로 보면 완성차 수출은 전년동월 대비 64.1% 증가한 반면 , 부품 수출의 경우 5.3% 감소하였다 . 구분 '23.3 월 '23.1 ∼ 3 월 전년동월비 (‘22.3 월 ) 전월비 (‘23.2 월 ) 전년동기비 (‘22.1 ∼ 3 월 ) 생산 ( 대 ) 409,806 35.6% 17.9% 1,064,249 27.1% 내수 ( 대 ) 165,851 19.6% 12.8% 429,474 15.2% 국산차 140,748 26.7% 12.4% 366,501 18.9% 수입차 25,103 △ 9.0% 15.4% 62,973 △ 2.7% 수출 ( 대 ) 262,341 48.0% 17.6% 684,009 30.8% 차 수출액 ( 백만 달러 ) 6,518 64.1% 16.5% 17,099 44.1% 부품 수출액 ( 백만 달러 ) 2,059 △ 5.3% 2.1% 5,801 △ 3.5% 특히 3 월 생산량은 차량용 부품공급 정상화 등에 따라 40 만 대 이상으로 집계되었는데 , 월 생산 40 만 대를 넘어선 것은 지난 17 년 3 월 40.7 만 대를 기록한 이후 정확히 6 년 만이다 . 내수 판매의 경우 대기수요를 바탕으로 생산이 늘어 증가세를 보였고 승용 기준 3 월 국내 판매량 * 1 위는 그랜저 GN7 이 차지한 것으로 나타났다 . * 1 위 그랜저 10,916 대 , 2 위 쏘렌토 6,890 대 , 3 위 카니발 6,873 대 , 4 위 아반떼 6,619 대 , 5 위 토레스 6,595 대 3 월 해외로 수출된 자동차는 국산 브랜드의 글로벌 판매 호조 등에 따라 26 만 대 이상인 것으로 집계되었는데 이는 지난 16 년 12 월 29.8 만 대 이후 6 년 3 개월 만에 최고치이며 , 전기차를 비롯한 수출단가가 높은 친환경차 수출 증가로 수출액은 지난달에 이어 역대 최고치를 경신하였다 . 아울러 수출 상승세를 이끄는 친환경차 ( 승용 기준 ) 수출 역시 역대 최초로 7 만 대를 넘어서 수출량과 수출액 모두 역대 최고인 것으로 나타났다 . 자동차 3 월 수출량 / 수출액 추이 친환경차 3 월 수출량 / 수출액 추이 한편 , 미국 IRA 세액공제 적용 대상 차종인 전기차 , 수소차 , 플러그인 하이브리드의 미국 내 판매량는 작년 12 월부터 회복 추세를 보이고 있으며 3 월 수출은 1.4 만대로 역대 최고 수치를 경신한 것으로 잠정 집계되었다 . 이는 북미산이 아니더라도 IRA 혜택을 받을 수 있는 상업용 판매 비중이 22 년 약 5% 에서 올 1 분기 28% ( 잠정 ) 까지 증가하였기 때문으로 풀이된다 . 미국 내 전기차 , 수소차 , 플러그인 하이브리드 수출 및 판매 현황 산업통상자원부는 완성차사 및 한국자동차산업협회 , 한국수입자동차협회 등으로부터 집계한 자료들을 바탕으로 월간 자동차산업 생산 · 내수 · 수출 동향에 대해 발표하고 있다 . Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지",
+      "content_status": "publisher_excerpt",
+      "summary": "3월 자동차 수출액이 65억 달러를 기록하며 역대 최고치를 경신했다. 견조한 글로벌 수요와 고부가가치 차량 중심의 수출 전략이 성과를 거둔 것으로 분석된다.",
+      "impact": "자동차 수출 호조는 완성차 물동량 증가로 이어지며, 관련 CKD 및 부품 수출 물량에도 긍정적인 영향을 미칠 가능성이 있음.",
+      "importance": "보통",
+      "detail": {
+        "background": "최근 자동차 산업의 수출 실적 추이.",
+        "key_points": [
+          "3월 자동차 수출액 65억 달러 달성",
+          "역대 최고 수출 실적 기록"
+        ],
+        "what_to_watch": "수출 호조세가 지속될지 여부와 차종별 수출 비중 변화.",
+        "fact_check": "수출액 65억 달러는 통계청 또는 산업부 발표 자료에 기반한 것으로 추정됨."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "09b7e2514659afc0",
+      "image_url": "",
+      "persistent_event_id": "79dbbff2b971e436"
+    },
+    {
+      "id": "b7d38e24d88b88",
+      "title": "현대차 새만금 AI 데이터센터 사업비 10조원으로 늘어…2027년 3월 착공 - 마켓잉크",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IX1VyX3dVejhCR0tZX1dMZ2RHWDZZQmh4T2owOWZUQ3ZDMG5xUkZuOFYydnhKUk1IcUJLeng4Q19UZFUyUDhaaVZIRFlrV0NJbEVtbXNFQ3FXOFNXbjE3a1hZa1ZmeFJvV3lSVWRJaw?oc=5",
+      "source": "마켓잉크",
+      "published": "2026-12-18T14:35:49+09:00",
+      "category": "자동차",
+      "description": "현대차 새만금 AI 데이터센터 사업비 10조원으로 늘어…2027년 3월 착공 마켓잉크",
+      "priority_markets": [],
+      "editorial_cache_v2": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "현대차 대규모 투자 및 인프라 구축 관련"
+      },
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch0-n023",
+      "related_articles": [],
+      "original_url": "https://www.market-ink.co.kr/news/articleView.html?idxno=17175",
+      "source_link_status": "publisher",
+      "source_excerpt": "이전 기사보기 다음 기사보기 현대차 새만금 AI 데이터센터 사업비 10조원으로 늘어…2027년 3월 착공 가 가 기사의 본문 내용은 이 글자크기로 변경됩니다. 스크롤 이동 상태바 현대자동차그룹의 새만금 인공지능(AI) 데이터센터 사업비가 5조8000억원에서 10조원으로 늘었다. 4조2000억원(약 72%)이 증가한 것이다. 그룹은 내년 3월 공사를 시작해 2029년에 완공하고 정식 서비스를 열 계획이다. 지난 10월 법인 설립을 알릴 때는 정식 서비스 시점을 2030년 초로 밝혔는데, 이번에 1년가량 앞당겼다. 2월에 발표한 9조원 규모 '새만금 AI 밸리' 구상 가운데 데이터센터와 태양광 사업이 처음으로 구체적인 실행 단계에 들어갔다. 현대차그룹은 18일 정부세종청사에서 새만금개발청, 전북특별자치도, 군산시, 한국농어촌공사와 AI 데이터센터 및 태양광 발전 세부 투자협약을 맺었다. 2월 정부·지방자치단체와 맺은 양해각서(MOU)는 큰 방향만 정한 문서였다. 이번 협약에서는 사업별 금액과 입지, 일정이 정해졌고 부지 공급과 인허가 등 기관별 역할도 나뉘었다. 사업비가 늘어난 것은 바깥에서 자금이 들어왔기 때문이다. 정부 주도의 국민성장펀드는 지난달 26일 이 사업에 약 2조2000억원을 지원하기로 승인했다. 지분 직접투자 4408억원과 대출 1조7633억원으로 이뤄졌고, 이 돈으로 그래픽처리장치(GPU) 약 2만 장을 먼저 들여온다. 여기에 최근 해외 투자 유치가 확정되면서 사업비가 10조원까지 커졌다. 해외 투자자가 누구인지는 공개되지 않았다. 10조원에는 건물 공사비, 전력·냉각 설비, 대규모 연산 장비 비용이 모두 들어 있다. 사업은 두 법인이 나눠 맡는다. 'HMG AI 데이터센터'는 새만금 국가산업단지에 초대형(하이퍼스케일) 데이터센터를 짓고 운영한다. 'HMG AI 팩토리'는 GPU 연산 자원을 빌려주는 서비스(GPUaaS)를 담당하며, 주된 고객은 현대차·기아 등 계열사다. 현대차, 기아, 현대모비스, 현대건설, 현대오토에버가 10월 말 투자 참여를 확정했고, 두 법인은 11월에 출범했다. 데이터센터는 로봇 공장과 함께 새만금 1산단 7공구에 들어선다. 데이터센터는 그룹이 '피지컬 AI'라고 부르는 기술을 개발하는 데 쓰인다. 피지컬 AI는 차량이나 로봇처럼 실제로 움직이는 기계를 AI가 제어하는 기술이다. 그룹은 실제 주행 데이터와 가상 시뮬레이션으로 레벨4 이상 자율주행 모델을 학습시킬 계획이다. 레벨4는 정해진 구역 안에서 운전자 개입 없이 달리는 단계다. 가상 공간에 현실을 그대로 옮긴 디지털 트윈에서는 로봇의 동작 모델을 훈련한다. 충돌 시험, 공기역학 분석, 배터리 열관리 같은 차량 연구개발도 실제 시험 대신 연산으로 처리하는 범위를 넓힌다. 데이터센터에 공급할 전력은 태양광으로 일부 마련한다. 특수목적법인 'RH1단계새만금태양광'이 3442억원을 들여 200메가와트(MW) 규모 발전소를 짓는다. 2027년 12월에 착공해 2029년 말에 완공하는 것이 목표다. 그룹은 발전 용량을 단계적으로 기가와트(GW)급까지 늘려 RE100(사용 전력 100%를 재생에너지로 충당) 대응에 활용할 계획이다. 2월 MOU 당시 태양광 부문 전체 예산은 1조3000억원이었다. 2월 MOU 기준 9조원은 112만4000㎡ 부지에 배분돼 있었다. 데이터센터 5조8000억원, 태양광 1조3000억원, 수전해 플랜트 1조원, 로봇 제조·부품 클러스터 4000억원, AI 수소시티 4000억원이다. 데이터센터 금액만 바꿔 단순 합산하면 전체 규모는 13조원대로 늘어난다. 다만 그룹은 전체 투자액을 바꿨는지 아직 공식적으로 밝히지 않았다. 증액분의 상당 부분이 정책금융과 외부 투자에서 나오는 만큼 그룹이 직접 부담하는 몫이 얼마인지는 따로 봐야 한다. 수전해 플랜트, 연간 3만 대 규모 로봇 공장, AI 수소시티는 데이터센터와 태양광 뒤를 이어 단계적으로 추진된다. 새만금개발청은 현대차그룹 투자 전체로 약 16조원의 생산유발 효과와 7만여 명의 고용 창출을 기대하고 있다. <마켓잉크 김건우 기자> 김건우 기자 woowoong@market-ink.co.kr 다른기사 보기 저작권자 © 마켓잉크 무단전재 및 재배포, AI학습 및 활용 금지 댓글 내용입력 더보기 삭제한 댓글은 다시 복구할 수 없습니다. 그래도 삭제하시겠습니까? 비밀번호 댓글 수정은 작성 후 1분내에만 가능합니다. 본문 / 400 비밀번호 내 댓글 모음 닫기",
+      "content_status": "publisher_excerpt",
+      "summary": "현대차의 새만금 AI 데이터센터 구축 사업비가 기존 대비 증액된 10조 원으로 확정되었으며, 2027년 3월 착공할 예정입니다.",
+      "impact": "현대차의 미래 모빌리티 및 AI 기술 역량 강화를 위한 인프라 투자로, 장기적인 자율주행 및 커넥티드카 기술 개발에 기여할 것으로 전망됨.",
+      "importance": "높음",
+      "detail": {
+        "background": "현대차그룹은 미래 모빌리티 전환을 위해 AI 및 데이터 센터 인프라 확충을 추진 중임.",
+        "key_points": [
+          "사업비 10조 원으로 증액",
+          "2027년 3월 착공 예정"
+        ],
+        "what_to_watch": "데이터센터 구축에 따른 현대차의 소프트웨어 중심 자동차(SDV) 전환 속도.",
+        "fact_check": "사업비 증액의 구체적인 사유는 RSS 정보에 포함되지 않음."
+      },
+      "new_information": "현대차 새만금 AI 데이터센터 사업비가 기존 5.8조 원에서 10조 원으로 증액되었으며, 2027년 3월 착공 및 2029년 완공 예정임.",
+      "source_comparison": "",
+      "news_relation": "후속보도",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "2095afc706ffec6a",
+      "history_verified": true,
+      "follow_up": {
+        "date": "2026-11-30",
+        "title": "국민성장펀드, 현대차 새만금 AI 사업에 2.2조원 지원⋯누적 28.2조원 - 이투데이",
+        "summary": "국민성장펀드가 현대차의 새만금 AI 사업 및 GPU 도입을 포함한 미래 사업에 총 4.3조 원 규모의 자금 지원을 승인했다. 이번 지원을 통해 현대차는 AI 인프라 확충과 미래 모빌리티 기술 고도화에 속도를 낼 전망이다.",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiWV9VYzJSbndFeHFnWEI2aC1JTlN0MnU3WGJqcEZYUnNoQU13b05PaDl3QnEtMDVpQ0JKamlWTFVXaFpaVTFoVjNHcGdXOVNta2lCNA?oc=5"
+      },
+      "image_url": "",
+      "persistent_event_id": "51fb768a9e408743"
+    },
+    {
+      "id": "fefa0a2c753d14",
+      "title": "하이브리드 연내 사면 100만원 싸게 현대차·기아 HEV 생산 확대에 총력 - 중소기업신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hU0ptNnZGS1JNSHZQWDdPby1GWGQxWElnQzl0Q01xVXJ0VlpNRzZQTDhGSW5ueVFJS0h3QlRBbVc0SUxfREJmRjJtc0U2d29fRFg1bDZTdHM4VGx0MEVSTlFJX1VtNmdUZ0V1UWpn?oc=5",
+      "source": "중소기업신문",
+      "published": "2026-12-18T10:56:46+09:00",
+      "category": "자동차",
+      "description": "하이브리드 연내 사면 100만원 싸게 현대차·기아 HEV 생산 확대에 총력 중소기업신문",
+      "priority_markets": [],
+      "editorial_cache_v2": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "현대차·기아의 하이브리드 생산 확대 전략은 생산 계획 변화의 핵심"
+      },
+      "section": "산업·업무",
+      "editorial_score_ai": 75,
+      "event_cluster": "batch40-n007",
+      "related_articles": [],
+      "original_url": "https://www.smedaily.co.kr/news/articleView.html?idxno=367721",
+      "source_link_status": "publisher",
+      "source_excerpt": "개소세 감면 31일 공장 반출분까지…현대차 11월 국내 HEV 판매 34%↑ 제네시스 G80 하이브리드 /사진=현대자동차 현대자동차와 기아가 이달 31일 종료되는 하이브리드차 개별소비세 감면을 고객이 받을 수 있도록 연내 출고 물량 확보와 금융 혜택에 총력을 기울이고 있다. 감면 여부는 계약일이 아니라 공장 반출일로 정해진다. 따라서 감면 요건을 갖춘 하이브리드차가 해를 넘겨 반출되면 소비자 세금 부담이 대당 최대 100만 1000원 늘어난다. 하이브리드차 개별소비세 감면은 조세특례제한법 제109조에 따라 연비 등 친환경차 요건을 충족한 하이브리드차의 개별소비세를 대당 최대 70만 원까지 깎아주는 제도다. 2009년 7월 도입 이후 17년여 동안 이어졌다. 적용 기준일은 국산차의 경우 제조장 반출일, 수입차는 보세구역 반출일이다. 개별소비세 70만 원에 연동되는 교육세 21만 원과 부가가치세 9만 1000원을 더하면 감면 효과는 최대 100만 1000원이다. 친환경차 요건을 충족하지 못한 트림과 개별소비세가 부과되지 않는 9인승 승합 모델은 감면 대상이 아니다. 재정경제부는 8월 세제개편안에서 하이브리드차 보급이 충분히 늘어 세제지원 목적을 달성했다며 감면 기한을 연장하지 않기로 했다. 국회에서 기한 연장 개정안이 잇달아 발의됐지만, 2일 본회의를 통과해 11일 정부로 이송된 조세특례제한법 개정안에는 반영되지 않았다. 하이브리드차 감면 한도는 지난해 1월 반출분부터 100만 원에서 70만 원으로 줄었고, 하이브리드차 취득세 감면은 2024년 말 이미 끝났다. 정부 세제개편안에는 전기차 감면 한도를 올해 300만 원에서 내년 200만 원, 2028년 100만 원으로 낮춘 뒤 2029년 없애는 내용도 담겼다. 감면 종료를 앞둔 막차 수요는 11월 판매 실적에서 확인된다. 현대자동차의 11월 국내 하이브리드 판매는 제네시스를 포함해 2만 2940대로 전년 동월보다 34.2% 늘었다. 같은 달 현대자동차 국내 전체 판매는 5만 6813대로 6.9% 줄었다. 차종별로는 투싼 하이브리드 4760대, 싼타페 하이브리드 3737대, 그랜저 하이브리드 3058대 순이었다. 기아의 11월 국내 하이브리드 판매도 1만 8854대로 13.8% 증가했다. 쏘렌토 하이브리드는 6221대로 쏘렌토 전체 판매의 90.4%, 카니발 하이브리드는 4581대로 88.3%를 차지했다. 두 회사의 하이브리드 판매 합계 4만 1794대는 양사 국내 판매 10만 5817대의 39.5%다. 현대캐피탈은 9일 기아 하이브리드 5종을 대상으로 12월 무이자 할부 프로모션을 내놨다. 현대캐피탈 할부로 K5·K8·스포티지·쏘렌토·카니발 하이브리드를 사면서 차량가의 25% 이상을 선수금으로 내면 최대 48개월 무이자가 적용된다. 물량은 쏘렌토·카니발 하이브리드 각 2000대, 스포티지 하이브리드 1000대, K5·K8 하이브리드 각 300대로 선착순 5600대다. 출고 대기 기간은 차종별로 엇갈린다. 기아 12월 안내 기준 쏘렌토·카니발·스포티지·니로·K5·K8 하이브리드는 4~5주가 걸린다. 현대자동차 그랜저 하이브리드는 즉시 출고되고 팰리세이드 하이브리드는 2~3주 수준이다. 생산 종료를 앞둔 현행 싼타페는 확보한 재고 위주로 대응하고 있다. 반면 10월 계약 첫날 1만 5045대 가운데 55%가 하이브리드였던 신형 투싼은 12월 기준 대기 기간이 3개월이어서 이달 신규 계약분은 연내 반출이 어렵다. 현대자동차와 기아는 단기 출고가 가능한 차종의 물량을 확보해 연내 인도를 늘리는 데 집중하고 있다. 전시장에서는 즉시 인도할 수 있는 선발주 재고나 취소 차량을 찾는 수요가 이어지고 있다. 제네시스는 17일 브랜드 첫 하이브리드 세단인 G80 하이브리드를 출시하고 계약을 시작했다. 10월 출시한 GV80 하이브리드에 이은 두 번째 하이브리드 모델이다. G80 하이브리드는 2.5 가솔린 터보 엔진에 시동 모터(P1)와 구동 모터(P2)를 병렬로 결합해 합산 최고출력 352마력, 최대토크 54.0㎏f·m를 낸다. 18인치 휠 2WD 모델 기준 공인 복합연비는 14.1㎞/ℓ로 기존 가솔린 모델보다 약 34% 높고, 1회 주유 주행거리는 약 1029㎞다. G80 하이브리드 판매가격은 개별소비세 5% 적용, 친환경차 세제혜택 반영 전 기준 6880만 원이다. 함께 출시된 2028 G80 2.5 가솔린 터보(6185만 원)보다 695만 원 비싸고 3.5 가솔린 터보(7125만 원)보다 245만 원 싸다. 제네시스는 12월에 G80 하이브리드를 계약하고 내년 2월까지 출고하는 개인·개인사업자 고객에게 출시 기념 계약금 50만 원을 지원한다. 개별소비세 감면까지 종료되면 하이브리드차 구매 때만 적용되던 세금 감면은 모두 사라진다. 하이브리드차 시장은 4분기 들어 감면 종료 전 막차 수요에 힘입어 반등했다. 완성차 업계는 내년부터 세제 지원 없이 상품성과 판촉만으로 하이브리드차 수요를 지켜야 하는 과제를 안게 됐다. 키워드 #하이브리드 개별소비세 감면 종료 #공장 반출일 기준 #현대차·기아 연내 출고 #제네시스 G80 하이브리드 #기아 하이브리드 무이자 할부 안후중 기자 hujungahn@smedaily.co.kr 다른기사 보기 저작권자 © 중소기업신문 무단전재 및 재배포 금지 베일 벗는 모두의AI, 핵심은 차별화 한진칼 지분방어 나선 조원태 '기관 저가매수'에 코스피 5030대로 AI·긴축은 경계…SK하이닉스 2%↑ FDA 제조실사 마친 HLB 간암신약 김정관 장관 美 상무장관과 '엔시날 76억 달러' 협의 기관 '사자' 반등한 코스피 5320대로 메모리 정점 우려에도 삼전닉스 강세 반발 매수세 유입에 코스피 5130선으로 美반도체 실적대기…SK하이닉스 2%↑ 베일 벗는 모두의AI, 핵심은 차별화 비밀번호 닫기 댓글 내용입력 0 / 400 댓글 내용입력 0 / 400 등록 회원 로그인 비회원 글쓰기 이름 비밀번호 자동등록방지 로그인 옵션 창닫기 AI 불안 완화에 뉴욕증시 상승…나스닥 2%↑ 마이크론 실적 소화한 코스피 약보합 가이던스에 발목…삼성전자 0.5%↓ 한-페루 정상 함정 공동생산 방식 상선·잠수함으로 확대 올리브영 권가은 美법인장 ‘글로시 50’ 선정 현대차·기아 해외 협력사 현지법인에 4000억 원 금융 지원 신세계 강남점 연매출 4조 돌파",
+      "content_status": "publisher_excerpt",
+      "summary": "현대차·기아가 하이브리드차(HEV) 생산 확대에 총력을 기울이고 있습니다. 연내 하이브리드차 구매 시 100만 원 할인 혜택 등을 통해 판매 촉진을 도모하고 있습니다.",
+      "impact": "하이브리드차 수요 증가에 따른 생산 물량 확대는 부품 공급망 및 CKD 포장 물량에 영향을 줄 수 있으나, 구체적인 생산 거점별 물량 변화는 확인되지 않음.",
+      "importance": "높음",
+      "detail": {
+        "background": "전기차 캐즘 현상으로 인해 하이브리드차에 대한 시장 수요가 급증하고 있음.",
+        "key_points": [
+          "현대차·기아 HEV 생산 확대 총력",
+          "연내 100만 원 할인 등 판매 지원책 시행"
+        ],
+        "what_to_watch": "하이브리드차 생산 비중 확대가 기존 전기차 생산 라인 및 부품 공급망에 미치는 영향.",
+        "fact_check": "100만 원 할인 혜택의 적용 대상 및 기간은 RSS 정보에 명시되지 않음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "169eff4f870eb010",
+      "image_url": "",
+      "persistent_event_id": "8ceb70a19ce89cb6"
+    },
+    {
+      "id": "f6a9d569a40445",
+      "title": "백악관, 한미 정상회담 직전 '알래스카 LNG 500억 달러 투자' 재차 거론한 이유는 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BZWJjUkNSNUtRMFBBSGswQ3duTXpQeXBMcGdVSXdJQ09nOURwSFphbmpZanVOdmVUUGpRSTNWVHJuZ2VQMWVfc3c4ZFVWYXRwdDFrOFR3XzU4LWxqc0NhNWQ4aXFiYThXdVFwYXRn?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-19T06:21:00+09:00",
+      "category": "국내 주요 사건",
+      "description": "백악관, 한미 정상회담 직전 '알래스카 LNG 500억 달러 투자' 재차 거론한 이유는 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v2": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "대규모 에너지 투자 관련 뉴스로, 산업 전반의 통상 환경에 간접적 영향 가능성 있음."
+      },
+      "section": "일반 뉴스",
+      "editorial_score_ai": 55,
+      "event_cluster": "batch0-n010",
+      "related_articles": [],
+      "original_url": "https://www.hankookilbo.com/news/article/A2026121906160005180",
+      "source_link_status": "publisher",
+      "content_status": "rss_only",
+      "summary": "백악관이 한미 정상회담을 앞두고 알래스카 LNG 프로젝트에 대한 500억 달러 규모의 투자 논의를 재차 언급했습니다. 이는 에너지 안보와 경제 협력을 강조하려는 전략적 의도로 풀이됩니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "한미 정상회담을 앞두고 양국 간 경제 협력 의제 중 하나로 알래스카 LNG 투자 건이 부각됨.",
+        "key_points": [
+          "백악관의 알래스카 LNG 500억 달러 투자 재언급",
+          "한미 정상회담을 앞둔 전략적 메시지 해석"
+        ],
+        "what_to_watch": "정상회담에서 해당 투자 건이 구체적인 합의나 MOU로 이어질지 여부.",
+        "fact_check": "원문 발췌가 없어 구체적인 투자 주체나 시기는 확인되지 않음."
+      },
+      "new_information": "백악관이 한미 정상회담을 앞두고 알래스카 LNG 500억 달러 투자 건을 재차 언급함.",
+      "source_comparison": "",
+      "news_relation": "후속보도",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "5a01198e9cdd1ac7",
+      "history_verified": true,
+      "follow_up": {
+        "date": "2026-12-11",
+        "title": "이 대통령, G20 참석차 방미… 한미 정상회담 추진 - 한국일보",
+        "summary": "이 대통령이 G20 정상회의 참석을 위해 미국을 방문하며 한미 정상회담을 추진할 예정입니다.",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zRDcxMzVNeTZlSTFLSzRLMTlzand1WUMzeXFHc1QtcHozREFTVFc1Z1RxRlF6ald1RXQ3cVcwLVVuZzdPUDA4T1RPQUdVQUlVY3h6ckxKbnVoODNjUmEwd0lvMXZWM3I2ZVFFV3Zn0gFzQVVfeXFMTVVZdkhGTlYwQVBvQ0FobkU4dWpyZkh4M1lvTXdIRmVBUmRzV2VwRGlMTmU5OXoxOHp3eHh4QzUycHoxRHduSkd0SWhRVXVjNkR1Z0FpQzgxRUVjem4xRXBnNUpiQTl1Tm5CdkpCeHRlU1BTSQ?oc=5"
+      },
+      "image_url": "",
+      "persistent_event_id": "8ad07200a5c7c70d"
+    },
+    {
+      "id": "f4e4c66010d462",
+      "title": "전 세계 무력분쟁 65건, 전쟁은 길어지고 평화는 멀어진다…‘끝없는 전쟁’의 시대 - 시사프리즘",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1adjFGcDFZcDQzaXU4eURoR3dhX1JrZG0zcEpMQWpCRHRRU0lDR1hkY2Uzay1Tb096b0h0dGUxWjQ3XzJpRF8zZzhjc014Y19YMURZQW9jdGxXR1JTajNOd2lPTzh3dmFH?oc=5",
+      "source": "시사프리즘",
+      "published": "2026-12-18T16:30:00+09:00",
+      "category": "국제·외교",
+      "description": "전 세계 무력분쟁 65건, 전쟁은 길어지고 평화는 멀어진다…‘끝없는 전쟁’의 시대 시사프리즘",
+      "priority_markets": [],
+      "editorial_cache_v2": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "글로벌 분쟁 확산은 원자재 공급망 및 물류 차질을 유발할 수 있는 잠재적 위험 요소임."
+      },
+      "section": "일반 뉴스",
+      "editorial_score_ai": 55,
+      "event_cluster": "batch0-n019",
+      "related_articles": [
+        {
+          "title": "2차 세계대전 이후 역대 최다 분쟁…평균 27년, '끝없는 전쟁'의 시대 - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1neng4dWY2dkdwdlI4eFJSVlVtNEQ5M04tTjRtLVQ3ZTV4ZFRzTlZrSVBFTnVQcGVlTjYzWXNudHhxOGM4NGZxcHEtQWJhdjgzVS13R0NhbzNpdFhDSHI1ekhUdFNMVjFU0gFuQVVfeXFMTm1BUm9lSzJ6UmlJQlBnU1lPMTA3VEYtSjZ2SElvX0VBeXB0eTIwa3BFWm8zMU91RkpFRzU4bElUYzg3TGxGd1JoQmNhZlh0Nk9iSHNhNkYtR2ZzeUMySlpmZFl3Q2Q5N0IxcXMxQ3c?oc=5",
+          "source": "머니투데이",
+          "published": "2026-12-18T15:47:29+09:00",
+          "original_url": "https://www.mt.co.kr/world/2026/12/18/2026121715380083140",
+          "source_link_status": "publisher"
+        }
+      ],
+      "original_url": "https://www.giprism.com/news/articleView.html?idxno=13255",
+      "source_link_status": "publisher",
+      "content_status": "rss_only",
+      "summary": "전 세계적으로 무력 분쟁이 65건에 달하며, 2차 세계대전 이후 역대 최다 수준을 기록하고 있습니다. 분쟁의 장기화로 인해 글로벌 지정학적 리스크가 심화되고 있습니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "전 세계적인 분쟁 증가와 평화 유지의 어려움이 지속되는 국제 정세.",
+        "key_points": [
+          "전 세계 무력 분쟁 65건 발생",
+          "분쟁 지속 기간 평균 27년으로 장기화 추세"
+        ],
+        "what_to_watch": "주요 분쟁 지역의 확산 여부 및 글로벌 물류 항로에 미치는 영향.",
+        "fact_check": "원문 발췌가 없어 구체적인 분쟁 지역 리스트는 확인되지 않음."
+      },
+      "new_information": "",
+      "source_comparison": "시사프리즘과 머니투데이 모두 분쟁 건수와 장기화 추세를 공통적으로 보도함.",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "f37d98406a7fcfdf",
+      "image_url": "",
+      "persistent_event_id": "023febf97b2cab07"
+    },
+    {
+      "id": "6cde85cc7ce91d",
+      "title": "Fed Officials Say AI-Driven Inflation Outweighs Tariff, Energy Risks - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFVSSHRsbzZCNHhlc0NHcGU1aDd2VWZPdjFfRWo4TDNfT1VWU0ItY3Q1bWdVbElqWEpNU1hKR2RCWm9QWVlqWHJkZERINmFVY0NhZnhycnctSS1lQ2YzZ1ZkbHN0eTJRWjBXWml3MkU1Z3NfMjlzRldkU1ktTW1ZUXJQN1lKY182Y0xRVjhkc2k4b0NCbTZqakp3?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-18T07:09:05+09:00",
+      "category": "경제·금융",
+      "description": "Fed Officials Say AI-Driven Inflation Outweighs Tariff, Energy Risks Seoul Economic Daily",
+      "priority_markets": [],
+      "source_link_status": "publisher",
+      "editorial_cache_v2": {
+        "section": "일반 뉴스",
+        "score": 55,
+        "reason": "인플레이션 및 에너지 리스크는 글로벌 자동차 산업의 비용 구조에 영향을 미침."
+      },
+      "section": "일반 뉴스",
+      "editorial_score_ai": 55,
+      "event_cluster": "batch40-n017",
+      "related_articles": [],
+      "original_url": "https://en.sedaily.com/world/2026/12/18/fed-officials-say-ai-driven-inflation-outweighs-tariff",
+      "content_status": "rss_only",
+      "summary": "미 연준 관계자들이 AI 기술 도입으로 인한 인플레이션 압력이 관세나 에너지 가격 리스크보다 더 크다고 평가했습니다. 이는 향후 통화 정책 결정에 AI 관련 경제 지표가 중요하게 고려될 것임을 시사합니다.",
+      "impact": "",
+      "importance": "보통",
+      "detail": {
+        "background": "AI 기술 확산이 경제 전반의 물가 상승 압력으로 작용하는 현상에 대한 연준의 분석.",
+        "key_points": [
+          "AI 주도 인플레이션이 관세·에너지 리스크를 상회",
+          "연준의 통화 정책 방향성에 AI 영향력 확대"
+        ],
+        "what_to_watch": "연준의 향후 금리 결정 시 AI 관련 경제 지표 반영 여부.",
+        "fact_check": "원문 발췌가 없어 구체적인 연준 관계자의 발언 내용은 확인되지 않음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "9ccc3bad5f1f74f6",
+      "image_url": "",
+      "persistent_event_id": "d36d60c87011997c"
+    }
+  ]
+}
