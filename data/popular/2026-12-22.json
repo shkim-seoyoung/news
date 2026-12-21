@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T06:49:06.195270+09:00",
+  "source_url": "https://news.naver.com/main/ranking/popularDay.naver",
+  "articles": [
+    {
+      "id": "dd5bd49fae7948",
+      "title": "산타랠리 가나, 반도체 수출 호조에 코스피 5300 목전",
+      "url": "https://n.news.naver.com/article/648/0000053698",
+      "source": "비즈워치",
+      "collected_at": "2026-12-22T06:49:06.195270+09:00",
+      "summary": "반도체 수출 호조에 힘입어 코스피 지수가 5300선 돌파를 앞두고 산타랠리에 대한 기대감이 커지고 있습니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-21T16:38:16+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/648/2026/12/21/0000053698_001_20261221163816197.gif?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "1cabafb7a02413",
+      "title": "휴가 첫날 숨진 21세 군인…고금리 사채·나체사진 유포 시달려",
+      "url": "https://n.news.naver.com/article/666/0000137634",
+      "source": "경기일보",
+      "collected_at": "2026-12-22T06:49:06.195270+09:00",
+      "summary": "휴가 첫날 숨진 21세 군인이 고금리 사채와 나체사진 유포 협박 등 불법 사금융 피해에 시달린 정황이 확인되었습니다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-21T14:56:15+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/666/2026/12/21/0000137634_001_20261221155312891.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "528f81d8b3583e",
+      "title": "온탕·냉탕 오가는 날씨...성탄절 밤부터 강력 한파·서해안 눈",
+      "url": "https://n.news.naver.com/article/052/0002450084",
+      "source": "YTN",
+      "collected_at": "2026-12-22T06:49:06.195270+09:00",
+      "summary": "성탄절 밤부터 기온이 급격히 떨어지는 강력한 한파와 함께 서해안 지역에 눈이 내릴 것으로 예보되었습니다.",
+      "category": "생활·문화",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-22T00:48:20+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/052/2026/12/22/202612220048201835_t_20261222005016823.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "7b893538b8d495",
+      "title": "최민희, '당원권 2년 정지' 확정...민주 후보로 총선 못 나간다",
+      "url": "https://n.news.naver.com/article/052/0002450034",
+      "source": "YTN",
+      "collected_at": "2026-12-22T06:49:06.195270+09:00",
+      "summary": "최민희 의원의 당원권 2년 정지 징계가 확정되면서 차기 총선 출마가 불가능해졌습니다.",
+      "category": "정치",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-21T21:54:46+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/052/2026/12/21/202612212154468291_t_20261221220119890.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "963c98513bd201",
+      "title": "이 대통령 “성실히 세금 내는 국민, 억울하지 않게”···국세청장·총리·대통령 잇따라 “역외탈세 엄정 대응”",
+      "url": "https://n.news.naver.com/article/032/0003490421",
+      "source": "경향신문",
+      "collected_at": "2026-12-22T06:49:06.195270+09:00",
+      "summary": "대통령과 국세청 등 정부 당국이 성실 납세자 보호를 위해 역외탈세에 대한 엄정 대응 방침을 밝혔습니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-22T00:31:00+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/032/2026/12/22/0003490421_001_20261222010907693.jpeg?type=w800",
+      "importance": "보통"
+    }
+  ],
+  "note": "네이버 언론사별 인기 기사 참고 후 AI 재선정. 전체 통합 인기 순위가 아님. 제목 기반 요약."
+}

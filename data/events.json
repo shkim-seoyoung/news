@@ -4045,11 +4045,29 @@
       "summary": "EU 회원국들이 한국산 부품 등을 포함한 '메이드 인 유럽' 규정 적용에 대한 합의에 이르지 못했습니다. 관련 규제 논의가 지속될 것으로 보입니다.",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2T2o3WGpjYnBuMUYxRGRrLU1oVHkyRWNyOUQwX2QydXdkeWk0ck5yX2RVbURIN1BUQUVjUDFBa0tiUHpGTUlCdVhtNW84UQ?oc=5",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-22",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2T2o3WGpjYnBuMUYxRGRrLU1oVHkyRWNyOUQwX2QydXdkeWk0ck5yX2RVbURIN1BUQUVjUDFBa0tiUHpGTUlCdVhtNW84UQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2T2o3WGpjYnBuMUYxRGRrLU1oVHkyRWNyOUQwX2QydXdkeWk0ck5yX2RVbURIN1BUQUVjUDFBa0tiUHpGTUlCdVhtNW84UQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzY21xQlpvWXJWWWtqd2wyMHBFenk3dU50a1RCUGZDVmRsS3Q2VnR1dXJWQmFCVTlZcUdRdWs4Ym9BR2RqYTBScGNVYmU5UzJEaUE?oc=5"
       ],
-      "facts": []
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-22",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "튀르키예",
+            "subject": "현지 공장",
+            "action": "통상 정책 영향에 따른 생산 대응",
+            "period": "",
+            "event_date": "2026-12-22",
+            "figures": ""
+          },
+          "change": "튀르키예 정부가 EU의 '산업가속화법(IAA)' 내 '메이드 인 유럽' 규정에서 자국이 배제될 위기에 처하자 EU를 상대로 총력 로비를 벌이고 있습니다. 현대차 이즈미트 공장은 연간 20만 대 이상을 유럽으로 수출하고 있어 이번 규제 적용 시 직접적인 타격이 예상됩니다.",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzY21xQlpvWXJWWWtqd2wyMHBFenk3dU50a1RCUGZDVmRsS3Q2VnR1dXJWQmFCVTlZcUdRdWs4Ym9BR2RqYTBScGNVYmU5UzJEaUE?oc=5"
+        }
+      ]
     },
     "headline:1bb2aa12b1bca8516cb6": {
       "id": "37096438c8b4f5a3",
@@ -5151,6 +5169,64 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTF9pdEctaEFuNkVmc19RZmUtaUFSaUpsdHpoSWFLY0Itc2V1TWNjRTVJOTNXY181Sy0ybzVjVjA1RFFwQkx1dUhZNWpsTEZjTC1jWlpULWYza1R4N2J2Z1pqRmh5ZmpaTVJxLVplamtBdElldk5tVC1BN3ZlTmpPQl9zU2g3UHhRTFVDNjFNUmQ0eWJFWjZ3T3c1cTFDcG8?oc=5"
+        }
+      ]
+    },
+    "event-v13:기아:인도:관세소송:승소:": {
+      "id": "f05a852186bbca0f",
+      "title": "현대차 이어 기아도 웃었다…인도 관세당국과 170억 소송 완승 - 더구루",
+      "summary": "기아가 인도 관세당국과의 자동차 부품(ECU) 관세 분쟁 항소심에서 승소하며 약 170억 원 규모의 추징금을 취소받았다. 이번 판결은 현대차 인도법인의 선행 판례를 근거로 하여, 향후 현대차그룹의 인도 내 핵심 전자부품 수입 및 공급망 운영의 예측 가능성을 높이는 계기가 될 전망이다.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15ZVlvbzhrTHVNSWFDQjJhWXkzcFFWUllmczlMUU9DNFYwOE9aMFpkdmJiQ0l2c3Fnd2tBT3lFenJLRVJYX0tLWUZ2WEpfSzdWNFpuelpVb1hvZGVEaXRzcE1oNA?oc=5",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15ZVlvbzhrTHVNSWFDQjJhWXkzcFFWUllmczlMUU9DNFYwOE9aMFpkdmJiQ0l2c3Fnd2tBT3lFenJLRVJYX0tLWUZ2WEpfSzdWNFpuelpVb1hvZGVEaXRzcE1oNA?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-22",
+          "fields": {
+            "actor": "기아",
+            "buyer": "",
+            "place": "인도",
+            "subject": "관세 소송",
+            "action": "승소",
+            "period": "",
+            "event_date": "2026-12-21",
+            "figures": "170억"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15ZVlvbzhrTHVNSWFDQjJhWXkzcFFWUllmczlMUU9DNFYwOE9aMFpkdmJiQ0l2c3Fnd2tBT3lFenJLRVJYX0tLWUZ2WEpfSzdWNFpuelpVb1hvZGVEaXRzcE1oNA?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대자동차그룹::공급망관리태스크포스:조직신설:": {
+      "id": "a480f46138a5f64a",
+      "title": "Hyundai Motor Group launches supply chain task force to strengthen cost competitiveness - 머니투데이",
+      "summary": "현대차그룹이 구매본부 산하에 '글로벌 공급망 관리(GSCM) TF'를 신설하고 원가 경쟁력 강화와 부품 수급 안정화에 나섰다. 중국 업체의 저가 공세와 미국 관세 부담 등 대외 환경 변화에 대응하기 위해 구매 단계부터 전략을 고도화하려는 조치다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OZlVBRTNLaDZVbFhqTUFEd21NcmdyeXR0QmJlVDMzNThwb0REZ295bWNCaUxxeUU4MGRUc2FPRl9OaUl5aVM5ZzNMNzZpQzhORUN3VGlzU3pSZzNua1hnaFM3aTdySXlfb1BVUHBnWHM?oc=5",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OZlVBRTNLaDZVbFhqTUFEd21NcmdyeXR0QmJlVDMzNThwb0REZ295bWNCaUxxeUU4MGRUc2FPRl9OaUl5aVM5ZzNMNzZpQzhORUN3VGlzU3pSZzNua1hnaFM3aTdySXlfb1BVUHBnWHM?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-22",
+          "fields": {
+            "actor": "현대자동차그룹",
+            "buyer": "",
+            "place": "",
+            "subject": "공급망 관리 태스크포스",
+            "action": "조직 신설",
+            "period": "",
+            "event_date": "2026-12-21",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OZlVBRTNLaDZVbFhqTUFEd21NcmdyeXR0QmJlVDMzNThwb0REZ295bWNCaUxxeUU4MGRUc2FPRl9OaUl5aVM5ZzNMNzZpQzhORUN3VGlzU3pSZzNua1hnaFM3aTdySXlfb1BVUHBnWHM?oc=5"
         }
       ]
     }

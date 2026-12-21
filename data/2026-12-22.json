@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-22",
+  "health": {
+    "rss": 169,
+    "candidates": 227,
+    "published": 3,
+    "added": 3,
+    "pending": 0,
+    "stages": {
+      "editorial_excluded": 189,
+      "date_unverified": 7,
+      "date_verified": 8,
+      "history_repeat": 9,
+      "accepted": 4,
+      "eligible": 1,
+      "summary_repeat": 1,
+      "summary_pending": 1,
+      "assessment_missing": 7
+    },
+    "ai_blocked": false
+  },
+  "updated_at": "2026-12-22T06:47:27.466313+09:00",
+  "article_count": 3,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "99d9825f29b812",
+      "title": "현대차 이어 기아도 웃었다…인도 관세당국과 170억 소송 완승 - 더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15ZVlvbzhrTHVNSWFDQjJhWXkzcFFWUllmczlMUU9DNFYwOE9aMFpkdmJiQ0l2c3Fnd2tBT3lFenJLRVJYX0tLWUZ2WEpfSzdWNFpuelpVb1hvZGVEaXRzcE1oNA?oc=5",
+      "source": "더구루",
+      "published": "2026-12-21T15:21:35+09:00",
+      "rss_published": "2026-12-21T15:21:35+09:00",
+      "collected_at": "2026-12-22T06:47:27.466313+09:00",
+      "category": "CKD·물류",
+      "description": "현대차 이어 기아도 웃었다…인도 관세당국과 170억 소송 완승 더구루",
+      "priority_markets": [
+        "인도"
+      ],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "기아의 인도 관세 소송 승소는 현지 통관 및 공급망 비용 구조에 직접적인 영향을 미치는 중요 사건임.",
+        "category": "자동차",
+        "event": {
+          "actor": "기아",
+          "buyer": "",
+          "place": "인도",
+          "subject": "관세 소송",
+          "action": "승소",
+          "period": "",
+          "event_date": "2026-12-21",
+          "figures": "170억"
+        }
+      },
+      "event_data": {
+        "actor": "기아",
+        "buyer": "",
+        "place": "인도",
+        "subject": "관세 소송",
+        "action": "승소",
+        "period": "",
+        "event_date": "2026-12-21",
+        "figures": "170억"
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 109,
+      "event_cluster": "batch0-n001",
+      "related_articles": [],
+      "original_url": "https://www.theguru.co.kr/news/article.html?no=111330",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-21T15:21:35+09:00",
+      "source_excerpt": "[더구루=나신혜 기자] 기아가 인도 관세당국과의 자동차 부품 관세 분쟁에서 승소했다. 현대자동차 인도법인이 유사한 분쟁에서 승소하며 확보한 선행 판례가 결정적인 역할을 했다. 기아는 11억9000만 루피(약 170억원) 규모의 관세 및 과징금 등 부과 처분을 취소받으면서 현지 생산에 필요한 핵심 부품의 조달 비용 부담을 덜게 됐다. 21일 인도 관세·소비세·서비스세 항소심판원(CESTAT) 첸나이 재판부의 판결문에 따르면 심판원은 지난 17일(현지시간) 기아 인도법인이 관세당국을 상대로 제기한 항소를 인용하고 지난 2024년 2월 내려진 관세 추징 처분을 전부 취소했다. 이번 분쟁은 기아가 지난 2019년 5월부터 2022년 3월까지 현지 자동차 생산을 위해 수입한 엔진제어장치(ECU) 등 전자제어장치의 관세품목분류를 둘러싸고 발생했다. 기아는 해당 장치를 자동조절·제어기기(CTH 9032)로 분류하고 한국과 싱가포르 등에서 수입한 물품에 대한 자유무역협정(FTA) 특혜관세를 적용받았다. 하지만 인도 관세정보국(DRI)은 해당 장치가 자동차에 특화된 부품이라는 점을 들어 자동차 부품(CTH 8708)으로 분류해야 한다고 판단했다. 기아가 잘못된 품목분류를 통해 부당하게 관세 감면 혜택을 받았다는 주장이다. 관세당국은 이를 근거로 △차액 관세 4억9524만 루피(약 70억원) △몰수 대체금 1억5000만 루피(약 20억원) △과징금 5억4524만 루피(약 80억원) 등 총 11억9048만 루피(약 170억원)와 별도의 이자를 부과했다. 심판원은 기아의 손을 들어줬다. ECU가 단순히 자동차에 장착되는 부품이 아니라 센서로부터 수집한 정보를 사전 설정값과 비교해 연료 분사와 점화 시점 등 엔진의 작동 상태를 자동으로 조절하는 독립적인 제어장치에 해당한다고 판단했다. 고의적인 허위 신고나 관세 회피 의도 역시 인정하지 않았다. 현대차 인도법인의 선행 판례가 이번 판결의 주요 근거로 작용했다. 심판원은 지난해 현대차 인도법인이 제기한 유사한 관세 분쟁에서도 ECU를 자동차 부품이 아닌 자동제어장치로 분류해야 한다고 판단한 바 있다. 이번 사건에서도 현대차 사례와 다른 결론을 내릴 만한 실질적인 차이가 없다고 봤다. 앞서 현대차는 지난 2020년 3월부터 2022년 3월까지 수입한 전자제어장치의 품목분류를 놓고 인도 관세당국과 법적 공방을 벌였다. 이 과정에서 이의를 제기한 상태로 납부한 3억1332만 루피(약 45억원)를 승소 이후 환급받았다. 다만 관세당국이 불복해 상소한 상태다. 이번 판결로 기아는 인도 현지 부품 조달 과정에서 발생한 대규모 관세 리스크를 덜게 됐다. 특히 현대차에 이어 기아도 동일한 품목분류의 정당성을 인정받으면서 현대차그룹의 인도 내 핵심 전자부품 수입과 관련한 관세 대응 논리가 한층 강화됐다는 평가다. 향후 현지 생산 원가 관리와 공급망 운영의 예측 가능성을 높이는 데도 도움이 될 전망이다.",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "기아가 인도 관세당국과의 자동차 부품(ECU) 관세 분쟁 항소심에서 승소하며 약 170억 원 규모의 추징금을 취소받았다. 이번 판결은 현대차 인도법인의 선행 판례를 근거로 하여, 향후 현대차그룹의 인도 내 핵심 전자부품 수입 및 공급망 운영의 예측 가능성을 높이는 계기가 될 전망이다.",
+      "impact": "인도 현지 생산 부품 조달 비용 부담을 완화하고, 현대차그룹의 인도 내 전자부품 수입에 대한 관세 대응 논리가 강화됨. 향후 인도 생산 거점 확대 및 공급망 운영의 안정성 확보에 긍정적 영향.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "기아는 2019년 5월~2022년 3월 수입한 ECU의 품목분류를 두고 인도 관세당국과 분쟁 발생.",
+          "관세당국은 자동차 부품(CTH 8708)으로 분류해 관세를 추징했으나, 기아는 자동조절·제어기기(CTH 9032)로 분류하여 FTA 특혜관세를 적용받고자 함."
+        ],
+        "key_points": [
+          "CESTAT 첸나이 재판부는 ECU를 독립적인 제어장치로 인정하여 기아의 손을 들어줌.",
+          "현대차 인도법인의 유사 분쟁 승소 판례가 결정적 근거로 작용.",
+          "기아는 이번 판결로 현지 생산 원가 관리의 불확실성을 해소함."
+        ],
+        "what_to_watch": "인도 관세당국의 상소 여부 및 현대차그룹의 인도 내 부품 현지화율 제고 전략.",
+        "fact_check": "기아의 170억 원 규모 관세 분쟁 승소 사실 확인."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "3fe4bbbae1f968db",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "f05a852186bbca0f"
+    },
+    {
+      "id": "2315a64a9ccaf1",
+      "title": "Hyundai Motor Group launches supply chain task force to strengthen cost competitiveness - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OZlVBRTNLaDZVbFhqTUFEd21NcmdyeXR0QmJlVDMzNThwb0REZ295bWNCaUxxeUU4MGRUc2FPRl9OaUl5aVM5ZzNMNzZpQzhORUN3VGlzU3pSZzNua1hnaFM3aTdySXlfb1BVUHBnWHM?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-21T15:10:00+09:00",
+      "rss_published": "2026-12-21T15:10:00+09:00",
+      "collected_at": "2026-12-22T06:47:27.466313+09:00",
+      "category": "해외·USA",
+      "description": "Hyundai Motor Group launches supply chain task force to strengthen cost competitiveness 머니투데이",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대자동차그룹의 공급망 관리 조직 신설은 생산 및 부품 공급 전략의 핵심 변화임.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대자동차그룹",
+          "buyer": "",
+          "place": "",
+          "subject": "공급망 관리 태스크포스",
+          "action": "조직 신설",
+          "period": "",
+          "event_date": "2026-12-21",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대자동차그룹",
+        "buyer": "",
+        "place": "",
+        "subject": "공급망 관리 태스크포스",
+        "action": "조직 신설",
+        "period": "",
+        "event_date": "2026-12-21",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n005",
+      "related_articles": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CTE5UblVtQktBV1VOOXRHWUx1dm1MM29GRFFBTkNNWmFSeUV5c0lDZFI3VDJlaEN3Y0RKMUZIeXdPU2RybkNWLUtlQVJFVVJBRTVDTVZybTZyV25YZmFnMWNYc1NRRmpsRktQWtIBckFVX3lxTFA3elZBSVhnYzlZeEI3YzFrMHlsSTZpTWxaY2hDWWFRbV9qRDMxU0pTNHJCZVd4d2VkQm92ZDctUnhGNnk1RThIZlVPRVZTTlpBTF95M09wMUJ2QVZoQ3hnY2N1c0tCaWlIM3JtYkpHMFZzQQ?oc=5",
+          "title": "'공급망 TF' 띄운 현대차, 원가 다이어트 - 머니투데이",
+          "source": "머니투데이",
+          "original_url": "https://www.mt.co.kr/industry/2026/12/22/2026122119384852970",
+          "published": "2026-12-22T03:45:00+09:00",
+          "publisher_published": "2026-12-22T03:45:00+09:00",
+          "rss_published": "2026-12-22T03:45:00+09:00",
+          "date_status": "date_verified"
+        }
+      ],
+      "original_url": "https://www.mt.co.kr/en/industry/2026/12/21/2026122109311677597",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-21T15:10:00+09:00",
+      "source_excerpt": "Vehicles are parked at Pyeongtaek Port in Poseung-eup, Pyeongtaek, Gyeonggi Province, on Nov. 25. / News1 Hyundai Motor Group has launched a task force under its purchasing division dedicated to managing its global supply chain, as it seeks to strengthen cost competitiveness and ensure stable parts supplies amid intensifying competition from low-cost Chinese manufacturers and the burden of U.S. tariffs. According to industry sources on Dec. 21, the group recently established a Global Supply Chain Management (GSCM) task force under its purchasing division. The new organization aims to enhance the group's global supply chain management strategy and strengthen its purchasing competitiveness. Supply chain management refers to the system of overseeing the entire process, from sourcing raw materials and components to manufacturing and delivering finished vehicles. Purchasing competitiveness is directly linked to cost competitiveness, as the cost of manufacturing a vehicle depends on where components are sourced and how much the company pays for them. Chinese manufacturers have already been reducing production costs by integrating operations ranging from battery materials and key components to final vehicle assembly. A comparison of cost structures by POSCO Research Institute, based on data from Samsung Securities, found that Kia spent approximately $3,100 (4.1 million won) more per vehicle on materials than BYD. Chinese automakers, armed with competitive prices, are rapidly expanding their presence in overseas markets. According to the Korea Automobile & Mobility Association (KAMA), six of the world's top 10 groups in electric vehicle sales in the first half of this year were Chinese companies. Their combined market share rose to 62.3 percent from 57.2 percent a year earlier. Meanwhile, Hyundai Motor's cost burden has been increasing. Its cost of sales as a percentage of revenue rose 4.4 percentage points to 83.8 percent in the third quarter of this year from 79.4 percent in the third quarter of 2023. Its operating profit margin also fell to 5.9 percent in the third quarter of this year from 8.2 percent in the first quarter of last year. Higher production costs leave Hyundai Motor with less room to lower vehicle prices to compete with Chinese rivals. At its CEO Investor Day in August, the automaker set a target of reducing its cost-of-sales ratio by 3 percentage points by 2030. Another key aspect of supply chain management is ensuring a stable supply of components. A single vehicle contains more than 30,000 parts, meaning a disruption at just one supplier can bring an entire production line to a halt. The automotive semiconductor shortage in 2021 and 2022 was a prime example, forcing automakers to cut production one after another. This year, instability in the Middle East disrupted shipping operations as maritime traffic through the Strait of Hormuz faced difficulties. U.S. tariffs have also highlighted the importance of local sourcing. Hyundai Motor and Kia incurred a combined 7.2 trillion won in U.S. tariff-related costs last year. In response, Hyundai Motor Group is pursuing a second-phase expansion of its Hyundai Motor Group Metaplant America (HMGMA) in Georgia, aiming to increase its production capacity by 200,000 vehicles by 2028. Hyundai Motor plans to begin producing approximately 74,000 Palisade hybrid vehicles annually at HMGMA from next year, shifting production from its Ulsan plant. It also plans to manufacture Tucson hybrid vehicles at its Alabama plant. As local production expands, securing a stable supply of components within the United States will become increasingly important. Last year, Hyundai Motor's purchasing division also explored ways to integrate second-tier and lower-tier suppliers that had entered or were considering entering the U.S. and Mexican markets into its North American supply chain. Hyundai Motor Group is also strengthening its purchasing capabilities through executive appointments. In a management reshuffle on Nov. 26, the group promoted Baek Cheol-seung, then CEO of Hyundai Transys and a former head of Hyundai Motor's purchasing strategy office, from executive vice president to president and appointed him CEO of Hyundai Mobis. Park Chan-young, head of Hyundai Motor's purchasing division and an executive vice president, was named Baek's successor at Hyundai Transys. The appointments put two of the group's key purchasing executives in charge of major auto parts affiliates.",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "현대차그룹이 구매본부 산하에 '글로벌 공급망 관리(GSCM) TF'를 신설하고 원가 경쟁력 강화와 부품 수급 안정화에 나섰다. 중국 업체의 저가 공세와 미국 관세 부담 등 대외 환경 변화에 대응하기 위해 구매 단계부터 전략을 고도화하려는 조치다.",
+      "impact": "부품 조달 비용 절감 및 공급망 리스크 관리 강화. 향후 CKD 포장 및 물류 효율화와 연계된 구매 전략 변화 가능성 상존.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "중국 자동차 업체의 가격 경쟁력 강화로 인한 현대차그룹의 원가 부담 증가.",
+          "매출원가율 상승(2023년 3분기 79.4% → 2026년 3분기 83.8%) 및 영업이익률 하락."
+        ],
+        "key_points": [
+          "GSCM TF를 통해 원자재·부품 조달부터 완성차 공급까지의 흐름 관리.",
+          "미국 현지 생산 확대에 따른 북미 공급망 현지화 추진.",
+          "구매 전략 전문가를 현대모비스 및 현대트랜시스 대표로 배치하여 그룹 차원의 구매 경쟁력 제고."
+        ],
+        "what_to_watch": "GSCM TF의 구체적인 원가 절감 성과 및 글로벌 생산 거점별 부품 공급망 재편 방향.",
+        "fact_check": "현대차그룹의 GSCM TF 신설 및 관련 인사 내용 확인."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "2b79ae6519b79959",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "a480f46138a5f64a"
+    },
+    {
+      "id": "7d438d9762c294",
+      "title": "튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzY21xQlpvWXJWWWtqd2wyMHBFenk3dU50a1RCUGZDVmRsS3Q2VnR1dXJWQmFCVTlZcUdRdWs4Ym9BR2RqYTBScGNVYmU5UzJEaUE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-22T02:04:56+09:00",
+      "rss_published": "2026-12-22T02:04:56+09:00",
+      "collected_at": "2026-12-22T06:47:27.466313+09:00",
+      "category": "스크랩 추적",
+      "description": "튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권 매일경제 마켓",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "튀르키예의 통상 정책 변화가 현대차 현지 공장 운영 및 공급망에 직접적인 영향을 미칠 수 있는 사안임.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "튀르키예",
+          "subject": "현지 공장",
+          "action": "통상 정책 영향에 따른 생산 대응",
+          "period": "",
+          "event_date": "2026-12-22",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대차",
+        "buyer": "",
+        "place": "튀르키예",
+        "subject": "현지 공장",
+        "action": "통상 정책 영향에 따른 생산 대응",
+        "period": "",
+        "event_date": "2026-12-22",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch0-n006",
+      "related_articles": [],
+      "original_url": "https://stock.mk.co.kr/news/view/1221456",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-22T02:04:56+09:00",
+      "source_excerpt": "튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권 에르도안, EU에 '잘못된 길' 경고…\"일시제외에도 대EU 자동차 수출 68% 감소\" 현대차 이즈미트 공장, 연간 20만대 이상 유럽으로 수출…아이오닉3 생산기지 류미나 입력 : 2026.12.22 02:04:56 프린트 이메일 카카오톡 페이스북 트위터 에르도안, EU에 '잘못된 길' 경고…\"일시제외에도 대EU 자동차 수출 68% 감소\"\n현대차 이즈미트 공장, 연간 20만대 이상 유럽으로 수출…아이오닉3 생산기지 올해 8월 튀르키예 이즈미트 공장서 열린 아이오닉3 기념식 [연합뉴스 자료사진.재판매 및 DB 금지] (이스탄불=연합뉴스) 류미나 특파원 = 튀르키예가 유럽연합(EU)의 역내 생산 우대 정책인 '메이드 인 유럽' 규정에서 빠지지 않기 위해 총력 로비에 나섰다. 자국 내 자동차 산업이 타격을 받을 수 있다는 우려가 큰 것으로 보인다. 현지 업계에서는 특히 자동차 산업의 중심지 이즈미트가 '유령도시'가 될 수 있다는 경고까지 나왔다고 AFP통신은 21일(현지시간) 보도했다. 이즈미트에는 현대차 공장이 있다. 보도에 따르면 레제프 타이이프 에르도안 대통령은 최근 EU를 향해 '잘못된 길'을 버리라고 공개 촉구했고, 튀르키예 정부 당국자들도 EU 회원국 수도들을 돌며 로비를 벌이고 있다. 튀르키예의 한 외교 소식통은 이날 AFP에 \"(EU의 결정은) 재앙적 실수가 될 것\"이라고 말했다. 튀르키예 무역부는 지난 18일 앙카라 주재 EU 대사들과 회의한 뒤 \"튀르키예를 배제하는 것은 유럽의 경쟁력 목표에 어긋난다\"고 항의했다. 우르줄라 폰데어라이엔 EU 집행위원장과 레제프 타이이프 에르도안 튀르키예 대통령 [EPA=연합뉴스 자료사진.재판매 및 DB 금지] EU 집행위원회가 지난 3월 제안한 '산업가속화법'(IAA)은 공공 조달과 정부 보조금 혜택을 받는 제품에 역내 생산 비율 요건을 두는 내용이 골자다. 중국과의 경쟁에 맞서 유럽 제조업을 지키자는 취지이다. 자동차 부문에서는 EU 회원국과 영국, 유럽자유무역연합(EFTA) 국가 등 일부 나라만 역내로 인정되고 1995년부터 EU와 관세동맹을 맺어온 튀르키예는 빠져 있다. 유럽의회(EP)의 산업·국제무역·내수시장 등 3개 위원회는 지난 14일 자동차 배터리를 뺀 부품의 역내 조달 비율 기준을 70%에서 75%로 높인 수정안을 통과시켰다. 튀르키예 무역부는 튀르키예가 일시적으로만 제외돼도 2035년까지 대EU 자동차 수출이 68% 줄어들 수 있다고 추산했다. 튀르키예에서 생산되는 차량의 70% 이상은 유럽 업체들이 만든다. 현대차도 영향권에 있다. 현지 일간 휘리예트, 데일리사바 등에 따르면 현대차가 1997년 첫 해외 생산기지로 세운 이즈미트 공장은 i20과 바이온을 생산하며 연간 생산능력 24만5천대 가운데 20만대 이상을 유럽에 수출해왔다. 지난 8월에는 2억5천만 유로를 투자해 유럽 첫 전기차 생산라인에서 아이오닉3 생산을 시작했다. 한 튀르키예 산업계 관계자는 AFP에 \"EU는 '나쁜 친구'인 중국과 '좋은 친구'인 튀르키예를 구분해야 한다\"며 \"그렇지 않으면 서방을 지향하는 튀르키예 대신 동쪽으로 돌아서는 튀르키예를 보게 될 것\"이라고 말했다. minaryo@yna.co.kr\n(끝) 피지컬 AI에 베팅한 개미들…현대차그룹 ETF 순매수 '압도적 1위' 올해 그룹주 ETF 들여다보니피지컬AI 수혜주 부각되며현대차그룹에 매수세 몰려하반기 들어 부진했던 주가CES 앞두고 이달 반등나서TIGER 삼성그룹 68% 상승수익률 상위권에 대거 포진올해 주식시장에서 개미들이 가장 많이 순매수한 '그룹주 상장지수펀드(ETF)'는 현대자동차그룹과 관련된 상품인 것으로 나타났다. 로봇산업의 성장 기대감에 현대차그룹에 투자한 ... “악성민원 스트레스, 수당으로 안될까”…금감원 ‘월 5만원’ 신설했다 안철수 의원, 밥 안먹어도 배부른 이유…안랩 주가, 한달새 3배로 “도로위 아반떼만 봐도 화가 납니다”…그룹주ETF 흥행수익 따로갔다 국장에 관심도 없는 美 개미, 미장에 밤 지새우는 韓 개미 이찬진 “일부 소규모 ETF 상폐방안 논의…단종레 도입 못막은 것 지금도 후회” 서초 아파트 팔고 ETF 산 이찬진 “10억 이익이었다가 지금 ‘제로베이스’일듯” 기업은행, 내년 기업대출 목표 조정…비수도권 늘리고 수도권은 2000억 줄여 이찬진 \"소형 단종레, 상장 의미없는 수준\" 일학개미들도 보안株 쓸어담아 … 이달 들어 40% 넘게 오른 곳도 보안株 그야말로 '불기둥' … 안랩, 한달새 3배 치솟아 >Please activate JavaScript for write a comment in LiveRe. 1 AI코딩도구 도입했더니…글로벌기업 기술직 신규채용 29% 감소 2 국제유가, 중동 공습·공급과잉 전망 속 등락…소폭 상승 마감 3 [사이테크+] \"아이들은 왜 손해 감수하며 모험할까…어른보다 강한 탐색성향\" 4 젠슨 황 \"더 나은 리더 되도록 쉼 없이 일할 것…'올인'하겠다\" 5 국장에 관심도 없는 美 개미, 미장에 밤 지새우는 韓 개미 6 머티리얼라이즈, 자사주 3만주 추가 매입…누적 발행주식 4.1% 7 “8년 동안 아르바이트 한 번 안 하네요”...이런 미취업 청년 ‘6명 중 1명’ 8 파라제로 테크놀로지스, 美 연방기관 디펜드에어 2차 주문 수령 9 즈후, 소각 목적 자사주 매입 이어가며 주주환원 기대 부각 10 “도로위 아반떼만 봐도 화가 납니다”…그룹주ETF 흥행수익 따로갔다 1 삼성전자 185,600 4.21% 2 현대차 314,000 15.23% 3 LG전자 168,600 4.27% 4 삼성전기 1,000,000 2.35% 5 남광토건 7,550 0.13% 12.22 06:48 더보기 > 1 삼성전자 185,600 4.21% 2 현대차 314,000 15.23% 3 남광토건 7,550 0.13% 4 SK하이닉스 1,247,000 1.80% 5 LG전자 168,600 4.27% 12.22 06:48 더보기 > 1 지투지바이오 57,000 -5.94% 2 레인보우로보틱스 548,000 3.98% 3 디와이디 969 0.31% 4 테스 112,000 9.80% 5 와이바이오로직스 12,810 -7.24% 12.22 06:48 더보기 >",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "튀르키예가 EU의 '메이드 인 유럽' 규정에서 자국이 제외될 위기에 처하자 강력히 반발하며 로비를 벌이고 있다. 현대차 이즈미트 공장은 생산량의 대부분을 유럽으로 수출하고 있어, 규제 적용 시 수출 타격이 불가피할 것으로 보인다.",
+      "impact": "현대차 튀르키예 공장의 유럽 수출 물량에 대한 관세 리스크 증대. 향후 유럽향 수출 전략 및 생산 거점 운영의 불확실성 확대.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "EU는 중국산 제품 견제를 위해 역내 생산 비율 요건을 강화하는 산업가속화법 추진 중.",
+          "튀르키예는 관세동맹국임에도 불구하고 이번 규정에서 제외될 위기에 처함."
+        ],
+        "key_points": [
+          "현대차 이즈미트 공장은 연간 20만 대 이상을 유럽으로 수출하는 핵심 거점.",
+          "최근 2억 5천만 유로를 투자해 아이오닉3 생산라인을 구축했으나 규제 리스크 직면.",
+          "튀르키예 정부는 EU 회원국을 대상으로 제외 철회를 위한 총력 로비 중."
+        ],
+        "what_to_watch": "EU의 최종 규정 확정 여부 및 튀르키예 공장의 대응 전략.",
+        "fact_check": "튀르키예의 EU 규제 제외 반발 및 현대차 공장 영향 확인."
+      },
+      "new_information": "튀르키예 정부가 EU의 '산업가속화법(IAA)' 내 '메이드 인 유럽' 규정에서 자국이 배제될 위기에 처하자 EU를 상대로 총력 로비를 벌이고 있습니다. 현대차 이즈미트 공장은 연간 20만 대 이상을 유럽으로 수출하고 있어 이번 규제 적용 시 직접적인 타격이 예상됩니다.",
+      "source_comparison": "",
+      "news_relation": "후속보도",
+      "follow_up": {
+        "date": "2026-12-11",
+        "title": "EU 회원국, 韓부품 등 '메이드 인 유럽' 합의 불발 - 전자신문",
+        "summary": "EU 회원국들이 한국산 부품 등을 포함한 '메이드 인 유럽' 규정 적용에 대한 합의에 이르지 못했습니다. 관련 규제 논의가 지속될 것으로 보입니다.",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2T2o3WGpjYnBuMUYxRGRrLU1oVHkyRWNyOUQwX2QydXdkeWk0ck5yX2RVbURIN1BUQUVjUDFBa0tiUHpGTUlCdVhtNW84UQ?oc=5"
+      },
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "31024aa8730995a1",
+      "event_root": "headline:a613f6f4a122a0089447",
+      "history_verified": true,
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "aa930b937d7d373f"
+    }
+  ]
+}
