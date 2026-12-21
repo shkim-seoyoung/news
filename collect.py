@@ -192,11 +192,11 @@ def fetch():
                     if not title or not link: continue
                     published = e.get('published', '')
                     try: dt = parsedate_to_datetime(published).astimezone(KST)
-                    except Exception: dt = NOW
+                    except Exception: continue
                     if (NOW-dt).total_seconds() > 60*60*48: continue
                     source = e.get('source', {})
                     publisher = source.get('title', '') if hasattr(source,'get') else ''
-                    articles.append({'id': hashlib.sha1((title+link).encode()).hexdigest()[:14], 'title': title, 'url': link, 'source': publisher or 'Google News RSS', 'published': dt.isoformat(), 'category': category, 'description': norm(e.get('summary',''))[:450]})
+                    articles.append({'id': hashlib.sha1((title+link).encode()).hexdigest()[:14], 'title': title, 'url': link, 'source': publisher or 'Google News RSS', 'published': dt.isoformat(), 'rss_published':dt.isoformat(), 'collected_at':NOW.isoformat(), 'category': category, 'description': norm(e.get('summary',''))[:450]})
             except Exception as ex:
                 print('RSS error:', term, str(ex))
             time.sleep(.15)
@@ -1075,7 +1075,7 @@ def integration_signature(a, history):
     members = a.get('group_members') or []
     previous = same_issue_prior(a, history)
     # Stable across repeated runs and changes only if input evidence changes.
-    content = {'analysis_version': ANALYSIS_VERSION, 'current': sorted([(m.get('id'), m.get('title'), m.get('description')) for m in members]),
+    content = {'analysis_version': ANALYSIS_VERSION, 'verified_date':a.get('publisher_published'), 'current': sorted([(m.get('id'), m.get('title'), m.get('description')) for m in members]),
                'previous': sorted([(h['date'], h['article'].get('id'), h['article'].get('summary')) for h in previous])}
     return hashlib.sha1(json.dumps(content, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
 
@@ -1230,14 +1230,112 @@ def attach_publisher_urls(items, limit=90):
     print('Publisher URL resolution:',resolved,'successful;',tried,'attempted; unresolved items retain RSS link')
 
 
+def publication_time(soup):
+    """Prefer explicit original timestamps. Ignore update and unrelated dates."""
+    values = []
+    for tag in soup.select('meta, time[itemprop="datePublished"], time[data-date-time]'):
+        key = (tag.get('property') or tag.get('name') or tag.get('itemprop') or '').lower()
+        if key in {'article:published_time','datepublished','pubdate','publishdate','og:article:published_time','originalpublicationdate'}:
+            values.append(tag.get('content') or tag.get('datetime'))
+    for tag in soup.select('script[type="application/ld+json"]'):
+        try:
+            obj = json.loads(tag.string or '')
+        except ValueError:
+            continue
+        stack = [obj]
+        while stack:
+            node = stack.pop()
+            if isinstance(node,list):
+                stack.extend(node)
+            elif isinstance(node,dict):
+                if 'Article' in str(node.get('@type','')) or node.get('@type') == 'BlogPosting':
+                    values.append(node.get('datePublished'))
+                stack.extend([node.get('@graph'),node.get('mainEntity')])
+    text = soup.get_text(' ',strip=True)[:3000]
+    values.extend(re.findall(r'(?:최초\s*입력|입력|기사등록|기사승인|발행일시)\s*[:：]?\s*(20\d\d[./-]\d{1,2}[./-]\d{1,2}\.?\s+\d{1,2}:\d\d(?::\d\d)?)',text))
+    dates = []
+    for raw in values:
+        if not isinstance(raw,str) or ':' not in raw:
+            continue
+        raw = raw.strip().replace('Z','+00:00')
+        try:
+            match = re.fullmatch(r'(\d{4})[./-](\d{1,2})[./-](\d{1,2})\.?\s+(\d{1,2}):(\d\d)(?::(\d\d))?',raw)
+            dt = datetime.datetime(*map(int,match.groups('0'))) if match else datetime.datetime.fromisoformat(raw)
+            dates.append(dt.replace(tzinfo=KST) if dt.tzinfo is None else dt.astimezone(KST))
+        except ValueError:
+            continue
+    if not dates or max(dates)-min(dates)>datetime.timedelta(minutes=5):
+        return None
+    return min(dates)
+
+
+def verify_groups(groups, audit):
+    from concurrent.futures import ThreadPoolExecutor
+    reps = [dict(a,related_articles=[]) for a in groups]
+    by_url = {a['url']:a for a in reps}
+    for a in groups:
+        for m in a.get('group_members',[]):
+            by_url.setdefault(m['url'],dict(m))
+    sources = list(by_url.values())
+    if not sources: return []
+    attach_publisher_urls(sources,limit=90)
+    def check(m):
+        m.setdefault('rss_published',m.get('published'))
+        m.pop('publisher_published',None)
+        m.pop('source_excerpt',None)
+        attach_source_evidence([m])
+        raw = m.get('publisher_published')
+        state = 'date_unverified'
+        if raw:
+            dt = datetime.datetime.fromisoformat(raw)
+            state = 'date_verified' if NOW-datetime.timedelta(hours=48)<=dt<=NOW else 'date_outside_window'
+            if state == 'date_verified':
+                m['published'] = raw
+        m['date_status'] = state
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        list(pool.map(check,sources))
+    fields = ('url','title','source','original_url','published','publisher_published','rss_published','date_status')
+    result = []
+    for a in groups:
+        valid = []
+        for item in a.get('group_members') or [a]:
+            m = by_url[item['url']]
+            if item.get('id') in audit:
+                audit[item['id']].update(stage=m['date_status'],**{k:m.get(k) for k in fields[3:]})
+            if m['date_status']=='date_verified':
+                valid.append({k:m[k] for k in fields+('id','description','source_excerpt','content_status') if k in m})
+        rep = by_url[a['url']]
+        if not valid:
+            continue
+        if rep['date_status']!='date_verified':
+            rep = dict(by_url[valid[0]['url']])
+            for key in ('section','event_cluster','editorial_score_ai'):
+                if key in a:
+                    rep[key] = a[key]
+            rep['priority_markets'] = market_tags(rep)
+        rep['group_members'] = valid
+        rep['related_articles'] = [{k:m[k] for k in fields if k in m} for m in valid if m['url']!=rep['url']]
+        result.append(rep)
+    return result
+
+
+def prior_rejections():
+    rejected = set()
+    for day in range(3):
+        date = (NOW-datetime.timedelta(days=day)).date()
+        for path in (DATA/'audit').glob(f'{date}-*.json'):
+            for row in json.loads(path.read_text(encoding='utf-8')).get('candidates',[]):
+                if row.get('stage') == 'history_repeat' and row.get('title'):
+                    rejected.add(row['title'])
+    return rejected
+
+
 def attach_source_evidence(items, limit=18):
     """Extract verifiable publisher text when accessible; no synthetic article bodies."""
     from bs4 import BeautifulSoup
     from urllib.parse import urlparse
     count=0
     for a in items:
-        if a.get('source_excerpt'):
-            a['content_status']='publisher_excerpt';continue
         direct=a.get('original_url','')
         if not direct or is_google_news(direct):
             a['content_status']='rss_only';continue
@@ -1248,6 +1346,9 @@ def attach_source_evidence(items, limit=18):
             r=requests.get(direct,headers={'User-Agent':'Mozilla/5.0'},timeout=8)
             if not r.ok or 'html' not in r.headers.get('content-type','').lower():raise ValueError('not accessible HTML')
             soup=BeautifulSoup(r.text[:600000],'html.parser')
+            published = publication_time(soup)
+            if published:
+                a['publisher_published'] = published.isoformat()
             for el in soup.select('script,style,nav,footer,header,aside'):el.decompose()
             main=soup.select_one('article') or soup.select_one('[itemprop="articleBody"]') or soup.select_one('main')
             if main:
@@ -1279,7 +1380,7 @@ def merge_public_articles(old, incoming):
         seen = {prior.get('url')} | {x.get('url') for x in links}
         for item in [a] + a.get('related_articles', []):
             if item.get('url') and item['url'] not in seen:
-                links.append({k:item.get(k,'') for k in ('title','url','source','published')})
+                links.append({k:item.get(k,'') for k in ('title','url','source','published','original_url','publisher_published','rss_published','date_status')})
                 seen.add(item['url'])
     return result
 
@@ -1345,6 +1446,9 @@ def main():
         except (KeyError,ValueError,TypeError):pass
     recent_same_day_sources = [a for a in recent_candidates if any(public_match(a, b) for b in old)]
     recent_candidates = [a for a in recent_candidates if not any(public_match(a, b) for b in old)]
+    rejected = prior_rejections()
+    locked = [a for a in recent_candidates if a.get('title') in rejected]
+    recent_candidates = [a for a in recent_candidates if a.get('title') not in rejected]
     decisions={a['id']:a['editorial_cache_v2'] for a in recent_candidates if isinstance(a.get('editorial_cache_v2'),dict)}
     missing=[a for a in recent_candidates if a['id'] not in decisions]
     decisions.update(ai_candidate_assessment(missing))
@@ -1355,6 +1459,7 @@ def main():
     clusters=ai_event_clusters(editorial_candidates)
     chosen = choose_for_day([], recent_candidates, work_limit=25, general_limit=10, event_clusters=clusters, decisions=decisions)
     audit = {a['id']:{'title':a.get('title'), 'assessment':decisions.get(a['id']), 'stage':'eligible' if candidate_section(a,decisions) else ('assessment_missing' if a['id'] not in decisions else 'editorial_excluded')} for a in recent_candidates}
+    audit.update({a['id']:{'title':a['title'],'stage':'repeat_locked'} for a in locked})
     def mark(a, stage, **extra):
         for m in a.get('group_members',[a]):
             if m.get('id') in audit: audit[m['id']].update(stage=stage, **extra)
@@ -1377,15 +1482,7 @@ def main():
         print('AUDIT: first selection empty; retrying recent candidates without selection ranking')
         chosen = [a for a in editorial_candidates if in_window(a) and not irrelevant_work_article(a)][:10]
 
-    # Enrich selected articles before AI analysis, without blocking publication on failure.
-    attach_publisher_urls(chosen, limit=60)
-    attach_source_evidence(chosen, limit=18)
-    for a in chosen:
-        for member in a.get('group_members',[]):
-            if member is a:continue
-            if member.get('source_excerpt'):continue
-            # Related sources are linked but not treated as verified article bodies.
-            member.setdefault('content_status','rss_only')
+    chosen = verify_groups(chosen, audit)
     # Skip an event only if every source in the group was already published
     # and there is no new reporting. A repeated representative may still
     # carry newly collected related links and must not be discarded.
@@ -1445,7 +1542,7 @@ def main():
         ledger_status, ledger_event = ledger.assess(a)
         if ledger_status == 'repeat' and status == 'repeat':
             status = 'repeat'
-        elif False and ledger_status == 'repeat' and status == 'new':
+        elif ledger_status == 'repeat' and status == 'new':
             # No verifiable new development: do not treat a rewrite as news.
             status = 'repeat'
         mark(a,'history_'+status, prior_title=prior['article'].get('title','') if prior else '', new_fact=new_fact)
@@ -1492,7 +1589,7 @@ def main():
             loser=a if winner is prev else prev
             links=winner.setdefault('related_articles',[])
             if loser.get('url') and loser.get('url') != winner.get('url') and not any(x.get('url')==loser['url'] for x in links):
-                links.append({k:loser.get(k,'') for k in ('title','url','source','published')})
+                links.append({k:loser.get(k,'') for k in ('title','url','source','published','original_url','publisher_published','rss_published','date_status')})
             for item in loser.get('related_articles',[]):
                 if item.get('url') and item['url']!=winner.get('url') and not any(x.get('url')==item['url'] for x in links):links.append(item)
             grouped[k]=winner
@@ -1500,7 +1597,7 @@ def main():
     # Commit event identities only after final grouping, and suppress duplicate
     # representatives that survived batch-specific event_cluster IDs.
     merged = merge_public_articles(old, merged)
-    for a in recent_same_day_sources:
+    for a in verify_groups([dict(a,group_members=[]) for a in recent_same_day_sources if not any(a.get('url')==b.get('url') for b in old)], audit):
         merged = merge_public_articles(merged, [a])
     # Record only articles actually included in the public digest.
     for a in merged:
