@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "updated_at": "2026-12-19T11:47:27.536382+09:00",
-  "article_count": 20,
+  "article_count": 19,
   "ai_enabled": true,
   "articles": [
     {
@@ -222,51 +222,6 @@
       "integration_signature": "6cea54be119aafe1",
       "image_url": "",
       "persistent_event_id": "85450defc450291f"
-    },
-    {
-      "id": "3c6dfddb76fbee",
-      "title": "현대차, 인도 푸네 신공장 가동 \"연 100만대 생산 체제 구축\" - JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LSGRxc3JiRTZWblUtMGFIZFZNT1ZlTUpEV3hKZDloRmZsRUtpM3dEOXdjNWVkZXNUSVU4TkJWdWlNekp2SEJuMUJhWG5qX01WbUFIQjNPNzh4UTVLX0JRc0x4NVA4WmZ0RVE?oc=5",
-      "source": "JTBC",
-      "published": "2026-12-17T12:08:29+09:00",
-      "category": "자동차",
-      "description": "현대차, 인도 푸네 신공장 가동 \"연 100만대 생산 체제 구축\" JTBC",
-      "priority_markets": [
-        "인도"
-      ],
-      "source_link_status": "publisher",
-      "editorial_cache_v2": {
-        "section": "산업·업무",
-        "score": 95,
-        "reason": "현대차 인도 푸네 신공장 가동 및 생산 체제 구축은 최우선 업무 뉴스임."
-      },
-      "section": "산업·업무",
-      "editorial_score_ai": 95,
-      "event_cluster": "batch80-n006",
-      "related_articles": [],
-      "original_url": "https://news.jtbc.co.kr/article/NB12323222?influxDiv=NAVER",
-      "content_status": "rss_only",
-      "summary": "현대자동차가 인도 푸네 신공장을 가동하며 연간 100만 대 생산 체제를 구축했습니다. 이는 인도 시장 내 생산 거점을 확대하고 글로벌 공급망을 강화하려는 전략의 일환입니다.",
-      "impact": "인도 내 생산 능력 확대는 현대차의 글로벌 공급망 전략에 중요한 변화이나, CKD 물량 및 포장 인프라에 미치는 직접적인 영향은 생산 거점별 구체적인 공급 방식 확인이 필요합니다.",
-      "importance": "보통",
-      "detail": {
-        "background": "현대차는 인도 시장 점유율 확대와 글로벌 수출 허브 육성을 위해 푸네 공장 가동 및 대규모 투자를 지속해왔습니다.",
-        "key_points": [
-          "인도 푸네 신공장 본격 가동",
-          "연간 100만 대 생산 체제 구축 완료"
-        ],
-        "what_to_watch": "푸네 공장의 실제 가동률 추이 및 인도 내 생산 차종의 글로벌 수출 비중 변화.",
-        "fact_check": "제공된 RSS 정보 외 구체적인 생산 품목이나 CKD 관련 수치는 확인되지 않음."
-      },
-      "new_information": "",
-      "source_comparison": "",
-      "news_relation": "신규 뉴스",
-      "ai_summary": true,
-      "integrated_summary": true,
-      "integration_signature": "dd51e84ac86c3a38",
-      "history_verified": true,
-      "image_url": "",
-      "persistent_event_id": "c7414741d81f5e82"
     },
     {
       "id": "6ff214de2a947d",
