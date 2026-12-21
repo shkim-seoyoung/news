@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "events": {
     "headline:ddc364d115e6aed2518c": {
       "id": "e11fe670dda48c24",
@@ -1640,11 +1640,28 @@
       "summary": "현대자동차가 인도 시장에서 두 달 연속 월간 최대 판매 기록을 경신하며 성장세를 이어가고 있습니다. 신차 출시와 생산량 증대를 통해 인도 내 시장 점유율 확대 전략을 지속하고 있습니다.",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zQUxKMEtmSE8tUHpWT1Z6Z1diYTMzTG16ZHcySEdRcnJ4cGFkeGVlS19oSDA4RkFocTExTjN4ZEZCaXVRZ0NuN1dFWk14WmFWT3ZwckNNT0xkT3U5T0JvVDZ3T3pudngybGYxdQ?oc=5",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
+      "last_seen": "2026-12-21",
       "sources": [
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zQUxKMEtmSE8tUHpWT1Z6Z1diYTMzTG16ZHcySEdRcnJ4cGFkeGVlS19oSDA4RkFocTExTjN4ZEZCaXVRZ0NuN1dFWk14WmFWT3ZwckNNT0xkT3U5T0JvVDZ3T3pudngybGYxdQ?oc=5"
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zQUxKMEtmSE8tUHpWT1Z6Z1diYTMzTG16ZHcySEdRcnJ4cGFkeGVlS19oSDA4RkFocTExTjN4ZEZCaXVRZ0NuN1dFWk14WmFWT3ZwckNNT0xkT3U5T0JvVDZ3T3pudngybGYxdQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiQ3N0Yl83cmFqRnJIMno4WXBoOG9GYVROY0ZDcUlYVmprWG16X3BxUHdHNUIza3ozLTZJVVdmNTZXRHdTRGFiYUlNOXJfN2NtOEF6am1LLS1FNGpUV2d5VUpzUkFob010?oc=5"
       ],
-      "facts": []
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "현대자동차",
+            "place": "인도, 브라질",
+            "subject": "생산 전략",
+            "action": "전략 수립",
+            "period": "",
+            "event_date": "2026-12-20",
+            "figures": ""
+          },
+          "change": "현대차의 브라질 시장 내 BYD와의 경쟁 상황과 인도 시장 내 최대 실적 달성 배경(전동화 속도 및 투자 정책 차이)을 비교 분석함.",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiQ3N0Yl83cmFqRnJIMno4WXBoOG9GYVROY0ZDcUlYVmprWG16X3BxUHdHNUIza3ozLTZJVVdmNTZXRHdTRGFiYUlNOXJfN2NtOEF6am1LLS1FNGpUV2d5VUpzUkFob010?oc=5"
+        }
+      ]
     },
     "headline:1ae42ea6d257ea650b27": {
       "id": "31c03bb5ba03ac7c",
@@ -3944,11 +3961,28 @@
       "summary": "현대차그룹이 미국 시장에 주행거리 연장형 전기차(EREV) 투입을 준비 중이며, 싼타페, GV70, 텔루라이드 등이 대상 모델로 거론되고 있습니다. 이는 전동화 전략의 일환으로 현지 생산 체계를 재편하려는 움직임입니다.",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43c0tqLVdyVmk0NTJBakhUN3dTZ0lDWTBQUzllUERZRkxDenBIb1kwWHl5ZTBzQWFIbWhYRElhTG5iYUw2UFdjU0s0STlwY1p4TmNoVmNDREFEeXA1M0JySHhOMzVwWWZyQ05yQTQ4Z9IBc0FVX3lxTFBPc3NIdFp1LWZqSjJBREN2Yklxa3RyQlpkS3Z6RHJLbmMzVzZ0WVRNeGRQQXNPSGoxUjFzYnROZzg5Y2ViT1JxclZXNHE3QjBEaEdQQTdRVG1lRU5heG1QempaN0ZoN0dWX0w4aUVja09zRFU?oc=5",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-21",
       "sources": [
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE43c0tqLVdyVmk0NTJBakhUN3dTZ0lDWTBQUzllUERZRkxDenBIb1kwWHl5ZTBzQWFIbWhYRElhTG5iYUw2UFdjU0s0STlwY1p4TmNoVmNDREFEeXA1M0JySHhOMzVwWWZyQ05yQTQ4Z9IBc0FVX3lxTFBPc3NIdFp1LWZqSjJBREN2Yklxa3RyQlpkS3Z6RHJLbmMzVzZ0WVRNeGRQQXNPSGoxUjFzYnROZzg5Y2ViT1JxclZXNHE3QjBEaEdQQTdRVG1lRU5heG1QempaN0ZoN0dWX0w4aUVja09zRFU?oc=5"
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE43c0tqLVdyVmk0NTJBakhUN3dTZ0lDWTBQUzllUERZRkxDenBIb1kwWHl5ZTBzQWFIbWhYRElhTG5iYUw2UFdjU0s0STlwY1p4TmNoVmNDREFEeXA1M0JySHhOMzVwWWZyQ05yQTQ4Z9IBc0FVX3lxTFBPc3NIdFp1LWZqSjJBREN2Yklxa3RyQlpkS3Z6RHJLbmMzVzZ0WVRNeGRQQXNPSGoxUjFzYnROZzg5Y2ViT1JxclZXNHE3QjBEaEdQQTdRVG1lRU5heG1QempaN0ZoN0dWX0w4aUVja09zRFU?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92R3RibVFWQ1FMYlhkM3AxRXhEUDJtUFRERFd4MDJoSzhHcUVpZ0NIRmJWT1RBNjNkZGtWUHZpQko5WktrYXFJUGRLZXY5bUJNd3EzOThZbkJyZnlRamRLZWpEVlgydG850gFsQVVfeXFMTzRNYTdiNW1OM2dDNVB2TV9HLUxXRnQ3S0pxX1VHVXRHOFpDM0c5NTBmTnM1V2g3UlVwQ0ZZcjFCUGplcTdNUnV6akIxbWdxb0M1bjA3SGsyYkpEY0NHWUY0NmJGWm1lbVNsQzdf?oc=5"
       ],
-      "facts": []
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "KGM",
+            "place": "대한민국",
+            "subject": "렉스턴 EREV",
+            "action": "출시",
+            "period": "2027년",
+            "event_date": "2026-12-21",
+            "figures": ""
+          },
+          "change": "현대차의 국내 EREV 도입 조건으로 정부 구매보조금 지급이 필수적임을 재확인함.",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92R3RibVFWQ1FMYlhkM3AxRXhEUDJtUFRERFd4MDJoSzhHcUVpZ0NIRmJWT1RBNjNkZGtWUHZpQko5WktrYXFJUGRLZXY5bUJNd3EzOThZbkJyZnlRamRLZWpEVlgydG850gFsQVVfeXFMTzRNYTdiNW1OM2dDNVB2TV9HLUxXRnQ3S0pxX1VHVXRHOFpDM0c5NTBmTnM1V2g3UlVwQ0ZZcjFCUGplcTdNUnV6akIxbWdxb0M1bjA3SGsyYkpEY0NHWUY0NmJGWm1lbVNsQzdf?oc=5"
+        }
+      ]
     },
     "headline:20cd5d23f57a8cf5fe73": {
       "id": "02ec64c90b2bf869",
@@ -4466,15 +4500,16 @@
       ],
       "facts": []
     },
-    "headline:9ee5a61a4aa335458d5e": {
-      "id": "7f4002527944085f",
+    "finance:하나은행:auto:overseas:4000억:2026": {
+      "id": "5bae628bc20186e3",
       "title": "“국내 원화 넘어 해외 외화대출로”… 산업부·현대차·하나은행·무보, 4,000억 ‘K-자동차’ 글로벌 공급망 지원 - 테크데일리",
       "summary": "산업통상자원부, 현대차·기아, 하나은행, 한국무역보험공사가 해외에 동반 진출한 자동차 부품 협력사를 위해 4,000억 원 규모의 금융 지원 협약을 체결했다. 이번 지원은 국내 원화 대출을 넘어 해외 현지 법인에 대한 외화 대출을 포함하여 글로벌 공급망의 금융 안전망을 강화하는 데 목적이 있다.",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZURFam9vRTNFUFRoemdxMVJjeUVHT0habHprYkd0a2haMzhsUmdLcFZmdDZ0aVZfV3Z2T2NxTEJWb0dfLXQwZnB0dUVZS1J6ZF9pdHcwYlNPUklhNDZFWTB5UHhYZkhPNGxNa2Fn0gFyQVVfeXFMT19CSHZsdjNjRVFNb3JmWWNpcV9nTTNZX1kzcVlmb0RZSWNjcGExSExDX2M5UXJkY21Xcy02OUQwRXZ0UzNRZ1lTams1UWFYRElySkNZeDUwM0VyRk8ybWg5aFVHV0drcGZyWHFmM0VIXzR3?oc=5",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "sources": [
-        "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZURFam9vRTNFUFRoemdxMVJjeUVHT0habHprYkd0a2haMzhsUmdLcFZmdDZ0aVZfV3Z2T2NxTEJWb0dfLXQwZnB0dUVZS1J6ZF9pdHcwYlNPUklhNDZFWTB5UHhYZkhPNGxNa2Fn0gFyQVVfeXFMT19CSHZsdjNjRVFNb3JmWWNpcV9nTTNZX1kzcVlmb0RZSWNjcGExSExDX2M5UXJkY21Xcy02OUQwRXZ0UzNRZ1lTams1UWFYRElySkNZeDUwM0VyRk8ybWg5aFVHV0drcGZyWHFmM0VIXzR3?oc=5"
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZURFam9vRTNFUFRoemdxMVJjeUVHT0habHprYkd0a2haMzhsUmdLcFZmdDZ0aVZfV3Z2T2NxTEJWb0dfLXQwZnB0dUVZS1J6ZF9pdHcwYlNPUklhNDZFWTB5UHhYZkhPNGxNa2Fn0gFyQVVfeXFMT19CSHZsdjNjRVFNb3JmWWNpcV9nTTNZX1kzcVlmb0RZSWNjcGExSExDX2M5UXJkY21Xcy02OUQwRXZ0UzNRZ1lTams1UWFYRElySkNZeDUwM0VyRk8ybWg5aFVHV0drcGZyWHFmM0VIXzR3?oc=5",
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rM3gzZXBSWk4xWk5wVlpndFRMVEpMS3A4UHJfOXlHNVFXN0swSDd1S3hOb05HcEQxOTdibjlsUFVJWjlQNGg2cnEzZ09pbWVfMy04RnA0RUZMUFVhYWVaUWFzeXJod9IBa0FVX3lxTE9ybnJmVjRNbDdKcWxLNGhJdHp4d1R3ZkFNLWZrQkdLUF8yX1dRS1Y4QVRLTkdOMVJobHN2MnBLanZZallPa0VNRjczNDN0dXZ0Q1ZBdFhLTW5WRkU0X2ktWkJGSHRadVFYdDE0?oc=5"
       ],
       "facts": []
     },
@@ -4487,30 +4522,6 @@
       "last_seen": "2026-12-19",
       "sources": [
         "https://news.google.com/rss/articles/CBMingFBVV95cUxQSTdpZmJCOW5zdDJhVTJOX3Y2enhpa21QbDQxQWtrejJIVk1qbllLT1cxenViS3BZS0pMdmFwR2FVek1ibWZ5bWppR1VYMF94dzNMVFNpa3FRZU5OTnlIWFhjV2xrLXlqdkhvMS16QnByeWdEWFJhZUZLNVVyckNKT2xSRHFJekNxX1Q2MkZBZi1PU1Vwc0xGcUV3YjJhUQ?oc=5"
-      ],
-      "facts": []
-    },
-    "headline:00d206ed56490b2b16fd": {
-      "id": "c7414741d81f5e82",
-      "title": "현대차, 인도 푸네 신공장 가동 \"연 100만대 생산 체제 구축\" - JTBC",
-      "summary": "현대자동차가 인도 푸네 신공장을 가동하며 연간 100만 대 생산 체제를 구축했습니다. 이는 인도 시장 내 생산 거점을 확대하고 글로벌 공급망을 강화하려는 전략의 일환입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LSGRxc3JiRTZWblUtMGFIZFZNT1ZlTUpEV3hKZDloRmZsRUtpM3dEOXdjNWVkZXNUSVU4TkJWdWlNekp2SEJuMUJhWG5qX01WbUFIQjNPNzh4UTVLX0JRc0x4NVA4WmZ0RVE?oc=5",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LSGRxc3JiRTZWblUtMGFIZFZNT1ZlTUpEV3hKZDloRmZsRUtpM3dEOXdjNWVkZXNUSVU4TkJWdWlNekp2SEJuMUJhWG5qX01WbUFIQjNPNzh4UTVLX0JRc0x4NVA4WmZ0RVE?oc=5"
-      ],
-      "facts": []
-    },
-    "headline:aa2c1158c05baf051c6f": {
-      "id": "c4eeb368c65f3ba5",
-      "title": "이호성 하나은행장, 현대차·기아 동반진출 부품사에 4000억 지원 - CEO저널",
-      "summary": "하나은행이 현대차·기아와 협력하여 해외 동반 진출 부품사에 4,000억 원 규모의 금융 지원을 제공한다. 이는 앞서 보도된 산업부 주도의 금융 지원 협약과 동일한 사건이다.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rM3gzZXBSWk4xWk5wVlpndFRMVEpMS3A4UHJfOXlHNVFXN0swSDd1S3hOb05HcEQxOTdibjlsUFVJWjlQNGg2cnEzZ09pbWVfMy04RnA0RUZMUFVhYWVaUWFzeXJod9IBa0FVX3lxTE9ybnJmVjRNbDdKcWxLNGhJdHp4d1R3ZkFNLWZrQkdLUF8yX1dRS1Y4QVRLTkdOMVJobHN2MnBLanZZallPa0VNRjczNDN0dXZ0Q1ZBdFhLTW5WRkU0X2ktWkJGSHRadVFYdDE0?oc=5",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rM3gzZXBSWk4xWk5wVlpndFRMVEpMS3A4UHJfOXlHNVFXN0swSDd1S3hOb05HcEQxOTdibjlsUFVJWjlQNGg2cnEzZ09pbWVfMy04RnA0RUZMUFVhYWVaUWFzeXJod9IBa0FVX3lxTE9ybnJmVjRNbDdKcWxLNGhJdHp4d1R3ZkFNLWZrQkdLUF8yX1dRS1Y4QVRLTkdOMVJobHN2MnBLanZZallPa0VNRjczNDN0dXZ0Q1ZBdFhLTW5WRkU0X2ktWkJGSHRadVFYdDE0?oc=5"
       ],
       "facts": []
     },
@@ -4742,29 +4753,34 @@
       ],
       "facts": []
     },
-    "headline:3b50f4d6f4f8349d67a0": {
-      "id": "79dbbff2b971e436",
-      "title": "3 월 자동차 수출 역대 최고 65 억 달러 - 서울Pn",
-      "summary": "3월 자동차 수출액이 65억 달러를 기록하며 역대 최고치를 경신했다. 견조한 글로벌 수요와 고부가가치 차량 중심의 수출 전략이 성과를 거둔 것으로 분석된다.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LN3FDWXMwRUJqbk90aTh5U2UtVUdxMXpLZVpoOEszMXRwNjZMNXREQlhfN2ZxMVlNUGlaWksyeHFxTVoweV9jcmFFZW9oOUh6NUQyY3R4bUdmOFhxOGdyS0hNdldtc3N3MV9vRVFJLXZZckFjT2UtQ1JzWQ?oc=5",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LN3FDWXMwRUJqbk90aTh5U2UtVUdxMXpLZVpoOEszMXRwNjZMNXREQlhfN2ZxMVlNUGlaWksyeHFxTVoweV9jcmFFZW9oOUh6NUQyY3R4bUdmOFhxOGdyS0hNdldtc3N3MV9vRVFJLXZZckFjT2UtQ1JzWQ?oc=5"
-      ],
-      "facts": []
-    },
     "headline:a0340544735417c79fe8": {
       "id": "51fb768a9e408743",
       "title": "현대차 새만금 AI 데이터센터 사업비 10조원으로 늘어…2027년 3월 착공 - 마켓잉크",
       "summary": "현대차의 새만금 AI 데이터센터 구축 사업비가 기존 대비 증액된 10조 원으로 확정되었으며, 2027년 3월 착공할 예정입니다.",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IX1VyX3dVejhCR0tZX1dMZ2RHWDZZQmh4T2owOWZUQ3ZDMG5xUkZuOFYydnhKUk1IcUJLeng4Q19UZFUyUDhaaVZIRFlrV0NJbEVtbXNFQ3FXOFNXbjE3a1hZa1ZmeFJvV3lSVWRJaw?oc=5",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "sources": [
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IX1VyX3dVejhCR0tZX1dMZ2RHWDZZQmh4T2owOWZUQ3ZDMG5xUkZuOFYydnhKUk1IcUJLeng4Q19UZFUyUDhaaVZIRFlrV0NJbEVtbXNFQ3FXOFNXbjE3a1hZa1ZmeFJvV3lSVWRJaw?oc=5"
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IX1VyX3dVejhCR0tZX1dMZ2RHWDZZQmh4T2owOWZUQ3ZDMG5xUkZuOFYydnhKUk1IcUJLeng4Q19UZFUyUDhaaVZIRFlrV0NJbEVtbXNFQ3FXOFNXbjE3a1hZa1ZmeFJvV3lSVWRJaw?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1razF2bHpoSng5M2tpUHpUOFVZMEpWNGpuNjcxeURVdGRGaF95UEFIZWx6Qk05d2YwWTdOUkV6ZHhTbXhzSFRMOGNoUmNBUTdMNUkyZUVWZ1pHa1c3R1laZ0gybTh5T2lzblFyZmlMU29vOUXSAXdBVV95cUxPNl9oSmZSMG45RW9HUTVwOWdKTkluR1ZqN1c5ZjRqX1VKcUZMY19wZ2VGcTRjaFQwSXpPZXhmQzROdnUtWnk5b3ptZ281bkdHTl9RcXVNN3V0dWpFLVV0TC1rRExSb2djS0pES24wMjFnRnRnTkE3NA?oc=5"
       ],
-      "facts": []
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "현대엔지니어링",
+            "place": "대한민국",
+            "subject": "현대차 공장 및 전력 설비",
+            "action": "건설 및 완수",
+            "period": "",
+            "event_date": "2026-12-21",
+            "figures": ""
+          },
+          "change": "현대엔지니어링이 상장 무산에 따라 그룹의 AI 데이터센터 및 전력 인프라 전담 시공사로 역할이 재편됨.",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1razF2bHpoSng5M2tpUHpUOFVZMEpWNGpuNjcxeURVdGRGaF95UEFIZWx6Qk05d2YwWTdOUkV6ZHhTbXhzSFRMOGNoUmNBUTdMNUkyZUVWZ1pHa1c3R1laZ0gybTh5T2lzblFyZmlMU29vOUXSAXdBVV95cUxPNl9oSmZSMG45RW9HUTVwOWdKTkluR1ZqN1c5ZjRqX1VKcUZMY19wZ2VGcTRjaFQwSXpPZXhmQzROdnUtWnk5b3ptZ281bkdHTl9RcXVNN3V0dWpFLVV0TC1rRExSb2djS0pES24wMjFnRnRnTkE3NA?oc=5"
+        }
+      ]
     },
     "headline:7191a6b418adc007778e": {
       "id": "46091121396f0669",
@@ -4954,9 +4970,26 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkZWR2dYV09ZVG10Qk9MeUpxWDZrQzhfRHUtb2JLT3dTeVZhWDlKRkRqWGQ0RXFNNnBSX2Y3YTZyTGJPQjJmTGhIUkVrMWZLdVcteW85aUhzTVlCRkZEWGp2WGxENHozTE1DUWtMRDhhU2hDZVZUNUNZNEFER2V4dnhR?oc=5"
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkZWR2dYV09ZVG10Qk9MeUpxWDZrQzhfRHUtb2JLT3dTeVZhWDlKRkRqWGQ0RXFNNnBSX2Y3YTZyTGJPQjJmTGhIUkVrMWZLdVcteW85aUhzTVlCRkZEWGp2WGxENHozTE1DUWtMRDhhU2hDZVZUNUNZNEFER2V4dnhR?oc=5",
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ec2NzdzVrbFBEZWhCMUdRMUYtbzM5VzdEWmc0RU1oeXRhRlRCZ0hRdnVUcGR2NnRwV2dldmtvczlBV2VJX3MzZlBFbzBNRUd4bDJEdXBVX1FzbU5XVEdUUldKSQ?oc=5"
       ],
-      "facts": []
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "EU",
+            "place": "유럽",
+            "subject": "자동차 부품 역내 인정",
+            "action": "정책 제안",
+            "period": "",
+            "event_date": "2026-12-21",
+            "figures": ""
+          },
+          "change": "EU 집행위원회가 대중국 정책 공조를 조건으로 한국·일본·캐나다산 자동차 부품을 역내산으로 인정하는 타협안을 제시함.",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ec2NzdzVrbFBEZWhCMUdRMUYtbzM5VzdEWmc0RU1oeXRhRlRCZ0hRdnVUcGR2NnRwV2dldmtvczlBV2VJX3MzZlBFbzBNRUd4bDJEdXBVX1FzbU5XVEdUUldKSQ?oc=5"
+        }
+      ]
     },
     "headline:c6c108edbcaf5682f497": {
       "id": "22bffbb014a5dc3a",
@@ -4978,9 +5011,26 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iNVp0REN3MTlyVHRFdEJZUU41ajdBc25rR0t4QUpZQi1mZGktV2lNZjNVZ3BwdUNNUC05NmpnNUFSQ2hOOVgwWkpVTQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iNVp0REN3MTlyVHRFdEJZUU41ajdBc25rR0t4QUpZQi1mZGktV2lNZjNVZ3BwdUNNUC05NmpnNUFSQ2hOOVgwWkpVTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tOGVmWm5rTEduamxXXzhjNXg0Z3hwRi0xWHhoTGJCdXZXM194cXotTk50bWk3Z2c2ZC1ZeWt1NEFZZndrTjEtSjZSX0VvZw?oc=5"
       ],
-      "facts": []
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "기아",
+            "place": "미국",
+            "subject": "스포티지",
+            "action": "연간 20만 대 판매 달성",
+            "period": "2026년",
+            "event_date": "",
+            "figures": "20만 대"
+          },
+          "change": "기아 스포티지의 미국 연간 판매량 20만 대 달성 가능성 및 텔루라이드, 카니발, 셀토스의 역대 최대 판매 실적 경신 등 구체적인 판매 수치와 RV 중심의 성장 전략을 추가 보도함.",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tOGVmWm5rTEduamxXXzhjNXg0Z3hwRi0xWHhoTGJCdXZXM194cXotTk50bWk3Z2c2ZC1ZeWt1NEFZZndrTjEtSjZSX0VvZw?oc=5"
+        }
+      ]
     },
     "headline:1731be1e8e1c2fa5bf88": {
       "id": "a3b5b02d128b12b3",
@@ -5017,6 +5067,118 @@
         "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wb21EMjJwSE5OSzNCVGw2NHg2dUIwVDN1bVJ3d2dDNnBjdi13V0xwM3gwRDcyTjdkQ1Z0ZVM4MVAyTkZaZ2tKZU44TUJNeFVCNVYtZE9lUkprZ19aQmc?oc=5"
       ],
       "facts": []
+    },
+    "event-v13:보스턴다이나믹스::자동차부품물류:실증:": {
+      "id": "ee7b96f70071307c",
+      "title": "[현대차기아] 기아 셀토스 '2027 인도 올해의 차' 선정…제네시스 G80 하이브리드 출시…보스턴다이나믹스 아틀라스, 자동차 부품 물류 과정 실증…현대차 아이오닉 3, 유로 NCAP 최고 등급 - 웹이코노미",
+      "summary": "기아 셀토스가 '2027 인도 올해의 차'에 선정되었으며, 제네시스는 G80 하이브리드 모델을 출시했습니다. 보스턴다이나믹스는 휴머노이드 로봇 '아틀라스'를 활용한 자동차 부품 물류 실증 영상을 공개했고, 현대차 아이오닉 3는 유로 NCAP 최고 등급을 획득했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUkRVR0tMTFc0ZlRYeHhvY1R4bms3UjRNQ21ZcmdqWmh3VE5xazEtTHVodllPSE00QmI0Z2ZOa3BmNmpJa0NCdXNZTmluU0RENXNfSi1HLVRSamdRNmJIdGI2M3FzVlVPWUxBQWxOcW1nZw?oc=5",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUkRVR0tMTFc0ZlRYeHhvY1R4bms3UjRNQ21ZcmdqWmh3VE5xazEtTHVodllPSE00QmI0Z2ZOa3BmNmpJa0NCdXNZTmluU0RENXNfSi1HLVRSamdRNmJIdGI2M3FzVlVPWUxBQWxOcW1nZw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "보스턴다이나믹스",
+            "place": "",
+            "subject": "자동차 부품 물류",
+            "action": "실증",
+            "period": "",
+            "event_date": "2026-12-20",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUkRVR0tMTFc0ZlRYeHhvY1R4bms3UjRNQ21ZcmdqWmh3VE5xazEtTHVodllPSE00QmI0Z2ZOa3BmNmpJa0NCdXNZTmluU0RENXNfSi1HLVRSamdRNmJIdGI2M3FzVlVPWUxBQWxOcW1nZw?oc=5"
+        }
+      ]
+    },
+    "headline:ee46e05095bc4db42afa": {
+      "id": "8a472735adc18dcf",
+      "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식 - 매일경제 마켓",
+      "summary": "Hyundai Motor and Kia are facing declining sales in several countries where they operate local production plants, including the Czech Republic, Slovakia, Brazil, Indonesia, and Vietnam. The rise of Chinese automakers, which are expanding their local production and price competitiveness, is identified as the primary cause for the loss of market share.",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xZUdMWkZkbm91Nm9vc0dobEtkcWxPZV83RnlaWlBWdjh2cTBHMTFHakVwdnBPaEVyc3ptUFdhekpHLWdFbWhiOXY2N1hRWjNIa1E?oc=5",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xZUdMWkZkbm91Nm9vc0dobEtkcWxPZV83RnlaWlBWdjh2cTBHMTFHakVwdnBPaEVyc3ptUFdhekpHLWdFbWhiOXY2N1hRWjNIa1E?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "현대자동차, 기아",
+            "place": "중국",
+            "subject": "판매",
+            "action": "감소",
+            "period": "",
+            "event_date": "2026-12-20",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xZUdMWkZkbm91Nm9vc0dobEtkcWxPZV83RnlaWlBWdjh2cTBHMTFHakVwdnBPaEVyc3ptUFdhekpHLWdFbWhiOXY2N1hRWjNIa1E?oc=5"
+        }
+      ]
+    },
+    "event-v13:김성환:대한민국:전기차신차판매비중:목표제시:2027": {
+      "id": "020f2e26b03aa30d",
+      "title": "Kim Sung-hwan: Electric Cars to Top 30% of New Car Sales in 2027 - Seoul Economic Daily",
+      "summary": "South Korean Minister of Climate, Energy and Environment Kim Sung-hwan projected that electric vehicles will account for over 30% of new car sales in Korea in 2027. The government has increased the budget for EV deployment and expanded the number of vehicles eligible for subsidies.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTF9pdEctaEFuNkVmc19RZmUtaUFSaUpsdHpoSWFLY0Itc2V1TWNjRTVJOTNXY181Sy0ybzVjVjA1RFFwQkx1dUhZNWpsTEZjTC1jWlpULWYza1R4N2J2Z1pqRmh5ZmpaTVJxLVplamtBdElldk5tVC1BN3ZlTmpPQl9zU2g3UHhRTFVDNjFNUmQ0eWJFWjZ3T3c1cTFDcG8?oc=5",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTF9pdEctaEFuNkVmc19RZmUtaUFSaUpsdHpoSWFLY0Itc2V1TWNjRTVJOTNXY181Sy0ybzVjVjA1RFFwQkx1dUhZNWpsTEZjTC1jWlpULWYza1R4N2J2Z1pqRmh5ZmpaTVJxLVplamtBdElldk5tVC1BN3ZlTmpPQl9zU2g3UHhRTFVDNjFNUmQ0eWJFWjZ3T3c1cTFDcG8?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "김성환",
+            "place": "대한민국",
+            "subject": "전기차 신차 판매 비중",
+            "action": "목표 제시",
+            "period": "2027",
+            "event_date": "2026-12-20",
+            "figures": "30%"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTF9pdEctaEFuNkVmc19RZmUtaUFSaUpsdHpoSWFLY0Itc2V1TWNjRTVJOTNXY181Sy0ybzVjVjA1RFFwQkx1dUhZNWpsTEZjTC1jWlpULWYza1R4N2J2Z1pqRmh5ZmpaTVJxLVplamtBdElldk5tVC1BN3ZlTmpPQl9zU2g3UHhRTFVDNjFNUmQ0eWJFWjZ3T3c1cTFDcG8?oc=5"
+        }
+      ]
+    },
+    "event-v13:경상남도:대한민국:미래항공모빌리티테스트센터:개소:2026": {
+      "id": "e82af9a2b1280b76",
+      "title": "South Gyeongsang Opens Future Air Vehicle Testing Center - Seoul Economic Daily",
+      "summary": "경상남도가 진주 가산일반산업단지에 267억 원을 투입해 미래항공기체(AAV) 실증센터를 개소했다. 해당 센터는 기체·추진체 시험동, 시스템 검증 연구동, 야외 시험장 등을 갖추고 있으며, 한국항공우주산업(KAI)이 제공한 18종을 포함해 총 22종의 시험 장비를 운영한다.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjZTXzN5clBkNlEzTl8yNTFUb1lwMGNQYmx5ZHFhdWVxY1ZIVU1zOS1FNDViNGV4ZXNIYjVUZVA2XzhoMnV3WU9mbVZQSzVPbFM1YzFGem9pX1dZSWhuSzQ2ME9HNHR2ajJTMkpDSnRmYTcyYzRVX2RJdkJ3TGM0bnBEemxkQnFqVXJ0dnJ3SFk4RUpSdnZiaEdhTVJoZDA?oc=5",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjZTXzN5clBkNlEzTl8yNTFUb1lwMGNQYmx5ZHFhdWVxY1ZIVU1zOS1FNDViNGV4ZXNIYjVUZVA2XzhoMnV3WU9mbVZQSzVPbFM1YzFGem9pX1dZSWhuSzQ2ME9HNHR2ajJTMkpDSnRmYTcyYzRVX2RJdkJ3TGM0bnBEemxkQnFqVXJ0dnJ3SFk4RUpSdnZiaEdhTVJoZDA?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "경상남도",
+            "place": "대한민국",
+            "subject": "미래 항공 모빌리티 테스트 센터",
+            "action": "개소",
+            "period": "2026",
+            "event_date": "2026-12-20",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjZTXzN5clBkNlEzTl8yNTFUb1lwMGNQYmx5ZHFhdWVxY1ZIVU1zOS1FNDViNGV4ZXNIYjVUZVA2XzhoMnV3WU9mbVZQSzVPbFM1YzFGem9pX1dZSWhuSzQ2ME9HNHR2ajJTMkpDSnRmYTcyYzRVX2RJdkJ3TGM0bnBEemxkQnFqVXJ0dnJ3SFk4RUpSdnZiaEdhTVJoZDA?oc=5"
+        }
+      ]
     }
   }
 }
