@@ -1,35 +1,28 @@
 {
   "date": "2026-12-21",
-  "pending_titles": [
-    {
-      "report_count": 0,
-      "title": "\"현대모비스, 램프사업 분할·로봇사업 집중…목표가↑\" - 머니투데이",
-      "source": "머니투데이",
-      "url": "https://www.mt.co.kr/stock/2026/12/21/2026122108301771260",
-      "reason": "history_pending"
-    }
-  ],
   "health": {
-    "rss": 129,
-    "candidates": 149,
-    "published": 19,
-    "added": 3,
-    "pending": 1,
+    "rss": 74,
+    "candidates": 156,
+    "published": 11,
+    "added": 2,
+    "pending": 0,
     "stages": {
-      "editorial_excluded": 72,
-      "assessment_missing": 60,
+      "editorial_excluded": 132,
       "date_verified": 3,
-      "date_unverified": 1,
-      "history_pending": 6,
-      "accepted": 4,
-      "history_repeat": 1,
+      "date_unverified": 4,
+      "history_repeat": 3,
+      "accepted": 2,
       "date_outside_window": 1,
-      "repeat_locked": 1
+      "repeat_locked": 1,
+      "indirect_industry": 4,
+      "roundup": 1,
+      "outlook_only": 2,
+      "merged_related": 3
     },
     "ai_blocked": false
   },
-  "updated_at": "2026-12-21T11:57:11.714754+09:00",
-  "article_count": 19,
+  "updated_at": "2026-12-21T13:01:01.027281+09:00",
+  "article_count": 11,
   "ai_enabled": true,
   "articles": [
     {
@@ -74,138 +67,6 @@
       "integration_signature": "5e8ef7245e39157f",
       "image_url": "",
       "persistent_event_id": "6df871eacf0056d2"
-    },
-    {
-      "id": "7375c1f783db3b",
-      "title": "EU, 한국산 차부품 역내산 우대에 대중국 정책 공조 조건 검토…21일 재협상 - 글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkZWR2dYV09ZVG10Qk9MeUpxWDZrQzhfRHUtb2JLT3dTeVZhWDlKRkRqWGQ0RXFNNnBSX2Y3YTZyTGJPQjJmTGhIUkVrMWZLdVcteW85aUhzTVlCRkZEWGp2WGxENHozTE1DUWtMRDhhU2hDZVZUNUNZNEFER2V4dnhR?oc=5",
-      "source": "글로벌이코노믹",
-      "published": "2026-12-20T04:00:00+09:00",
-      "category": "CKD·물류",
-      "description": "EU, 한국산 차부품 역내산 우대에 대중국 정책 공조 조건 검토…21일 재협상 글로벌이코노믹",
-      "priority_markets": [],
-      "editorial_cache_v2": {
-        "section": "산업·업무",
-        "score": 90,
-        "reason": "EU의 한국산 자동차 부품 우대 및 통상 정책 변화는 공급망 및 수출 전략에 직결되는 핵심 사안임."
-      },
-      "section": "산업·업무",
-      "editorial_score_ai": 90,
-      "event_cluster": "batch0-n006",
-      "related_articles": [
-        {
-          "title": "EU Fails to Agree on Treating Korean, Japanese Parts as European - Seoul Economic Daily",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYzlWeTl6akFXdXdkaDRRR3F5OFNYclhOOTBmaFFJcTllRGVBU280SEcxSXBlVHE0ZUtfZlRPd1lEMVowbXYybURuZC1DMndpVDJ2eHlTLU5IQ3pmSWNnZTM1NTFZanZHbUpHQWt2bnRDSUFZODdYcW9DdDNOeE1JMUc0bGZjWmR1aTgzOER0UjNaT003dUJja3BR?oc=5",
-          "source": "Seoul Economic Daily",
-          "published": "2026-12-20T16:24:43+09:00",
-          "source_link_status": "rss_only"
-        }
-      ],
-      "source_link_status": "rss_only",
-      "content_status": "rss_only",
-      "summary": "유럽연합(EU)이 한국산 자동차 부품을 역내산으로 인정하는 방안을 검토 중이나, 이를 위해 대중국 정책 공조를 조건으로 내걸고 있어 협상 난항이 예상됩니다. 관련하여 21일 재협상이 예정되어 있습니다.",
-      "impact": "EU의 한국산 부품 인정 여부는 국내 자동차 부품 업계의 유럽 수출 경쟁력에 직접적인 영향을 미치며, 향후 공급망 전략 수정이 필요할 수 있습니다.",
-      "importance": "높음",
-      "detail": {
-        "background": "유럽 내 공급망 규제 강화에 따라 한국산 부품의 지위 확보가 중요한 통상 이슈로 부상함.",
-        "key_points": [
-          "EU, 한국산 부품 역내산 인정 여부 재협상(21일)",
-          "대중국 정책 공조가 협상의 핵심 조건으로 부상"
-        ],
-        "what_to_watch": "21일 재협상 결과에 따른 한국산 부품의 유럽 내 관세 및 규제 적용 변화.",
-        "fact_check": "EU의 한국산 부품 역내산 인정 관련 협상 진행 중."
-      },
-      "new_information": "EU가 한국산 자동차 부품에 대한 역내산 우대 조치를 검토하는 과정에서 대중국 정책 공조를 조건으로 내걸었으며, 21일 재협상이 예정됨.",
-      "source_comparison": "글로벌이코노믹과 서울경제(영문) 모두 EU의 한국·일본 부품 역내산 인정 합의 실패 및 조건부 협상 상황을 보도함.",
-      "news_relation": "후속보도",
-      "ai_summary": true,
-      "integrated_summary": true,
-      "integration_signature": "b3adb1082d4d0fe5",
-      "history_verified": true,
-      "follow_up": {
-        "date": "2026-12-11",
-        "title": "EU 회원국, 韓부품 등 '메이드 인 유럽' 합의 불발 - 전자신문",
-        "summary": "EU 회원국들이 한국산 부품 등을 포함한 '메이드 인 유럽' 규정 적용에 대한 합의에 이르지 못했습니다. 관련 규제 논의가 지속될 것으로 보입니다.",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2T2o3WGpjYnBuMUYxRGRrLU1oVHkyRWNyOUQwX2QydXdkeWk0ck5yX2RVbURIN1BUQUVjUDFBa0tiUHpGTUlCdVhtNW84UQ?oc=5"
-      },
-      "image_url": "",
-      "persistent_event_id": "f7a5ff4dbd822640"
-    },
-    {
-      "id": "dbda3e1a0f0dae",
-      "title": "[현대차기아] 기아 셀토스 '2027 인도 올해의 차' 선정…제네시스 G80 하이브리드 출시…보스턴다이나믹스 아틀라스, 자동차 부품 물류 과정 실증…현대차 아이오닉 3, 유로 NCAP 최고 등급 - 웹이코노미",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUkRVR0tMTFc0ZlRYeHhvY1R4bms3UjRNQ21ZcmdqWmh3VE5xazEtTHVodllPSE00QmI0Z2ZOa3BmNmpJa0NCdXNZTmluU0RENXNfSi1HLVRSamdRNmJIdGI2M3FzVlVPWUxBQWxOcW1nZw?oc=5",
-      "source": "웹이코노미",
-      "published": "2026-12-20T18:44:00+09:00",
-      "rss_published": "2026-12-20T18:44:14+09:00",
-      "collected_at": "2026-12-21T11:47:29.035262+09:00",
-      "category": "자동차",
-      "description": "[현대차기아] 기아 셀토스 '2027 인도 올해의 차' 선정…제네시스 G80 하이브리드 출시…보스턴다이나믹스 아틀라스, 자동차 부품 물류 과정 실증…현대차 아이오닉 3, 유로 NCAP 최고 등급 웹이코노미",
-      "priority_markets": [
-        "인도"
-      ],
-      "editorial_cache_v3": {
-        "section": "산업·업무",
-        "score": 85,
-        "reason": "보스턴다이나믹스 아틀라스의 자동차 부품 물류 실증은 물류 혁신 측면에서 매우 중요함",
-        "category": "물류",
-        "event": {
-          "actor": "보스턴다이나믹스",
-          "place": "",
-          "subject": "자동차 부품 물류",
-          "action": "실증",
-          "period": "",
-          "event_date": "2026-12-20",
-          "figures": ""
-        }
-      },
-      "event_data": {
-        "actor": "보스턴다이나믹스",
-        "place": "",
-        "subject": "자동차 부품 물류",
-        "action": "실증",
-        "period": "",
-        "event_date": "2026-12-20",
-        "figures": ""
-      },
-      "work_category": "물류",
-      "section": "산업·업무",
-      "editorial_score_ai": 85,
-      "event_cluster": "batch0-n008",
-      "related_articles": [],
-      "original_url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2419900",
-      "source_link_status": "publisher",
-      "publisher_published": "2026-12-20T18:44:00+09:00",
-      "source_excerpt": "이전 기사보기 다음 기사보기 [현대차기아] 기아 셀토스 '2027 인도 올해의 차' 선정…제네시스 G80 하이브리드 출시…보스턴다이나믹스 아틀라스, 자동차 부품 물류 과정 실증…현대차 아이오닉 3, 유로 NCAP 최고 등급 가 가 기사의 본문 내용은 이 글자크기로 변경됩니다. 스크롤 이동 상태바 현대자동차그룹이 글로벌 자동차 시장에서 상품성과 안전성을 인정받는 한편 하이브리드 및 휴머노이드 로봇 사업을 확대하고 있다. 20일 자동차 업계에 따르면 기아 셀토스는 인도 올해의 차에 선정됐으며, 제네시스는 G80 하이브리드를 출시했다. 보스턴다이나믹스는 아틀라스의 자동차 부품 물류 작업 실증 영상을 공개했고, 현대자동차 아이오닉 3는 유럽 신차 안전성 평가에서 최고 등급을 획득했다. 기아 셀토스, '2027 인도 올해의 차' 선정 기아 디 올 뉴 셀토스, ‘2027 인도 올해의 차’ 수상 (기아 제공) 기아는 디 올 뉴 셀토스가 16일(현지시간) 인도 자동차 기자 연합회(AJAI)가 주관하는 '2027 인도 올해의 차'에 선정됐다고 밝혔다. 함께 후보에 오른 쏘렌토는 3위를 기록했다. 자동차 전문기자 19명이 디자인·성능·안전·기술 등을 종합 평가하는 이 시상식에서 기아가 올해의 차에 선정된 것은 2023년 카렌스에 이어 두 번째다. 디 올 뉴 셀토스는 인도 신차 안전도 평가 프로그램(BNCAP)에서 최고 등급인 별 5개를 획득했으며, 지난 5월 '2026 타임스 드라이브 오토 서밋&어워즈'에서 올해의 SUV로 선정됐다. 기아는 이날 인도 자동차 전문 플랫폼 ACKO Drive가 주관하는 시상식에서도 올해의 자동차 제조사로 선정됐다. 디 올 뉴 셀토스는 올해 1월 인도 출시 이후 12만5000대 이상 판매됐다. 제네시스, G80 하이브리드 출시…1회 주유로 1029㎞ 주행 제네시스 G80 하이브리드 외장 (제네시스 제공) 제네시스는 17일 GV80 하이브리드에 이은 두 번째 하이브리드 모델인 후륜 기반 세단 'G80 하이브리드'를 출시했다고 밝혔다. G80 하이브리드는 2.5 가솔린 터보 엔진에 시동 모터와 구동 모터를 결합해 최고 출력 352마력, 최대 토크 54.0㎏f·m를 발휘한다. 기존 2.5 가솔린 터보 모델보다 출력은 약 16%, 토크는 약 26% 향상됐으며 복합연비는 34% 개선된 14.1㎞/ℓ(18인치 2WD 기준)로, 한 번 주유하면 약 1029㎞를 주행할 수 있다. 동력 전달 효율을 높인 7단 변속기와 수랭식 하이브리드 배터리 시스템, 주행 경로에 따라 배터리 충전량을 제어하는 기술 등을 적용했다. 휠베이스(앞뒤 바퀴 축간 거리)를 130㎜ 늘리고 뒷좌석 편의 사양과 안전·주차 보조 기능도 강화했다. 판매가격은 6880만원(개별소비세 5%, 친환경차 세제혜택 적용 전 기준)이다. 함께 출시한 연식변경 모델 '2028 G80'은 안전·편의 사양을 기본화했으며 판매가격은 2.5 가솔린 터보 6185만원, 3.5 가솔린 터보 7125만원이다. 스포츠 패키지는 각각 6720만원, 7820만원이다. 보스턴다이나믹스, 아틀라스 자동차 부품 물류 작업 실증 보스턴다이나믹스의 휴머노이드 로봇 아틀라스가 바닥에 떨어진 부품을 발견하고 허리를 숙여 집어 올린 뒤, 별도의 예외 처리 선반으로 옮기는 모습 (현대자동차그룹 제공) 현대자동차그룹은 로봇 전문 계열사 보스턴다이나믹스가 16일(현지시간) 미국 조지아주 현대차그룹 메타플랜트 아메리카(HMGMA)의 로보틱스 메타플랜트 응용 센터에서 휴머노이드 로봇 '아틀라스'가 자동차 부품 물류 작업을 수행하는 실증 영상을 공개했다고 밝혔다. 아틀라스는 제조 시스템의 지시에 따라 부품을 찾아 바코드를 스캔하고 차량 조립 순서에 맞춰 지정된 위치에 배치하는 작업 전 과정을 수행했다. 작업 중 떨어뜨린 부품을 다시 집어 별도의 예외 처리 선반에 옮기는 등 돌발 상황에도 대응했다. 보스턴다이나믹스는 전신 균형과 관절 움직임, 개별 작업 동작, 전체 작업 흐름을 각각 담당하는 3단계 제어 체계를 적용했다. 특히 개별 동작을 연속적인 작업으로 연결하는 '시스템2'를 통해 자연어로 새로운 작업을 지시하거나 수행 방식을 조정할 수 있도록 했다. 보스턴다이나믹스는 아틀라스의 활용 범위를 생산설비 부품 공급, 컨베이어 상하차, 물품 분류 등으로 확대할 계획이다. 2027년 초부터는 글로벌 반도체 제조기업 글로벌파운드리의 주요 사업장에서 현장 테스트를 진행한다. 현대차 아이오닉 3, 유럽 신차 안전성 평가 최고 등급 현대차 아이오닉 3 (현대자동차 제공) 현대자동차는 소형 전기차 아이오닉 3가 유럽 신차 안전성 평가 프로그램 '유로 NCAP'에서 최고 등급인 별 5개를 획득했다고 밝혔다. 이에 따라 2021년 아이오닉 5, 2022년 아이오닉 6, 2025년 아이오닉 9에 이어 아이오닉 3까지 아이오닉 전 모델이 유로 NCAP 최고 등급을 받았다. 아이오닉 3는 안전 주행, 충돌 회피, 충돌 보호, 충돌 후 안전 등 4개 평가 영역에서 높은 평가를 받았다. 특히 사고 발생 시 긴급 구난센터에 자동으로 알리는 시스템과 2차 사고를 예방하는 다중 충돌방지 자동 제동 시스템 등으로 충돌 후 안전 영역에서 만점에 가까운 점수를 받았다. 현대자동차는 미국 고속도로안전보험협회(IIHS)의 안전성 평가에서도 2025년 9개 모델이 우수 안전 차량으로 선정돼 단일 브랜드 기준 최다 선정 기록을 세웠으며, 올해도 12월 첫째 주 기준 8개 모델이 선정됐다. 아이오닉 3는 최근 영국의 '2027 탑기어 어워즈'와 '2027 더 카 엑스퍼트 어워즈'에서도 소형차 부문을 수상했다. 김현범 기자 ys@newsbest.kr 저작권자 © 웹이코노미 무단전재 및 재배포, AI학습 및 활용 금지 댓글 내용입력 더보기 삭제한 댓글은 다시 복구할 수 없습니다. 그래도 삭제하시겠습니까? 비밀번호 댓글 수정은 작성 후 1분내에만 가능합니다. 본문 / 400 비밀번호 내 댓글 모음 닫기",
-      "content_status": "publisher_excerpt",
-      "date_status": "date_verified",
-      "summary_basis": "원문 발췌 기반",
-      "summary": "기아 셀토스가 '2027 인도 올해의 차'에 선정되었으며, 제네시스는 G80 하이브리드 모델을 출시했습니다. 보스턴다이나믹스는 휴머노이드 로봇 '아틀라스'를 활용한 자동차 부품 물류 실증 영상을 공개했고, 현대차 아이오닉 3는 유로 NCAP 최고 등급을 획득했습니다.",
-      "impact": "보스턴다이나믹스의 아틀라스 물류 실증은 향후 현대차그룹 생산 거점의 자동화 및 물류 효율화 가능성을 시사합니다. 다만, 현재로서는 현대모비스의 CKD 포장 물량 변화와 직접적인 연관성은 확인되지 않았습니다.",
-      "importance": "보통",
-      "detail": {
-        "background": [
-          "현대차그룹의 글로벌 상품성 및 안전성 강화 전략",
-          "로보틱스 기술을 활용한 제조 공정 혁신 추진"
-        ],
-        "key_points": [
-          "기아 셀토스, 인도 자동차 기자 연합회 주관 '2027 인도 올해의 차' 수상",
-          "제네시스 G80 하이브리드 출시(2.5 가솔린 터보 기반, 복합연비 14.1km/ℓ)",
-          "보스턴다이나믹스, HMGMA에서 아틀라스 활용 부품 물류 작업 실증",
-          "현대차 아이오닉 3, 유로 NCAP 별 5개 획득"
-        ],
-        "what_to_watch": "아틀라스 로봇의 실제 생산 현장 투입 시점 및 물류 공정 적용 범위 확대 여부.",
-        "fact_check": "기아 셀토스 인도 올해의 차 선정 및 제네시스 G80 하이브리드 출시 사실 확인됨."
-      },
-      "new_information": "",
-      "source_comparison": "",
-      "news_relation": "신규 뉴스",
-      "ai_summary": true,
-      "integrated_summary": true,
-      "integration_signature": "b9c826ff7c5b9938",
-      "retry_pending": false,
-      "image_url": "",
-      "persistent_event_id": "ee7b96f70071307c"
     },
     {
       "id": "f50dc41379dea6",
@@ -290,7 +151,14 @@
       "section": "산업·업무",
       "editorial_score_ai": 85,
       "event_cluster": "batch0-n012",
-      "related_articles": [],
+      "related_articles": [
+        {
+          "title": "스포티지 미국 누적 18만대 돌파…기아 첫 20만대 도전 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iNVp0REN3MTlyVHRFdEJZUU41ajdBc25rR0t4QUpZQi1mZGktV2lNZjNVZ3BwdUNNUC05NmpnNUFSQ2hOOVgwWkpVTQ?oc=5",
+          "published": "2026-12-20T07:11:00+09:00",
+          "source": "재경일보"
+        }
+      ],
       "original_url": "https://www.dt.co.kr/article/12101463",
       "source_link_status": "publisher",
       "rss_published": "2026-12-20T09:54:51+09:00",
@@ -316,23 +184,96 @@
         "what_to_watch": "미국 시장 내 하이브리드 모델 판매 비중 지속 여부 및 HMGMA 생산 안정화에 따른 물류 최적화.",
         "fact_check": "기아 미국 판매 실적 및 HMGMA 스포티지 하이브리드 생산 사실 확인됨."
       },
-      "new_information": "기아 스포티지의 미국 연간 판매량 20만 대 달성 가능성 및 텔루라이드, 카니발, 셀토스의 역대 최대 판매 실적 경신 등 구체적인 판매 수치와 RV 중심의 성장 전략을 추가 보도함.",
+      "new_information": "",
       "source_comparison": "",
-      "news_relation": "후속보도",
+      "news_relation": "신규 뉴스",
       "ai_summary": true,
       "integrated_summary": true,
       "integration_signature": "2a4899aeca1c1c0f",
-      "event_root": "headline:ad109cd958ecfdc2e0c6",
       "history_verified": true,
-      "follow_up": {
-        "date": "2026-12-21",
-        "title": "스포티지 미국 누적 18만대 돌파…기아 첫 20만대 도전 - 재경일보",
-        "summary": "기아 스포티지가 미국 시장에서 누적 판매 18만 대를 돌파하며, 연간 판매 20만 대 달성을 눈앞에 두고 있습니다. 이는 기아 브랜드 역사상 단일 모델로서 첫 기록이 될 전망입니다.",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iNVp0REN3MTlyVHRFdEJZUU41ajdBc25rR0t4QUpZQi1mZGktV2lNZjNVZ3BwdUNNUC05NmpnNUFSQ2hOOVgwWkpVTQ?oc=5"
-      },
       "retry_pending": false,
       "image_url": "",
-      "persistent_event_id": "c16716820e3d6d13"
+      "persistent_event_id": "75832a5696d511f0"
+    },
+    {
+      "id": "3c62b358086753",
+      "title": "Hyundai Motor sales decline for 14 consecutive months as Kia grows for nine… How effective has Euisun Chung's emergency management strategy been? - 뉴스필드",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WTjVKYTA3OWpSeXdKSkhEdzBIdGlDLVNkS1dYb1hUWGtHTV90TDJfVnR4d04yVnlSVUJ3SDJBZWpXcnFlaUxUUnFoV2E?oc=5",
+      "source": "뉴스필드",
+      "published": "2026-12-21T09:56:46+09:00",
+      "rss_published": "2026-12-21T09:56:46+09:00",
+      "collected_at": "2026-12-21T11:47:29.035262+09:00",
+      "category": "자동차",
+      "description": "Hyundai Motor sales decline for 14 consecutive months as Kia grows for nine… How effective has Euisun Chung's emergency management strategy been? 뉴스필드",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "현대차의 장기 판매 부진과 기아의 성장세, 그리고 정의선 회장의 비상 경영 전략에 대한 평가는 현대차그룹의 생산 및 경영 변화를 다루고 있어 중요함.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차, 기아, 정의선",
+          "place": "",
+          "subject": "비상 경영 전략",
+          "action": "판매 실적 변화 및 경영 전략 평가",
+          "period": "2026년",
+          "event_date": "2026-12-21",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대차, 기아, 정의선",
+        "place": "",
+        "subject": "비상 경영 전략",
+        "action": "판매 실적 변화 및 경영 전략 평가",
+        "period": "2026년",
+        "event_date": "2026-12-21",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "retry_pending": false,
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch0-n004",
+      "related_articles": [],
+      "original_url": "https://newsfield.net/english-49546/",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-21T09:56:46+09:00",
+      "source_excerpt": "Homepage English Edition Hyundai Motor sales decline for 14 consecutive months as Kia grows for nine… How effective has Euisun Chung’s emergency management strategy been? English Edition Hyundai Motor sales decline for 14 consecutive months as Kia grows for nine… How effective has Euisun Chung’s emergency management strategy been? Jin Yong-jun｜ [email protected] Posted on 2026-12-21 09:56:46 구글에서 선호하는 출처로 추가 English translation of the original Korean report . Images and source documents may contain Korean text. Euisun Chung, Chairman of Hyundai Motor Group. (Photo: Hyundai Motor) January–November global sales: Hyundai Motor down 6.8%, Kia up 5.2% Hyundai Motor cuts annual investment plan by 1.8 trillion won… Third-quarter profitability improves The two automaking affiliates of Hyundai Motor Group, led by Chairman Euisun Chung, are posting contrasting sales performances. With Hyundai Motor recording 14 consecutive months of declining sales while Kia has maintained growth for nine consecutive months, attention is focused on whether Hyundai Motor’s emergency management strategy can lead to a sales recovery. According to the automotive industry on the 21st, Hyundai Motor’s cumulative global sales from January through November this year totaled 3,550,829 vehicles, down 6.8% from the same period last year. Kia, by contrast, sold 3,048,973 vehicles, up 5.2%. Comparison of Hyundai Motor and Kia’s domestic and overseas sales from January through November 2026 and cumulative operating profit margins through the third quarter. Hyundai Motor recorded 14 consecutive months of declining sales, while Kia maintained growth for nine consecutive months. (Graphic: Newsfield) The gap in cumulative global sales between the two companies narrowed from around 910,000 vehicles in the same period last year to 501,856 vehicles this year. Last month, Hyundai Motor sold a total of 331,494 vehicles, including 56,813 domestically and 274,681 overseas, down 5.9% from the same month last year. This marked its 14th consecutive month of declining sales since October last year. Kia, by contrast, sold 278,180 vehicles globally last month, up 6.0% from the same month last year, extending its growth streak to nine consecutive months. In particular, Hyundai Motor’s cumulative domestic sales fell 14.8% from January through November this year, exceeding the 5.1% decline in overseas sales. Restoring competitiveness in the domestic market, as well as overseas markets, has emerged as a major management challenge. ■ Cost cuts protect profitability… Sales recovery remains a challenge The cumulative operating profit margins through the third quarter of this year stood at 5.7% for Hyundai Motor and 7.1% for Kia, representing a profitability gap of 1.4 percentage points. Hyundai Motor increased its third-quarter operating profit by 5.5% year on year through measures including cost reductions under its emergency management strategy, but its sales decline continued through November. As cost reductions have helped protect short-term profitability, sales recovery and securing medium- to long-term growth drivers are expected to become key criteria for evaluating the emergency management strategy going forward. In its third-quarter earnings report released on October 29, Hyundai Motor reduced its annual automotive investment plan from 17.8 trillion won to 16 trillion won and lowered its operating profit margin target to 5.5–6.5%. Jin Yong-jun, Newsfield reporter LEAVE A RESPONSE 응답 취소 이메일 주소는 공개되지 않습니다. 필수 필드는 * 로 표시됩니다 댓글 * 이름 * 이메일 * 수정/삭제 비밀번호 * (숫자 4자리 — 댓글 수정·삭제 시 사용) Δ Jin Yong-jun｜ [email protected] View all posts",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "현대자동차의 글로벌 판매량이 14개월 연속 감소세를 보이며 올해 1~11월 누적 판매가 전년 동기 대비 6.8% 하락했다. 반면 기아는 9개월 연속 성장세를 유지하며 현대차와의 글로벌 판매 격차를 50만 대 수준으로 좁혔다. 현대차는 비상 경영 체제 하에 비용 절감을 통해 3분기 수익성을 방어했으나, 판매 회복이라는 과제를 안고 있다.",
+      "impact": "현대차의 판매 부진과 기아의 성장세가 대조를 이루는 가운데, 현대차의 국내외 판매 회복 여부가 향후 생산 물량 및 CKD 공급 계획의 변동성을 결정할 핵심 요소가 될 전망이다. 수익성 중심의 경영 전략이 지속될 경우, 비용 효율화를 위한 공급망 최적화 노력이 강화될 것으로 보인다.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "현대차는 2025년 10월부터 2026년 11월까지 14개월 연속 판매 감소 기록",
+          "기아는 9개월 연속 판매 성장세 유지",
+          "현대차그룹의 비상 경영 체제 하에 비용 절감 및 수익성 방어 전략 추진 중"
+        ],
+        "key_points": [
+          "2026년 1~11월 누적 판매: 현대차 3,550,829대(전년 대비 -6.8%), 기아 3,048,973대(전년 대비 +5.2%)",
+          "3분기 누적 영업이익률: 현대차 5.7%, 기아 7.1%",
+          "현대차의 국내 판매 부진(-14.8%)이 해외 판매 감소(-5.1%)보다 심각한 상황"
+        ],
+        "what_to_watch": [
+          "현대차의 판매 감소세 반전 여부 및 비상 경영 전략의 실효성",
+          "현대차와 기아 간의 글로벌 판매 격차 축소에 따른 그룹 내 생산 전략 변화"
+        ],
+        "fact_check": [
+          "현대차 14개월 연속 판매 감소 및 기아 9개월 연속 성장 확인",
+          "2026년 1~11월 누적 판매 수치 및 전년 대비 증감률 확인"
+        ]
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "9e20c2295963dce4",
+      "image_url": "",
+      "persistent_event_id": "254dfe8dbad41a0f"
     },
     {
       "id": "5cac2226d1974c",
@@ -383,6 +324,12 @@
           "publisher_published": "2026-12-20T16:24:43+09:00",
           "rss_published": "2026-12-20T16:24:43+09:00",
           "date_status": "date_verified"
+        },
+        {
+          "title": "EU, 한국산 차부품 역내산 우대에 대중국 정책 공조 조건 검토…21일 재협상 - 글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkZWR2dYV09ZVG10Qk9MeUpxWDZrQzhfRHUtb2JLT3dTeVZhWDlKRkRqWGQ0RXFNNnBSX2Y3YTZyTGJPQjJmTGhIUkVrMWZLdVcteW85aUhzTVlCRkZEWGp2WGxENHozTE1DUWtMRDhhU2hDZVZUNUNZNEFER2V4dnhR?oc=5",
+          "published": "2026-12-20T04:00:00+09:00",
+          "source": "글로벌이코노믹"
         }
       ],
       "original_url": "https://www.theguru.co.kr/news/article.html?no=111303",
@@ -417,65 +364,14 @@
       "event_root": "headline:3b4b295d407ef6f11918",
       "history_verified": true,
       "follow_up": {
-        "date": "2026-12-21",
-        "title": "EU, 한국산 차부품 역내산 우대에 대중국 정책 공조 조건 검토…21일 재협상 - 글로벌이코노믹",
-        "summary": "유럽연합(EU)이 한국산 자동차 부품을 역내산으로 인정하는 방안을 검토 중이나, 이를 위해 대중국 정책 공조를 조건으로 내걸고 있어 협상 난항이 예상됩니다. 관련하여 21일 재협상이 예정되어 있습니다.",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkZWR2dYV09ZVG10Qk9MeUpxWDZrQzhfRHUtb2JLT3dTeVZhWDlKRkRqWGQ0RXFNNnBSX2Y3YTZyTGJPQjJmTGhIUkVrMWZLdVcteW85aUhzTVlCRkZEWGp2WGxENHozTE1DUWtMRDhhU2hDZVZUNUNZNEFER2V4dnhR?oc=5"
+        "date": "2026-12-11",
+        "title": "EU 회원국, 韓부품 등 '메이드 인 유럽' 합의 불발 - 전자신문",
+        "summary": "EU 회원국들이 한국산 부품 등을 포함한 '메이드 인 유럽' 규정 적용에 대한 합의에 이르지 못했습니다. 관련 규제 논의가 지속될 것으로 보입니다.",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2T2o3WGpjYnBuMUYxRGRrLU1oVHkyRWNyOUQwX2QydXdkeWk0ck5yX2RVbURIN1BUQUVjUDFBa0tiUHpGTUlCdVhtNW84UQ?oc=5"
       },
       "retry_pending": false,
       "image_url": "",
       "persistent_event_id": "f7a5ff4dbd822640"
-    },
-    {
-      "id": "7dd998e8396545",
-      "title": "스포티지 미국 누적 18만대 돌파…기아 첫 20만대 도전 - 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iNVp0REN3MTlyVHRFdEJZUU41ajdBc25rR0t4QUpZQi1mZGktV2lNZjNVZ3BwdUNNUC05NmpnNUFSQ2hOOVgwWkpVTQ?oc=5",
-      "source": "재경일보",
-      "published": "2026-12-20T07:11:00+09:00",
-      "category": "스크랩 추적",
-      "description": "스포티지 미국 누적 18만대 돌파…기아 첫 20만대 도전 재경일보",
-      "priority_markets": [
-        "미국"
-      ],
-      "editorial_cache_v2": {
-        "section": "산업·업무",
-        "score": 80,
-        "reason": "기아 스포티지의 미국 판매 실적 및 생산량 추이는 현대차·기아 생산 변화 우선순위에 해당함."
-      },
-      "section": "산업·업무",
-      "editorial_score_ai": 80,
-      "event_cluster": "batch0-n009",
-      "related_articles": [
-        {
-          "title": "美서 첫 ‘연 20만대’ 모델 탄생 눈앞…기아, 스포티지로 새 역사 - www.dt.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tOGVmWm5rTEduamxXXzhjNXg0Z3hwRi0xWHhoTGJCdXZXM194cXotTk50bWk3Z2c2ZC1ZeWt1NEFZZndrTjEtSjZSX0VvZw?oc=5",
-          "source": "www.dt.co.kr",
-          "published": "2026-12-20T09:54:51+09:00",
-          "source_link_status": "rss_only"
-        }
-      ],
-      "source_link_status": "rss_only",
-      "content_status": "rss_only",
-      "summary": "기아 스포티지가 미국 시장에서 누적 판매 18만 대를 돌파하며, 연간 판매 20만 대 달성을 눈앞에 두고 있습니다. 이는 기아 브랜드 역사상 단일 모델로서 첫 기록이 될 전망입니다.",
-      "impact": "스포티지의 판매 호조는 기아의 북미 시장 수익성 개선에 기여하며, 현지 생산 및 물류 물량의 안정적 운영을 뒷받침하는 지표가 됩니다.",
-      "importance": "보통",
-      "detail": {
-        "background": "기아는 하이브리드 모델을 중심으로 미국 시장에서 역대 최고 판매 실적을 기록하는 등 성장세를 보이고 있음.",
-        "key_points": [
-          "스포티지 미국 누적 판매 18만 대 돌파",
-          "기아 브랜드 최초 연간 20만 대 판매 모델 탄생 기대"
-        ],
-        "what_to_watch": "연말까지의 최종 판매 실적 및 스포티지 수요 증가에 따른 공급망 대응.",
-        "fact_check": "스포티지 미국 판매 실적 수치 확인."
-      },
-      "new_information": "",
-      "source_comparison": "",
-      "news_relation": "신규 뉴스",
-      "ai_summary": true,
-      "integrated_summary": true,
-      "integration_signature": "3114c156b1eab8dc",
-      "image_url": "",
-      "persistent_event_id": "c16716820e3d6d13"
     },
     {
       "id": "efc5bef4ecf018",
@@ -524,36 +420,28 @@
       "content_status": "publisher_excerpt",
       "date_status": "date_verified",
       "summary_basis": "원문 발췌 기반",
-      "summary": "KG Mobility(KGM)은 2026년 1월부터 Rexton PHEV에 EREV(주행거리 연장형 전기차) 모드를 도입할 계획이다. 현대자동차 또한 미국 시장을 위한 EREV 모델을 개발 중이나, 국내 도입 여부는 정부의 구매 보조금에 달려 있다고 밝혔다.",
+      "summary": "KG Mobility(KGM)은 2027년 1월부터 Rexton PHEV에 EREV(주행거리 연장형 전기차) 모드를 도입할 계획이다. 현대자동차 또한 미국 시장을 위한 EREV 모델을 개발 중이나, 국내 도입 여부는 정부의 구매 보조금에 달려 있다고 밝혔다.",
       "impact": "국내 시장에서 EREV 및 PHEV 모델의 확대는 소비자 수요를 순수 전기차(BEV)에서 분산시킬 수 있으며, 이는 하이브리드 기반 플랫폼에 공급되는 CKD 부품이나 구성 요소의 물량 및 구성에 영향을 미칠 수 있다.",
       "importance": "보통",
       "detail": {
         "background": "국내 자동차 제조사들은 소비자 수요와 환경 규제를 충족하기 위해 파워트레인 옵션(PHEV, EREV)을 다변화하고 있다.",
         "key_points": [
-          "KGM Rexton PHEV, 2026년 1월 EREV 모드 탑재 출시 예정.",
+          "KGM Rexton PHEV, 2027년 1월 EREV 모드 탑재 출시 예정.",
           "현대차의 국내 EREV 출시는 정부 보조금 지급 여부에 따라 결정됨.",
           "KAMA는 친환경차 주도로 2026년 국내 신차 등록 대수가 1.2% 성장할 것으로 전망함."
         ],
         "what_to_watch": "EREV 모델에 대한 정부의 구매 보조금 결정 및 KGM Rexton PHEV에 대한 시장 반응.",
-        "fact_check": "KGM Rexton PHEV 출시일은 2026년 1월이며, 현대차의 국내 EREV 계획은 아직 확정되지 않았다."
+        "fact_check": "KGM Rexton PHEV 출시일은 2027년 1월이며, 현대차의 국내 EREV 계획은 아직 확정되지 않았다."
       },
-      "new_information": "현대차의 국내 EREV 도입 조건으로 정부 구매보조금 지급이 필수적임을 재확인함.",
+      "new_information": "",
       "source_comparison": "",
-      "news_relation": "후속보도",
+      "news_relation": "신규 뉴스",
       "ai_summary": true,
       "integrated_summary": true,
       "integration_signature": "3aefd219ff8f5658",
-      "event_root": "headline:36c41a8071ad1bc3f96b",
-      "history_verified": true,
-      "follow_up": {
-        "date": "2026-12-08",
-        "title": "현대차, 싼타페 부분변경 출시 임박…미국선 EREV 카드 '만지작' - 데일리한국",
-        "summary": "현대차그룹이 미국 시장에 주행거리 연장형 전기차(EREV) 투입을 준비 중이며, 싼타페, GV70, 텔루라이드 등이 대상 모델로 거론되고 있습니다. 이는 전동화 전략의 일환으로 현지 생산 체계를 재편하려는 움직임입니다.",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43c0tqLVdyVmk0NTJBakhUN3dTZ0lDWTBQUzllUERZRkxDenBIb1kwWHl5ZTBzQWFIbWhYRElhTG5iYUw2UFdjU0s0STlwY1p4TmNoVmNDREFEeXA1M0JySHhOMzVwWWZyQ05yQTQ4Z9IBc0FVX3lxTFBPc3NIdFp1LWZqSjJBREN2Yklxa3RyQlpkS3Z6RHJLbmMzVzZ0WVRNeGRQQXNPSGoxUjFzYnROZzg5Y2ViT1JxclZXNHE3QjBEaEdQQTdRVG1lRU5heG1QempaN0ZoN0dWX0w4aUVja09zRFU?oc=5"
-      },
       "retry_pending": false,
       "image_url": "",
-      "persistent_event_id": "b4f82c7bb07ed3f1"
+      "persistent_event_id": "8f5f87a3192b34ac"
     },
     {
       "id": "ded16e3f1e57c5",
@@ -719,56 +607,6 @@
       "persistent_event_id": "51fb768a9e408743"
     },
     {
-      "id": "74da5d28f0d54a",
-      "title": "현대차·기아 해외 시장 고전… 중국차 추격 거세져 - 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuRmJtdkxCbnItYi1wTFA2Tm9WU2JlMWZTQWtPRTQ5Ql83b2hwWl9nOTRpTURBYTg2LXQxMEFUZlRvTFBjMFYwVy1YU0xtaDZNMWM1cThBcEc1UGpkWGZHN3FXb1F1eW9sdVE?oc=5",
-      "source": "천지일보",
-      "published": "2026-12-20T17:38:09+09:00",
-      "category": "CKD·물류",
-      "description": "현대차·기아 해외 시장 고전… 중국차 추격 거세져 천지일보",
-      "priority_markets": [],
-      "editorial_cache_v2": {
-        "section": "산업·업무",
-        "score": 70,
-        "reason": "현대차·기아의 해외 시장 경쟁력 및 중국차 추격은 생산 및 판매 전략에 영향을 미치는 주요 산업 동향임."
-      },
-      "section": "산업·업무",
-      "editorial_score_ai": 70,
-      "event_cluster": "batch0-n005",
-      "related_articles": [
-        {
-          "title": "\"현지 업체에 밀려 4위라니\"… 30년 만에 90만 대 신기록 세우고도 비상 걸린 국산차 - Daum",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE05TXlBWG1ZZXdKTlY1a2w1eHA1ckxBY29aVGpvZ0ttNk5jVE9CVE80MnU5T2Rzb0NSajZlMGQ0aUpnSHgxZWc?oc=5",
-          "source": "Daum",
-          "published": "2026-12-19T12:00:05+09:00",
-          "source_link_status": "rss_only"
-        }
-      ],
-      "source_link_status": "rss_only",
-      "content_status": "rss_only",
-      "summary": "현대차·기아가 글로벌 시장에서 중국 완성차 업체들의 거센 추격과 현지 업체들의 약진으로 인해 경쟁 심화라는 과제에 직면했습니다. 최근의 판매 실적과 시장 점유율 변화는 기존의 성장세에도 불구하고 새로운 시장 환경에 따른 대응 전략의 필요성을 시사합니다.",
-      "impact": "중국 업체의 글로벌 시장 점유율 확대는 현대차·기아의 해외 생산 거점 및 CKD 물량 운영 전략에 장기적인 시장 환경 변화 요인으로 작용할 수 있습니다.",
-      "importance": "보통",
-      "detail": {
-        "background": "글로벌 자동차 시장에서 중국 브랜드의 가격 경쟁력과 전기차 기술력을 앞세운 점유율 확대가 가속화되고 있음.",
-        "key_points": [
-          "중국 완성차 업체의 해외 시장 점유율 상승",
-          "현대차·기아의 글로벌 시장 내 경쟁 강도 심화",
-          "기존 판매 기록 달성에도 불구하고 시장 환경 변화에 따른 비상 대응 필요성 제기"
-        ],
-        "what_to_watch": "주요 해외 시장별 현대차·기아의 점유율 방어 전략 및 중국 업체와의 가격 경쟁력 격차 추이.",
-        "fact_check": "제공된 RSS 정보에는 구체적인 수치나 새로운 투자 계획이 포함되어 있지 않음."
-      },
-      "new_information": "",
-      "source_comparison": "",
-      "news_relation": "신규 뉴스",
-      "ai_summary": true,
-      "integrated_summary": true,
-      "integration_signature": "340581ac7999af6b",
-      "image_url": "",
-      "persistent_event_id": "a3b5b02d128b12b3"
-    },
-    {
       "id": "55dacc2bc01b91",
       "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식 - 매일경제 마켓",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xZUdMWkZkbm91Nm9vc0dobEtkcWxPZV83RnlaWlBWdjh2cTBHMTFHakVwdnBPaEVyc3ptUFdhekpHLWdFbWhiOXY2N1hRWjNIa1E?oc=5",
@@ -817,6 +655,18 @@
           "publisher_published": "2026-12-21T01:36:07+09:00",
           "rss_published": "2026-12-21T01:36:07+09:00",
           "date_status": "date_verified"
+        },
+        {
+          "title": "현대차·기아 해외 시장 고전… 중국차 추격 거세져 - 천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuRmJtdkxCbnItYi1wTFA2Tm9WU2JlMWZTQWtPRTQ5Ql83b2hwWl9nOTRpTURBYTg2LXQxMEFUZlRvTFBjMFYwVy1YU0xtaDZNMWM1cThBcEc1UGpkWGZHN3FXb1F1eW9sdVE?oc=5",
+          "published": "2026-12-20T17:38:09+09:00",
+          "source": "천지일보"
+        },
+        {
+          "title": "\"현지 업체에 밀려 4위라니\"… 30년 만에 90만 대 신기록 세우고도 비상 걸린 국산차 - Daum",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE05TXlBWG1ZZXdKTlY1a2w1eHA1ckxBY29aVGpvZ0ttNk5jVE9CVE80MnU5T2Rzb0NSajZlMGQ0aUpnSHgxZWc?oc=5",
+          "published": "2026-12-19T12:00:05+09:00",
+          "source": "Daum"
         }
       ],
       "original_url": "https://stock.mk.co.kr/news/view/1220599",
@@ -851,285 +701,86 @@
       "persistent_event_id": "8a472735adc18dcf"
     },
     {
-      "id": "f00880fc2a2582",
-      "title": "AI, Power, Shipbuilding and Defense Seen as Top Export Fields in 2027 - Seoul Economic Daily",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcGFEZTlGN2VqSExhcjQ2N0dpTmxVbXNBOHEwNVBGRXdXWnZxVV9vOG1FTUFNWlFmeTlfb1M1WDQxVUMxVG5EWUhwWDJydk01MXVFYWM1SlBXbFF1V1JrazhtMjFjVEk2M0F3VHZtcEMxaWk0S1U0TU44UkowNHJGeXlRR1Fzb01aSW1hc25FLW9ibEhjbkU0VGVBZFcxdFZpNWc?oc=5",
-      "source": "Seoul Economic Daily",
-      "published": "2026-12-21T11:14:09+09:00",
-      "rss_published": "2026-12-21T11:14:09+09:00",
+      "id": "8094631fce6328",
+      "title": "정부, 사이버침해 기술유출 대응 TF' 출범…주요기업 AI·클라우드부터 점검 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KX1RIQjhJc0VTbWRjY1pfUmxyM3JBWHZHM2JaaU5Rd2o1bXVLbC1fRGhoZEJzbTJIY0FWOGtWQTVydTEzMTVJRXEwaTczdw?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-21T11:06:17+09:00",
+      "rss_published": "2026-12-21T11:06:17+09:00",
       "collected_at": "2026-12-21T11:47:29.035262+09:00",
-      "category": "전동화",
-      "description": "AI, Power, Shipbuilding and Defense Seen as Top Export Fields in 2027 Seoul Economic Daily",
+      "category": "정치·정책",
+      "description": "정부, 사이버침해 기술유출 대응 TF' 출범…주요기업 AI·클라우드부터 점검 전자신문",
       "priority_markets": [],
       "retry_pending": false,
       "editorial_cache_v3": {
         "section": "산업·업무",
         "score": 60,
-        "reason": "2027년 주요 수출 분야 전망으로 자동차 산업과 연관된 조선/방산 등 포함되어 있으나 자동차 직접 언급은 없음",
-        "category": "자동차",
+        "reason": "주요 기업 대상 사이버 보안 및 기술 유출 대응 TF 출범은 공급망 보안 측면에서 유의미함.",
+        "category": "기타",
         "event": {
-          "actor": "",
-          "place": "한국",
-          "subject": "수출",
-          "action": "전망",
-          "period": "2027",
+          "actor": "정부",
+          "buyer": "",
+          "place": "대한민국",
+          "subject": "사이버침해 기술유출 대응 TF",
+          "action": "출범",
+          "period": "",
           "event_date": "2026-12-21",
           "figures": ""
         }
       },
       "event_data": {
-        "actor": "",
-        "place": "한국",
-        "subject": "수출",
-        "action": "전망",
-        "period": "2027",
+        "actor": "정부",
+        "buyer": "",
+        "place": "대한민국",
+        "subject": "사이버침해 기술유출 대응 TF",
+        "action": "출범",
+        "period": "",
         "event_date": "2026-12-21",
         "figures": ""
       },
-      "work_category": "자동차",
+      "work_category": "기타",
       "section": "산업·업무",
       "editorial_score_ai": 65,
       "event_cluster": "batch0-n003",
       "related_articles": [],
-      "original_url": "https://en.sedaily.com/market/2026/12/21/ai-power-shipbuilding-and-defense-seen-as-top-export-fields",
+      "original_url": "https://www.etnews.com/20261221000181",
       "source_link_status": "publisher",
-      "publisher_published": "2026-12-21T11:14:09+09:00",
-      "source_excerpt": "| Summary | Save A A A A view of KOTRA. KOTRA Artificial intelligence and semiconductors, power and energy, shipbuilding and defense, Korean consumer goods and bio-health were named as promising fields for Korean companies in global markets next year. With trade policy changes such as the European Union's carbon border adjustment mechanism set to take effect, the report said companies must respond preemptively to shifts in trade policy through country- and region-specific approaches. KOTRA said on Dec. 21 that it had published 81 volumes of its \"2027 Country Market Entry Strategy\" and 10 volumes of its \"2027 Regional Market Entry Strategy,\" compiling market conditions and value, export and investment opportunities, entry strategies and case studies as viewed from the field in 81 countries. The reports bring together market conditions and opportunities identified on the ground by 10 overseas regional headquarters and 127 trade offices, along with major trade and exhibition schedules for next year. In AI, semiconductors and power grids, demand for facilities and equipment is expected to grow rapidly. Investment in AI infrastructure by the five largest U.S. tech companies is projected to reach $1.2 trillion next year, up more than 50% from this year, while data center power demand is estimated to rise 17 gigawatts next year alone to reach 90 gigawatts by the end of the year. The EU also needs to invest 584 billion euros by 2030 to replace aging distribution networks and for other purposes, which is expected to open export opportunities for transformers, cooling equipment and energy storage systems. In shipbuilding and defense, reconstruction and rearmament drives in major countries are expected to create opportunities. The United States has requested $65.8 billion for naval vessel construction in fiscal 2027, a 57% increase from the previous year. Japan has drawn up a shipbuilding revival plan to raise its annual vessel construction capacity to a total of 18 million tons by 2035. India has also unveiled a comprehensive support package worth about $7.3 billion, targeting a place among the world's top five shipbuilding nations by 2047. On top of that, with EU member states including Germany and Poland pushing ahead with rearmament, total EU defense spending is expected to reach 454 billion euros this year. The report suggested that participating in local supply chains through local production, technology transfers and joint production is an effective approach. For Korean consumer goods and bio-health, the report said differentiated strategies reflecting each country's distribution structure and licensing characteristics are needed. Convenience stores and drugstores have emerged as major distribution channels in Japan, while video-based sales channels such as live commerce have done so in China and Southeast Asia. In the United States and Latin America, price-conscious consumption and demand for premium products are both growing, so entry strategies need to distinguish between the two, the report said. In bio-health as well, as opportunities expand in major markets, the report advised that the key lies in identifying licensing procedures in each country in advance and securing local distribution partners. As trade variables, the report pointed to tighter U.S. customs requirements for foreign importers and the full-scale rollout of EU environmental and supply chain regulations. The United States is maintaining its existing tariff stance while continuing to check Chinese parts and supply chains, and from January next year customs requirements for foreign importers will be strengthened. In the 120th Congress, which takes office the same month, the Democratic Party holds a majority in both the Senate and the House and is expected to raise the level of oversight of the administration's trade policy. In the EU, measures will take effect in sequence, starting in February next year with the sale of carbon border adjustment mechanism (CBAM) certificates and mandatory digital passports for electric vehicle batteries, followed by the application of the deforestation regulation to small businesses in June, mandatory due diligence on battery supply chains in August and regulation of products made with forced labor in December. # KOTRA # KoreaExports # AIInfrastructure # Shipbuilding # DefenseExports # CBAM Original reporting by Park Hyo-jung for Seoul Economic Daily. AI-translated from Korean. Quotes from foreign sources are based on K",
+      "publisher_published": "2026-12-21T11:06:17+09:00",
+      "source_excerpt": "정치·정책 정책 정부, 사이버침해 기술유출 대응 TF' 출범…주요기업 AI·클라우드부터 점검 발행일 : 2026-12-21 11:06 전자신문을 선호 매체로 추가 공유하기 페이스북 X(트위터) 메일 URL 복사 글자크기 설정 가 작게 가 보통 가 크게 박동일 산업통상부 차관이 2일 서울 중구 대한상의에서 '체코 원전 프로젝트 긴급 점검회의'를 주재하고 있다. 산업부 제공 정부가 박동일 산업통상부 차관을 단장으로 한 '사이버침해 기술유출 대응 태스크포스(TF)'를 21일 출범했다. TF는 반도체·디스플레이·자동차 등 국가핵심기술 보유기업과 주요 협력사를 대상으로 보안 취약점 집중 점검에 나선다. 21일 산업부와 과학기술정보통신부에 따르면 TF는 인공지능(AI) 활용 해킹 등 고도화하는 사이버 위협으로부터 국내 기업의 핵심기술 유출을 차단하기 위해 출범했다. 최근 기업의 AI·클라우드 활용과 국내외 사업장·협력사 간 정보시스템 연계가 확대되면서 개별 기업의 보안 취약점이 국가핵심기술 유출은 물론 산업 공급망 전반의 위협으로 확산할 우려가 커진 데 따른 조치다. 이날 서울 대한상의에서 열린 TF 출범식에는 과기정통부와 주요 업종협회·한국산업기술보호협회·한국산업기술기획평가원(KEIT)·한국인터넷진흥원(KISA)·민간 사이버보안 전문가 등이 참석했다. TF는 현장점검반과 기술보호지원반 2개 대응반으로 운영된다. 학계·연구계 전문가로 꾸린 사이버보안 자문단이 이를 뒷받침한다. 현장점검반은 기술유출 시 파급효과가 큰 반도체·디스플레이·이차전지·자동차 등 첨단산업 국가핵심기술 보유기업과 주요 협력사를 우선 점검한 뒤 주력산업으로 대상을 확대할 계획이다. 점검은 AI·클라우드 등 정보시스템·네트워크 보안과 사이버침해 예방·탐지체계·사고 발생 시 대응체계·사고 후 복구 분야를 중심으로 진행한다. TF가 마련한 점검표에 따라 기업이 자체 점검을 실시한 뒤 자문단과 현장 점검을 병행하는 방식이다. 기술보호지원반은 현장점검에서 확인한 보안 취약점과 대응방안을 산업계에 신속히 전파해 유사 피해를 예방하고 관계부처와 실질적 개선 지원책을 논의한다. 보안투자 여력이 부족한 중소·중견기업의 부담을 덜어줄 대·중소기업 상생 보안협력 방안을 마련하고 공급망 보안 관리 과정의 법·제도적 애로도 개선한다. 박동일 TF단장은 “사이버침해로 인한 기술유출은 개별 기업 피해를 넘어 국가 산업경쟁력과 경제안보를 위협하는 중대한 사안이다. 산업현장의 보안 취약점을 선제적으로 발굴해 기업의 실질적인 보안역량 강화로 이어지도록 정책 역량을 집중하겠다”고 밝혔다. 안영국 기자 ang@etnews.com 사이버침해 기술유출 산업부",
       "content_status": "publisher_excerpt",
       "date_status": "date_verified",
       "summary_basis": "원문 발췌 기반",
-      "summary": "KOTRA가 2027년 한국 기업의 유망 수출 분야로 AI·반도체, 전력·에너지, 조선·방산, 소비재·바이오헬스를 선정했다. 글로벌 무역 정책 변화와 주요국의 재건·재무장 수요에 대응하기 위해 현지 생산 및 공급망 참여 전략이 강조되었다.",
-      "impact": "글로벌 전력망 및 조선·방산 분야의 설비 투자 확대는 관련 기자재 및 부품 물류 수요에 긍정적인 영향을 미칠 것으로 전망된다. 다만, 현지화 전략이 강조됨에 따라 단순 수출보다는 현지 생산 거점 중심의 공급망 재편 가능성을 주시해야 한다.",
+      "summary": "정부가 박동일 산업통상부 차관을 단장으로 하는 '사이버침해 기술유출 대응 TF'를 출범하고, 반도체·자동차 등 국가핵심기술 보유 기업을 대상으로 보안 점검에 나선다. AI와 클라우드 활용 확대로 인한 공급망 보안 위협을 차단하기 위해 현장 점검과 기술 보호 지원을 병행할 계획이다.",
+      "impact": "자동차 산업의 디지털 전환 및 정보시스템 연계가 가속화됨에 따라, 완성차 및 부품사의 사이버 보안 강화가 필수적인 경영 과제로 부상했다. 향후 정부의 보안 점검 결과에 따라 기업들의 보안 인프라 투자 및 공급망 보안 관리 체계에 변화가 예상된다.",
       "importance": "보통",
       "detail": {
         "background": [
-          "KOTRA가 81개국 시장 진출 전략 보고서를 발간하며 2027년 유망 수출 분야를 제시함.",
-          "EU 탄소국경조정제도 등 무역 정책 변화에 따른 선제적 대응 필요성 증대."
+          "기업의 AI·클라우드 활용 및 협력사 간 정보시스템 연계 확대로 보안 취약점 우려 증대",
+          "사이버 침해로 인한 기술 유출이 국가 산업 경쟁력 및 경제 안보에 미치는 영향력 확대"
         ],
         "key_points": [
-          "AI 인프라 투자 급증으로 데이터센터 전력 수요가 2027년 90GW에 달할 전망.",
-          "미국·일본·인도 등 주요국의 조선업 부흥 정책 및 EU의 재무장 기조로 관련 수주 기회 확대.",
-          "현지 공급망 참여를 위한 현지 생산, 기술 이전, 합작 생산 전략 권고."
+          "산업부·과기정통부 주관 '사이버침해 기술유출 대응 TF' 출범",
+          "점검 대상: 반도체, 디스플레이, 이차전지, 자동차 등 국가핵심기술 보유 기업 및 협력사",
+          "운영 방식: 현장점검반과 기술보호지원반으로 구성, 자문단 지원",
+          "중소·중견기업을 위한 대·중소기업 상생 보안협력 방안 마련 예정"
         ],
-        "what_to_watch": "주요국별 조선·방산 및 전력 인프라 투자 정책의 실제 집행 속도와 국내 기업의 현지 진출 방식 변화.",
-        "fact_check": "KOTRA 보고서에 기반한 2027년 유망 분야 및 주요국 투자 계획 수치 확인."
+        "what_to_watch": [
+          "정부의 현장 점검 결과에 따른 자동차 산업계의 보안 투자 규모 변화",
+          "공급망 보안 관리 관련 법·제도적 개선안의 구체화 과정"
+        ],
+        "fact_check": [
+          "2026년 12월 21일 TF 출범 확인",
+          "박동일 산업통상부 차관이 TF 단장직 수행 확인"
+        ]
       },
       "new_information": "",
       "source_comparison": "",
       "news_relation": "신규 뉴스",
       "ai_summary": true,
       "integrated_summary": true,
-      "integration_signature": "5332ff8a25a3e6e2",
+      "integration_signature": "5b95cdc94e6f31ec",
       "image_url": "",
-      "persistent_event_id": "7f776ffac4ad1f5f"
-    },
-    {
-      "id": "d35865ee0e022c",
-      "title": "케이엔알시스템, 아마존로보틱스에 로봇용 액추에이터 시험기 8대 공급 - 비욘드포스트",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEeEhNb0k4Qm9nY3pQVkFpZmR0S0szQllCQTR6REdEbmcwdVVWdllIbTNCbURPNWkxV2JMdW5NdGVrSlFjYS1ZR2R3UHhyajJKcEFkSVZwYU1ZWmwtbmxSclEyLVlDSmRKY053aktiYVNwUFRoSEZPTGd1TWg?oc=5",
-      "source": "비욘드포스트",
-      "published": "2026-12-21T09:07:00+09:00",
-      "rss_published": "2026-12-21T09:07:26+09:00",
-      "collected_at": "2026-12-21T11:47:29.035262+09:00",
-      "category": "자동차",
-      "description": "케이엔알시스템, 아마존로보틱스에 로봇용 액추에이터 시험기 8대 공급 비욘드포스트",
-      "priority_markets": [],
-      "retry_pending": false,
-      "editorial_cache_v3": {
-        "section": "산업·업무",
-        "score": 60,
-        "reason": "자동차 부품 제조 공정에 활용되는 로봇용 액추에이터 시험기 공급 계약으로, 자동차 생산 자동화 및 품질 검사 관련 공급망 변화로 판단됨.",
-        "category": "자동차",
-        "event": {
-          "actor": "케이엔알시스템",
-          "place": "미국",
-          "subject": "로봇용 액추에이터 시험기",
-          "action": "공급",
-          "period": "",
-          "event_date": "2026-12-21",
-          "figures": "8대"
-        }
-      },
-      "event_data": {
-        "actor": "케이엔알시스템",
-        "place": "미국",
-        "subject": "로봇용 액추에이터 시험기",
-        "action": "공급",
-        "period": "",
-        "event_date": "2026-12-21",
-        "figures": "8대"
-      },
-      "work_category": "자동차",
-      "section": "산업·업무",
-      "editorial_score_ai": 65,
-      "event_cluster": "batch0-n005",
-      "related_articles": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94V2RwUnVXTmo0Y1ZLWFhGVjVFY24xcW4tMW1vUnZweXhEeG42NEJmZkE0VDdKWjJBc0tIUHZqU2tfdHkzaDg0YXdneFo2Z0Q4eXU0dVRZWVdEdWgy?oc=5",
-          "title": "케이엔알시스템, 아마존로보틱스에 '로봇용 액추에이터 성능검증 시험기' 공급계약 - 뉴스핌",
-          "source": "뉴스핌",
-          "original_url": "https://www.newspim.com/news/view/20261221000113",
-          "published": "2026-12-21T08:54:00+09:00",
-          "publisher_published": "2026-12-21T08:54:00+09:00",
-          "rss_published": "2026-12-21T08:54:00+09:00",
-          "date_status": "date_verified"
-        }
-      ],
-      "original_url": "https://www.beyondpost.co.kr/view.php?ud=202612210904147761be44c0aacd_30",
-      "source_link_status": "publisher",
-      "publisher_published": "2026-12-21T09:07:00+09:00",
-      "source_excerpt": "/케이엔알시스템 [비욘드포스트 신용승 기자]  케이엔알시스템이 아마존로보틱스의 로봇용 액추에이터 전용 검사장비 표준모델로 확정돼 성능검증 시험기 8대를 공급한다. 장비는 2027년 3월까지 아마존로보틱스 생산거점에 순차적으로 설치될 예정이다. 21일 케이엔알시스템은 아마존의 물류자동화 자회사 아마존로보틱스와 로봇용 액추에이터 성능검증 시험기 8대 공급계약을 체결했다고 밝혔다. 계약금액과 생산거점 등 세부 내용은 양사 간 계약에 따라 공개하지 않았다. 이번 장비는 생산 최종단계(EOL)에서 로봇용 액추에이터가 설계 사양에 맞는 출력을 내는지 정밀 검증하는 시험설비다. 케이엔알시스템은 내년 3월까지 장비 납품과 현장 설치를 지원한다. 케이엔알시스템은 올해 초 아마존로보틱스의 정식 공급기업으로 등록한 뒤 3단계에 걸쳐 액추에이터 성능검증 시스템 개발 프로젝트를 진행해왔다. 1단계에서는 케이엔알시스템의 정밀 시험장비와 아마존로보틱스 제어 모듈 간 시스템 통합(SI)을 진행했다. 이후 생산 효율을 높이기 위한 교정 공정 자동화 시스템을 구축했으며 이번 계약으로 마지막 단계인 액추에이터 전용 검사장비 표준모델 확정과 생산거점 공급까지 이어졌다. 아마존로보틱스는 미국 매사추세츠에 본사를 두고 아마존 물류센터에 적용되는 로봇과 자동화 솔루션을 개발·운영하고 있다. 전 세계 아마존 물류센터에는 100만대 이상의 로봇이 배치돼 있으며 전체 배송공정의 약 75%에 로봇 기술이 활용되고 있다. 케이엔알시스템은 장비 공급 이후에도 기술 지원을 이어가는 한편 자체 개발한 액추에이터를 아마존로보틱스의 자율이동로봇(AMR) 플랫폼에 적용하는 추가 협력도 추진할 계획이다. 케이엔알시스템 김명한 대표는 \"세계 최대 규모 로봇 운용 기업의 까다로운 검증 기준을 약 1년여 만에 통과해 표준장비로 확정 받은 것은 케이엔알시스템의 로봇용 정밀 시험장비 기술력이 글로벌 수준임을 다시 한번 입증한 결과\"라며 \"우리 회사의 강점인 고출력 하드웨어 기술을 아마존로보틱스의 군집 주행 소프트웨어와 결합해 기존 로봇시스템의 한계를 뛰어넘는 '초고중량 물류로봇' 개발에 나설 계획\"이라고 말했다. 이번 계약은 이달 들어 케이엔알시스템이 따낸 두 번째 해외 장비 수주다. 앞서 현대모비스 인도법인 모비스인디아에 설치할 컬럼 구동형 전동식 파워 스티어링(C-MDPS) 시험장비 3종을 약 94만달러 규모로 수주했다. 한편 케이엔알시스템은 K-휴머노이드연합 공식 참여기업이자 AI팩토리 전문기업으로 선정돼 로봇 액추에이터와 유압 로봇 시스템 개발을 진행하고 있다. 신용승 기자 credit_v@beyondpost.co.kr",
-      "content_status": "publisher_excerpt",
-      "date_status": "date_verified",
-      "summary_basis": "원문 발췌 기반",
-      "summary": "케이엔알시스템이 아마존로보틱스의 로봇용 액추에이터 성능검증 시험기 8대 공급 계약을 체결했다. 2027년 3월까지 아마존로보틱스 생산거점에 장비를 순차적으로 설치할 예정이다.",
-      "impact": "글로벌 물류 로봇 기업에 대한 시험장비 공급은 동사의 기술력을 입증하는 사례로, 향후 로봇 핵심 부품 및 물류 로봇 개발 분야로의 협력 확대가 기대된다.",
-      "importance": "높음",
-      "detail": {
-        "background": [
-          "케이엔알시스템은 올해 초 아마존로보틱스의 정식 벤더로 등록된 후 3단계 개발 프로젝트를 수행함.",
-          "로봇 운용 규모가 커짐에 따라 핵심 부품 품질 검증을 위한 표준 장비 수요가 증가함."
-        ],
-        "key_points": [
-          "공급 장비는 로봇용 액추에이터의 최종 단계(EOL) 성능을 검증하는 표준 모델임.",
-          "장비 납품 이후 자율이동로봇(AMR) 플랫폼에 자사 액추에이터 탑재 등 전략적 제휴 추진.",
-          "현대모비스 인도법인 대상 시험장비 수주에 이어 이달 두 번째 해외 장비 수주 성공."
-        ],
-        "what_to_watch": "아마존로보틱스 생산거점 내 장비 설치 완료 시점 및 향후 로봇 부품 분야 추가 협력 구체화 여부.",
-        "fact_check": "공급 계약 규모와 세부 사양은 양사 계약에 따라 비공개됨."
-      },
-      "new_information": "케이엔알시스템이 아마존로보틱스의 로봇용 액추에이터 성능검증 시험기 8대 공급 계약을 체결했으며, 2027년 3월까지 납품 및 설치를 완료할 예정임.",
-      "source_comparison": "",
-      "news_relation": "후속보도",
-      "ai_summary": true,
-      "integrated_summary": true,
-      "integration_signature": "771ace12d6621f1b",
-      "event_root": "headline:e85430562a782ba8ea56",
-      "history_verified": true,
-      "follow_up": {
-        "date": "2026-12-07",
-        "title": "케이엔알시스템, 모비스인디아에 94만달러 규모 시험장비 공급 - 주간한국",
-        "summary": "케이엔알시스템이 현대모비스 인도법인에 94만 달러 규모의 조향 시험장비를 공급하는 계약을 체결했습니다. 이번 수주는 현대모비스의 인도 현지 생산 거점 강화에 따른 시험 설비 수요를 반영한 것으로 보입니다.",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbVMxQ3RvNk95Q2RuSlJjN2JMdlJ5a1lZXzNPcWpmdWZDRjNZZUxoTjZ5UElnaUZaWWlPVTZMSFBEOUxQc3l5RlA1aTdISDdBRkhxWmV2ekcwYS1KR2g1UkM3dWVHOUlFYmJJTWk4RXPSAXRBVV95cUxNS0VnSGhVVHdNa3R4ZlJ6UFBXcXpWWGd3bGZIb2hJLWZZdHVfelF5MFltNUl1NXpTc3d1TkVNQURHMTllNllUN0ozdXZBb0NYa1hmaEZZQWlIM3dYZ0s2SmM4YzZDOWc4dTVhNTJvWEUxa3R2Tw?oc=5"
-      },
-      "image_url": "",
-      "persistent_event_id": "2497214cf7d25423"
-    },
-    {
-      "id": "7042badf0f6343",
-      "title": "POSCO Future M Emerges as Global Force in Battery Anode Materials - Seoul Economic Daily",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb05YN2ZaR0s4MXBOQURPNC1MSGNWNkNsRV92N3ktY1VnMjJ0cnF0dEJyUl9YTFFaOWVCTDhoWmduZC1YaS1uZGFMX09BNmliLVg0S0VrNmx1NzVaZHVScFNsaTZGV1QycUhJTHBRa3R6a1hpLWlTZWhJVlowM1ZYZG9fZGJycFhDdVRNRjlhWGJrNEFrQzlXWFVjOTNkTU0?oc=5",
-      "source": "Seoul Economic Daily",
-      "published": "2026-12-20T18:15:41+09:00",
-      "category": "전동화",
-      "description": "POSCO Future M Emerges as Global Force in Battery Anode Materials Seoul Economic Daily",
-      "priority_markets": [],
-      "editorial_cache_v2": {
-        "section": "산업·업무",
-        "score": 65,
-        "reason": "포스코퓨처엠의 배터리 음극재 글로벌 공급망 확대는 자동차 전동화 부품 공급 생태계와 연관됨."
-      },
-      "section": "산업·업무",
-      "editorial_score_ai": 65,
-      "event_cluster": "batch0-n001",
-      "related_articles": [],
-      "source_link_status": "rss_only",
-      "content_status": "rss_only",
-      "summary": "포스코퓨처엠이 배터리 음극재 분야에서 글로벌 시장 내 영향력을 확대하며 핵심 소재 공급사로서의 입지를 강화하고 있습니다. 전기차 시장 성장에 발맞춰 음극재 생산 역량과 기술력을 바탕으로 글로벌 공급망 내 비중을 높이는 추세입니다.",
-      "impact": "배터리 소재 공급망의 다변화 및 국산화는 향후 현대차·기아의 전기차 생산 및 배터리 수급 전략에 긍정적인 영향을 미칠 수 있는 산업 동향입니다.",
-      "importance": "보통",
-      "detail": {
-        "background": "전기차 배터리 핵심 소재인 음극재 시장에서 포스코퓨처엠의 글로벌 경쟁력 강화 전략.",
-        "key_points": [
-          "포스코퓨처엠의 음극재 글로벌 시장 영향력 확대",
-          "배터리 소재 공급망 내 핵심 기업으로의 성장"
-        ],
-        "what_to_watch": "포스코퓨처엠의 음극재 생산 능력 증설 및 주요 완성차 업체와의 공급 계약 체결 여부.",
-        "fact_check": "원문 발췌가 없어 구체적인 생산 능력 수치는 확인되지 않음."
-      },
-      "new_information": "",
-      "source_comparison": "",
-      "news_relation": "신규 뉴스",
-      "ai_summary": true,
-      "integrated_summary": true,
-      "integration_signature": "a30458e619fb3c7d",
-      "image_url": "",
-      "persistent_event_id": "d859878a8ab22179"
-    },
-    {
-      "id": "4b0fb904dddc41",
-      "title": "[글로벌 설비 동향] 인도 JSW스틸, 조강 1500만톤 증강 주요 설비 SMS 발주 - 페로타임즈",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hOS1rM3hnTEdqTGl1WnR6NjRIdFJoN2FnRUFXU3BZTFVLRVUyVldvMjMxY2l1YmtqbDVtUWVkeXRUVUQ2N0NVS1pIMGpjSTQ5b0g0M3Zzbzk4UmtTYmluOVlSd1dOeHpxcW5KVg?oc=5",
-      "source": "페로타임즈",
-      "published": "2026-12-21T03:00:00+09:00",
-      "rss_published": "2026-12-21T03:00:00+09:00",
-      "collected_at": "2026-12-21T11:47:29.035262+09:00",
-      "category": "자동차",
-      "description": "[글로벌 설비 동향] 인도 JSW스틸, 조강 1500만톤 증강 주요 설비 SMS 발주 페로타임즈",
-      "priority_markets": [
-        "인도"
-      ],
-      "retry_pending": false,
-      "editorial_cache_v3": {
-        "section": "산업·업무",
-        "score": 55,
-        "reason": "인도 JSW스틸의 대규모 설비 발주 건으로, 인도 내 철강 생산 능력 확대는 자동차용 강판 등 공급망에 간접적 영향을 미칠 수 있음.",
-        "category": "기타",
-        "event": {
-          "actor": "JSW스틸",
-          "place": "인도",
-          "subject": "조강 생산 설비",
-          "action": "발주",
-          "period": "",
-          "event_date": "2026-12-21",
-          "figures": "1500만톤"
-        }
-      },
-      "event_data": {
-        "actor": "JSW스틸",
-        "place": "인도",
-        "subject": "조강 생산 설비",
-        "action": "발주",
-        "period": "",
-        "event_date": "2026-12-21",
-        "figures": "1500만톤"
-      },
-      "work_category": "기타",
-      "section": "산업·업무",
-      "editorial_score_ai": 60,
-      "event_cluster": "batch0-n006",
-      "related_articles": [],
-      "original_url": "https://www.ferrotimes.com/news/articleView.html?idxno=52173",
-      "source_link_status": "publisher",
-      "publisher_published": "2026-12-21T03:00:00+09:00",
-      "source_excerpt": "아르셀로미탈 스페인 연산 110만톤 전기로 가동 첫 상업 출하 개시 미 US스틸 게리제철소 4억7500만달러 투자 고급강 생산설비 확충 캐나다 알고마스틸 17억캐나다달러 규모 후판·대형 형강 설비 투자 추진 ■ 투자 완료·가동 개시 (5건) ◆ 아르셀로미탈 스페인(ArcelorMittal España, 아스투리아스주 히혼제철소) : 연산 110만톤 규모 신규 전기로 12월 9일 첫 출강 성공, 16일 첫 상업 출하 개시. 2024년 5월부터 약 2억1300만유로를 투자해 건설한 설비로 레일 및 선재 생산용 빌릿 등을 공급. 초기 3회 출강분으로 선재 307톤을 생산, 스페인 내 6개 고객사에 출하. 정상 가동 시 기존 생산방식 대비 해당 제품의 탄소배출량 80% 이상 감축 기대. ◆ 중국 삼보그룹(Sanbao Group, 푸젠성 장저우시 쿤바오신소재) : 프라이메탈즈테크놀로지스가 공급한 6스탠드 연속냉간압연기(CTCM)의 첫 코일 생산 성공. 초기 생산능력은 연산 100만톤 이상으로 고급 전기강판 및 석도강판용 소재 등을 생산. 프라이메탈즈는 압연기 기계설비와 Level 1·2 자동화시스템 일체를 공급. 12월 8일 제1 석도강판용 소둔라인도 가동되면서 냉연 프로젝트 1·2단계 전체 설비의 가동 실현. ◆ 튀르키예 토스얄리(Tosyalı Algérie, 알제리 오랑주 베티우아제철소) : 연산 44만톤 규모 연속용융아연도금라인(CGL) 가동. 중국 중강집단(Sinosteel)이 EPC를, 수강건설이 현장 시공 및 설비 설치를 담당. 11월 22일 첫 도금코일 생산에 이어 상업 판매용 제품 생산에 성공. 두께 0.35㎜ 이상, 폭 700~1,650㎜의 일반용·가공용·고강도 도금강판 생산. 냉연복합단지는 연산 164만톤 PL/TCM과 80만톤급 소둔·도금겸용라인 등을 포함. ◆ 아랍에미리트 빌드코(BILDCO BRSS, 아부다비 무사파 산업단지) : 기존 철근 가공공장의 설비 현대화 및 자동화 공사를 완료하고 본격 가동. 월간 2만톤, 연간 24만톤 규모의 철근 절단·절곡 및 형상 가공설비. 중국 CIEC그룹이 5년간 공장 운영 및 관리를 담당하며 설비 소유권은 빌드코가 유지. ◆ 일본 일본야금공업(Nippon Yakin Kogyo, 가나가와현 가와사키제조소) : 전원공급 계통의 고장으로 11월 8일부터 가동을 중단했던 최신 70톤급 전기로(E로)의 복구공사를 완료하고 12월 16일 조업 재개. 가동 중단 기간 기존 전기로를 통한 대체 생산으로 스테인리스강 및 고합금강 공급량을 확보. ■ 투자 본격화·설비 발주 (7건) ◆ 인도 JSW스틸(JSW Steel, 우트칼·비자야나가르·라이가르 제철소) : 조강 생산능력 연산 1,500만톤 증강을 위한 3개 제철소 주요 설비를 독일 SMS그룹에 발주. SMS는 15일 오디샤주 우트칼 연산 1,000만톤 신규 제철소용 500만톤급 고로 2기, 코크스로, 소결설비, RH 진공탈가스설비 2기, 연산 550만톤 열연공장 등을 수주했다고 발표. 카르나타카주 비자야나가르에는 500만톤급 고로와 연산 550만톤 열연설비 등을 공급, 조강 생산능력을 2,500만톤으로 확대할 계획. 차티스가르주 라이가르에는 연산 100만톤 레일·대형 형강 복합압연설비와 4스트랜드 연주기 등을 공급. 우트칼 1단계 및 비자야나가르 증설은 2029~2030년 가동 목표. ◆ 미국 US스틸(U.S. Steel·일본제철그룹, 인디애나주 게리제철소) : 16일 4억7500만달러를 투자해 제2 RH 진공탈가스설비를 신설한다고 발표. 지난 3월 기본설계 및 175톤급 크레인 등 설비 조달에 필요한 1억4700만달러의 투자를 승인한 데 이어 전체 투자비를 확정. 자동차 및 산업용 극저탄소강 등 고급강 생산능력을 확대할 계획으로 2028년 2분기 가동 예정. ◆ 인도 웰스펀코프(Welspun Corp, 요르단 아카바 경제특구) : 미국 퍼마파이프(Perma-Pipe International Holdings)와 합작으로 연산 50만톤 규모 대구경 강관 제조 및 코팅공장 건설에 착수. 12일 요르단 총리가 참석한 가운데 기공식을 개최했으며 총투자비는 최대 1억2500만달러. 생산량의 약 50%는 요르단 국가 대형 용수공급 프로젝트에 공급할 예정으로 2027년 말 가동 목표. ◆ 베트남 호아팟그룹(Hoa Phat Group, 흥옌성 도금강판공장) : 17일 냉연·도금·컬러강판공장 2단계 증설 추진 상황을 발표. 약 2조4000억동(약 9100만달러)을 투자해 제3 냉간압연라인, 제3 도금라인, 제2 컬러강판라인 등을 신설. 산세 처리능력을 연산 60만톤에서 70만톤으로 확대하고 도금강판 생산능력을 65만톤 체제로 증강. 도금 및 컬러라인 우선 공사분은 2027년 4월 완공 목표. ◆ 대만 중국강철(CSC, 가오슝제철소) : 기존 제1 슬래브 연속주조기(S1)의 신예화 공사를 프라이메탈즈테크놀로지스에 발주. 2스트랜드 연주기의 주형 교체, 유압식 주형 진동장치, 주형 폭 조절 및 용강 레벨 제어시스템 갱신 등을 실시. 생산 슬래브는 두께 270㎜, 폭 950~1,880㎜이며 향후 두께 320㎜까지 생산 가능하도록 설계. 제2·3·6 연주기에 이은 추가 현대화 사업. ◆ 중국 일조강철(Rizhao Steel, 산둥성 일조시) : 저탄소 단공정 제강설비 건설 및 생산능력 치환 3단계 사업으로 160톤급 전기로 2기를 신설. 산둥성 공업정보화청이 12월 15일 공고한 신규 전기로의 조강 생산능력은 각각 연산 130만톤, 총 260만톤 규모. 기존 제강능력 치환 사업으로 2026년 착공, 2027년 가동 계획. ◆ 스웨덴 알레이마(Alleima, 체코 호무토프 강관공장) : 1억7000만스웨덴크로나를 투자해 특수강관 제조용 열처리로 신예화 15일 발표. 1978년 설치된 기존 설비를 대체하며 해저 유전용 엄빌리컬 강관, 유압·계장용 강관, 열교환기용 강관 등을 생산. 기존 설비 대비 전력 사용량 약 30%, 수소 사용량 약 50% 절감 예상. 2026년 4분기 사업 착수, 2029년 2분기 완공 목표. ■ 투자 계획·검토 (6건) ◆ 캐나다 알고마스틸(Algoma Steel, 온타리오주 수세인트마리제철소) : 기존 후판공장 신예화 및 신규 구조용 대형 형강공장 건설 추진. 예상 투자규모는 총 17억캐나다달러. 캐나다 정부는 15일 두 프로젝트의 기본설계(FEED)에 최대 3150만캐나다달러를 지원하기로 결정. 기존 후판공장의 열처리 후판 생산능력을 확대하고 방산·조선용 고급 후판과 건설·인프라용 대형 형강 생산체제를 구축할 계획. 최종 투자 결정과 생산능력, 가동 시기는 미확정. ◆ 싱가포르 메란티그린스틸(Meranti Green Steel, 오만 두쿰 경제특구) : 총 15억달러를 투자해 연산 250만톤 규모의 저탄소 HBI(열간성형환원철) 생산공장 건설 추진. 8일 오만 경제특구청 및 두쿰항과 65.5㏊ 규모의 부지 사용계약을 체결. 인도 라르센앤투브로(L&T)가 기본설계, 이탈리아 베데스키(Bedeschi)가 원료·제품 운반설비를 담당. 천연가스와 그린수소를 활용할 계획으로 2030년 상업생산 목표. ◆ 인도 자이발라지인더스트리즈(Jai Balaji Industries, 마하라슈트라주 찬드라푸르) : 15일 마하라슈트라주 정부와 일관제철소 신설을 위한 양해각서(MOU)를 체결. 총투자 예정액은 1,000억루피(약 11억달러)로 1만명 규모의 고용 창출 예상. 신규 제철소의 구체적 설비 구성, 조강 생산능력 및 가동 시기는 미확정. ◆ 미국 매그아이언(MagIron, 미 중서부 지역) : 연산 220만톤 규모 제강용 선철 생산공장 건설을 위해 주요 설비업체로부터 기술·가격 제안서를 접수했다고 17일 발표. 천연가스 직접환원과 전기용융로(ESF)를 결합해 입상선철 등을 생산할 계획. 프라이메탈즈테크놀로지스가 지난 8월 개념설계를 완료. 미네소타주 자체 철광석과 인디애나주 펠릿공장을 연계할 예정으로 2027년 1분기 기술공급업체 선정, 2028년 착공 목표. ◆ 대만 YC이녹스(YC Inox, 베트남) : 3000만달러를 투자해 베트남에 스테인리스강관 생산기지를 신설하기로 결정. 100% 출자 현지법인을 설립해 반도체 제조공장용 고급 배관용 등 산업용 스테인리스강관을 생산할 계획. 구체적 입지와 생산능력, 가동 시기는 추후 확정 예정. ◆ 튀르키예 녹셀(Noksel Çelik Boru, 스페인 알메리아항) : 스페인 현지법인을 통해 약 4만㎡ 규모의 부지에 스파이럴 용접강관 생산공장 신설을 추진. 외경 500~2,500㎜, 최대 길이 60m의 풍력발전·해양구조물·항만시설용 대구경 강관 생산 계획. 2027년 1분기 부지 배정 절차 완료 목표. 별도로 기존 스페인 로르카 소재 연산 15만톤 강관공장의 6000만유로 규모 증설도 추진 중. ■ 기타 설비·관련 산업 동향 (4건) ◆ 한국 현대제철(충남 당진제철소) : 저탄소 고급강 제조기술 확보를 위한 6톤급 시험용 전기로를 이탈리아 다니엘리에 발주. 다니엘리는 14일 수주를 공식 발표했으며 버킷 장입식 소형 연구용 전기로를 공급할 예정. HBI 등 고순도 철원의 사용 비중 확대에 따른 최적 용해조건 및 고급 자동차강판 제조기술을 검증할 계획. 2028년 하반기 가동 목표. ◆ ",
-      "content_status": "publisher_excerpt",
-      "date_status": "date_verified",
-      "summary_basis": "원문 발췌 기반",
-      "summary": "인도 JSW스틸이 조강 생산능력 1,500만 톤 증강을 위해 독일 SMS그룹에 주요 설비를 발주했다. 우트칼, 비자야나가르, 라이가르 제철소의 고로 및 열연 설비 확충이 포함되며 2029~2030년 가동을 목표로 한다.",
-      "impact": "인도 철강 산업의 대규모 설비 투자는 글로벌 철강 기자재 시장의 활성화를 의미하며, 향후 인도 내 자동차 및 산업용 강판 공급 능력 확대에 따른 현지 물류 및 부품 공급망 변화를 주시할 필요가 있다.",
-      "importance": "보통",
-      "detail": {
-        "background": [
-          "글로벌 철강사들의 설비 현대화 및 생산능력 확대 투자 지속.",
-          "인도 JSW스틸의 대규모 생산능력 증설 프로젝트 본격화."
-        ],
-        "key_points": [
-          "JSW스틸, SMS그룹에 고로, 코크스로, 열연공장 등 핵심 설비 발주.",
-          "우트칼 1,000만 톤 신규 제철소 및 비자야나가르 증설로 조강 생산능력 2,500만 톤 목표.",
-          "미국, 베트남, 대만 등 글로벌 철강사들의 설비 투자 및 현대화 사업 동시 진행."
-        ],
-        "what_to_watch": "JSW스틸의 증설 프로젝트 진행 상황 및 인도 내 철강 공급 능력 확대에 따른 현지 자동차 산업 영향.",
-        "fact_check": "JSW스틸의 설비 발주처는 독일 SMS그룹으로 확인됨."
-      },
-      "new_information": "",
-      "source_comparison": "",
-      "news_relation": "신규 뉴스",
-      "ai_summary": true,
-      "integrated_summary": true,
-      "integration_signature": "8a89c9574587c3ed",
-      "image_url": "",
-      "persistent_event_id": "f08645d2156ea2a4"
+      "persistent_event_id": "f9a592d5ab10a1e3"
     },
     {
       "id": "b62ff493013cdf",
@@ -1204,128 +855,6 @@
       "retry_pending": false,
       "image_url": "",
       "persistent_event_id": "020f2e26b03aa30d"
-    },
-    {
-      "id": "49c9a3d1b351bd",
-      "title": "현대모비스, 자동차 부품 넘어 로봇까지…미래 성장판 넓힌다 - 아시아타임즈",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wb21EMjJwSE5OSzNCVGw2NHg2dUIwVDN1bVJ3d2dDNnBjdi13V0xwM3gwRDcyTjdkQ1Z0ZVM4MVAyTkZaZ2tKZU44TUJNeFVCNVYtZE9lUkprZ19aQmc?oc=5",
-      "source": "아시아타임즈",
-      "published": "2026-12-20T10:41:00+09:00",
-      "category": "스크랩 추적",
-      "description": "현대모비스, 자동차 부품 넘어 로봇까지…미래 성장판 넓힌다 아시아타임즈",
-      "priority_markets": [],
-      "editorial_cache_v2": {
-        "section": "산업·업무",
-        "score": 60,
-        "reason": "현대모비스의 사업 다각화 전략이나 구체적인 생산/공급 변화보다는 일반적인 미래 성장 방향성 위주임."
-      },
-      "section": "산업·업무",
-      "editorial_score_ai": 60,
-      "event_cluster": "batch0-n008",
-      "related_articles": [],
-      "source_link_status": "rss_only",
-      "content_status": "rss_only",
-      "summary": "현대모비스가 기존 자동차 부품 사업의 역량을 바탕으로 로봇 등 신사업 분야로 미래 성장 동력을 확장하고 있습니다. 이는 모빌리티 기술의 융복합 추세에 대응하기 위한 전략적 행보로 풀이됩니다.",
-      "impact": "자동차 부품 외 로봇 분야로의 사업 다각화는 현대모비스의 장기적인 기술 포트폴리오 변화를 의미하며, 향후 생산 공정 자동화 및 물류 로봇 도입 등 내부 운영 효율화와 연계될 가능성이 있습니다.",
-      "importance": "보통",
-      "detail": {
-        "background": "자동차 부품 기업에서 모빌리티 솔루션 기업으로의 전환을 위한 현대모비스의 사업 다각화.",
-        "key_points": [
-          "자동차 부품 사업에서 로봇 분야로의 영역 확장",
-          "미래 성장 동력 확보를 위한 기술 투자"
-        ],
-        "what_to_watch": "로봇 관련 구체적인 기술 개발 성과 및 실제 사업화 단계.",
-        "fact_check": "원문 발췌가 없어 구체적인 로봇 사업 투자 규모나 일정은 확인되지 않음."
-      },
-      "new_information": "현대모비스가 기존 자동차 부품 사업을 넘어 로봇 관절 등 로보틱스 분야로 사업 영역을 본격적으로 확장하고 있음.",
-      "source_comparison": "",
-      "news_relation": "후속보도",
-      "ai_summary": true,
-      "integrated_summary": true,
-      "integration_signature": "1673c859ff422151",
-      "history_verified": true,
-      "follow_up": {
-        "date": "2026-11-20",
-        "title": "현대모비스, 전동화·자율주행·로보틱스가 성장 기회…미래 경쟁력 높인다 - 증권일보",
-        "summary": "현대모비스가 전동화, 자율주행, 로보틱스를 핵심 성장 동력으로 삼아 미래 경쟁력을 강화하겠다는 전략을 밝혔습니다. 해당 분야에 대한 지속적인 투자를 통해 글로벌 시장에서의 입지를 다질 계획입니다.",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OdnkzeEk3UzN3eUZEWG5zVjAzOGdjeE8xTWl1U1dJcFB1MVdqdjFYd2hMTUU4THdOVkFqa3IzM0dZbHNfZVczV0xvWGdfLXRrdTcxYlBRTFVzdE9pN2FnQQ?oc=5"
-      },
-      "image_url": "",
-      "persistent_event_id": "cdac5109ae082ead"
-    },
-    {
-      "id": "f8d95ccd98fe6f",
-      "title": "South Gyeongsang Opens Future Air Vehicle Testing Center - Seoul Economic Daily",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjZTXzN5clBkNlEzTl8yNTFUb1lwMGNQYmx5ZHFhdWVxY1ZIVU1zOS1FNDViNGV4ZXNIYjVUZVA2XzhoMnV3WU9mbVZQSzVPbFM1YzFGem9pX1dZSWhuSzQ2ME9HNHR2ajJTMkpDSnRmYTcyYzRVX2RJdkJ3TGM0bnBEemxkQnFqVXJ0dnJ3SFk4RUpSdnZiaEdhTVJoZDA?oc=5",
-      "source": "Seoul Economic Daily",
-      "published": "2026-12-20T18:04:48+09:00",
-      "category": "전동화",
-      "description": "South Gyeongsang Opens Future Air Vehicle Testing Center Seoul Economic Daily",
-      "priority_markets": [],
-      "editorial_cache_v2": {
-        "section": "산업·업무",
-        "score": 55,
-        "reason": "미래 항공 모빌리티(AAM) 테스트 센터 개소는 자동차 산업의 미래 모빌리티 확장성 측면에서 유의미함."
-      },
-      "editorial_cache_v3": {
-        "section": "산업·업무",
-        "score": 55,
-        "reason": "미래 항공 모빌리티(AAM) 테스트 센터 개소는 자동차 산업의 확장 영역인 모빌리티 인프라 변화로 평가.",
-        "category": "자동차",
-        "event": {
-          "actor": "경상남도",
-          "place": "대한민국",
-          "subject": "미래 항공 모빌리티 테스트 센터",
-          "action": "개소",
-          "period": "2026",
-          "event_date": "2026-12-20",
-          "figures": ""
-        }
-      },
-      "event_data": {
-        "actor": "경상남도",
-        "place": "대한민국",
-        "subject": "미래 항공 모빌리티 테스트 센터",
-        "action": "개소",
-        "period": "2026",
-        "event_date": "2026-12-20",
-        "figures": ""
-      },
-      "work_category": "자동차",
-      "section": "산업·업무",
-      "editorial_score_ai": 55,
-      "event_cluster": "batch0-n010",
-      "related_articles": [],
-      "original_url": "https://en.sedaily.com/society/2026/12/20/south-gyeongsang-opens-future-air-vehicle-testing-center",
-      "source_link_status": "publisher",
-      "rss_published": "2026-12-20T18:04:48+09:00",
-      "publisher_published": "2026-12-20T18:04:48+09:00",
-      "source_excerpt": "| Summary | Save A A A A view of the South Gyeongsang Provincial Government building. South Gyeongsang Province has opened a testing center for advanced air vehicles (AAV), launching full-cycle support for companies spanning technology development, testing and demonstration. The center was built in the Gasan General Industrial Complex in Jinju at a cost of 26.7 billion won, with a total floor area of 3,983 square meters across one basement level and two above-ground floors, the province said on Dec. 20. Gyeongnam Technopark will operate the facility. The center houses a factory building for testing airframes and propulsion systems, a research building for verifying systems and controls, and an outdoor test field. It is equipped with 22 types of test equipment, including distributed electric propulsion systems and battery charging systems, 18 of which were provided by Korea Aerospace Industries (KAI). The province plans to help companies cut technology development costs by sharing the test facilities and equipment, while also expanding the center's functions. It will support ground tests and flight tests in connection with KAI's adjacent rotary-wing flight center, and push to build an artificial intelligence (AI)-based platform for safety assessment and certification. # AdvancedAirVehicle # SouthGyeongsang # Jinju # KAI # AAV # UAM Original reporting by Park Jong-wan for Seoul Economic Daily. AI-translated from Korean. Quotes from foreign sources are based on Korean-language reports and may not reflect exact original wording. View Korean original ↗ Translation Policy Watch · Seoul Economic Daily More → 0:24 Korea's Banks Lag on Quantum-Safe Encryption | December 21 2026 | Finance Daily 0:24 ← Back to Home",
-      "content_status": "publisher_excerpt",
-      "date_status": "date_verified",
-      "summary_basis": "원문 발췌 기반",
-      "summary": "경상남도가 진주 가산일반산업단지에 267억 원을 투입해 미래항공기체(AAV) 실증센터를 개소했다. 해당 센터는 기체·추진체 시험동, 시스템 검증 연구동, 야외 시험장 등을 갖추고 있으며, 한국항공우주산업(KAI)이 제공한 18종을 포함해 총 22종의 시험 장비를 운영한다.",
-      "impact": "미래 모빌리티 산업의 인프라 확충으로, 향후 UAM 및 AAV 관련 부품 공급망과 연계된 신규 물류 및 부품 조달 수요가 발생할 가능성이 있음. 자동차 산업의 전동화 기술과 항공 모빌리티 기술 간의 융합 추세를 모니터링할 필요가 있음.",
-      "importance": "보통",
-      "detail": {
-        "background": "경상남도가 미래 항공 모빌리티 산업 육성을 위해 추진한 인프라 구축 사업의 일환으로, 기업들의 기술 개발 및 실증 비용 절감을 지원하기 위해 설립됨.",
-        "key_points": [
-          "진주 가산일반산업단지 내 연면적 3,983㎡ 규모로 건립",
-          "KAI와 연계한 지상 및 비행 시험 지원 체계 구축",
-          "AI 기반 안전성 평가 및 인증 플랫폼 구축 추진"
-        ],
-        "what_to_watch": "실증센터 운영을 통한 기업들의 기술 개발 성과와 향후 AAV 상용화에 따른 부품 공급망 형성 여부.",
-        "fact_check": "총 사업비 267억 원, 2024년 12월 20일 개소 확인."
-      },
-      "new_information": "",
-      "source_comparison": "",
-      "news_relation": "신규 뉴스",
-      "ai_summary": true,
-      "integrated_summary": true,
-      "integration_signature": "ea051d3497e060eb",
-      "retry_pending": false,
-      "image_url": "",
-      "persistent_event_id": "e82af9a2b1280b76"
     }
   ]
 }
