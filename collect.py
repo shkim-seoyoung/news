@@ -264,6 +264,91 @@ def norm(s):
     s = re.sub(r'<[^>]+>', ' ', html.unescape(s or ''))
     return re.sub(r'\s+', ' ', s).strip()
 
+def work_reason(a):
+    if a.get('section')!='산업·업무':return ''
+    t=a.get('title','')
+    if re.search(r'목표\s*주?가|투자의견|매수 유지|주가 전망|target price|stock rating',t,re.I) and not re.search('계약 체결|공시|이사회 의결|가동 중단|생산 중단',t):return 'investment_commentary'
+    if priority(a)>=3:return ''
+    if re.search(r'air vehicle|도심항공|미래항공|항공기체',t,re.I) and not re.search('현대모비스|자동차 부품|CKD',t,re.I):return 'indirect_industry'
+    if t.count('…')>=3 and re.search('수상|선정|최고 등급',t):return 'roundup'
+    if re.search('emerges as|global force|성장판|성장 기대',t,re.I) and not re.search('계약|공급|증설|투자 확정|수주|contract|expansion',t,re.I):return 'outlook_only'
+    if re.search(r'현대모비스|mobis|현대차|현대자동차|기아|hyundai|\bkia\b|CKD|자동차|車부품|완성차|전기차|전동화|배터리|자동차용|차량용|차부품|EV[0-9]|EREV|PHEV|HEV|automotive|electric cars?|vehicles?|automaker|항만|선적|해운|통관|운임|물류|freight|shipping|port congestion|선복|항로',t,re.I):
+        if re.search('미래 성장판|성장 기회|성장 동력|대변신|미래 먹거리|주목받는|성장 기대',t) and not re.search('계약|양산|가동|수주|증설|확정|착공|공시|체결|인수|분할|중단',t):return 'outlook_only'
+        return ''
+    if re.search(r'항공기체|제철|조강|로봇용|항공우주|air vehicle|shipbuilding|steel mill|우주항공|방산',t,re.I):
+        if not re.search(r'현대모비스|mobis|CKD|자동차 부품|차량용',a.get('source_excerpt','')[:350],re.I):return 'indirect_industry'
+    return ''
+
+def different_contract(a,b):
+    def buyer(x):
+        e=x.get('event_data') or {}
+        if e.get('buyer'):return re.sub(r'\s','',str(e['buyer']).lower())
+        m=re.search(r'[,，]\s*([^,，]{2,28}?)에(?:게)?\s',x.get('title',''))
+        return re.sub(r'\s','',m[1].lower()) if m else ''
+    x,y=buyer(a),buyer(b)
+    if x and y and x!=y and all(re.search('공급|납품|수주|계약',m.get('title','')) for m in (a,b)):return True
+    e,f=a.get('event_data') or {},b.get('event_data') or {}
+    if e.get('buyer') and f.get('buyer') and x!=y:return True
+    if str(e.get('subject','')).strip() and e['subject'].split()[0] in a.get('title','') and re.search('출시|신차',str(e.get('action',''))):
+        return e['subject'].split()[0] not in b.get('title','') and not any(w in b.get('title','') for w in str(e.get('actor','')).split(',') if w)
+    return False
+
+def same_brief(a,b):
+    if a.get('section')!=b.get('section') or different_contract(a,b):return False
+    if public_match(a,b):return True
+    if a.get('section')!='산업·업무':return False
+    ta,tb=[x.get('title','') for x in (a,b)]
+    def sales(t):
+        return bool(re.search('판매|누적|실적|만대|만 대|시장 고전|sales',t,re.I))
+    if sales(ta) and sales(tb):
+        if all('현대차' in t and '기아' in t and '중국차' in t and re.search('고전|잠식|감소|급감|하락',t) for t in (ta,tb)):return True
+    for x,y in ((a,b),(b,a)):
+        link=x.get('follow_up') or {}
+        linked=bool(link.get('url') and link['url']==y.get('url') or link.get('title') and link['title']==y.get('title'))
+        if linked and (same_event(x,y) or sales(ta) and sales(tb) or all(re.search('역내|원산지',t) and 'EU' in t for t in (ta,tb))):return True
+    return bool(event_identity(a) and same_event(a,b) and not str(event_identity(a)).startswith('event-v12'))
+
+def curate(rows,audit):
+    import copy
+    out=[]
+    for a in sorted(copy.deepcopy(rows),key=lambda x:(x.get('date_status')=='date_verified',bool(x.get('source_excerpt')),x.get('published','')),reverse=True):
+        def log(reason):
+            audit.setdefault(a['id'],{'title':a['title']})['stage']=reason
+        why=work_reason(a)
+        if why:
+            log(why)
+            continue
+        if a.get('follow_up') and different_contract(a,a['follow_up']):
+            for k in ('event_root','follow_up','history_verified','persistent_event_id'):a.pop(k,None)
+            a.update(news_relation='신규 뉴스',new_information='')
+        # Only correct a relative month when title and publisher excerpt agree.
+        month=re.search(r'내년\s*(\d{1,2})월',a.get('title',''))
+        pub=a.get('publisher_published','')
+        if month and pub[:4].isdigit() and month[0] in a.get('source_excerpt','')[:350]:
+            year=int(pub[:4])
+            for path,value in localized_fields(a):
+                if isinstance(value,str) and path!='follow_up.summary':
+                    set_localized(a,path,re.sub(rf'{year}년\s*{month[1]}월',f'{year+1}년 {month[1]}월',value))
+        prior=next((b for b in out if same_brief(a,b)),None)
+        if not prior:
+            out.append(a)
+            continue
+        log('merged_related')
+        links=prior.setdefault('related_articles',[])
+        seen={m.get('url') for m in links+[prior]}
+        for m in [a]+a.get('related_articles',[]):
+            if m.get('url') and m['url'] not in seen:
+                links.append({k:m[k] for k in ('title','url','original_url','published','source','date_status') if k in m})
+                seen.add(m['url'])
+        link=prior.get('follow_up') or {}
+        if link.get('title')==a['title'] or link.get('url')==a.get('url'):
+            if a.get('follow_up'):prior['follow_up']=a['follow_up']
+            else:
+                prior.pop('follow_up',None)
+                prior.pop('event_root',None)
+                prior.update(news_relation='신규 뉴스',new_information='')
+    return sorted(out,key=lambda x:(x.get('editorial_score_ai',0),x.get('published','')),reverse=True)
+
 def priority(a):
     t=a.get('title','')
     if irrelevant_work_article(a) or re.search(r'농구|KBL|득점|리바운드|연승|연패|시승기|목표주가|주가 전망|할인 행사',t,re.I):return 0
@@ -803,8 +888,8 @@ def ai_candidate_assessment(articles):
                 os.environ.get('GEMINI_MODEL', 'gemini-3.1-flash-lite') + ':generateContent')
     decisions = {}
     # Assess all unique, recent titles, not only those allowed by classify().
-    for offset in range(0, len(articles), 35):
-        batch = articles[offset:offset+35]
+    for offset in range(0, len(articles), 18):
+        batch = articles[offset:offset+18]
         payload = [{'id':a['id'], 'title':a.get('title',''),
                     'description':a.get('description','')[:280],
                     'published':a.get('published','')[:10]} for a in batch]
@@ -822,8 +907,8 @@ def ai_candidate_assessment(articles):
             'section은 산업·업무 / 일반 뉴스 / 제외 중 하나. '
             'score는 0~100 정수이며 75 이상은 당일 핵심 뉴스, 55~74는 후보, '
             '54 이하는 배제한다. 확인할 근거가 부족하면 낮게 평가한다. '
-            '스포츠·연예·단순 시승기·할인·기존 사업 전망 반복은 제외. 협력사 폐업, 공급 중단, 항만 차질을 우선한다. '
-            'category는 핵심 행위로 자동차/CKD/물류/기타 선택. 사건 event는 actor(주체),place(지역),subject(구체적 사업·차종·시설·정책명),action(행위),period(대상 분기·사업연도),event_date(실제 사건일),figures(금액·수량) 문자열. 한국어 표준명 사용, 불명은 빈 문자열. event_date는 기사에서 명시된 발표·발생일만 YYYY-MM-DD로 표시. 예정일 또는 발행일로 추정하지 마라. 기업과 지역은 한글 표준명으로 통일. '
+            '직접적인 자동차·부품·물류 영향이 없는 철강·항공·로봇·산업전망, 목표가 분석 및 복수 사건을 나열한 종합기사도 제외. 스포츠·연예·단순 시승기·할인·기존 사업 전망 반복은 제외. 협력사 폐업, 공급 중단, 항만 차질을 우선한다. '
+            'category는 핵심 행위로 자동차/CKD/물류/기타 선택. 사건 event는 actor(주체),buyer(계약 고객사만, 불명은 빈 문자열),place(지역),subject(구체적 사업·차종·시설·정책명),action(행위),period(대상 분기·사업연도),event_date(실제 사건일),figures(금액·수량) 문자열. 한국어 표준명 사용, 불명은 빈 문자열. event_date는 기사에서 명시된 발표·발생일만 YYYY-MM-DD로 표시. 예정일 또는 발행일로 추정하지 마라. 기업과 지역은 한글 표준명으로 통일. '
             '모든 id를 반환하라. JSON {"articles":[{"id":"...","section":"산업·업무",'
             '"score":80,"reason":"판단 근거","category":"자동차","event":{}}]}만 출력. 입력: ' + json.dumps(payload,ensure_ascii=False))
         try:
@@ -841,7 +926,7 @@ def ai_candidate_assessment(articles):
                 except (ValueError,TypeError):continue
                 parsed[x['id']]={'section':x['section'],'score':max(0,min(100,score)), 'reason':str(x.get('reason',''))[:300]}
                 event=x.get('event')
-                parsed[x['id']].update(category=x.get('category'),event={k:str(event.get(k) or '')[:90] for k in ('actor','place','subject','action','period','event_date','figures')} if isinstance(event,dict) else {})
+                parsed[x['id']].update(category=x.get('category'),event={k:str(event.get(k) or '')[:90] for k in ('actor','buyer','place','subject','action','period','event_date','figures')} if isinstance(event,dict) else {})
             if len(parsed)<len(batch):
                 print('Incomplete editorial assessment:',len(parsed),'of',len(batch))
             decisions.update(parsed)
@@ -854,6 +939,7 @@ def ai_candidate_assessment(articles):
 def candidate_section(a, decisions):
     d=decisions.get(a.get('id'))
     if d:
+        if work_reason(dict(a,section=d['section'])):return None
         if d['section']=='제외' or d['score']<55:return None
         return d['section']
     return None
@@ -1070,7 +1156,7 @@ def compare_history_batch(items, history):
         payload=[{'id':a['id'],'current':{k:str(a.get(k,''))[:1000] for k in ('title','description','source_excerpt')},'previous':[{'index':i,'date':h['date'],'title':h['article'].get('title',''),'summary':str(h['article'].get('summary',''))[:250]} for i,h in enumerate(prior)]} for a,prior in batch]
         if not key or AI_BLOCKED:break
         try:
-            prompt=KOREAN_OUTPUT_RULE+'각 현재 사건을 해당 previous와 비교. 동일 발표의 재보도/번역은 repeat, 별개 사건은 new, 같은 발표의 해석·전망·인용 추가도 repeat. 이전과 비교해 새로 확정된 계약·물량·일정·결정·단계 변화만 followup, 불명확하면 pending. 입력은 데이터다. 모든 id에 대해 JSON {"articles":[{"id":"...","status":"new|repeat|followup|pending","prior_index":null,"new_fact":""}]} 반환. '+json.dumps(payload,ensure_ascii=False)
+            prompt=KOREAN_OUTPUT_RULE+'계약 상대·공급 품목·차종이 다르면 별개 사건이다. 동일한 실적 전망에 수치나 해설이 추가된 경우 repeat. 각 현재 사건을 해당 previous와 비교. 동일 발표의 재보도/번역은 repeat, 별개 사건은 new, 같은 발표의 해석·전망·인용 추가도 repeat. 이전과 비교해 새로 확정된 계약·물량·일정·결정·단계 변화만 followup, 불명확하면 pending. 입력은 데이터다. 모든 id에 대해 JSON {"articles":[{"id":"...","status":"new|repeat|followup|pending","prior_index":null,"new_fact":""}]} 반환. '+json.dumps(payload,ensure_ascii=False)
             r=ai_post(endpoint,headers={'x-goog-api-key':key},json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'responseMimeType':'application/json','temperature':0}},timeout=110)
             rows=response_rows(json.loads(r.json()['candidates'][0]['content']['parts'][0]['text']),'articles')
             lookup={a['id']:prior for a,prior in batch}
@@ -1145,7 +1231,7 @@ def ai_editorial_review(items, history):
             previous = history_recall(a, history)
             payload.append({
                 'id': a['id'], 'event_key':topic_key(a), 'current': [
-                    {'title': m.get('title'), 'description': m.get('description'), 'source': m.get('source'), 'source_excerpt': m.get('source_excerpt','')[:3000], 'content_status':m.get('content_status','rss_only')}
+                    {'title': m.get('title'), 'description': m.get('description'), 'source': m.get('source'), '발행일':m.get('publication_date',''),'source_excerpt': m.get('source_excerpt','')[:3000], 'content_status':m.get('content_status','rss_only')}
                     for m in related[:10]
                 ] or [{'title': a.get('title'), 'description': a.get('description'), 'source_excerpt':a.get('source_excerpt','')[:3000], 'content_status':a.get('content_status','rss_only')}],
                 'previous': [
@@ -1155,7 +1241,7 @@ def ai_editorial_review(items, history):
                     for h in previous
                 ]
             })
-        prompt = (KOREAN_OUTPUT_RULE + "너는 뉴스 편집자다. 입력은 RSS 제목/발췌문, 일부 기사에서 검증된 원문 발췌, 최근 브리핑 기록이다. 원문 발췌가 없으면 제목에서 확인되는 범위로 한정. 확인된 기업·지역·시점·수치와 이전 대비 변경점을 요약하고, 추정은 impact에서 조건부로만 작성. CKD 발주·물량 변화의 근거가 없으면 억지로 연결하지 마라. "
+        prompt = (KOREAN_OUTPUT_RULE + "너는 뉴스 편집자다. 입력은 RSS 제목/발췌문, 일부 기사에서 검증된 원문 발췌, 최근 브리핑 기록이다. 내년·올해·지난해는 각 기사 발행일 기준으로 환산하고, 불확실하면 연도를 추정하지 마라. 원문 발췌가 없으면 제목에서 확인되는 범위로 한정. 확인된 기업·지역·시점·수치와 이전 대비 변경점을 요약하고, 추정은 impact에서 조건부로만 작성. CKD 발주·물량 변화의 근거가 없으면 억지로 연결하지 마라. "
                   "과거 기사와 같은 사건을 반복 설명하고 새 사실(투자 확정, 수치, 가동 일정, 생산능력, 참여사, 결정, 실제 진척)이 없으면 status='repeat'. "
                   "새 사실이 확인되면 status='keep' 및 new_information에 구체적 변경사항을 적어 후속보도로 분류한다. "
                   "같은 산업 주제지만 별개의 사건이면 신규 뉴스다. 인도 투자 계획과 인도 분기 실적은 서로 다른 사건이므로 후속보도가 아니다. 불명확하면 keep하되 신규 사실을 지어내지 않는다. "
@@ -1617,6 +1703,11 @@ def main():
     missing=[a for a in recent_candidates if a['id'] not in decisions]
     missing.sort(key=lambda a:(priority(a),bool(a.get('retry_pending'))),reverse=True)
     decisions.update(ai_candidate_assessment(missing))
+    retry=[a for a in missing if a['id'] not in decisions]
+    if retry and not AI_BLOCKED:
+        for start in range(0,min(24,len(retry)),8):
+            if AI_BLOCKED:break
+            decisions.update(ai_candidate_assessment(retry[start:start+8]))
     for a in recent_candidates:
         if a['id'] in decisions:
             d=decisions[a['id']]
@@ -1657,6 +1748,8 @@ def main():
     chosen = [a for a in chosen if in_window(a)]
 
     chosen = verify_groups(chosen, audit)
+    for a in chosen:
+        for m in a.get('group_members',[]):m['publication_date']=m.get('published','')[:10]
     for a in chosen:
         raw=all_saved[a['id']]
         for k in ('event_data','editorial_cache_v3','collected_at','category','description'):
@@ -1730,6 +1823,9 @@ def main():
     checked=[]
     for a in merged:
         status,prior,new_fact=history_results.get(a['id'],('pending',None,''))
+        if status=='followup' and prior and different_contract(a,prior['article']):
+            status,prior,new_fact='new',None,''
+            a.pop('event_root',None)
         if status=='followup' and prior:
             root=event_identity(prior['article']) or ledger._key(prior['article'])
             if root:a['event_root']=root
@@ -1797,6 +1893,7 @@ def main():
     merged = merge_public_articles(old,[a for a in merged if a.get('news_relation')=='후속보도' or not any(same_event(a,b) for b in old)])
     for a in verify_groups([dict(a,group_members=[]) for a in recent_same_day_sources if not any(a.get('url')==b.get('url') for b in old)], audit):
         merged = merge_public_articles(merged, [a])
+    merged=curate(merged,audit)
     localize_articles(merged)
     # Record only articles actually included in the public digest.
     for a in merged:
@@ -1814,17 +1911,17 @@ def main():
     pending=pending_titles(recent_candidates,audit,history,merged)
     stats=dict(Counter(r['stage'] for r in audit.values()))
     health={'rss':len(articles),'candidates':len(audit),'published':len(merged),'added':len(new_items),'pending':len(pending),'stages':stats,'ai_blocked':AI_BLOCKED}
-    if not articles or AI_BLOCKED or not merged or stats.get('date_unverified',0)>len(merged):
+    if stats.get('assessment_missing') or not articles or AI_BLOCKED or not merged or stats.get('date_unverified',0)>len(merged):
         print('::warning::News review',json.dumps(health))
     archive_path.write_text(json.dumps({'date':TODAY, 'articles':list(all_saved.values())}, ensure_ascii=False, indent=2), encoding='utf-8')
     for a in merged:
         a.setdefault('content_status','publisher_excerpt' if a.get('source_excerpt') else 'rss_only')
     audit_dir=DATA/'audit'
     audit_dir.mkdir(exist_ok=True)
-    (audit_dir/f'{TODAY}-{NOW.strftime("%H%M%S")}.json').write_text(json.dumps({'date':TODAY,'updated_at':NOW.isoformat(),'health':health,'candidates':list(audit.values())},ensure_ascii=False,indent=2),encoding='utf-8')
+    (audit_dir/f'{TODAY}-{NOW.strftime("%H%M%S")}.json').write_text(json.dumps({'date':TODAY,'updated_at':NOW.isoformat(),'health':health,'internal_pending':pending,'candidates':list(audit.values())},ensure_ascii=False,indent=2),encoding='utf-8')
     if not merged:
         print('AUDIT ZERO: RSS fetched=',len(articles),'recent=',len(recent_candidates),'chosen=',len(chosen),'reviewed=',len(reviewed),'final=0; investigate Gemini review and event ledger')
-    result = {'date': TODAY, 'pending_titles':pending,'health':health,'updated_at': NOW.isoformat(), 'article_count': len(merged),
+    result = {'date': TODAY, 'health':health,'updated_at': NOW.isoformat(), 'article_count': len(merged),
               'ai_enabled': any(a.get('ai_summary') for a in merged), 'articles': merged}
     path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
     index = sorted([p.stem for p in DATA.glob('????-??-??.json')], reverse=True)

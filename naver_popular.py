@@ -96,6 +96,21 @@ def dated(a):
         print('Naver publication check:',type(exc).__name__)
     return None
 
+def compact_general(rows):
+    out=[]
+    for a in rows:
+        def tokens(t):
+            t=t.replace('李','李').replace('고공시위','고공 시위').replace('고공 농성','고공 시위')
+            return set(re.findall(r'[가-힣]{2,}|[0-9]+[.][0-9]+%',t))
+        def duplicate(b):
+            x,y=tokens(a['title']),tokens(b['title'])
+            shared=x&y
+            if any('%' in k for k in shared) and len(shared)>=2:return True
+            if any(k.endswith(('대교','터널','교차로','경찰서')) for k in shared) and len(shared)>=2:return True
+            return len(shared)>=4 and len(shared)/min(len(x),len(y))>=0.65
+        if not any(duplicate(b) for b in out):out.append(a)
+    return out
+
 def main():
     target=ROOT/'data'/'popular';target.mkdir(exist_ok=True)
     path=target/(DATE+'.json')
@@ -116,6 +131,7 @@ def main():
                 if not a or any(a['url']==b.get('url') or article_fingerprint(a)==article_fingerprint(b) or same_event(a,b) for b in seen+articles):continue
                 articles.append(a)
         if not articles:raise ValueError('AI summary unavailable; preserving prior saved data')
+        articles=compact_general(articles)
         localize_articles(articles)
         for a in articles:
             if not a.get('image_url') and a.get('url'):

@@ -213,20 +213,6 @@ function historyRangeLabel(){if(!historyRange)return '지난';return historyRang
 let newsSortPreference='latest';
 function configureSortForSection(){const select=$('sort');const isScrap=selectedSection==='스크랩';select.classList.toggle('scrap-sort-wide',isScrap);if(isScrap){newsSortPreference=select.value;select.replaceChildren();for(const [value,label] of [['latest','등록순 (최신순)'],['published','기사 최신순'],['oldest','등록순 (오래된순)']]){const option=document.createElement('option');option.value=value;option.textContent=label;select.append(option)}select.value='latest';select.setAttribute('aria-label','스크랩 정렬')}else{select.replaceChildren();for(const [value,label] of [['latest','최신순'],['importance','중요도순'],['oldest','오래된순']]){const option=document.createElement('option');option.value=value;option.textContent=label;select.append(option)}select.value=newsSortPreference;select.setAttribute('aria-label','뉴스 정렬')}}
 function updateSectionControls(){const isScrap=selectedSection==='스크랩';$('date').hidden=isScrap;$('historyPanel').hidden=isScrap;if(isScrap){$('historyPanel').open=false;}}
-function pendingPanel(data){
- const rows=data?.pending_titles||[];
- if(!rows.length)return;
- const box=el('details','card');
- box.append(el('summary','', '확인 대기 '+rows.length+'건 · 발행일 또는 내용 검토 중'));
- box.append(el('p','fact','신규 여부가 확정되지 않은 참고 링크입니다. 브리핑 건수에서 제외합니다.'));
- for(const a of rows){
-   if(!/^https?:\/\//i.test(a.url))continue;
-   const line=el('p',''),link=el('a','',a.title);
-   link.href=a.url;link.target='_blank';link.rel='noopener noreferrer';
-   line.append(link);if(a.report_count>1)line.append(el('span','tag','관련 매체 '+a.report_count+'곳'));box.append(line);
- }
- $('cards').append(box);
-}
 function render(){
  if(selectedSection==='스크랩'){renderScraps();return}
  if(selectedSection==='네이버 인기'){renderPopular();return}
@@ -241,7 +227,6 @@ function render(){
  $('headline').textContent=historyResults?historyRangeLabel()+' 업무 뉴스 검색 결과':(current?.date||$('date').value||'오늘')+' 업무 뉴스';
  $('updated').textContent=historyResults?'조회 기간: '+historyRangeLabel()+' · 저장된 기사 검색 결과':current?.updated_at?'최종 수집: '+new Date(current.updated_at).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}):'아직 수집 기록이 없습니다.';
  $('notice').textContent=data?.ai_enabled?'':'AI 요약 미설정: 기사 제목 중심으로 표시됩니다.';
- if(!historyResults&&!q&&!cat&&selectedSection==='산업·업무')pendingPanel(data);
  if(data?.health?.ai_blocked)$('notice').textContent='AI 검토 지연으로 일부 기사가 대기 중입니다.';
  if(!list.length){$('cards').append(el('div','empty',all.length?'검색 조건에 맞는 기사가 없습니다.':'아직 수집된 뉴스가 없습니다.'));return}
  // In all-news mode, retain detailed cards for work and concise rows for general.
