@@ -138,7 +138,7 @@ function articleLink(a){
 function generalRow(a){
  const card=el('article','card general-row'),head=el('div','news-head'),copy=el('div','news-head-text'),meta=el('div','meta');
  meta.append(el('span',a.importance==='높음'?'tag high':'tag',a.importance||'보통'),el('span','tag',a.news_collection_route||'일반 뉴스 수집'),el('span','',a.source||'출처 미상'));
- if(a.published)meta.append(el('span','',String(a.published).slice(0,10)));
+ if(a.summary_basis)meta.append(el('span','tag',a.summary_basis));if(a.published)meta.append(el('span','',String(a.published).slice(0,10)));
  const title=el('h3','',a.title);copy.append(meta,title);const img=thumbnail(a);if(img)head.append(img);head.append(copy);
  // General-news feeds usually have no AI detail; open the source directly.
  const openOriginal=()=>{try{const u=new URL(articleDestination(a));if(['http:','https:'].includes(u.protocol))window.open(u.href,'_blank','noopener,noreferrer')}catch{}};
@@ -148,6 +148,8 @@ function generalRow(a){
  card.append(head,scrapButton(a),articleLink(a));return card;
 }
 function workCategory(a){
+ if(['CKD','물류','자동차','기타'].includes(a.work_category))return a.work_category;
+ if(/양산|신공장|생산기지/.test(a.title||''))return '자동차';
  const c=String(a.category||'').toLowerCase(),t=String(a.title||'').toLowerCase();
  const has=(s,terms)=>terms.some(x=>s.includes(x));
  const ckd=['ckd','포장','대포장','수출포장','부품 공급','부품 수급','부품 납품','부품 발주','부품 수출','부품 생산'];
@@ -203,20 +205,34 @@ function appendComparison(body,a){
 function workCard(a){
  const card=el('article','card work-card'),head=el('div','news-head'),copy=el('div','news-head-text'),meta=el('div','meta');
  meta.append(el('span','tag',workCategory(a)),el('span',a.importance==='높음'?'tag high':'tag',a.importance||'보통'),el('span','',a.source||'출처 미상'),el('span','',a.published?new Date(a.published).toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul'}):''));
- const badge=relatedBadge(a);if(badge)meta.append(badge);const nb=newsRelationBadge(a);if(nb)meta.append(nb);const sb=scrapRelationBadge(a);if(sb)meta.append(sb);copy.append(meta,el('h3','',a.title));const img=thumbnail(a);if(img)head.append(img);head.append(copy);card.append(head,el('p','',a.summary||'요약 없음'));
- const impact=el('p','impact');impact.append(el('strong','','업무 관점  '),document.createTextNode(safe(a.impact||'별도 분석 없음')));card.append(impact);
+ if(a.summary_basis||a.content_status==='rss_only')meta.append(el('span','tag',a.summary_basis||'RSS 기반 · 본문 미확인'));const badge=relatedBadge(a);if(badge)meta.append(badge);const nb=newsRelationBadge(a);if(nb)meta.append(nb);const sb=scrapRelationBadge(a);if(sb)meta.append(sb);copy.append(meta,el('h3','',a.title));const img=thumbnail(a);if(img)head.append(img);head.append(copy);card.append(head,el('p','',a.summary||'요약 없음'));
+ const impact=el('p','impact');impact.append(el('strong','','예상 업무 영향  '),document.createTextNode(safe(a.impact||'별도 분석 없음')));card.append(impact);
  card.addEventListener('click',e=>{if(!e.target.closest('a,button'))showDetail(a)});card.append(scrapButton(a),articleLink(a));return card;
 }
 function historyRangeLabel(){if(!historyRange)return '지난';return historyRange.start===historyRange.end?historyRange.start:historyRange.start+' ~ '+historyRange.end}
 let newsSortPreference='latest';
 function configureSortForSection(){const select=$('sort');const isScrap=selectedSection==='스크랩';select.classList.toggle('scrap-sort-wide',isScrap);if(isScrap){newsSortPreference=select.value;select.replaceChildren();for(const [value,label] of [['latest','등록순 (최신순)'],['published','기사 최신순'],['oldest','등록순 (오래된순)']]){const option=document.createElement('option');option.value=value;option.textContent=label;select.append(option)}select.value='latest';select.setAttribute('aria-label','스크랩 정렬')}else{select.replaceChildren();for(const [value,label] of [['latest','최신순'],['importance','중요도순'],['oldest','오래된순']]){const option=document.createElement('option');option.value=value;option.textContent=label;select.append(option)}select.value=newsSortPreference;select.setAttribute('aria-label','뉴스 정렬')}}
 function updateSectionControls(){const isScrap=selectedSection==='스크랩';$('date').hidden=isScrap;$('historyPanel').hidden=isScrap;if(isScrap){$('historyPanel').open=false;}}
+function pendingPanel(data){
+ const rows=data?.pending_titles||[];
+ if(!rows.length)return;
+ const box=el('details','card');
+ box.append(el('summary','', '확인 대기 '+rows.length+'건 · 발행일 또는 내용 검토 중'));
+ box.append(el('p','fact','신규 여부가 확정되지 않은 참고 링크입니다. 브리핑 건수에서 제외합니다.'));
+ for(const a of rows){
+   if(!/^https?:\/\//i.test(a.url))continue;
+   const line=el('p',''),link=el('a','',a.title);
+   link.href=a.url;link.target='_blank';link.rel='noopener noreferrer';
+   line.append(link);if(a.report_count>1)line.append(el('span','tag','관련 매체 '+a.report_count+'곳'));box.append(line);
+ }
+ $('cards').append(box);
+}
 function render(){
  if(selectedSection==='스크랩'){renderScraps();return}
  if(selectedSection==='네이버 인기'){renderPopular();return}
  const data=historyResults||current,base=(data?.articles||[]).filter(a=>!hideIrrelevantArticle(a)),popular=historyResults?[]:(popularData?.articles||[]);
  const seen=new Set(base.map(a=>(a.url||'').split('?')[0].replace(/\/$/,'').toLowerCase()).filter(Boolean));
- const extras=popular.filter(a=>{const key=(a.url||'').split('?')[0].replace(/\/$/,'').toLowerCase();if(key&&seen.has(key))return false;if(key)seen.add(key);return true}).map(a=>({...a,section:'일반 뉴스'}));
+ const extras=popular.filter(a=>{if(hideIrrelevantArticle(a)||/프로야구|KBL|열애설|팬미팅/.test(a.title))return false;const key=(a.url||'').split('?')[0].replace(/\/$/,'').toLowerCase();if(key&&seen.has(key))return false;if(key)seen.add(key);return true}).map(a=>({...a,section:'일반 뉴스'}));
  const all=selectedSection===''?[...base,...extras]:base,q=$('search').value.trim().toLowerCase(),cat=$('category').value;
  const list=all.filter(a=>(!selectedSection||a.section===selectedSection)&&(!cat||workCategory(a)===cat)&&(!q||[a.title,a.summary,a.impact,a.source].join(' ').toLowerCase().includes(q)));
  const priority={'높음':3,'보통':2,'낮음':1},time=a=>{const n=Date.parse(a.published||'');return Number.isFinite(n)?n:0},mode=$('sort').value;
@@ -225,6 +241,8 @@ function render(){
  $('headline').textContent=historyResults?historyRangeLabel()+' 업무 뉴스 검색 결과':(current?.date||$('date').value||'오늘')+' 업무 뉴스';
  $('updated').textContent=historyResults?'조회 기간: '+historyRangeLabel()+' · 저장된 기사 검색 결과':current?.updated_at?'최종 수집: '+new Date(current.updated_at).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}):'아직 수집 기록이 없습니다.';
  $('notice').textContent=data?.ai_enabled?'':'AI 요약 미설정: 기사 제목 중심으로 표시됩니다.';
+ if(!historyResults&&!q&&!cat&&selectedSection==='산업·업무')pendingPanel(data);
+ if(data?.health?.ai_blocked)$('notice').textContent='AI 검토 지연으로 일부 기사가 대기 중입니다.';
  if(!list.length){$('cards').append(el('div','empty',all.length?'검색 조건에 맞는 기사가 없습니다.':'아직 수집된 뉴스가 없습니다.'));return}
  // In all-news mode, retain detailed cards for work and concise rows for general.
  if(selectedSection==='' && list.every(a=>a.section!=='산업·업무'))$('cards').classList.add('general-list');
@@ -232,9 +250,9 @@ function render(){
 }
 async function loadPopular(){const date=$('date').value;if(!date)return;try{popularData=await json('data/popular/'+encodeURIComponent(date)+'.json')}catch{popularData=null}if(selectedSection==='네이버 인기')renderPopular();else if(selectedSection==='')render()}
 function renderPopular(){
- const base=(historyResults||current)?.articles||[],collected=base.filter(a=>a.section!=='산업·업무'),popular=historyResults?(historyResults.popular_articles||[]):(popularData?.articles||[]);
- const seen=new Set(collected.map(a=>(a.url||'').split('?')[0].replace(/\/$/,'').toLowerCase()).filter(Boolean));
- const extras=popular.filter(a=>{const key=(a.url||'').split('?')[0].replace(/\/$/,'').toLowerCase();if(key&&seen.has(key))return false;if(key)seen.add(key);return true}).map(a=>({...a,news_collection_route:'네이버 인기 뉴스'}));
+ const base=(historyResults||current)?.articles||[],collected=base.filter(a=>a.section!=='산업·업무'&&!hideIrrelevantArticle(a)),popular=historyResults?(historyResults.popular_articles||[]):(popularData?.articles||[]);
+ const seen=new Set(base.map(a=>(a.url||'').split('?')[0].replace(/\/$/,'').toLowerCase()).filter(Boolean));
+ const extras=popular.filter(a=>{if(hideIrrelevantArticle(a)||/프로야구|KBL|열애설|팬미팅/.test(a.title))return false;const key=(a.url||'').split('?')[0].replace(/\/$/,'').toLowerCase();if(key&&seen.has(key))return false;if(key)seen.add(key);return true}).map(a=>({...a,news_collection_route:'네이버 인기 뉴스'}));
  const all=[...collected.map(a=>({...a,news_collection_route:a.news_collection_route||'일반 뉴스 수집'})),...extras],q=$('search').value.trim().toLowerCase(),cat=$('category').value;
  const list=all.filter(a=>(!cat||a.category===cat)&&(!q||[a.title,a.source].join(' ').toLowerCase().includes(q)));
  const priority={'높음':3,'보통':2,'낮음':1},time=a=>{const n=Date.parse(a.published||'');return Number.isFinite(n)?n:0},mode=$('sort').value;list.sort((a,b)=>mode==='importance'?(priority[b.importance]||0)-(priority[a.importance]||0)||time(b)-time(a):mode==='oldest'?time(a)-time(b):time(b)-time(a));
@@ -243,7 +261,7 @@ function renderPopular(){
  if(!list.length){$('cards').append(el('div','empty',all.length?'조건에 맞는 기사가 없습니다.':'해당 날짜의 일반 뉴스가 아직 없습니다.'));return}
  for(const a of list)$('cards').append(generalRow(a));
 }
-function showDetail(a){let body=$('detailBody');body.replaceChildren();let meta=el('div','meta');meta.append(el('span','tag',a.section||'산업·업무'),el('span','tag',a.category),el('span','',a.source||''));const badge=relatedBadge(a);if(badge)meta.append(badge);const nb=newsRelationBadge(a);if(nb)meta.append(nb);const sb=scrapRelationBadge(a);if(sb)meta.append(sb);body.append(meta,el('h2','',a.title));appendFollowupContext(body,a);appendScrapRelation(body,a);let d=a.detail||{};for(const [head,val] of [['핵심 요약',a.summary],['배경 및 주요 내용',d.background||a.summary],['주요 포인트',(d.key_points||[]).map((x,i)=>(i+1)+'. '+x).join('\n')],...(a.section==='산업·업무'?[['업무 관점',a.impact]]:[]),['향후 확인할 사항',d.what_to_watch||'관련 공식 발표 및 후속 보도 확인'],['정보 확인 범위',d.fact_check||'제공된 기사 정보에 근거한 요약입니다.']]){if(!val)continue;body.append(el('h3','',head),el('p',head==='정보 확인 범위'?'fact':'',val))}let link=el('a','',articleDestination(a)?(isSearchFallback(a)?'기사 보기 (Google News 경유) ↗':'기사 원문 보기 ↗'):'기사 링크 없음');try{let u=new URL(articleDestination(a));if(['http:','https:'].includes(u.protocol)){link.href=u.href;link.target='_blank';link.rel='noopener noreferrer'}}catch{}appendComparison(body,a);body.append(link);appendRelatedSources(body,a);body.append(el('div','', '스크랩: '));body.append(scrapButton(a));$('detailOverlay').hidden=false;document.body.style.overflow='hidden'}
+function showDetail(a){let body=$('detailBody');body.replaceChildren();let meta=el('div','meta');meta.append(el('span','tag',a.section||'산업·업무'),el('span','tag',a.section==='산업·업무'?workCategory(a):a.category),el('span','',a.source||''));if(a.summary_basis||a.content_status==='rss_only')meta.append(el('span','tag',a.summary_basis||'RSS 기반 · 본문 미확인'));const badge=relatedBadge(a);if(badge)meta.append(badge);const nb=newsRelationBadge(a);if(nb)meta.append(nb);const sb=scrapRelationBadge(a);if(sb)meta.append(sb);body.append(meta,el('h2','',a.title));appendFollowupContext(body,a);appendScrapRelation(body,a);let d=a.detail||{};for(const [head,val] of [['핵심 요약',a.summary],['배경 및 주요 내용',d.background||a.summary],['주요 포인트',(d.key_points||[]).map((x,i)=>(i+1)+'. '+x).join('\n')],...(a.section==='산업·업무'?[['예상 업무 영향',a.impact]]:[]),['향후 확인할 사항',d.what_to_watch||'관련 공식 발표 및 후속 보도 확인'],['정보 확인 범위',d.fact_check||'제공된 기사 정보에 근거한 요약입니다.']]){if(!val)continue;body.append(el('h3','',head),el('p',head==='정보 확인 범위'?'fact':'',val))}let link=el('a','',articleDestination(a)?(isSearchFallback(a)?'기사 보기 (Google News 경유) ↗':'기사 원문 보기 ↗'):'기사 링크 없음');try{let u=new URL(articleDestination(a));if(['http:','https:'].includes(u.protocol)){link.href=u.href;link.target='_blank';link.rel='noopener noreferrer'}}catch{}appendComparison(body,a);body.append(link);appendRelatedSources(body,a);body.append(el('div','', '스크랩: '));body.append(scrapButton(a));$('detailOverlay').hidden=false;document.body.style.overflow='hidden'}
 function closeDetail(){$('detailOverlay').hidden=true;document.body.style.overflow=''}
 $('closeDetail').addEventListener('click',closeDetail);$('detailOverlay').addEventListener('click',e=>{if(e.target===$('detailOverlay'))closeDetail()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDetail()});document.querySelectorAll('[data-section]').forEach(b=>b.addEventListener('click',()=>{const wasScrap=selectedSection==='스크랩';if(!wasScrap)newsSortPreference=$('sort').value;selectedSection=b.dataset.section;if(wasScrap||selectedSection==='스크랩')configureSortForSection();document.querySelectorAll('[data-section]').forEach(x=>x.classList.toggle('active',x===b));$('category').value='';$('category').hidden=selectedSection==='네이버 인기'||selectedSection==='스크랩';updateSectionControls();if(selectedSection==='네이버 인기')loadPopular();else render()}));
 async function loadDate(date){historyRun++;historyResults=null;historyRange=null;$('historyStatus').textContent='';try{current=await json('data/'+encodeURIComponent(date)+'.json');await loadPopular();render()}catch(e){current=null;render();$('notice').textContent='해당 날짜 데이터를 불러오지 못했습니다.'}}

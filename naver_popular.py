@@ -9,6 +9,9 @@ from zoneinfo import ZoneInfo
 from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
+from collect import publication_time, article_fingerprint
+from event_store import same_event
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT=Path(__file__).resolve().parent
 KST=ZoneInfo('Asia/Seoul')
@@ -28,11 +31,12 @@ def collect():
             href=urljoin(URL,link.get('href',''))
             if not re.search(r'/(article|mnews/article)/\d+/\d+',href): continue
             title=clean(link.get_text(' ',strip=True))
-            if len(title)<12:continue
+            if len(title)<12 or re.search(r'프로농구|농구단|KBL|프로야구|연예계|열애설|팬미팅|화보|시승기|충격 반전|포토뉴스',title,re.I):continue
+            if urlparse(href).hostname not in ('n.news.naver.com','news.naver.com'):continue
             canonical=urlparse(href)._replace(query='',fragment='').geturl()
             if canonical in seen:continue
             seen.add(canonical)
-            found.append({'id':hashlib.sha1(canonical.encode()).hexdigest()[:14], 'title':title,'url':canonical,'source':publisher,'published':DATE,'summary':'','category':'일반','ranking_source':'네이버 언론사별 많이 본 뉴스'})
+            found.append({'id':hashlib.sha1(canonical.encode()).hexdigest()[:14], 'title':title,'url':canonical,'source':publisher,'collected_at':NOW.isoformat(),'summary':'','category':'일반','ranking_source':'네이버 언론사별 많이 본 뉴스'})
     return found
 
 def select_and_summarize(candidates):
@@ -40,7 +44,7 @@ def select_and_summarize(candidates):
     if not key:return []  # Do not publish unverified AI summaries
     endpoint='https://generativelanguage.googleapis.com/v1beta/models/'+os.getenv('GEMINI_MODEL','gemini-3.1-flash-lite')+':generateContent'
     prompt=('너는 한국 뉴스 편집자다. 제공한 네이버 언론사별 인기 기사 제목만을 근거로 주요 사회 이슈를 골라라. '
-        '전체 통합 랭킹이 아님. 정치 경제 사회 국제 문화 생활의 다양성을 고려해 최대 15건 선정. '
+        '스포츠·연예·가십·단순 범죄·광고·선정적 기사 제외. 정책 변화, 경제 지표, 국제 사건, 안전·재난 등 공공성이 있는 소식만 선정. 건수를 채우지 마라. 정치 경제 사회 국제 문화 생활의 다양성을 고려해 최대 10건 선정. '
         '동일 사건·재탕 보도 중복 제외. 기사 본문이 없으므로 제목에서 확인되는 사실만 한 문장으로 요약하고 '
         '제목만으로 판단할 수 없는 세부 내용은 지어내지 말 것. 선정된 기사 id, category(정치/경제/사회/국제/생활·문화/기타), '
         'summary를 배열 articles로 반환. JSON만 출력. 입력: '+json.dumps(candidates[:130],ensure_ascii=False))
@@ -51,7 +55,7 @@ def select_and_summarize(candidates):
     out=[];used=set()
     for item in data.get('articles',[]):
         a=lookup.get(item.get('id'))
-        if not a or a['id'] in used or len(out)>=15:continue
+        if not a or a['id'] in used or len(out)>=10:continue
         summary=clean(item.get('summary',''))
         if not summary:continue
         used.add(a['id']);out.append({**a,'category':item.get('category','기타'),'summary':summary,'summary_basis':'제목 기반 AI 요약 · 본문 미검증'})
@@ -81,13 +85,36 @@ def extract_article_image(url):
     except Exception:pass
     return ''
 
+def dated(a):
+    try:
+        r=requests.get(a['url'],headers=HEADERS,timeout=7)
+        r.raise_for_status()
+        dt=publication_time(BeautifulSoup(r.content[:600000],'html.parser'))
+        if dt and NOW-datetime.timedelta(hours=48)<=dt<=NOW:
+            return dict(a,published=dt.isoformat(),date_status='date_verified')
+    except Exception as exc:
+        print('Naver publication check:',type(exc).__name__)
+    return None
+
 def main():
     target=ROOT/'data'/'popular';target.mkdir(exist_ok=True)
     path=target/(DATE+'.json')
     try:
         candidates=collect()
         if not candidates:raise ValueError('Ranking article links not found; page layout or access may have changed')
-        articles=select_and_summarize(candidates)
+        base=ROOT/'data'/(DATE+'.json')
+        seen=json.loads(base.read_text(encoding='utf-8'))['articles'] if base.exists() else []
+        for offset in (1,2):
+            prev=target/((NOW-datetime.timedelta(days=offset)).date().isoformat()+'.json')
+            if prev.exists():seen+=json.loads(prev.read_text(encoding='utf-8')).get('articles',[])
+        articles=json.loads(path.read_text(encoding='utf-8')).get('articles',[]) if path.exists() else []
+        articles=[a for a in articles if a.get('date_status')=='date_verified']
+        selected=select_and_summarize(candidates)
+        if not selected:return
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for a in pool.map(dated,selected):
+                if not a or any(a['url']==b.get('url') or article_fingerprint(a)==article_fingerprint(b) or same_event(a,b) for b in seen+articles):continue
+                articles.append(a)
         if not articles:raise ValueError('AI summary unavailable; preserving prior saved data')
         for a in articles:
             if not a.get('image_url') and a.get('url'):

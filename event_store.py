@@ -5,6 +5,22 @@ ACTORS={'kia':r'기아|\bkia\b','hyundai':r'현대차|현대자동차|hyundai mo
 PLACES={'india':r'인도|india|印','mexico':r'멕시코|mexico','alabama':r'앨라배마|alabama','georgia':r'조지아|georgia','chennai':r'첸나이|chennai','pune':r'푸네|pune','savannah':r'사바나|서배너|savannah','longbeach':r'롱비치|long beach','brazil':r'브라질|brazil','china':r'중국|china'}
 TYPES={'plant_investment':r'제\s*2\s*공장|두\s*번째\s*공장|공장.*(?:투자|증설|신설)|(?:투자|증설).*공장|plant.*(?:invest|expand|second)|(?:invest|second).*plant|생산능력.*(?:확대|프로젝트)|생산기지.*(?:확대|증설)|생산\s*63만|생산\s*60만', 'earnings':r'영업이익|영업익|실적\s*발표|분기\s*실적|earnings','strike':r'파업|strike|walkout','recall':r'리콜|recall','shutdown':r'공장.*(?:폐쇄|가동중단)|(?:폐쇄|가동중단).*공장|plant shutdown'}
 def event_identity(a):
+ """Use stable event anchors. Dates of reporting are not event dates."""
+ if a.get('event_root'):
+  return a['event_root']
+ t=re.sub(r'[\s,]+','',str(a.get('title') or '').lower())
+ # Historical records may predate structured assessment.
+ bank=re.search(r'(하나은행|우리은행|국민은행|신한은행|기업은행|산업은행)',t)
+ amount=re.search(r'([0-9]+(?:[.]\d+)?(?:조|억))',t)
+ if bank and amount and re.search('해외|동반진출',t) and re.search('부품|협력|자동차|현대차|공급망',t) and re.search('지원|대출|금융',t):
+  return ':'.join(('finance',bank[1],'auto','overseas',amount[1],str(a.get('published',''))[:4]))
+ e=a.get('event_data') or {}
+ parts=[re.sub(r'[^가-힣a-z0-9一-龥]','',str(e.get(k) or '').lower()) for k in ('actor','place','subject','action','period')]
+ if all(parts[i] and parts[i] not in ('미상','없음','unknown','기타','null') for i in (0,2,3)) and len(parts[2])>=3:
+  return 'event-v13:'+':'.join(parts)
+ return legacy_identity(a)
+
+def legacy_identity(a):
  t=str(a.get('title') or '').lower()
  actors=[k for k,v in ACTORS.items() if re.search(v,t,re.I)]
  places=[k for k,v in PLACES.items() if re.search(v,t,re.I)]
@@ -59,7 +75,12 @@ class EventStore:
   if not key:return None
   if key not in self.events:
    self.events[key]={'id':hashlib.sha256(key.encode()).hexdigest()[:16],'title':a.get('title',''),'summary':a.get('summary',''),'url':a.get('url',''),'first_seen':day,'last_seen':day,'sources':[],'facts':[]}
-  e=self.events[key];e['last_seen']=max(e['last_seen'],day)
+  e=self.events[key]
+  if a.get('event_data'):
+   snapshots=e.setdefault('developments',[])
+   change={'day':day,'fields':a['event_data'],'change':a.get('new_information',''),'url':a.get('url','')}
+   if change not in snapshots:snapshots.append(change)
+  e['last_seen']=max(e['last_seen'],day)
   url=a.get('url','')
   if url and url not in e['sources']:e['sources'].append(url)
   e['facts']=sorted(set(e.get('facts',[]))|_facts(a))
@@ -70,7 +91,7 @@ class EventStore:
   if _facts(a)-set(e.get('facts',[])):return 'followup',e
   return 'repeat',e
  def record(self,a,day):return self._insert(a,day)
- def save(self):self.path.write_text(json.dumps({'version':12,'events':self.events},ensure_ascii=False,indent=2),encoding='utf-8')
+ def save(self):self.path.write_text(json.dumps({'version':13,'events':self.events},ensure_ascii=False,indent=2),encoding='utf-8')
 
 def reconcile_public_history(data):
  """Move exact structured-event repeats into the first story's related links.
