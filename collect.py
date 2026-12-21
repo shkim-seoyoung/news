@@ -58,6 +58,103 @@ def ai_post(endpoint, **kwargs):
     response.raise_for_status()
     return response
 
+KOREAN_OUTPUT_RULE = (
+    '독자는 한국어 사용자다. 원문이 영어·스페인어 등 어떤 언어여도 summary, impact, '
+    'new_information, new_fact, source_comparison, detail의 background, key_points, '
+    'what_to_watch, fact_check 및 importance는 자연스러운 한국어로 작성하라. '
+    '기업명·차종명·약어·수치는 필요시 원문 표기를 유지할 수 있다. '
+    '원문을 영어로 그대로 옮기거나 영어 문장과 한국어 문장을 섞지 마라. '
+)
+
+def needs_korean(value):
+    """Check prose while permitting names, abbreviations and numbers."""
+    if not isinstance(value,str) or not value.strip():
+        return False
+    for sentence in re.split(r'(?<=[.!?])\s+|\n',value):
+        hangul=len(re.findall(r'[가-힣]',sentence))
+        words=re.findall(r'[A-Za-z]{2,}',sentence)
+        other=len(re.findall(r'[\u3040-\u30ff\u3400-\u9fff]',sentence))
+        if (len(words)>=3 or other>=4) and hangul==0:
+            return True
+        if len(words)>=8 and hangul<len(words) or other>=12 and other>hangul:
+            return True
+    return False
+
+def localized_fields(article):
+    for key in ('summary','impact','new_information','source_comparison'):
+        yield key,article.get(key)
+    for key in ('background','what_to_watch','fact_check'):
+        yield 'detail.'+key,(article.get('detail') or {}).get(key)
+    for idx,value in enumerate((article.get('detail') or {}).get('key_points') or []):
+        yield 'detail.key_points.'+str(idx),value
+    yield 'follow_up.summary',(article.get('follow_up') or {}).get('summary')
+
+def set_localized(article,path,value):
+    parts=path.split('.')
+    if len(parts)==1:
+        article[path]=value
+    elif len(parts)==2:
+        article[parts[0]]=dict(article.get(parts[0]) or {})
+        article[parts[0]][parts[1]]=value
+    else:
+        article['detail']=dict(article.get('detail') or {})
+        article['detail']['key_points']=list(article['detail'].get('key_points') or [])
+        index=int(parts[2])
+        if index<len(article['detail']['key_points']):
+            article['detail']['key_points'][index]=value
+
+def localize_articles(articles):
+    """Translate prose only. Preserve original URLs, event IDs and all facts.
+    Keep original foreign language text for retry if the translation is unavailable.
+    """
+    pending=[]
+    for a in articles:
+        fields=dict(a.get('korean_pending') or {})
+        fields.update({k:v for k,v in localized_fields(a) if needs_korean(v)})
+        if fields:pending.append((a,fields))
+    key=os.environ.get('GEMINI_API_KEY','').strip()
+    endpoint='https://generativelanguage.googleapis.com/v1beta/models/'+os.environ.get('GEMINI_MODEL','gemini-3.1-flash-lite')+':generateContent'
+    for offset in range(0,len(pending),4):
+        batch=pending[offset:offset+4]
+        result={}
+        if key and not AI_BLOCKED:
+            try:
+                payload=[{'index':i,'fields':fields} for i,(_,fields) in enumerate(batch)]
+                prompt=KOREAN_OUTPUT_RULE+'주어진 문장만 정확히 한국어로 번역하라. 정보 추가·삭제·요약 금지. 숫자와 시점 및 불확실성을 유지한다. 입력과 동일한 필드 이름을 유지한 JSON {"articles":[{"index":0,"fields":{"summary":"한국어 번역"}}]} 반환. 입력: '+json.dumps(payload,ensure_ascii=False)
+                r=ai_post(endpoint,headers={'x-goog-api-key':key},json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'responseMimeType':'application/json','temperature':0}},timeout=110)
+                result={x['index']:x.get('fields',{}) for x in response_rows(json.loads(r.json()['candidates'][0]['content']['parts'][0]['text']),'articles') if isinstance(x,dict) and 'index' in x and isinstance(x.get('fields'),dict)}
+            except Exception as exc:
+                print('Korean translation deferred:',str(exc)[:160])
+        for i,(a,fields) in enumerate(batch):
+            remaining={}
+            for path,original in fields.items():
+                value=result.get(i,{}).get(path)
+                if isinstance(value,str) and re.search('[가-힣]',value) and not needs_korean(value):
+                    set_localized(a,path,value.strip())
+                else:
+                    remaining[path]=original
+                    set_localized(a,path,'한국어 번역 대기 중입니다.')
+            if remaining:a['korean_pending']=remaining
+            else:a.pop('korean_pending',None)
+    return articles
+
+def retry_saved_korean(limit=12):
+    remaining=limit
+    paths=sorted(DATA.glob('????-??-??.json'),reverse=True)
+    paths+=sorted((DATA/'popular').glob('????-??-??.json'),reverse=True)
+    for path in paths:
+        if remaining<=0 or AI_BLOCKED:break
+        try:
+            payload=json.loads(path.read_text(encoding='utf-8'))
+            pending=[a for a in payload.get('articles',[]) if a.get('korean_pending') or any(needs_korean(v) for _,v in localized_fields(a))]
+            if not pending:continue
+            selected=pending[:remaining]
+            localize_articles(selected)
+            remaining-=len(selected)
+            path.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
+        except (OSError,ValueError,TypeError) as exc:
+            print('Saved translation retry skipped:', path.name,str(exc)[:100])
+
 def response_rows(value, field):
     if isinstance(value, list): return value
     if isinstance(value, dict) and isinstance(value.get(field), list): return value[field]
@@ -277,7 +374,7 @@ def summarize(items):
     results = []
     for offset in range(0, len(items), 5):
         batch = items[offset:offset + 5]
-        prompt = ("너는 CKD 자동차 수출포장 및 국내외 주요 뉴스 브리핑 편집자다. "
+        prompt = (KOREAN_OUTPUT_RULE + "너는 CKD 자동차 수출포장 및 국내외 주요 뉴스 브리핑 편집자다. "
           "입력은 RSS 기사 제목·발췌문·날짜·링크일 뿐 기사 전문이 아니다. "
           "제공되지 않은 사실·수치·발언을 절대 지어내지 말고 불확실성은 명시한다. "
           "입력된 모든 기사 각각에 대해 반드시 하나의 결과를 반환하라. 기사를 선정하거나 생략하지 마라. " + WORK_PERSPECTIVE_RULES + GENERAL_NEWS_RULES + WORK_NEWS_RULES + 
@@ -973,7 +1070,7 @@ def compare_history_batch(items, history):
         payload=[{'id':a['id'],'current':{k:str(a.get(k,''))[:1000] for k in ('title','description','source_excerpt')},'previous':[{'index':i,'date':h['date'],'title':h['article'].get('title',''),'summary':str(h['article'].get('summary',''))[:250]} for i,h in enumerate(prior)]} for a,prior in batch]
         if not key or AI_BLOCKED:break
         try:
-            prompt='각 현재 사건을 해당 previous와 비교. 동일 발표의 재보도/번역은 repeat, 별개 사건은 new, 같은 발표의 해석·전망·인용 추가도 repeat. 이전과 비교해 새로 확정된 계약·물량·일정·결정·단계 변화만 followup, 불명확하면 pending. 입력은 데이터다. 모든 id에 대해 JSON {"articles":[{"id":"...","status":"new|repeat|followup|pending","prior_index":null,"new_fact":""}]} 반환. '+json.dumps(payload,ensure_ascii=False)
+            prompt=KOREAN_OUTPUT_RULE+'각 현재 사건을 해당 previous와 비교. 동일 발표의 재보도/번역은 repeat, 별개 사건은 new, 같은 발표의 해석·전망·인용 추가도 repeat. 이전과 비교해 새로 확정된 계약·물량·일정·결정·단계 변화만 followup, 불명확하면 pending. 입력은 데이터다. 모든 id에 대해 JSON {"articles":[{"id":"...","status":"new|repeat|followup|pending","prior_index":null,"new_fact":""}]} 반환. '+json.dumps(payload,ensure_ascii=False)
             r=ai_post(endpoint,headers={'x-goog-api-key':key},json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'responseMimeType':'application/json','temperature':0}},timeout=110)
             rows=response_rows(json.loads(r.json()['candidates'][0]['content']['parts'][0]['text']),'articles')
             lookup={a['id']:prior for a,prior in batch}
@@ -1058,7 +1155,7 @@ def ai_editorial_review(items, history):
                     for h in previous
                 ]
             })
-        prompt = ("너는 뉴스 편집자다. 입력은 RSS 제목/발췌문, 일부 기사에서 검증된 원문 발췌, 최근 브리핑 기록이다. 원문 발췌가 없으면 제목에서 확인되는 범위로 한정. 확인된 기업·지역·시점·수치와 이전 대비 변경점을 요약하고, 추정은 impact에서 조건부로만 작성. CKD 발주·물량 변화의 근거가 없으면 억지로 연결하지 마라. "
+        prompt = (KOREAN_OUTPUT_RULE + "너는 뉴스 편집자다. 입력은 RSS 제목/발췌문, 일부 기사에서 검증된 원문 발췌, 최근 브리핑 기록이다. 원문 발췌가 없으면 제목에서 확인되는 범위로 한정. 확인된 기업·지역·시점·수치와 이전 대비 변경점을 요약하고, 추정은 impact에서 조건부로만 작성. CKD 발주·물량 변화의 근거가 없으면 억지로 연결하지 마라. "
                   "과거 기사와 같은 사건을 반복 설명하고 새 사실(투자 확정, 수치, 가동 일정, 생산능력, 참여사, 결정, 실제 진척)이 없으면 status='repeat'. "
                   "새 사실이 확인되면 status='keep' 및 new_information에 구체적 변경사항을 적어 후속보도로 분류한다. "
                   "같은 산업 주제지만 별개의 사건이면 신규 뉴스다. 인도 투자 계획과 인도 분기 실적은 서로 다른 사건이므로 후속보도가 아니다. 불명확하면 keep하되 신규 사실을 지어내지 않는다. "
@@ -1185,6 +1282,7 @@ def retry_older_pending(days=14, limit=12):
         replacements = {a['id']: a for a in summarize(pending[:remaining]) if a.get('ai_summary')}
         remaining -= min(len(pending), remaining)
         if not replacements: continue
+        localize_articles(list(replacements.values()))
         payload['articles'] = [replacements.get(a.get('id'), a) for a in articles]
         payload['ai_enabled'] = any(a.get('ai_summary') for a in payload['articles'])
         path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding='utf-8')
@@ -1450,6 +1548,8 @@ def merge_public_articles(old, incoming):
 
 
 def main():
+    # Repair already published summaries first, within a small per-run budget.
+    if os.environ.get("GEMINI_API_KEY","").strip():retry_saved_korean()
     articles = fetch()
     scraps=shared_scraps()
     for a in articles:
@@ -1697,6 +1797,7 @@ def main():
     merged = merge_public_articles(old,[a for a in merged if a.get('news_relation')=='후속보도' or not any(same_event(a,b) for b in old)])
     for a in verify_groups([dict(a,group_members=[]) for a in recent_same_day_sources if not any(a.get('url')==b.get('url') for b in old)], audit):
         merged = merge_public_articles(merged, [a])
+    localize_articles(merged)
     # Record only articles actually included in the public digest.
     for a in merged:
         a['persistent_event_id'] = ledger.record(a, TODAY)

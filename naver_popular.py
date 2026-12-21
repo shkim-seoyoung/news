@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
-from collect import publication_time, article_fingerprint
+from collect import publication_time, article_fingerprint, KOREAN_OUTPUT_RULE, localize_articles
 from event_store import same_event
 from concurrent.futures import ThreadPoolExecutor
 
@@ -43,7 +43,7 @@ def select_and_summarize(candidates):
     key=os.getenv('GEMINI_API_KEY','').strip()
     if not key:return []  # Do not publish unverified AI summaries
     endpoint='https://generativelanguage.googleapis.com/v1beta/models/'+os.getenv('GEMINI_MODEL','gemini-3.1-flash-lite')+':generateContent'
-    prompt=('너는 한국 뉴스 편집자다. 제공한 네이버 언론사별 인기 기사 제목만을 근거로 주요 사회 이슈를 골라라. '
+    prompt=(KOREAN_OUTPUT_RULE+'너는 한국 뉴스 편집자다. 제공한 네이버 언론사별 인기 기사 제목만을 근거로 주요 사회 이슈를 골라라. '
         '스포츠·연예·가십·단순 범죄·광고·선정적 기사 제외. 정책 변화, 경제 지표, 국제 사건, 안전·재난 등 공공성이 있는 소식만 선정. 건수를 채우지 마라. 정치 경제 사회 국제 문화 생활의 다양성을 고려해 최대 10건 선정. '
         '동일 사건·재탕 보도 중복 제외. 기사 본문이 없으므로 제목에서 확인되는 사실만 한 문장으로 요약하고 '
         '제목만으로 판단할 수 없는 세부 내용은 지어내지 말 것. 선정된 기사 id, category(정치/경제/사회/국제/생활·문화/기타), '
@@ -116,6 +116,7 @@ def main():
                 if not a or any(a['url']==b.get('url') or article_fingerprint(a)==article_fingerprint(b) or same_event(a,b) for b in seen+articles):continue
                 articles.append(a)
         if not articles:raise ValueError('AI summary unavailable; preserving prior saved data')
+        localize_articles(articles)
         for a in articles:
             if not a.get('image_url') and a.get('url'):
                 a['image_url']=extract_article_image(a['url'])
