@@ -3889,11 +3889,28 @@
       "summary": "케이엔알시스템이 현대모비스 인도법인에 94만 달러 규모의 조향 시험장비를 공급하는 계약을 체결했습니다. 이번 수주는 현대모비스의 인도 현지 생산 거점 강화에 따른 시험 설비 수요를 반영한 것으로 보입니다.",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbVMxQ3RvNk95Q2RuSlJjN2JMdlJ5a1lZXzNPcWpmdWZDRjNZZUxoTjZ5UElnaUZaWWlPVTZMSFBEOUxQc3l5RlA1aTdISDdBRkhxWmV2ekcwYS1KR2g1UkM3dWVHOUlFYmJJTWk4RXPSAXRBVV95cUxNS0VnSGhVVHdNa3R4ZlJ6UFBXcXpWWGd3bGZIb2hJLWZZdHVfelF5MFltNUl1NXpTc3d1TkVNQURHMTllNllUN0ozdXZBb0NYa1hmaEZZQWlIM3dYZ0s2SmM4YzZDOWc4dTVhNTJvWEUxa3R2Tw?oc=5",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "sources": [
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbVMxQ3RvNk95Q2RuSlJjN2JMdlJ5a1lZXzNPcWpmdWZDRjNZZUxoTjZ5UElnaUZaWWlPVTZMSFBEOUxQc3l5RlA1aTdISDdBRkhxWmV2ekcwYS1KR2g1UkM3dWVHOUlFYmJJTWk4RXPSAXRBVV95cUxNS0VnSGhVVHdNa3R4ZlJ6UFBXcXpWWGd3bGZIb2hJLWZZdHVfelF5MFltNUl1NXpTc3d1TkVNQURHMTllNllUN0ozdXZBb0NYa1hmaEZZQWlIM3dYZ0s2SmM4YzZDOWc4dTVhNTJvWEUxa3R2Tw?oc=5"
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbVMxQ3RvNk95Q2RuSlJjN2JMdlJ5a1lZXzNPcWpmdWZDRjNZZUxoTjZ5UElnaUZaWWlPVTZMSFBEOUxQc3l5RlA1aTdISDdBRkhxWmV2ekcwYS1KR2g1UkM3dWVHOUlFYmJJTWk4RXPSAXRBVV95cUxNS0VnSGhVVHdNa3R4ZlJ6UFBXcXpWWGd3bGZIb2hJLWZZdHVfelF5MFltNUl1NXpTc3d1TkVNQURHMTllNllUN0ozdXZBb0NYa1hmaEZZQWlIM3dYZ0s2SmM4YzZDOWc4dTVhNTJvWEUxa3R2Tw?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEeEhNb0k4Qm9nY3pQVkFpZmR0S0szQllCQTR6REdEbmcwdVVWdllIbTNCbURPNWkxV2JMdW5NdGVrSlFjYS1ZR2R3UHhyajJKcEFkSVZwYU1ZWmwtbmxSclEyLVlDSmRKY053aktiYVNwUFRoSEZPTGd1TWg?oc=5"
       ],
-      "facts": []
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "케이엔알시스템",
+            "place": "미국",
+            "subject": "로봇용 액추에이터 시험기",
+            "action": "공급",
+            "period": "",
+            "event_date": "2026-12-21",
+            "figures": "8대"
+          },
+          "change": "케이엔알시스템이 아마존로보틱스의 로봇용 액추에이터 성능검증 시험기 8대 공급 계약을 체결했으며, 2027년 3월까지 납품 및 설치를 완료할 예정임.",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEeEhNb0k4Qm9nY3pQVkFpZmR0S0szQllCQTR6REdEbmcwdVVWdllIbTNCbURPNWkxV2JMdW5NdGVrSlFjYS1ZR2R3UHhyajJKcEFkSVZwYU1ZWmwtbmxSclEyLVlDSmRKY053aktiYVNwUFRoSEZPTGd1TWg?oc=5"
+        }
+      ]
     },
     "headline:7383fe3f40d437d9901b": {
       "id": "c88e17799917e9a7",
@@ -4991,6 +5008,34 @@
         }
       ]
     },
+    "event-v13:보스턴다이나믹스::자동차부품물류:실증:": {
+      "id": "ee7b96f70071307c",
+      "title": "[현대차기아] 기아 셀토스 '2027 인도 올해의 차' 선정…제네시스 G80 하이브리드 출시…보스턴다이나믹스 아틀라스, 자동차 부품 물류 과정 실증…현대차 아이오닉 3, 유로 NCAP 최고 등급 - 웹이코노미",
+      "summary": "기아 셀토스가 '2027 인도 올해의 차'에 선정되었으며, 제네시스는 G80 하이브리드 모델을 출시했습니다. 보스턴다이나믹스는 휴머노이드 로봇 '아틀라스'를 활용한 자동차 부품 물류 실증 영상을 공개했고, 현대차 아이오닉 3는 유로 NCAP 최고 등급을 획득했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUkRVR0tMTFc0ZlRYeHhvY1R4bms3UjRNQ21ZcmdqWmh3VE5xazEtTHVodllPSE00QmI0Z2ZOa3BmNmpJa0NCdXNZTmluU0RENXNfSi1HLVRSamdRNmJIdGI2M3FzVlVPWUxBQWxOcW1nZw?oc=5",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUkRVR0tMTFc0ZlRYeHhvY1R4bms3UjRNQ21ZcmdqWmh3VE5xazEtTHVodllPSE00QmI0Z2ZOa3BmNmpJa0NCdXNZTmluU0RENXNfSi1HLVRSamdRNmJIdGI2M3FzVlVPWUxBQWxOcW1nZw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "보스턴다이나믹스",
+            "place": "",
+            "subject": "자동차 부품 물류",
+            "action": "실증",
+            "period": "",
+            "event_date": "2026-12-20",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUkRVR0tMTFc0ZlRYeHhvY1R4bms3UjRNQ21ZcmdqWmh3VE5xazEtTHVodllPSE00QmI0Z2ZOa3BmNmpJa0NCdXNZTmluU0RENXNfSi1HLVRSamdRNmJIdGI2M3FzVlVPWUxBQWxOcW1nZw?oc=5"
+        }
+      ]
+    },
     "headline:c6c108edbcaf5682f497": {
       "id": "22bffbb014a5dc3a",
       "title": "우즈오토, GM 장비·부품 연 10억달러 구매 계획 - 모터매거진",
@@ -5005,14 +5050,14 @@
     },
     "headline:ad109cd958ecfdc2e0c6": {
       "id": "c16716820e3d6d13",
-      "title": "스포티지 미국 누적 18만대 돌파…기아 첫 20만대 도전 - 재경일보",
-      "summary": "기아 스포티지가 미국 시장에서 누적 판매 18만 대를 돌파하며, 연간 판매 20만 대 달성을 눈앞에 두고 있습니다. 이는 기아 브랜드 역사상 단일 모델로서 첫 기록이 될 전망입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iNVp0REN3MTlyVHRFdEJZUU41ajdBc25rR0t4QUpZQi1mZGktV2lNZjNVZ3BwdUNNUC05NmpnNUFSQ2hOOVgwWkpVTQ?oc=5",
+      "title": "美서 첫 ‘연 20만대’ 모델 탄생 눈앞…기아, 스포티지로 새 역사 - www.dt.co.kr",
+      "summary": "기아 스포티지가 미국 시장에서 연간 20만 대 판매를 눈앞에 두고 있으며, 텔루라이드·카니발·셀토스 등 RV 모델들이 역대 최대 판매 실적을 경신하고 있습니다. 하이브리드 모델의 판매 비중 확대와 미국 현지 생산 전략이 성장을 견인하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tOGVmWm5rTEduamxXXzhjNXg0Z3hwRi0xWHhoTGJCdXZXM194cXotTk50bWk3Z2c2ZC1ZeWt1NEFZZndrTjEtSjZSX0VvZw?oc=5",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iNVp0REN3MTlyVHRFdEJZUU41ajdBc25rR0t4QUpZQi1mZGktV2lNZjNVZ3BwdUNNUC05NmpnNUFSQ2hOOVgwWkpVTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tOGVmWm5rTEduamxXXzhjNXg0Z3hwRi0xWHhoTGJCdXZXM194cXotTk50bWk3Z2c2ZC1ZeWt1NEFZZndrTjEtSjZSX0VvZw?oc=5"
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tOGVmWm5rTEduamxXXzhjNXg0Z3hwRi0xWHhoTGJCdXZXM194cXotTk50bWk3Z2c2ZC1ZeWt1NEFZZndrTjEtSjZSX0VvZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iNVp0REN3MTlyVHRFdEJZUU41ajdBc25rR0t4QUpZQi1mZGktV2lNZjNVZ3BwdUNNUC05NmpnNUFSQ2hOOVgwWkpVTQ?oc=5"
       ],
       "facts": [],
       "developments": [
@@ -5044,62 +5089,10 @@
       ],
       "facts": []
     },
-    "headline:e84bed3044db85c39c12": {
-      "id": "d859878a8ab22179",
-      "title": "POSCO Future M Emerges as Global Force in Battery Anode Materials - Seoul Economic Daily",
-      "summary": "포스코퓨처엠이 배터리 음극재 분야에서 글로벌 시장 내 영향력을 확대하며 핵심 소재 공급사로서의 입지를 강화하고 있습니다. 전기차 시장 성장에 발맞춰 음극재 생산 역량과 기술력을 바탕으로 글로벌 공급망 내 비중을 높이는 추세입니다.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb05YN2ZaR0s4MXBOQURPNC1MSGNWNkNsRV92N3ktY1VnMjJ0cnF0dEJyUl9YTFFaOWVCTDhoWmduZC1YaS1uZGFMX09BNmliLVg0S0VrNmx1NzVaZHVScFNsaTZGV1QycUhJTHBRa3R6a1hpLWlTZWhJVlowM1ZYZG9fZGJycFhDdVRNRjlhWGJrNEFrQzlXWFVjOTNkTU0?oc=5",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb05YN2ZaR0s4MXBOQURPNC1MSGNWNkNsRV92N3ktY1VnMjJ0cnF0dEJyUl9YTFFaOWVCTDhoWmduZC1YaS1uZGFMX09BNmliLVg0S0VrNmx1NzVaZHVScFNsaTZGV1QycUhJTHBRa3R6a1hpLWlTZWhJVlowM1ZYZG9fZGJycFhDdVRNRjlhWGJrNEFrQzlXWFVjOTNkTU0?oc=5"
-      ],
-      "facts": []
-    },
-    "headline:6dad8c4caefce8a577d5": {
-      "id": "cdac5109ae082ead",
-      "title": "현대모비스, 자동차 부품 넘어 로봇까지…미래 성장판 넓힌다 - 아시아타임즈",
-      "summary": "현대모비스가 기존 자동차 부품 사업의 역량을 바탕으로 로봇 등 신사업 분야로 미래 성장 동력을 확장하고 있습니다. 이는 모빌리티 기술의 융복합 추세에 대응하기 위한 전략적 행보로 풀이됩니다.",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wb21EMjJwSE5OSzNCVGw2NHg2dUIwVDN1bVJ3d2dDNnBjdi13V0xwM3gwRDcyTjdkQ1Z0ZVM4MVAyTkZaZ2tKZU44TUJNeFVCNVYtZE9lUkprZ19aQmc?oc=5",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wb21EMjJwSE5OSzNCVGw2NHg2dUIwVDN1bVJ3d2dDNnBjdi13V0xwM3gwRDcyTjdkQ1Z0ZVM4MVAyTkZaZ2tKZU44TUJNeFVCNVYtZE9lUkprZ19aQmc?oc=5"
-      ],
-      "facts": []
-    },
-    "event-v13:보스턴다이나믹스::자동차부품물류:실증:": {
-      "id": "ee7b96f70071307c",
-      "title": "[현대차기아] 기아 셀토스 '2027 인도 올해의 차' 선정…제네시스 G80 하이브리드 출시…보스턴다이나믹스 아틀라스, 자동차 부품 물류 과정 실증…현대차 아이오닉 3, 유로 NCAP 최고 등급 - 웹이코노미",
-      "summary": "기아 셀토스가 '2027 인도 올해의 차'에 선정되었으며, 제네시스는 G80 하이브리드 모델을 출시했습니다. 보스턴다이나믹스는 휴머노이드 로봇 '아틀라스'를 활용한 자동차 부품 물류 실증 영상을 공개했고, 현대차 아이오닉 3는 유로 NCAP 최고 등급을 획득했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUkRVR0tMTFc0ZlRYeHhvY1R4bms3UjRNQ21ZcmdqWmh3VE5xazEtTHVodllPSE00QmI0Z2ZOa3BmNmpJa0NCdXNZTmluU0RENXNfSi1HLVRSamdRNmJIdGI2M3FzVlVPWUxBQWxOcW1nZw?oc=5",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUkRVR0tMTFc0ZlRYeHhvY1R4bms3UjRNQ21ZcmdqWmh3VE5xazEtTHVodllPSE00QmI0Z2ZOa3BmNmpJa0NCdXNZTmluU0RENXNfSi1HLVRSamdRNmJIdGI2M3FzVlVPWUxBQWxOcW1nZw?oc=5"
-      ],
-      "facts": [],
-      "developments": [
-        {
-          "day": "2026-12-21",
-          "fields": {
-            "actor": "보스턴다이나믹스",
-            "place": "",
-            "subject": "자동차 부품 물류",
-            "action": "실증",
-            "period": "",
-            "event_date": "2026-12-20",
-            "figures": ""
-          },
-          "change": "",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUkRVR0tMTFc0ZlRYeHhvY1R4bms3UjRNQ21ZcmdqWmh3VE5xazEtTHVodllPSE00QmI0Z2ZOa3BmNmpJa0NCdXNZTmluU0RENXNfSi1HLVRSamdRNmJIdGI2M3FzVlVPWUxBQWxOcW1nZw?oc=5"
-        }
-      ]
-    },
     "headline:ee46e05095bc4db42afa": {
       "id": "8a472735adc18dcf",
       "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식 - 매일경제 마켓",
-      "summary": "Hyundai Motor and Kia are facing declining sales in several countries where they operate local production plants, including the Czech Republic, Slovakia, Brazil, Indonesia, and Vietnam. The rise of Chinese automakers, which are expanding their local production and price competitiveness, is identified as the primary cause for the loss of market share.",
+      "summary": "현대자동차와 기아는 체코, 슬로바키아, 브라질, 인도네시아, 베트남 등 현지 생산 공장을 운영 중인 여러 국가에서 판매 감소를 겪고 있다. 현지 생산을 확대하며 가격 경쟁력을 앞세운 중국 자동차 제조사들의 부상이 시장 점유율 하락의 주요 원인으로 지목된다.",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xZUdMWkZkbm91Nm9vc0dobEtkcWxPZV83RnlaWlBWdjh2cTBHMTFHakVwdnBPaEVyc3ptUFdhekpHLWdFbWhiOXY2N1hRWjNIa1E?oc=5",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
@@ -5124,10 +5117,22 @@
         }
       ]
     },
+    "headline:e84bed3044db85c39c12": {
+      "id": "d859878a8ab22179",
+      "title": "POSCO Future M Emerges as Global Force in Battery Anode Materials - Seoul Economic Daily",
+      "summary": "포스코퓨처엠이 배터리 음극재 분야에서 글로벌 시장 내 영향력을 확대하며 핵심 소재 공급사로서의 입지를 강화하고 있습니다. 전기차 시장 성장에 발맞춰 음극재 생산 역량과 기술력을 바탕으로 글로벌 공급망 내 비중을 높이는 추세입니다.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb05YN2ZaR0s4MXBOQURPNC1MSGNWNkNsRV92N3ktY1VnMjJ0cnF0dEJyUl9YTFFaOWVCTDhoWmduZC1YaS1uZGFMX09BNmliLVg0S0VrNmx1NzVaZHVScFNsaTZGV1QycUhJTHBRa3R6a1hpLWlTZWhJVlowM1ZYZG9fZGJycFhDdVRNRjlhWGJrNEFrQzlXWFVjOTNkTU0?oc=5",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb05YN2ZaR0s4MXBOQURPNC1MSGNWNkNsRV92N3ktY1VnMjJ0cnF0dEJyUl9YTFFaOWVCTDhoWmduZC1YaS1uZGFMX09BNmliLVg0S0VrNmx1NzVaZHVScFNsaTZGV1QycUhJTHBRa3R6a1hpLWlTZWhJVlowM1ZYZG9fZGJycFhDdVRNRjlhWGJrNEFrQzlXWFVjOTNkTU0?oc=5"
+      ],
+      "facts": []
+    },
     "event-v13:김성환:대한민국:전기차신차판매비중:목표제시:2027": {
       "id": "020f2e26b03aa30d",
       "title": "Kim Sung-hwan: Electric Cars to Top 30% of New Car Sales in 2027 - Seoul Economic Daily",
-      "summary": "South Korean Minister of Climate, Energy and Environment Kim Sung-hwan projected that electric vehicles will account for over 30% of new car sales in Korea in 2027. The government has increased the budget for EV deployment and expanded the number of vehicles eligible for subsidies.",
+      "summary": "김성환 기후에너지환경부 장관은 2027년 한국 신차 판매 중 전기차 비중이 30%를 넘어설 것으로 전망했다. 정부는 전기차 보급 예산을 증액하고 보조금 지급 대상 차량 수를 확대했다.",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTF9pdEctaEFuNkVmc19RZmUtaUFSaUpsdHpoSWFLY0Itc2V1TWNjRTVJOTNXY181Sy0ybzVjVjA1RFFwQkx1dUhZNWpsTEZjTC1jWlpULWYza1R4N2J2Z1pqRmh5ZmpaTVJxLVplamtBdElldk5tVC1BN3ZlTmpPQl9zU2g3UHhRTFVDNjFNUmQ0eWJFWjZ3T3c1cTFDcG8?oc=5",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
@@ -5151,6 +5156,18 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTF9pdEctaEFuNkVmc19RZmUtaUFSaUpsdHpoSWFLY0Itc2V1TWNjRTVJOTNXY181Sy0ybzVjVjA1RFFwQkx1dUhZNWpsTEZjTC1jWlpULWYza1R4N2J2Z1pqRmh5ZmpaTVJxLVplamtBdElldk5tVC1BN3ZlTmpPQl9zU2g3UHhRTFVDNjFNUmQ0eWJFWjZ3T3c1cTFDcG8?oc=5"
         }
       ]
+    },
+    "headline:6dad8c4caefce8a577d5": {
+      "id": "cdac5109ae082ead",
+      "title": "현대모비스, 자동차 부품 넘어 로봇까지…미래 성장판 넓힌다 - 아시아타임즈",
+      "summary": "현대모비스가 기존 자동차 부품 사업의 역량을 바탕으로 로봇 등 신사업 분야로 미래 성장 동력을 확장하고 있습니다. 이는 모빌리티 기술의 융복합 추세에 대응하기 위한 전략적 행보로 풀이됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wb21EMjJwSE5OSzNCVGw2NHg2dUIwVDN1bVJ3d2dDNnBjdi13V0xwM3gwRDcyTjdkQ1Z0ZVM4MVAyTkZaZ2tKZU44TUJNeFVCNVYtZE9lUkprZ19aQmc?oc=5",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wb21EMjJwSE5OSzNCVGw2NHg2dUIwVDN1bVJ3d2dDNnBjdi13V0xwM3gwRDcyTjdkQ1Z0ZVM4MVAyTkZaZ2tKZU44TUJNeFVCNVYtZE9lUkprZ19aQmc?oc=5"
+      ],
+      "facts": []
     },
     "event-v13:경상남도:대한민국:미래항공모빌리티테스트센터:개소:2026": {
       "id": "e82af9a2b1280b76",
@@ -5177,6 +5194,62 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjZTXzN5clBkNlEzTl8yNTFUb1lwMGNQYmx5ZHFhdWVxY1ZIVU1zOS1FNDViNGV4ZXNIYjVUZVA2XzhoMnV3WU9mbVZQSzVPbFM1YzFGem9pX1dZSWhuSzQ2ME9HNHR2ajJTMkpDSnRmYTcyYzRVX2RJdkJ3TGM0bnBEemxkQnFqVXJ0dnJ3SFk4RUpSdnZiaEdhTVJoZDA?oc=5"
+        }
+      ]
+    },
+    "headline:7c45ee44b7dff7f60f39": {
+      "id": "7f776ffac4ad1f5f",
+      "title": "AI, Power, Shipbuilding and Defense Seen as Top Export Fields in 2027 - Seoul Economic Daily",
+      "summary": "KOTRA가 2027년 한국 기업의 유망 수출 분야로 AI·반도체, 전력·에너지, 조선·방산, 소비재·바이오헬스를 선정했다. 글로벌 무역 정책 변화와 주요국의 재건·재무장 수요에 대응하기 위해 현지 생산 및 공급망 참여 전략이 강조되었다.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcGFEZTlGN2VqSExhcjQ2N0dpTmxVbXNBOHEwNVBGRXdXWnZxVV9vOG1FTUFNWlFmeTlfb1M1WDQxVUMxVG5EWUhwWDJydk01MXVFYWM1SlBXbFF1V1JrazhtMjFjVEk2M0F3VHZtcEMxaWk0S1U0TU44UkowNHJGeXlRR1Fzb01aSW1hc25FLW9ibEhjbkU0VGVBZFcxdFZpNWc?oc=5",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcGFEZTlGN2VqSExhcjQ2N0dpTmxVbXNBOHEwNVBGRXdXWnZxVV9vOG1FTUFNWlFmeTlfb1M1WDQxVUMxVG5EWUhwWDJydk01MXVFYWM1SlBXbFF1V1JrazhtMjFjVEk2M0F3VHZtcEMxaWk0S1U0TU44UkowNHJGeXlRR1Fzb01aSW1hc25FLW9ibEhjbkU0VGVBZFcxdFZpNWc?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "",
+            "place": "한국",
+            "subject": "수출",
+            "action": "전망",
+            "period": "2027",
+            "event_date": "2026-12-21",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcGFEZTlGN2VqSExhcjQ2N0dpTmxVbXNBOHEwNVBGRXdXWnZxVV9vOG1FTUFNWlFmeTlfb1M1WDQxVUMxVG5EWUhwWDJydk01MXVFYWM1SlBXbFF1V1JrazhtMjFjVEk2M0F3VHZtcEMxaWk0S1U0TU44UkowNHJGeXlRR1Fzb01aSW1hc25FLW9ibEhjbkU0VGVBZFcxdFZpNWc?oc=5"
+        }
+      ]
+    },
+    "event-v13:jsw스틸:인도:조강생산설비:발주:": {
+      "id": "f08645d2156ea2a4",
+      "title": "[글로벌 설비 동향] 인도 JSW스틸, 조강 1500만톤 증강 주요 설비 SMS 발주 - 페로타임즈",
+      "summary": "인도 JSW스틸이 조강 생산능력 1,500만 톤 증강을 위해 독일 SMS그룹에 주요 설비를 발주했다. 우트칼, 비자야나가르, 라이가르 제철소의 고로 및 열연 설비 확충이 포함되며 2029~2030년 가동을 목표로 한다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hOS1rM3hnTEdqTGl1WnR6NjRIdFJoN2FnRUFXU3BZTFVLRVUyVldvMjMxY2l1YmtqbDVtUWVkeXRUVUQ2N0NVS1pIMGpjSTQ5b0g0M3Zzbzk4UmtTYmluOVlSd1dOeHpxcW5KVg?oc=5",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hOS1rM3hnTEdqTGl1WnR6NjRIdFJoN2FnRUFXU3BZTFVLRVUyVldvMjMxY2l1YmtqbDVtUWVkeXRUVUQ2N0NVS1pIMGpjSTQ5b0g0M3Zzbzk4UmtTYmluOVlSd1dOeHpxcW5KVg?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-21",
+          "fields": {
+            "actor": "JSW스틸",
+            "place": "인도",
+            "subject": "조강 생산 설비",
+            "action": "발주",
+            "period": "",
+            "event_date": "2026-12-21",
+            "figures": "1500만톤"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hOS1rM3hnTEdqTGl1WnR6NjRIdFJoN2FnRUFXU3BZTFVLRVUyVldvMjMxY2l1YmtqbDVtUWVkeXRUVUQ2N0NVS1pIMGpjSTQ5b0g0M3Zzbzk4UmtTYmluOVlSd1dOeHpxcW5KVg?oc=5"
         }
       ]
     }

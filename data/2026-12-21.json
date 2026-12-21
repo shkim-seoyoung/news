@@ -1,25 +1,35 @@
 {
   "date": "2026-12-21",
-  "pending_titles": [],
+  "pending_titles": [
+    {
+      "report_count": 0,
+      "title": "\"현대모비스, 램프사업 분할·로봇사업 집중…목표가↑\" - 머니투데이",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/stock/2026/12/21/2026122108301771260",
+      "reason": "history_pending"
+    }
+  ],
   "health": {
-    "rss": 128,
-    "candidates": 156,
-    "published": 16,
-    "added": 9,
-    "pending": 0,
+    "rss": 129,
+    "candidates": 149,
+    "published": 19,
+    "added": 3,
+    "pending": 1,
     "stages": {
-      "assessment_missing": 108,
-      "editorial_excluded": 28,
-      "date_verified": 2,
-      "history_repeat": 3,
-      "accepted": 11,
-      "history_pending": 3,
-      "date_outside_window": 1
+      "editorial_excluded": 72,
+      "assessment_missing": 60,
+      "date_verified": 3,
+      "date_unverified": 1,
+      "history_pending": 6,
+      "accepted": 4,
+      "history_repeat": 1,
+      "date_outside_window": 1,
+      "repeat_locked": 1
     },
     "ai_blocked": false
   },
-  "updated_at": "2026-12-21T11:47:29.035262+09:00",
-  "article_count": 16,
+  "updated_at": "2026-12-21T11:57:11.714754+09:00",
+  "article_count": 19,
   "ai_enabled": true,
   "articles": [
     {
@@ -514,18 +524,18 @@
       "content_status": "publisher_excerpt",
       "date_status": "date_verified",
       "summary_basis": "원문 발췌 기반",
-      "summary": "KG Mobility (KGM) plans to introduce an EREV (Extended Range Electric Vehicle) mode in its Rexton PHEV starting January 2026. Hyundai Motor is also developing EREV models for the US market but has stated that domestic introduction depends on government purchase subsidies.",
-      "impact": "The expansion of EREV and PHEV models in the domestic market may shift consumer demand away from pure BEVs, potentially impacting the volume and mix of CKD components or parts supplied for these hybrid-based platforms.",
+      "summary": "KG Mobility(KGM)은 2026년 1월부터 Rexton PHEV에 EREV(주행거리 연장형 전기차) 모드를 도입할 계획이다. 현대자동차 또한 미국 시장을 위한 EREV 모델을 개발 중이나, 국내 도입 여부는 정부의 구매 보조금에 달려 있다고 밝혔다.",
+      "impact": "국내 시장에서 EREV 및 PHEV 모델의 확대는 소비자 수요를 순수 전기차(BEV)에서 분산시킬 수 있으며, 이는 하이브리드 기반 플랫폼에 공급되는 CKD 부품이나 구성 요소의 물량 및 구성에 영향을 미칠 수 있다.",
       "importance": "보통",
       "detail": {
-        "background": "Domestic automakers are diversifying powertrain options (PHEV, EREV) to meet consumer demand and environmental regulations.",
+        "background": "국내 자동차 제조사들은 소비자 수요와 환경 규제를 충족하기 위해 파워트레인 옵션(PHEV, EREV)을 다변화하고 있다.",
         "key_points": [
-          "KGM Rexton PHEV to launch with EREV mode in Jan 2026.",
-          "Hyundai Motor's domestic EREV launch remains conditional on government subsidies.",
-          "KAMA projects 1.2% growth in domestic new car registrations for 2026, driven by eco-friendly vehicles."
+          "KGM Rexton PHEV, 2026년 1월 EREV 모드 탑재 출시 예정.",
+          "현대차의 국내 EREV 출시는 정부 보조금 지급 여부에 따라 결정됨.",
+          "KAMA는 친환경차 주도로 2026년 국내 신차 등록 대수가 1.2% 성장할 것으로 전망함."
         ],
-        "what_to_watch": "Government decisions on purchase subsidies for EREV models and market reception of KGM's Rexton PHEV.",
-        "fact_check": "KGM Rexton PHEV launch date is Jan 2026; Hyundai's domestic EREV plan is not yet finalized."
+        "what_to_watch": "EREV 모델에 대한 정부의 구매 보조금 결정 및 KGM Rexton PHEV에 대한 시장 반응.",
+        "fact_check": "KGM Rexton PHEV 출시일은 2026년 1월이며, 현대차의 국내 EREV 계획은 아직 확정되지 않았다."
       },
       "new_information": "현대차의 국내 EREV 도입 조건으로 정부 구매보조금 지급이 필수적임을 재확인함.",
       "source_comparison": "",
@@ -556,8 +566,8 @@
       "category": "자동차",
       "description": "BYD에 밀린 브라질, 최대 실적 낸 인도…현대차의 두 가지 생존전략 녹색경제신문",
       "priority_markets": [
-        "브라질",
-        "인도"
+        "인도",
+        "브라질"
       ],
       "editorial_cache_v3": {
         "section": "산업·업무",
@@ -677,18 +687,18 @@
       "content_status": "publisher_excerpt",
       "date_status": "date_verified",
       "summary_basis": "원문 발췌 기반",
-      "summary": "Hyundai Engineering is shifting its focus toward becoming a dedicated construction firm for Hyundai Motor Group's core infrastructure, including AI data centers and power facilities, following the failure of its IPO. The company is prioritizing safety and efficiency in projects like the Saemangeum AI data center and semiconductor cluster power plants.",
-      "impact": "As a key construction partner for the group's manufacturing and energy infrastructure, Hyundai Engineering's operational stability is critical for the timely completion of new production facilities, which indirectly supports the group's long-term manufacturing capacity.",
+      "summary": "현대엔지니어링은 IPO 실패 이후 현대자동차그룹의 AI 데이터 센터 및 전력 시설 등 핵심 인프라 전담 건설사로의 전환에 집중하고 있다. 회사는 새만금 AI 데이터 센터 및 반도체 클러스터 발전소와 같은 프로젝트에서 안전과 효율성을 최우선으로 하고 있다.",
+      "impact": "그룹의 제조 및 에너지 인프라를 담당하는 핵심 건설 파트너로서, 현대엔지니어링의 운영 안정성은 신규 생산 시설의 적기 완공에 필수적이며, 이는 간접적으로 그룹의 장기적인 제조 역량을 뒷받침한다.",
       "importance": "보통",
       "detail": {
-        "background": "IPO failure due to regulatory hurdles and financial losses has forced a strategic restructuring of Hyundai Engineering.",
+        "background": "규제 장벽과 재무적 손실로 인한 IPO 실패가 현대엔지니어링의 전략적 구조조정을 강제했다.",
         "key_points": [
-          "Shift from residential construction to group infrastructure (AI data centers, power plants).",
-          "Key projects include Saemangeum AI data center (2029 completion) and semiconductor cluster power plants.",
-          "Internal restructuring and safety-first management implemented to stabilize performance."
+          "주택 건설에서 그룹 인프라(AI 데이터 센터, 발전소) 건설로 사업 중심 이동.",
+          "주요 프로젝트로 새만금 AI 데이터 센터(2029년 완공) 및 반도체 클러스터 발전소 포함.",
+          "성과 안정을 위해 내부 구조조정 및 안전 최우선 경영 시행."
         ],
-        "what_to_watch": "Potential supply chain bottlenecks for high-voltage transformers and gas turbines affecting project timelines.",
-        "fact_check": "Hyundai Engineering's IPO is currently stalled; focus is now on group infrastructure projects."
+        "what_to_watch": "프로젝트 일정에 영향을 미칠 수 있는 고압 변압기 및 가스 터빈의 공급망 병목 현상.",
+        "fact_check": "현대엔지니어링의 IPO는 현재 중단된 상태이며, 현재는 그룹 인프라 프로젝트에 집중하고 있다."
       },
       "new_information": "현대엔지니어링이 상장 무산에 따라 그룹의 AI 데이터센터 및 전력 인프라 전담 시공사로 역할이 재편됨.",
       "source_comparison": "",
@@ -816,22 +826,22 @@
       "content_status": "publisher_excerpt",
       "date_status": "date_verified",
       "summary_basis": "원문 발췌 기반",
-      "summary": "Hyundai Motor and Kia are facing declining sales in several countries where they operate local production plants, including the Czech Republic, Slovakia, Brazil, Indonesia, and Vietnam. The rise of Chinese automakers, which are expanding their local production and price competitiveness, is identified as the primary cause for the loss of market share.",
-      "impact": "Declining sales in overseas production hubs may lead to lower factory utilization rates and increased fixed cost burdens, potentially impacting the profitability and production planning of these regional bases.",
+      "summary": "현대자동차와 기아는 체코, 슬로바키아, 브라질, 인도네시아, 베트남 등 현지 생산 공장을 운영 중인 여러 국가에서 판매 감소를 겪고 있다. 현지 생산을 확대하며 가격 경쟁력을 앞세운 중국 자동차 제조사들의 부상이 시장 점유율 하락의 주요 원인으로 지목된다.",
+      "impact": "해외 생산 거점에서의 판매 감소는 공장 가동률 저하와 고정비 부담 증가로 이어질 수 있으며, 이는 지역 거점의 수익성과 생산 계획에 영향을 미칠 수 있다.",
       "importance": "높음",
       "detail": {
-        "background": "Chinese automakers are aggressively expanding overseas production, challenging the traditional competitive advantage of local manufacturing by Hyundai and Kia.",
+        "background": "중국 자동차 제조사들이 해외 생산을 공격적으로 확대하며 현대차와 기아의 기존 현지 제조 경쟁 우위에 도전하고 있다.",
         "key_points": [
-          "Sales in Czech and Slovakia dropped over 20%.",
-          "BYD surpassed Hyundai in Brazil sales.",
-          "Indonesia and Vietnam market shares are declining as Chinese brands gain ground.",
-          "Overseas factory utilization rates have fallen, with some facilities operating at low levels (e.g., Indonesia 35.8%, Vietnam 41.0%)."
+          "체코와 슬로바키아 판매량 20% 이상 감소.",
+          "브라질 시장에서 BYD가 현대차 판매량을 추월함.",
+          "중국 브랜드의 약진으로 인도네시아와 베트남 시장 점유율 하락 중.",
+          "해외 공장 가동률이 하락했으며, 일부 시설은 낮은 수준(예: 인도네시아 35.8%, 베트남 41.0%)으로 운영 중."
         ],
-        "what_to_watch": "Strategic adjustments in production volume and model allocation to improve factory utilization and competitiveness against Chinese brands.",
-        "fact_check": "Data reflects 1-11 month sales trends for 2026; Chinese brand expansion is confirmed in Brazil, Indonesia, and Europe."
+        "what_to_watch": "공장 가동률을 개선하고 중국 브랜드에 대응하기 위한 생산량 및 모델 배정의 전략적 조정.",
+        "fact_check": "데이터는 2026년 1~11월 판매 추세를 반영하며, 브라질, 인도네시아, 유럽에서의 중국 브랜드 확장이 확인됨."
       },
       "new_information": "",
-      "source_comparison": "Multiple reports confirm the trend of declining market share in key production hubs due to Chinese competition.",
+      "source_comparison": "다수의 보고서가 중국 기업과의 경쟁으로 인해 주요 생산 거점에서 시장 점유율이 하락하는 추세를 확인하고 있다.",
       "news_relation": "신규 뉴스",
       "ai_summary": true,
       "integrated_summary": true,
@@ -839,6 +849,171 @@
       "retry_pending": false,
       "image_url": "",
       "persistent_event_id": "8a472735adc18dcf"
+    },
+    {
+      "id": "f00880fc2a2582",
+      "title": "AI, Power, Shipbuilding and Defense Seen as Top Export Fields in 2027 - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcGFEZTlGN2VqSExhcjQ2N0dpTmxVbXNBOHEwNVBGRXdXWnZxVV9vOG1FTUFNWlFmeTlfb1M1WDQxVUMxVG5EWUhwWDJydk01MXVFYWM1SlBXbFF1V1JrazhtMjFjVEk2M0F3VHZtcEMxaWk0S1U0TU44UkowNHJGeXlRR1Fzb01aSW1hc25FLW9ibEhjbkU0VGVBZFcxdFZpNWc?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-21T11:14:09+09:00",
+      "rss_published": "2026-12-21T11:14:09+09:00",
+      "collected_at": "2026-12-21T11:47:29.035262+09:00",
+      "category": "전동화",
+      "description": "AI, Power, Shipbuilding and Defense Seen as Top Export Fields in 2027 Seoul Economic Daily",
+      "priority_markets": [],
+      "retry_pending": false,
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "2027년 주요 수출 분야 전망으로 자동차 산업과 연관된 조선/방산 등 포함되어 있으나 자동차 직접 언급은 없음",
+        "category": "자동차",
+        "event": {
+          "actor": "",
+          "place": "한국",
+          "subject": "수출",
+          "action": "전망",
+          "period": "2027",
+          "event_date": "2026-12-21",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "place": "한국",
+        "subject": "수출",
+        "action": "전망",
+        "period": "2027",
+        "event_date": "2026-12-21",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 65,
+      "event_cluster": "batch0-n003",
+      "related_articles": [],
+      "original_url": "https://en.sedaily.com/market/2026/12/21/ai-power-shipbuilding-and-defense-seen-as-top-export-fields",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-21T11:14:09+09:00",
+      "source_excerpt": "| Summary | Save A A A A view of KOTRA. KOTRA Artificial intelligence and semiconductors, power and energy, shipbuilding and defense, Korean consumer goods and bio-health were named as promising fields for Korean companies in global markets next year. With trade policy changes such as the European Union's carbon border adjustment mechanism set to take effect, the report said companies must respond preemptively to shifts in trade policy through country- and region-specific approaches. KOTRA said on Dec. 21 that it had published 81 volumes of its \"2027 Country Market Entry Strategy\" and 10 volumes of its \"2027 Regional Market Entry Strategy,\" compiling market conditions and value, export and investment opportunities, entry strategies and case studies as viewed from the field in 81 countries. The reports bring together market conditions and opportunities identified on the ground by 10 overseas regional headquarters and 127 trade offices, along with major trade and exhibition schedules for next year. In AI, semiconductors and power grids, demand for facilities and equipment is expected to grow rapidly. Investment in AI infrastructure by the five largest U.S. tech companies is projected to reach $1.2 trillion next year, up more than 50% from this year, while data center power demand is estimated to rise 17 gigawatts next year alone to reach 90 gigawatts by the end of the year. The EU also needs to invest 584 billion euros by 2030 to replace aging distribution networks and for other purposes, which is expected to open export opportunities for transformers, cooling equipment and energy storage systems. In shipbuilding and defense, reconstruction and rearmament drives in major countries are expected to create opportunities. The United States has requested $65.8 billion for naval vessel construction in fiscal 2027, a 57% increase from the previous year. Japan has drawn up a shipbuilding revival plan to raise its annual vessel construction capacity to a total of 18 million tons by 2035. India has also unveiled a comprehensive support package worth about $7.3 billion, targeting a place among the world's top five shipbuilding nations by 2047. On top of that, with EU member states including Germany and Poland pushing ahead with rearmament, total EU defense spending is expected to reach 454 billion euros this year. The report suggested that participating in local supply chains through local production, technology transfers and joint production is an effective approach. For Korean consumer goods and bio-health, the report said differentiated strategies reflecting each country's distribution structure and licensing characteristics are needed. Convenience stores and drugstores have emerged as major distribution channels in Japan, while video-based sales channels such as live commerce have done so in China and Southeast Asia. In the United States and Latin America, price-conscious consumption and demand for premium products are both growing, so entry strategies need to distinguish between the two, the report said. In bio-health as well, as opportunities expand in major markets, the report advised that the key lies in identifying licensing procedures in each country in advance and securing local distribution partners. As trade variables, the report pointed to tighter U.S. customs requirements for foreign importers and the full-scale rollout of EU environmental and supply chain regulations. The United States is maintaining its existing tariff stance while continuing to check Chinese parts and supply chains, and from January next year customs requirements for foreign importers will be strengthened. In the 120th Congress, which takes office the same month, the Democratic Party holds a majority in both the Senate and the House and is expected to raise the level of oversight of the administration's trade policy. In the EU, measures will take effect in sequence, starting in February next year with the sale of carbon border adjustment mechanism (CBAM) certificates and mandatory digital passports for electric vehicle batteries, followed by the application of the deforestation regulation to small businesses in June, mandatory due diligence on battery supply chains in August and regulation of products made with forced labor in December. # KOTRA # KoreaExports # AIInfrastructure # Shipbuilding # DefenseExports # CBAM Original reporting by Park Hyo-jung for Seoul Economic Daily. AI-translated from Korean. Quotes from foreign sources are based on K",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "KOTRA가 2027년 한국 기업의 유망 수출 분야로 AI·반도체, 전력·에너지, 조선·방산, 소비재·바이오헬스를 선정했다. 글로벌 무역 정책 변화와 주요국의 재건·재무장 수요에 대응하기 위해 현지 생산 및 공급망 참여 전략이 강조되었다.",
+      "impact": "글로벌 전력망 및 조선·방산 분야의 설비 투자 확대는 관련 기자재 및 부품 물류 수요에 긍정적인 영향을 미칠 것으로 전망된다. 다만, 현지화 전략이 강조됨에 따라 단순 수출보다는 현지 생산 거점 중심의 공급망 재편 가능성을 주시해야 한다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "KOTRA가 81개국 시장 진출 전략 보고서를 발간하며 2027년 유망 수출 분야를 제시함.",
+          "EU 탄소국경조정제도 등 무역 정책 변화에 따른 선제적 대응 필요성 증대."
+        ],
+        "key_points": [
+          "AI 인프라 투자 급증으로 데이터센터 전력 수요가 2027년 90GW에 달할 전망.",
+          "미국·일본·인도 등 주요국의 조선업 부흥 정책 및 EU의 재무장 기조로 관련 수주 기회 확대.",
+          "현지 공급망 참여를 위한 현지 생산, 기술 이전, 합작 생산 전략 권고."
+        ],
+        "what_to_watch": "주요국별 조선·방산 및 전력 인프라 투자 정책의 실제 집행 속도와 국내 기업의 현지 진출 방식 변화.",
+        "fact_check": "KOTRA 보고서에 기반한 2027년 유망 분야 및 주요국 투자 계획 수치 확인."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "5332ff8a25a3e6e2",
+      "image_url": "",
+      "persistent_event_id": "7f776ffac4ad1f5f"
+    },
+    {
+      "id": "d35865ee0e022c",
+      "title": "케이엔알시스템, 아마존로보틱스에 로봇용 액추에이터 시험기 8대 공급 - 비욘드포스트",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEeEhNb0k4Qm9nY3pQVkFpZmR0S0szQllCQTR6REdEbmcwdVVWdllIbTNCbURPNWkxV2JMdW5NdGVrSlFjYS1ZR2R3UHhyajJKcEFkSVZwYU1ZWmwtbmxSclEyLVlDSmRKY053aktiYVNwUFRoSEZPTGd1TWg?oc=5",
+      "source": "비욘드포스트",
+      "published": "2026-12-21T09:07:00+09:00",
+      "rss_published": "2026-12-21T09:07:26+09:00",
+      "collected_at": "2026-12-21T11:47:29.035262+09:00",
+      "category": "자동차",
+      "description": "케이엔알시스템, 아마존로보틱스에 로봇용 액추에이터 시험기 8대 공급 비욘드포스트",
+      "priority_markets": [],
+      "retry_pending": false,
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "자동차 부품 제조 공정에 활용되는 로봇용 액추에이터 시험기 공급 계약으로, 자동차 생산 자동화 및 품질 검사 관련 공급망 변화로 판단됨.",
+        "category": "자동차",
+        "event": {
+          "actor": "케이엔알시스템",
+          "place": "미국",
+          "subject": "로봇용 액추에이터 시험기",
+          "action": "공급",
+          "period": "",
+          "event_date": "2026-12-21",
+          "figures": "8대"
+        }
+      },
+      "event_data": {
+        "actor": "케이엔알시스템",
+        "place": "미국",
+        "subject": "로봇용 액추에이터 시험기",
+        "action": "공급",
+        "period": "",
+        "event_date": "2026-12-21",
+        "figures": "8대"
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 65,
+      "event_cluster": "batch0-n005",
+      "related_articles": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94V2RwUnVXTmo0Y1ZLWFhGVjVFY24xcW4tMW1vUnZweXhEeG42NEJmZkE0VDdKWjJBc0tIUHZqU2tfdHkzaDg0YXdneFo2Z0Q4eXU0dVRZWVdEdWgy?oc=5",
+          "title": "케이엔알시스템, 아마존로보틱스에 '로봇용 액추에이터 성능검증 시험기' 공급계약 - 뉴스핌",
+          "source": "뉴스핌",
+          "original_url": "https://www.newspim.com/news/view/20261221000113",
+          "published": "2026-12-21T08:54:00+09:00",
+          "publisher_published": "2026-12-21T08:54:00+09:00",
+          "rss_published": "2026-12-21T08:54:00+09:00",
+          "date_status": "date_verified"
+        }
+      ],
+      "original_url": "https://www.beyondpost.co.kr/view.php?ud=202612210904147761be44c0aacd_30",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-21T09:07:00+09:00",
+      "source_excerpt": "/케이엔알시스템 [비욘드포스트 신용승 기자]  케이엔알시스템이 아마존로보틱스의 로봇용 액추에이터 전용 검사장비 표준모델로 확정돼 성능검증 시험기 8대를 공급한다. 장비는 2027년 3월까지 아마존로보틱스 생산거점에 순차적으로 설치될 예정이다. 21일 케이엔알시스템은 아마존의 물류자동화 자회사 아마존로보틱스와 로봇용 액추에이터 성능검증 시험기 8대 공급계약을 체결했다고 밝혔다. 계약금액과 생산거점 등 세부 내용은 양사 간 계약에 따라 공개하지 않았다. 이번 장비는 생산 최종단계(EOL)에서 로봇용 액추에이터가 설계 사양에 맞는 출력을 내는지 정밀 검증하는 시험설비다. 케이엔알시스템은 내년 3월까지 장비 납품과 현장 설치를 지원한다. 케이엔알시스템은 올해 초 아마존로보틱스의 정식 공급기업으로 등록한 뒤 3단계에 걸쳐 액추에이터 성능검증 시스템 개발 프로젝트를 진행해왔다. 1단계에서는 케이엔알시스템의 정밀 시험장비와 아마존로보틱스 제어 모듈 간 시스템 통합(SI)을 진행했다. 이후 생산 효율을 높이기 위한 교정 공정 자동화 시스템을 구축했으며 이번 계약으로 마지막 단계인 액추에이터 전용 검사장비 표준모델 확정과 생산거점 공급까지 이어졌다. 아마존로보틱스는 미국 매사추세츠에 본사를 두고 아마존 물류센터에 적용되는 로봇과 자동화 솔루션을 개발·운영하고 있다. 전 세계 아마존 물류센터에는 100만대 이상의 로봇이 배치돼 있으며 전체 배송공정의 약 75%에 로봇 기술이 활용되고 있다. 케이엔알시스템은 장비 공급 이후에도 기술 지원을 이어가는 한편 자체 개발한 액추에이터를 아마존로보틱스의 자율이동로봇(AMR) 플랫폼에 적용하는 추가 협력도 추진할 계획이다. 케이엔알시스템 김명한 대표는 \"세계 최대 규모 로봇 운용 기업의 까다로운 검증 기준을 약 1년여 만에 통과해 표준장비로 확정 받은 것은 케이엔알시스템의 로봇용 정밀 시험장비 기술력이 글로벌 수준임을 다시 한번 입증한 결과\"라며 \"우리 회사의 강점인 고출력 하드웨어 기술을 아마존로보틱스의 군집 주행 소프트웨어와 결합해 기존 로봇시스템의 한계를 뛰어넘는 '초고중량 물류로봇' 개발에 나설 계획\"이라고 말했다. 이번 계약은 이달 들어 케이엔알시스템이 따낸 두 번째 해외 장비 수주다. 앞서 현대모비스 인도법인 모비스인디아에 설치할 컬럼 구동형 전동식 파워 스티어링(C-MDPS) 시험장비 3종을 약 94만달러 규모로 수주했다. 한편 케이엔알시스템은 K-휴머노이드연합 공식 참여기업이자 AI팩토리 전문기업으로 선정돼 로봇 액추에이터와 유압 로봇 시스템 개발을 진행하고 있다. 신용승 기자 credit_v@beyondpost.co.kr",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "케이엔알시스템이 아마존로보틱스의 로봇용 액추에이터 성능검증 시험기 8대 공급 계약을 체결했다. 2027년 3월까지 아마존로보틱스 생산거점에 장비를 순차적으로 설치할 예정이다.",
+      "impact": "글로벌 물류 로봇 기업에 대한 시험장비 공급은 동사의 기술력을 입증하는 사례로, 향후 로봇 핵심 부품 및 물류 로봇 개발 분야로의 협력 확대가 기대된다.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "케이엔알시스템은 올해 초 아마존로보틱스의 정식 벤더로 등록된 후 3단계 개발 프로젝트를 수행함.",
+          "로봇 운용 규모가 커짐에 따라 핵심 부품 품질 검증을 위한 표준 장비 수요가 증가함."
+        ],
+        "key_points": [
+          "공급 장비는 로봇용 액추에이터의 최종 단계(EOL) 성능을 검증하는 표준 모델임.",
+          "장비 납품 이후 자율이동로봇(AMR) 플랫폼에 자사 액추에이터 탑재 등 전략적 제휴 추진.",
+          "현대모비스 인도법인 대상 시험장비 수주에 이어 이달 두 번째 해외 장비 수주 성공."
+        ],
+        "what_to_watch": "아마존로보틱스 생산거점 내 장비 설치 완료 시점 및 향후 로봇 부품 분야 추가 협력 구체화 여부.",
+        "fact_check": "공급 계약 규모와 세부 사양은 양사 계약에 따라 비공개됨."
+      },
+      "new_information": "케이엔알시스템이 아마존로보틱스의 로봇용 액추에이터 성능검증 시험기 8대 공급 계약을 체결했으며, 2027년 3월까지 납품 및 설치를 완료할 예정임.",
+      "source_comparison": "",
+      "news_relation": "후속보도",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "771ace12d6621f1b",
+      "event_root": "headline:e85430562a782ba8ea56",
+      "history_verified": true,
+      "follow_up": {
+        "date": "2026-12-07",
+        "title": "케이엔알시스템, 모비스인디아에 94만달러 규모 시험장비 공급 - 주간한국",
+        "summary": "케이엔알시스템이 현대모비스 인도법인에 94만 달러 규모의 조향 시험장비를 공급하는 계약을 체결했습니다. 이번 수주는 현대모비스의 인도 현지 생산 거점 강화에 따른 시험 설비 수요를 반영한 것으로 보입니다.",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbVMxQ3RvNk95Q2RuSlJjN2JMdlJ5a1lZXzNPcWpmdWZDRjNZZUxoTjZ5UElnaUZaWWlPVTZMSFBEOUxQc3l5RlA1aTdISDdBRkhxWmV2ekcwYS1KR2g1UkM3dWVHOUlFYmJJTWk4RXPSAXRBVV95cUxNS0VnSGhVVHdNa3R4ZlJ6UFBXcXpWWGd3bGZIb2hJLWZZdHVfelF5MFltNUl1NXpTc3d1TkVNQURHMTllNllUN0ozdXZBb0NYa1hmaEZZQWlIM3dYZ0s2SmM4YzZDOWc4dTVhNTJvWEUxa3R2Tw?oc=5"
+      },
+      "image_url": "",
+      "persistent_event_id": "2497214cf7d25423"
     },
     {
       "id": "7042badf0f6343",
@@ -880,6 +1055,81 @@
       "integration_signature": "a30458e619fb3c7d",
       "image_url": "",
       "persistent_event_id": "d859878a8ab22179"
+    },
+    {
+      "id": "4b0fb904dddc41",
+      "title": "[글로벌 설비 동향] 인도 JSW스틸, 조강 1500만톤 증강 주요 설비 SMS 발주 - 페로타임즈",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hOS1rM3hnTEdqTGl1WnR6NjRIdFJoN2FnRUFXU3BZTFVLRVUyVldvMjMxY2l1YmtqbDVtUWVkeXRUVUQ2N0NVS1pIMGpjSTQ5b0g0M3Zzbzk4UmtTYmluOVlSd1dOeHpxcW5KVg?oc=5",
+      "source": "페로타임즈",
+      "published": "2026-12-21T03:00:00+09:00",
+      "rss_published": "2026-12-21T03:00:00+09:00",
+      "collected_at": "2026-12-21T11:47:29.035262+09:00",
+      "category": "자동차",
+      "description": "[글로벌 설비 동향] 인도 JSW스틸, 조강 1500만톤 증강 주요 설비 SMS 발주 페로타임즈",
+      "priority_markets": [
+        "인도"
+      ],
+      "retry_pending": false,
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 55,
+        "reason": "인도 JSW스틸의 대규모 설비 발주 건으로, 인도 내 철강 생산 능력 확대는 자동차용 강판 등 공급망에 간접적 영향을 미칠 수 있음.",
+        "category": "기타",
+        "event": {
+          "actor": "JSW스틸",
+          "place": "인도",
+          "subject": "조강 생산 설비",
+          "action": "발주",
+          "period": "",
+          "event_date": "2026-12-21",
+          "figures": "1500만톤"
+        }
+      },
+      "event_data": {
+        "actor": "JSW스틸",
+        "place": "인도",
+        "subject": "조강 생산 설비",
+        "action": "발주",
+        "period": "",
+        "event_date": "2026-12-21",
+        "figures": "1500만톤"
+      },
+      "work_category": "기타",
+      "section": "산업·업무",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n006",
+      "related_articles": [],
+      "original_url": "https://www.ferrotimes.com/news/articleView.html?idxno=52173",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-21T03:00:00+09:00",
+      "source_excerpt": "아르셀로미탈 스페인 연산 110만톤 전기로 가동 첫 상업 출하 개시 미 US스틸 게리제철소 4억7500만달러 투자 고급강 생산설비 확충 캐나다 알고마스틸 17억캐나다달러 규모 후판·대형 형강 설비 투자 추진 ■ 투자 완료·가동 개시 (5건) ◆ 아르셀로미탈 스페인(ArcelorMittal España, 아스투리아스주 히혼제철소) : 연산 110만톤 규모 신규 전기로 12월 9일 첫 출강 성공, 16일 첫 상업 출하 개시. 2024년 5월부터 약 2억1300만유로를 투자해 건설한 설비로 레일 및 선재 생산용 빌릿 등을 공급. 초기 3회 출강분으로 선재 307톤을 생산, 스페인 내 6개 고객사에 출하. 정상 가동 시 기존 생산방식 대비 해당 제품의 탄소배출량 80% 이상 감축 기대. ◆ 중국 삼보그룹(Sanbao Group, 푸젠성 장저우시 쿤바오신소재) : 프라이메탈즈테크놀로지스가 공급한 6스탠드 연속냉간압연기(CTCM)의 첫 코일 생산 성공. 초기 생산능력은 연산 100만톤 이상으로 고급 전기강판 및 석도강판용 소재 등을 생산. 프라이메탈즈는 압연기 기계설비와 Level 1·2 자동화시스템 일체를 공급. 12월 8일 제1 석도강판용 소둔라인도 가동되면서 냉연 프로젝트 1·2단계 전체 설비의 가동 실현. ◆ 튀르키예 토스얄리(Tosyalı Algérie, 알제리 오랑주 베티우아제철소) : 연산 44만톤 규모 연속용융아연도금라인(CGL) 가동. 중국 중강집단(Sinosteel)이 EPC를, 수강건설이 현장 시공 및 설비 설치를 담당. 11월 22일 첫 도금코일 생산에 이어 상업 판매용 제품 생산에 성공. 두께 0.35㎜ 이상, 폭 700~1,650㎜의 일반용·가공용·고강도 도금강판 생산. 냉연복합단지는 연산 164만톤 PL/TCM과 80만톤급 소둔·도금겸용라인 등을 포함. ◆ 아랍에미리트 빌드코(BILDCO BRSS, 아부다비 무사파 산업단지) : 기존 철근 가공공장의 설비 현대화 및 자동화 공사를 완료하고 본격 가동. 월간 2만톤, 연간 24만톤 규모의 철근 절단·절곡 및 형상 가공설비. 중국 CIEC그룹이 5년간 공장 운영 및 관리를 담당하며 설비 소유권은 빌드코가 유지. ◆ 일본 일본야금공업(Nippon Yakin Kogyo, 가나가와현 가와사키제조소) : 전원공급 계통의 고장으로 11월 8일부터 가동을 중단했던 최신 70톤급 전기로(E로)의 복구공사를 완료하고 12월 16일 조업 재개. 가동 중단 기간 기존 전기로를 통한 대체 생산으로 스테인리스강 및 고합금강 공급량을 확보. ■ 투자 본격화·설비 발주 (7건) ◆ 인도 JSW스틸(JSW Steel, 우트칼·비자야나가르·라이가르 제철소) : 조강 생산능력 연산 1,500만톤 증강을 위한 3개 제철소 주요 설비를 독일 SMS그룹에 발주. SMS는 15일 오디샤주 우트칼 연산 1,000만톤 신규 제철소용 500만톤급 고로 2기, 코크스로, 소결설비, RH 진공탈가스설비 2기, 연산 550만톤 열연공장 등을 수주했다고 발표. 카르나타카주 비자야나가르에는 500만톤급 고로와 연산 550만톤 열연설비 등을 공급, 조강 생산능력을 2,500만톤으로 확대할 계획. 차티스가르주 라이가르에는 연산 100만톤 레일·대형 형강 복합압연설비와 4스트랜드 연주기 등을 공급. 우트칼 1단계 및 비자야나가르 증설은 2029~2030년 가동 목표. ◆ 미국 US스틸(U.S. Steel·일본제철그룹, 인디애나주 게리제철소) : 16일 4억7500만달러를 투자해 제2 RH 진공탈가스설비를 신설한다고 발표. 지난 3월 기본설계 및 175톤급 크레인 등 설비 조달에 필요한 1억4700만달러의 투자를 승인한 데 이어 전체 투자비를 확정. 자동차 및 산업용 극저탄소강 등 고급강 생산능력을 확대할 계획으로 2028년 2분기 가동 예정. ◆ 인도 웰스펀코프(Welspun Corp, 요르단 아카바 경제특구) : 미국 퍼마파이프(Perma-Pipe International Holdings)와 합작으로 연산 50만톤 규모 대구경 강관 제조 및 코팅공장 건설에 착수. 12일 요르단 총리가 참석한 가운데 기공식을 개최했으며 총투자비는 최대 1억2500만달러. 생산량의 약 50%는 요르단 국가 대형 용수공급 프로젝트에 공급할 예정으로 2027년 말 가동 목표. ◆ 베트남 호아팟그룹(Hoa Phat Group, 흥옌성 도금강판공장) : 17일 냉연·도금·컬러강판공장 2단계 증설 추진 상황을 발표. 약 2조4000억동(약 9100만달러)을 투자해 제3 냉간압연라인, 제3 도금라인, 제2 컬러강판라인 등을 신설. 산세 처리능력을 연산 60만톤에서 70만톤으로 확대하고 도금강판 생산능력을 65만톤 체제로 증강. 도금 및 컬러라인 우선 공사분은 2027년 4월 완공 목표. ◆ 대만 중국강철(CSC, 가오슝제철소) : 기존 제1 슬래브 연속주조기(S1)의 신예화 공사를 프라이메탈즈테크놀로지스에 발주. 2스트랜드 연주기의 주형 교체, 유압식 주형 진동장치, 주형 폭 조절 및 용강 레벨 제어시스템 갱신 등을 실시. 생산 슬래브는 두께 270㎜, 폭 950~1,880㎜이며 향후 두께 320㎜까지 생산 가능하도록 설계. 제2·3·6 연주기에 이은 추가 현대화 사업. ◆ 중국 일조강철(Rizhao Steel, 산둥성 일조시) : 저탄소 단공정 제강설비 건설 및 생산능력 치환 3단계 사업으로 160톤급 전기로 2기를 신설. 산둥성 공업정보화청이 12월 15일 공고한 신규 전기로의 조강 생산능력은 각각 연산 130만톤, 총 260만톤 규모. 기존 제강능력 치환 사업으로 2026년 착공, 2027년 가동 계획. ◆ 스웨덴 알레이마(Alleima, 체코 호무토프 강관공장) : 1억7000만스웨덴크로나를 투자해 특수강관 제조용 열처리로 신예화 15일 발표. 1978년 설치된 기존 설비를 대체하며 해저 유전용 엄빌리컬 강관, 유압·계장용 강관, 열교환기용 강관 등을 생산. 기존 설비 대비 전력 사용량 약 30%, 수소 사용량 약 50% 절감 예상. 2026년 4분기 사업 착수, 2029년 2분기 완공 목표. ■ 투자 계획·검토 (6건) ◆ 캐나다 알고마스틸(Algoma Steel, 온타리오주 수세인트마리제철소) : 기존 후판공장 신예화 및 신규 구조용 대형 형강공장 건설 추진. 예상 투자규모는 총 17억캐나다달러. 캐나다 정부는 15일 두 프로젝트의 기본설계(FEED)에 최대 3150만캐나다달러를 지원하기로 결정. 기존 후판공장의 열처리 후판 생산능력을 확대하고 방산·조선용 고급 후판과 건설·인프라용 대형 형강 생산체제를 구축할 계획. 최종 투자 결정과 생산능력, 가동 시기는 미확정. ◆ 싱가포르 메란티그린스틸(Meranti Green Steel, 오만 두쿰 경제특구) : 총 15억달러를 투자해 연산 250만톤 규모의 저탄소 HBI(열간성형환원철) 생산공장 건설 추진. 8일 오만 경제특구청 및 두쿰항과 65.5㏊ 규모의 부지 사용계약을 체결. 인도 라르센앤투브로(L&T)가 기본설계, 이탈리아 베데스키(Bedeschi)가 원료·제품 운반설비를 담당. 천연가스와 그린수소를 활용할 계획으로 2030년 상업생산 목표. ◆ 인도 자이발라지인더스트리즈(Jai Balaji Industries, 마하라슈트라주 찬드라푸르) : 15일 마하라슈트라주 정부와 일관제철소 신설을 위한 양해각서(MOU)를 체결. 총투자 예정액은 1,000억루피(약 11억달러)로 1만명 규모의 고용 창출 예상. 신규 제철소의 구체적 설비 구성, 조강 생산능력 및 가동 시기는 미확정. ◆ 미국 매그아이언(MagIron, 미 중서부 지역) : 연산 220만톤 규모 제강용 선철 생산공장 건설을 위해 주요 설비업체로부터 기술·가격 제안서를 접수했다고 17일 발표. 천연가스 직접환원과 전기용융로(ESF)를 결합해 입상선철 등을 생산할 계획. 프라이메탈즈테크놀로지스가 지난 8월 개념설계를 완료. 미네소타주 자체 철광석과 인디애나주 펠릿공장을 연계할 예정으로 2027년 1분기 기술공급업체 선정, 2028년 착공 목표. ◆ 대만 YC이녹스(YC Inox, 베트남) : 3000만달러를 투자해 베트남에 스테인리스강관 생산기지를 신설하기로 결정. 100% 출자 현지법인을 설립해 반도체 제조공장용 고급 배관용 등 산업용 스테인리스강관을 생산할 계획. 구체적 입지와 생산능력, 가동 시기는 추후 확정 예정. ◆ 튀르키예 녹셀(Noksel Çelik Boru, 스페인 알메리아항) : 스페인 현지법인을 통해 약 4만㎡ 규모의 부지에 스파이럴 용접강관 생산공장 신설을 추진. 외경 500~2,500㎜, 최대 길이 60m의 풍력발전·해양구조물·항만시설용 대구경 강관 생산 계획. 2027년 1분기 부지 배정 절차 완료 목표. 별도로 기존 스페인 로르카 소재 연산 15만톤 강관공장의 6000만유로 규모 증설도 추진 중. ■ 기타 설비·관련 산업 동향 (4건) ◆ 한국 현대제철(충남 당진제철소) : 저탄소 고급강 제조기술 확보를 위한 6톤급 시험용 전기로를 이탈리아 다니엘리에 발주. 다니엘리는 14일 수주를 공식 발표했으며 버킷 장입식 소형 연구용 전기로를 공급할 예정. HBI 등 고순도 철원의 사용 비중 확대에 따른 최적 용해조건 및 고급 자동차강판 제조기술을 검증할 계획. 2028년 하반기 가동 목표. ◆ ",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "인도 JSW스틸이 조강 생산능력 1,500만 톤 증강을 위해 독일 SMS그룹에 주요 설비를 발주했다. 우트칼, 비자야나가르, 라이가르 제철소의 고로 및 열연 설비 확충이 포함되며 2029~2030년 가동을 목표로 한다.",
+      "impact": "인도 철강 산업의 대규모 설비 투자는 글로벌 철강 기자재 시장의 활성화를 의미하며, 향후 인도 내 자동차 및 산업용 강판 공급 능력 확대에 따른 현지 물류 및 부품 공급망 변화를 주시할 필요가 있다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "글로벌 철강사들의 설비 현대화 및 생산능력 확대 투자 지속.",
+          "인도 JSW스틸의 대규모 생산능력 증설 프로젝트 본격화."
+        ],
+        "key_points": [
+          "JSW스틸, SMS그룹에 고로, 코크스로, 열연공장 등 핵심 설비 발주.",
+          "우트칼 1,000만 톤 신규 제철소 및 비자야나가르 증설로 조강 생산능력 2,500만 톤 목표.",
+          "미국, 베트남, 대만 등 글로벌 철강사들의 설비 투자 및 현대화 사업 동시 진행."
+        ],
+        "what_to_watch": "JSW스틸의 증설 프로젝트 진행 상황 및 인도 내 철강 공급 능력 확대에 따른 현지 자동차 산업 영향.",
+        "fact_check": "JSW스틸의 설비 발주처는 독일 SMS그룹으로 확인됨."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "8a89c9574587c3ed",
+      "image_url": "",
+      "persistent_event_id": "f08645d2156ea2a4"
     },
     {
       "id": "b62ff493013cdf",
@@ -932,18 +1182,18 @@
       "content_status": "publisher_excerpt",
       "date_status": "date_verified",
       "summary_basis": "원문 발췌 기반",
-      "summary": "South Korean Minister of Climate, Energy and Environment Kim Sung-hwan projected that electric vehicles will account for over 30% of new car sales in Korea in 2027. The government has increased the budget for EV deployment and expanded the number of vehicles eligible for subsidies.",
-      "impact": "Increased government support and higher EV penetration targets suggest a continued shift in domestic production requirements toward electrification, influencing long-term supply chain and component demand.",
+      "summary": "김성환 기후에너지환경부 장관은 2027년 한국 신차 판매 중 전기차 비중이 30%를 넘어설 것으로 전망했다. 정부는 전기차 보급 예산을 증액하고 보조금 지급 대상 차량 수를 확대했다.",
+      "impact": "정부 지원 확대와 전기차 보급 목표 상향은 국내 생산 요건이 전동화로 지속적으로 전환될 것임을 시사하며, 장기적인 공급망 및 부품 수요에 영향을 미칠 것이다.",
       "importance": "보통",
       "detail": {
-        "background": "The government is accelerating the energy transition and carbon neutrality goals, with 2027 marked as a critical year for the transition.",
+        "background": "정부는 에너지 전환과 탄소 중립 목표를 가속화하고 있으며, 2027년을 전환의 중요한 해로 설정했다.",
         "key_points": [
-          "EVs expected to exceed 30% of new car sales in 2027.",
-          "2027 EV deployment budget set at 2.14 trillion won (+21.5%).",
-          "Subsidies to be expanded to 430,000 vehicles."
+          "2027년 신차 판매 중 전기차 비중 30% 초과 예상.",
+          "2027년 전기차 보급 예산 2조 1,400억 원으로 책정(+21.5%).",
+          "보조금 지급 대상 43만 대까지 확대 예정."
         ],
-        "what_to_watch": "Actual market adoption rates and the effectiveness of the increased subsidy budget in stimulating demand.",
-        "fact_check": "EVs accounted for 23.9% of new registrations from Jan-Nov 2026."
+        "what_to_watch": "실제 시장 도입률과 증액된 보조금 예산이 수요를 자극하는 효과.",
+        "fact_check": "2026년 1~11월 신규 등록 차량 중 전기차 비중은 23.9%였다."
       },
       "new_information": "",
       "source_comparison": "",

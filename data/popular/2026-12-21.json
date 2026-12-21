@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T11:48:50.679084+09:00",
+  "updated_at": "2026-12-21T11:58:32.790265+09:00",
   "source_url": "https://news.naver.com/main/ranking/popularDay.naver",
   "articles": [
     {
@@ -15,7 +15,7 @@
       "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
       "published": "2026-12-21T09:25:08+09:00",
       "date_status": "date_verified",
-      "image_url": "",
+      "image_url": "https://imgnews.pstatic.net/image/079/2026/12/21/0004222191_001_20261221092508831.jpg?type=w800",
       "importance": "보통"
     },
     {
@@ -106,6 +106,96 @@
       "published": "2026-12-20T16:34:13+09:00",
       "date_status": "date_verified",
       "image_url": "https://imgnews.pstatic.net/image/028/2026/12/20/0002837695_001_20261221104811453.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "8d71c6760ad263",
+      "title": "[속보]서강대교 남단에서 ‘국민명령서발표’ 현수막 걸고 고공 농성…교통 통제·구조 중",
+      "url": "https://n.news.naver.com/article/032/0003490202",
+      "source": "경향신문",
+      "collected_at": "2026-12-21T11:58:32.790265+09:00",
+      "summary": "서강대교 남단에서 '국민명령서발표' 현수막을 내건 고공 농성이 발생하여 교통 통제 및 구조 작업이 진행 중입니다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-21T10:09:00+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/032/2026/12/21/0003490202_001_20261221101013126.png?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "3ce8a89ed47435",
+      "title": "[속보]쇠사슬에 묶어 학대, 장애아동 사망 사건…목사 징역 12년·외할머니 9년",
+      "url": "https://n.news.naver.com/article/032/0003490211",
+      "source": "경향신문",
+      "collected_at": "2026-12-21T11:58:32.790265+09:00",
+      "summary": "장애 아동을 쇠사슬로 묶어 학대해 사망에 이르게 한 사건의 가해자인 목사와 외할머니에게 각각 징역 12년과 9년이 선고되었습니다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-21T10:43:01+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/032/2026/12/21/0003490211_001_20261221113616867.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "3af4af7dcabd95",
+      "title": "李대통령 지지율 29.3%로 첫 20%대…與 31.3%·국힘 44.7%[리얼미터](종합)",
+      "url": "https://n.news.naver.com/article/001/0016510627",
+      "source": "연합뉴스",
+      "collected_at": "2026-12-21T11:58:32.790265+09:00",
+      "summary": "리얼미터 조사 결과 이 대통령의 지지율이 29.3%를 기록하며 처음으로 20%대로 하락했습니다.",
+      "category": "정치",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-21T09:35:33+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/001/2026/12/21/PYH2026122100860001300_P4_20261221094322415.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "4361cf635829e6",
+      "title": "[속보] 12월 20일 만에 수출 789억달러 ‘역대 최대’…반도체가 절반",
+      "url": "https://n.news.naver.com/article/029/0003065460",
+      "source": "디지털타임스",
+      "collected_at": "2026-12-21T11:58:32.790265+09:00",
+      "summary": "12월 20일 기준 수출액이 789억 달러를 기록하며 역대 최대치를 달성했으며, 반도체가 전체의 절반을 차지했습니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-21T09:33:55+09:00",
+      "date_status": "date_verified",
+      "image_url": "",
+      "importance": "보통"
+    },
+    {
+      "id": "1ebe5e493e1cf5",
+      "title": "[속보]중국 인민은행, 사실상 기준금리 19개월째 동결",
+      "url": "https://n.news.naver.com/article/018/0006428534",
+      "source": "이데일리",
+      "collected_at": "2026-12-21T11:58:32.790265+09:00",
+      "summary": "중국 인민은행이 사실상 기준금리를 19개월째 동결했습니다.",
+      "category": "국제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-21T10:14:09+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/018/2026/12/21/0006428534_001_20261221101409139.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "01cd42c99fc84a",
+      "title": "“이상하게 덥더라니” 벌써 15만명 감염·193명 사망…‘비상사태’까지 선포됐다",
+      "url": "https://n.news.naver.com/article/011/0004694898",
+      "source": "서울경제",
+      "collected_at": "2026-12-21T11:58:32.790265+09:00",
+      "summary": "해외에서 감염병이 확산되어 15만 명의 감염자와 193명의 사망자가 발생함에 따라 비상사태가 선포되었습니다.",
+      "category": "국제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-21T09:09:08+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/011/2026/12/21/0004694898_001_20261221090908572.jpg?type=w800",
       "importance": "보통"
     }
   ],
