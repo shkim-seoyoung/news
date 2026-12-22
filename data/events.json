@@ -5421,6 +5421,180 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlZnJfLU5uZnZlcU5wSVJ6ak5VQ2ROMEtCMkVDOE9SMFRyQ1RJeWo0VjMtNEpQMXhVTy13RUxaQ2pQd0d5eUNsT3lWTDZteHJfd3lXcWh2dnpsa1ZkRHQySUZFdlJYWXI1aHVHZ1psMA?oc=5"
         }
       ]
+    },
+    "event-v13:기아:브라질:현지공장건설:생산투자:": {
+      "id": "5f063beab5720527",
+      "title": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파…중국車 공세에 맞불 - 한국경제",
+      "summary": "기아가 브라질 정부와 30년간 이어진 세금 분쟁을 매듭짓고 현지에 첫 완성차 생산 공장을 건설하기로 했습니다. 이는 브라질 시장에서 급성장하는 중국 BYD 등과의 가격 경쟁에서 우위를 점하고, 내년부터 강화되는 전동화 차량 CKD 관세 규제에 대응하기 위한 전략적 결정입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wd0ZEbW0ya3NPRVBtTHFzZVFDZFdVTUtKZmNnUVVOTVo3NGlPQzVodm1aVUFQX2RHR3J1MmxxZnhNcTVHckgwQ2ZxNjB3WkhqeS1PTnJHYTBDQQ?oc=5",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wd0ZEbW0ya3NPRVBtTHFzZVFDZFdVTUtKZmNnUVVOTVo3NGlPQzVodm1aVUFQX2RHR3J1MmxxZnhNcTVHckgwQ2ZxNjB3WkhqeS1PTnJHYTBDQQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-23",
+          "fields": {
+            "actor": "기아",
+            "buyer": "",
+            "place": "브라질",
+            "subject": "현지 공장 건설",
+            "action": "생산 투자",
+            "period": "",
+            "event_date": "2026-12-22",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wd0ZEbW0ya3NPRVBtTHFzZVFDZFdVTUtKZmNnUVVOTVo3NGlPQzVodm1aVUFQX2RHR3J1MmxxZnhNcTVHckgwQ2ZxNjB3WkhqeS1PTnJHYTBDQQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차:인도:생산시설부지:부지배정확정:": {
+      "id": "2a486f187d607b45",
+      "title": "88억에 165만㎡ 배정 확정…보상 분쟁 뚫은 현대차, 인도 '질주' - 한국신용신문",
+      "summary": "현대자동차 인도법인(HMIE)이 텔랑가나주 상가레디 지역에 165만㎡ 규모의 주행시험장 부지를 최종 확보했습니다. 이번 부지 확보로 전기차 등 미래 모빌리티 연구개발 및 특화 모델 개발을 위한 통합 R&D 센터 건립이 본격화될 전망입니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JMkduTHdjUkYzcEpzZi1nZHI0NjZkRjNCTFk1cVJUMlJnN0JaNVJGRGVYUmc1TkpfQzlTYW92ekFGYXZkUDRiZHhRUW1wa3ZLaFBiYkVJTkluR0gyM2FVVVBhbEM1NWtjdllV?oc=5",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JMkduTHdjUkYzcEpzZi1nZHI0NjZkRjNCTFk1cVJUMlJnN0JaNVJGRGVYUmc1TkpfQzlTYW92ekFGYXZkUDRiZHhRUW1wa3ZLaFBiYkVJTkluR0gyM2FVVVBhbEM1NWtjdllV?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-23",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "인도",
+            "subject": "생산 시설 부지",
+            "action": "부지 배정 확정",
+            "period": "",
+            "event_date": "2026-12-22",
+            "figures": "88억, 165만㎡"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JMkduTHdjUkYzcEpzZi1nZHI0NjZkRjNCTFk1cVJUMlJnN0JaNVJGRGVYUmc1TkpfQzlTYW92ekFGYXZkUDRiZHhRUW1wa3ZLaFBiYkVJTkluR0gyM2FVVVBhbEM1NWtjdllV?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대자동차:튀르키예:bayon:공장현대화및생산:2027년": {
+      "id": "28a7066a2734345b",
+      "title": "Hyundai começa a produzir o novo Bayon na Turquia, com híbrido em 2027, após modernizar a fábrica com 250 milhões de euros - CPG Click Petróleo e Gás",
+      "summary": "현대차 튀르키예 공장이 2억 5천만 유로를 투자해 현대화 작업을 마치고 2세대 Bayon의 양산을 시작했습니다. 2027년에는 하이브리드 모델이 추가될 예정이며, 현대모비스와 협력해 배터리 조립 시설도 운영할 계획입니다.",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPelhlcXRXV0x2NWV6YjhNeFFRcVZoajQybG42Rng3c2ZMRjAyV2YwZklVbnJpeFViSEh0YlZfRXFyZEFZTDZ1RWhaVVNMR2VQNHA0c2lEMUZmbzNlS3M4VEF4MHVjX2ZtMnFjLW1rUjV1NzlNRE44LWtPT3hYaVJmUnZNQlkzVUlwbFBqR3gyVlladkRzMkRsNWFoSF9HQjk1THRRclhxUGZHYkxsZFJLZlNNY0VXaWotekFVS2IwSzc3a0dQN3hPMTRidWZxLVUzdlVqS2tHTXV2QTVkZ0xVMmZRNzRhSDhOREZiZmJXUmN0UQ?oc=5",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPelhlcXRXV0x2NWV6YjhNeFFRcVZoajQybG42Rng3c2ZMRjAyV2YwZklVbnJpeFViSEh0YlZfRXFyZEFZTDZ1RWhaVVNMR2VQNHA0c2lEMUZmbzNlS3M4VEF4MHVjX2ZtMnFjLW1rUjV1NzlNRE44LWtPT3hYaVJmUnZNQlkzVUlwbFBqR3gyVlladkRzMkRsNWFoSF9HQjk1THRRclhxUGZHYkxsZFJLZlNNY0VXaWotekFVS2IwSzc3a0dQN3hPMTRidWZxLVUzdlVqS2tHTXV2QTVkZ0xVMmZRNzRhSDhOREZiZmJXUmN0UQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-23",
+          "fields": {
+            "actor": "현대자동차",
+            "buyer": "",
+            "place": "튀르키예",
+            "subject": "Bayon",
+            "action": "공장 현대화 및 생산",
+            "period": "2027년",
+            "event_date": "2026-12-23",
+            "figures": "2억 5천만 유로"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPelhlcXRXV0x2NWV6YjhNeFFRcVZoajQybG42Rng3c2ZMRjAyV2YwZklVbnJpeFViSEh0YlZfRXFyZEFZTDZ1RWhaVVNMR2VQNHA0c2lEMUZmbzNlS3M4VEF4MHVjX2ZtMnFjLW1rUjV1NzlNRE44LWtPT3hYaVJmUnZNQlkzVUlwbFBqR3gyVlladkRzMkRsNWFoSF9HQjk1THRRclhxUGZHYkxsZFJLZlNNY0VXaWotekFVS2IwSzc3a0dQN3hPMTRidWZxLVUzdlVqS2tHTXV2QTVkZ0xVMmZRNzRhSDhOREZiZmJXUmN0UQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차기아:유럽:판매실적:판매량변동:2026년11월": {
+      "id": "9c11d6aef87dd0f3",
+      "title": "현대차, 11월 유럽 판매 20% 감소…기아는 10% 증가 - 연합뉴스",
+      "summary": "11월 유럽 시장에서 현대차는 판매가 19.9% 감소했으나 기아는 9.9% 증가하며 엇갈린 성적을 보였습니다. 중국 브랜드의 점유율 확대와 EU의 하이브리드차 수입 쿼터제 발효가 유럽 시장의 주요 변수로 작용하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCYlk3bEZyNU9obzhuVTRPOGRhQUJSaGR4YzVkVVI2NlpxMDgxdFBmSHhMNS01X2ZlMndtejU5bEJfQlZ6eTdzZEdWb1I0OGZEcG1UWFFHOGstV03SAWBBVV95cUxPRkZpUTlJSDh2d2cyZ200U0xMcFRldWVTT0NETVJTQmRkcGpwWlBmUFFsTXUxZXA0LUpQcHh5X2NVQkNWM0xaMVhCRVltT3EyamxIYW5Oa19mZTlfNnpiV20?oc=5",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCYlk3bEZyNU9obzhuVTRPOGRhQUJSaGR4YzVkVVI2NlpxMDgxdFBmSHhMNS01X2ZlMndtejU5bEJfQlZ6eTdzZEdWb1I0OGZEcG1UWFFHOGstV03SAWBBVV95cUxPRkZpUTlJSDh2d2cyZ200U0xMcFRldWVTT0NETVJTQmRkcGpwWlBmUFFsTXUxZXA0LUpQcHh5X2NVQkNWM0xaMVhCRVltT3EyamxIYW5Oa19mZTlfNnpiV20?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-23",
+          "fields": {
+            "actor": "현대차, 기아",
+            "buyer": "",
+            "place": "유럽",
+            "subject": "판매 실적",
+            "action": "판매량 변동",
+            "period": "2026년 11월",
+            "event_date": "2026-12-22",
+            "figures": "현대차 20% 감소, 기아 10% 증가"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCYlk3bEZyNU9obzhuVTRPOGRhQUJSaGR4YzVkVVI2NlpxMDgxdFBmSHhMNS01X2ZlMndtejU5bEJfQlZ6eTdzZEdWb1I0OGZEcG1UWFFHOGstV03SAWBBVV95cUxPRkZpUTlJSDh2d2cyZ200U0xMcFRldWVTT0NETVJTQmRkcGpwWlBmUFFsTXUxZXA0LUpQcHh5X2NVQkNWM0xaMVhCRVltT3EyamxIYW5Oa19mZTlfNnpiV20?oc=5"
+        }
+      ]
+    },
+    "event-v13:국내자동차부품사:한국:생산가동률:가동률저하:": {
+      "id": "beba924c87dd240d",
+      "title": "Korean auto parts suppliers struggle with idle capacity despite EV growth - Chosunbiz",
+      "summary": "전기차 시장 성장에도 불구하고 현대차·기아의 국내외 판매 부진으로 인해 국내 부품 협력사들의 공장 가동률이 하락하고 있습니다. 현대모비스의 해외 공장 가동률은 57.4%로 5년 만에 최저치를 기록했으며, 국내 공장 가동률 또한 전년 대비 하락했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOEh6cl9OeWJ6V2ZpZHpSTFZNRllaSHBXbWhWRGlPWHdIcGRaLUV3Zy1RandPM2l1ZmhWcVJiUlF4Ulo0aFRBZkF4SVBRWHl2SVJyem1pQVdGcTlvUElLbEM4bXBqZXV1Q2dRTXI2VkpkeDc4Yl9Va2MzNndiVjc1cW5B0gGWAUFVX3lxTFBlM284eU9xWGw4SUJKZGdlRl9PMmtEYzJjdWhJTjVGNjdPNlVLTS1xTnFIYkcyOHFZZlQwXzFtcTE5OVJ3UmRWTDNrQ1NFOFlQb1JPTmt4TVpZd0R3ZkdGSk5jWW5XMUd6dkVjV1diTHFBakZSV2lOM0VBZDJoaExFR3BJdVh4V1h1Rnk2X2ZwREl4elpvQQ?oc=5",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOEh6cl9OeWJ6V2ZpZHpSTFZNRllaSHBXbWhWRGlPWHdIcGRaLUV3Zy1RandPM2l1ZmhWcVJiUlF4Ulo0aFRBZkF4SVBRWHl2SVJyem1pQVdGcTlvUElLbEM4bXBqZXV1Q2dRTXI2VkpkeDc4Yl9Va2MzNndiVjc1cW5B0gGWAUFVX3lxTFBlM284eU9xWGw4SUJKZGdlRl9PMmtEYzJjdWhJTjVGNjdPNlVLTS1xTnFIYkcyOHFZZlQwXzFtcTE5OVJ3UmRWTDNrQ1NFOFlQb1JPTmt4TVpZd0R3ZkdGSk5jWW5XMUd6dkVjV1diTHFBakZSV2lOM0VBZDJoaExFR3BJdVh4V1h1Rnk2X2ZwREl4elpvQQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-23",
+          "fields": {
+            "actor": "국내 자동차 부품사",
+            "buyer": "",
+            "place": "한국",
+            "subject": "생산 가동률",
+            "action": "가동률 저하",
+            "period": "",
+            "event_date": "2026-12-22",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOEh6cl9OeWJ6V2ZpZHpSTFZNRllaSHBXbWhWRGlPWHdIcGRaLUV3Zy1RandPM2l1ZmhWcVJiUlF4Ulo0aFRBZkF4SVBRWHl2SVJyem1pQVdGcTlvUElLbEM4bXBqZXV1Q2dRTXI2VkpkeDc4Yl9Va2MzNndiVjc1cW5B0gGWAUFVX3lxTFBlM284eU9xWGw4SUJKZGdlRl9PMmtEYzJjdWhJTjVGNjdPNlVLTS1xTnFIYkcyOHFZZlQwXzFtcTE5OVJ3UmRWTDNrQ1NFOFlQb1JPTmt4TVpZd0R3ZkdGSk5jWW5XMUd6dkVjV1diTHFBakZSV2lOM0VBZDJoaExFR3BJdVh4V1h1Rnk2X2ZwREl4elpvQQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차:동남아시아:동남아본부:조직독립및경영진교체:": {
+      "id": "57915a7d155e7871",
+      "title": "도요타·중국차 긴장하라…현대차, '포드 출신' 세워 동남아 본부 독립 - 한국신용신문",
+      "summary": "현대자동차가 기존 아시아·태평양 본부를 동남아시아 본부와 오세아니아 본부로 분리 개편했습니다. 동남아 시장 공략을 위해 포드 출신의 유콘톤 위사드코신 본부장을 선임하고, 현지 전동화 전략을 강화할 계획입니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NU2JudDJrYkYwWm92VDFib0pwTWhIbFE3eFJyb3duZDFycGZmUmFvenhSM3c1dDluWlljNDdsUUx1ZzVXaFd0MXNuVjVXUEhGbWZPNTlHSExuUXp4NWVELThuQVRRdWxBLUZz?oc=5",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NU2JudDJrYkYwWm92VDFib0pwTWhIbFE3eFJyb3duZDFycGZmUmFvenhSM3c1dDluWlljNDdsUUx1ZzVXaFd0MXNuVjVXUEhGbWZPNTlHSExuUXp4NWVELThuQVRRdWxBLUZz?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-23",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "동남아시아",
+            "subject": "동남아 본부",
+            "action": "조직 독립 및 경영진 교체",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NU2JudDJrYkYwWm92VDFib0pwTWhIbFE3eFJyb3duZDFycGZmUmFvenhSM3c1dDluWlljNDdsUUx1ZzVXaFd0MXNuVjVXUEhGbWZPNTlHSExuUXp4NWVELThuQVRRdWxBLUZz?oc=5"
+        }
+      ]
     }
   }
 }
