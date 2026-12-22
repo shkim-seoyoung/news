@@ -2,25 +2,24 @@
   "date": "2026-12-22",
   "health": {
     "rss": 169,
-    "candidates": 227,
-    "published": 3,
-    "added": 3,
+    "candidates": 252,
+    "published": 10,
+    "added": 7,
     "pending": 0,
     "stages": {
-      "editorial_excluded": 189,
-      "date_unverified": 7,
-      "date_verified": 8,
-      "history_repeat": 9,
-      "accepted": 4,
-      "eligible": 1,
-      "summary_repeat": 1,
+      "editorial_excluded": 221,
+      "date_unverified": 6,
+      "date_verified": 7,
+      "accepted": 9,
+      "history_repeat": 6,
+      "date_outside_window": 1,
       "summary_pending": 1,
-      "assessment_missing": 7
+      "repeat_locked": 1
     },
     "ai_blocked": false
   },
-  "updated_at": "2026-12-22T06:47:27.466313+09:00",
-  "article_count": 3,
+  "updated_at": "2026-12-22T11:47:28.069783+09:00",
+  "article_count": 10,
   "ai_enabled": true,
   "articles": [
     {
@@ -99,6 +98,406 @@
       "retry_pending": false,
       "image_url": "",
       "persistent_event_id": "f05a852186bbca0f"
+    },
+    {
+      "id": "b5bb28504f0205",
+      "title": "현대모비스, 美서 차세대 샤시 기술 첫 시연…북미 완성차 빅3 공략 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EZFA5VHBUUlF2RzlhZF9FX2xqZTVxMnYyZzNFamgwUi1ZNk9GQmpqdEVpZmRfX3lfaFlQQmJnR09qcGFkQjI5Y2stSk5UUQ?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-21T16:00:00+09:00",
+      "rss_published": "2026-12-21T16:00:00+09:00",
+      "collected_at": "2026-12-22T06:47:27.466313+09:00",
+      "category": "스크랩 추적",
+      "description": "현대모비스, 美서 차세대 샤시 기술 첫 시연…북미 완성차 빅3 공략 전자신문",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "현대모비스의 북미 기술 시연은 완성차 업체 대상 수주 활동의 일환으로 중요함.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대모비스",
+          "buyer": "북미 완성차 빅3",
+          "place": "미국",
+          "subject": "차세대 샤시 기술",
+          "action": "시연",
+          "period": "",
+          "event_date": "2026-12-21",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대모비스",
+        "buyer": "북미 완성차 빅3",
+        "place": "미국",
+        "subject": "차세대 샤시 기술",
+        "action": "시연",
+        "period": "",
+        "event_date": "2026-12-21",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "retry_pending": false,
+      "section": "산업·업무",
+      "editorial_score_ai": 92,
+      "event_cluster": "batch0-n002",
+      "related_articles": [],
+      "original_url": "https://www.etnews.com/20261221000160",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-21T16:00:00+09:00",
+      "source_excerpt": "모빌리티 현대모비스, 美서 차세대 샤시 기술 첫 시연…북미 완성차 빅3 공략 발행일 : 2026-12-21 16:00 지면 : 2026-12-22 18면 전자신문을 선호 매체로 추가 공유하기 페이스북 X(트위터) 메일 URL 복사 글자크기 설정 가 작게 가 보통 가 크게 현대모비스 모비스 드라이빙 익스피리언스. 현대모비스가 미국에서 차세대 샤시 기술을 시연했다. 디트로이트는 제너럴모터스(GM), 포드, 스텔란티스 등 북미 완성차 빅3 핵심 제조 거점으로, 현대모비스는 전동화·자율주행 차량 구현을 위한 핵심 기술을 선보였다. 현대모비스는 미국 미시간주 디트로이트에서 GM·포드·스텔란티스 대상 모비스 드라이빙 익스피리언스(Mobis Driving Experience)를 개최했다. 모비스 드라이빙 익스피리언스는 현대모비스의 북미 연구개발(R&D) 거점인 MTCA(MOBIS Technical Center of America)이 개발중인 기술과 제품을 선보이는 행사다. GM, 포드, 스텔란티스 개발·구매 실무자를 초청해 샤시(조향·제동) 신기술을 공개하고 실제 도로에서 실차 시연도 진행했다. 현대모비스가 GM, 포드, 스텔란티스를 초청해 모비스 드라이빙 익스피리언스를 진행한 것은 이번이 처음이다. GM, 포드, 스텔란티스 등 현대모비스 핵심 고객사 제조 거점 인근에서 기술력을 공개하고 글로벌 수주 활동을 강화하기 위함이다. 현대모비스 수주 상당수가 북미 고객사에 집중되고 있다. 현대모비스는 11월 전자식 조향시스템(EPS)과 전자식 회생제동 브레이크시스템(iMEB) 등 북미 주요 고객사 등으로 1조원 규모의 조향· 제동 부품을 수주했다. 현대모비스가 모비스 드라이빙 익스피리언스에서 공개한 제품은 iMEB와 전자기계제동시스템(EMB), 랙전자식 조향시스템(R-EPS), 통합샤시제어컨트롤러(ICC), 스티어-바이-와이어(SbW) 등 조향· 제동 제품 7종이다. 현대모비스는 미국에서 개최한 모비스 드라이빙 익스피리언스를 유럽과 중국 시장으로 확대, 현지에서 차세대 조향·제동 기술을 공개하며 해외 완성차로부터 수주를 확대할 방침이다. 현대모비스의 올해 해외 완성차 대상 수주액은 145억 달러(약 20조원)에 이를 것으로 예상된다. 지난해 92억 달러보다 58% 늘어난 수준이다. 연초 목표인 118억 달러를 123% 초과 달성하는 수치다. 김지웅 기자 jw0316@etnews.com 관련 기사 현대모비스, CES 2027서 로보틱스 부품 공개…피지컬AI로 영토 확장 현대모비스, 유럽·북미서 대규모 수주…올해 20조원 전망 드라이빙 익스피리언스 모비스 스텔란티스 자율주행 현대모비스",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "현대모비스가 미국 미시간주 디트로이트에서 GM, 포드, 스텔란티스 등 북미 완성차 빅3를 대상으로 차세대 샤시 기술 시연 행사인 '모비스 드라이빙 익스피리언스'를 개최했습니다. 이번 행사는 북미 고객사와의 기술 협력을 강화하고 글로벌 수주를 확대하기 위한 전략적 행보로, 현대모비스는 올해 해외 완성차 수주액이 전년 대비 58% 증가한 145억 달러에 이를 것으로 전망했습니다.",
+      "impact": "북미 완성차 업체 대상의 조향·제동 부품 수주 확대가 예상되며, 이는 현대모비스의 북미 거점 물류 및 CKD 공급망 운영에 긍정적인 영향을 미칠 것으로 보입니다. 향후 유럽과 중국으로의 기술 시연 확대 계획에 따라 글로벌 공급망 전략의 변화 가능성을 주시해야 합니다.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "현대모비스의 북미 연구개발 거점인 MTCA가 개발 중인 전동화·자율주행 핵심 기술 홍보",
+          "북미 완성차 빅3 제조 거점 인근에서 기술력을 공개하여 글로벌 수주 활동 강화"
+        ],
+        "key_points": [
+          "iMEB, EMB, R-EPS, SbW 등 조향·제동 제품 7종 시연",
+          "올해 해외 완성차 수주액 145억 달러(약 20조 원) 예상",
+          "향후 유럽 및 중국 시장으로 기술 시연 행사 확대 방침"
+        ],
+        "what_to_watch": "북미 완성차 빅3와의 신규 수주 계약 체결 여부 및 유럽·중국 현지 기술 시연 일정",
+        "fact_check": "올해 해외 수주액 145억 달러는 연초 목표치(118억 달러)를 123% 초과 달성한 수치임."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "2843b9883629d4f6",
+      "image_url": "",
+      "persistent_event_id": "a1b875ba6614d596"
+    },
+    {
+      "id": "34f50e7e18eb77",
+      "title": "프랑스, 한국산 車부품에 제동…현대차·기아 유럽 공급망 변수 - 녹색경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jYTktMnkzMzB0R1hUc2JDR0h4TF9HWmpwcVdEX3FobTZ5dVVRZ2U5UDRxeUZzemlaMFZLYV9VQjdaLUNQdE1EQlV5cDZjZGVVSW4xVERfVFVtUElnbngtOTh6WjZSYXl1?oc=5",
+      "source": "녹색경제신문",
+      "published": "2026-12-22T09:12:14+09:00",
+      "rss_published": "2026-12-22T09:12:14+09:00",
+      "collected_at": "2026-12-22T11:47:28.069783+09:00",
+      "category": "자동차",
+      "description": "프랑스, 한국산 車부품에 제동…현대차·기아 유럽 공급망 변수 녹색경제신문",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 90,
+        "reason": "프랑스의 한국산 자동차 부품 규제는 현대차·기아의 유럽 현지 생산 및 공급망에 직접적인 타격을 주는 통상 정책 변화임.",
+        "category": "자동차",
+        "event": {
+          "actor": "프랑스 정부",
+          "buyer": "현대차, 기아",
+          "place": "유럽",
+          "subject": "한국산 자동차 부품",
+          "action": "규제",
+          "period": "",
+          "event_date": "2026-12-22",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "프랑스 정부",
+        "buyer": "현대차, 기아",
+        "place": "유럽",
+        "subject": "한국산 자동차 부품",
+        "action": "규제",
+        "period": "",
+        "event_date": "2026-12-22",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 90,
+      "event_cluster": "batch0-n006",
+      "related_articles": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OTV94djV5VDc2VjFackdlQWdMdGlBZjM1T2lrUF9WX3dLTFdWNkxNOExabFNNUk9HLW82QS1GVDh2WmVoSk1sdnE1bWtfOG8taVlZVDFqZnB6OExmRU04WHZLUG41TTNHeWpsVXRR?oc=5",
+          "title": "EU ‘메이드 인 유럽’ 협상 결렬…한국산 차 부품·현대차 튀르키예 공장 불확실성 - 아시아투데이",
+          "source": "아시아투데이",
+          "original_url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010008933",
+          "published": "2026-12-22T06:45:28+09:00",
+          "publisher_published": "2026-12-22T06:45:28+09:00",
+          "rss_published": "2026-12-22T06:45:28+09:00",
+          "date_status": "date_verified"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYzlWeTl6akFXdXdkaDRRR3F5OFNYclhOOTBmaFFJcTllRGVBU280SEcxSXBlVHE0ZUtfZlRPd1lEMVowbXYybURuZC1DMndpVDJ2eHlTLU5IQ3pmSWNnZTM1NTFZanZHbUpHQWt2bnRDSUFZODdYcW9DdDNOeE1JMUc0bGZjWmR1aTgzOER0UjNaT003dUJja3BR?oc=5",
+          "title": "EU Fails to Agree on Treating Korean, Japanese Parts as European - Seoul Economic Daily",
+          "source": "Seoul Economic Daily",
+          "original_url": "https://en.sedaily.com/world/2026/12/20/eu-fails-to-agree-on-treating-korean-japanese-parts-as",
+          "published": "2026-12-20T16:24:43+09:00",
+          "publisher_published": "2026-12-20T16:24:43+09:00",
+          "rss_published": "2026-12-20T16:24:43+09:00",
+          "date_status": "date_verified"
+        }
+      ],
+      "original_url": "https://www.greened.kr/news/articleView.html?idxno=358197",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-22T09:12:14+09:00",
+      "source_excerpt": "현대모비스 미국 오하이오공장에서 현지 직원들이 작업을 하는 모습. 현대모비스 제공 프랑스가 한국산 자동차 부품을 유럽산으로 인정하는 데 반대하면서 현대자동차와 기아의 유럽 현지 생산 및 부품 조달 전략에 불확실성이 커졌다. 22일 로이터통신에 따르면 유럽연합(EU) 회원국들은 전날 산업가속화법(IAA)과 관련한 합의에 실패했다. 이에 따라 관련 협상은 내년으로 넘어가게 됐다. 산업가속화법은 유럽산 제품에 공공조달과 정부 보조금 등의 혜택을 우선 부여해 역내 제조업을 보호하는 것이 골자다. 앞서 지난 14일 유럽의회 상임위원회는 일정 요건을 충족하는 한국산 자동차 부품을 유럽산과 동등하게 인정하는 수정안을 통과시켰다. 다만 한국산 완성차와 배터리는 인정 대상에서 제외했다. 그러나 프랑스가 한국과 일본산 자동차 부품의 인정에 반대하고 나섰다. EU 순회 의장국인 아일랜드는 양국 부품을 2030년까지 한시적으로 인정하는 중재안을 제시했지만 합의를 이끌어내지 못했다. 문제는 유럽에서 생산하는 현대차와 기아의 전기차도 한국산 부품 사용 비중에 따라 보조금 지급 요건을 충족하지 못할 가능성이 있다는 점. 현대차는 체코에서 코나 일렉트릭을, 기아는 슬로바키아에서 EV2와 EV4를 생산하고 있다. 지난해 양사의 체코·슬로바키아 공장 전체 자동차 생산량은 약 58만대에 달한다. 다만 현대차그룹은 이미 상당 규모의 부품 생산시설을 유럽 현지에 구축해 놓은 상태다. 현대모비스는 체코와 스페인에서 배터리시스템을 생산하고 있으며 지난 9월에는 2500억원을 투자한 슬로바키아 전동화 부품 공장을 가동했다. 연간 28만개의 전동화 구동시스템을 생산할 수 있는 시설이다. 현대위아 역시 지난 10월 슬로바키아 신공장 가동을 공식화했다. 기아 EV2와 EV4 등에 구동 및 열관리 부품을 공급하는 거점이다. 이들 현지 생산시설은 유럽산 부품 사용 요건에 대응하는 데 유리한 기반이 될 수 있다. 다만 현지에서 조립하는 부품의 구성품까지 어떤 원산지 기준을 적용받을지는 여전히 변수다. 아일랜드 EU 의장국 대변인은 “6개월간 회원국들과 협의하며 합의에 매우 근접했지만 타협점을 찾지 못했다”고 밝혔다. 내년 상반기 EU 순회 의장국을 맡는 리투아니아가 관련 협상을 이어갈 예정이다. 이충진 기자  hot@greened.kr ▶ 기사제보 : pol@greened.kr(기사화될 경우 소정의 원고료를 드립니다) ▶ 녹색경제신문 '홈페이지' / '페이스북 친구추가' 저작권자 © 녹색경제신문 무단전재 및 재배포 금지 이충진 기자 다른기사 보기 페이스북 트위터 기사공유하기",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "EU의 '산업가속화법(IAA)' 협상이 프랑스의 반대로 결렬되면서 한국산 자동차 부품의 역내산 인정 여부가 내년으로 미뤄졌습니다. 이로 인해 유럽 현지 생산 거점을 둔 현대차·기아의 공급망 전략에 불확실성이 커졌으며, 튀르키예 공장 생산 차량의 유럽 수출에도 차질이 우려됩니다.",
+      "impact": "유럽 내 생산되는 현대차·기아 차량의 부품 원산지 기준 충족 여부가 중요해졌으며, 현대모비스와 현대위아의 유럽 현지 전동화 부품 공장 가동 및 공급망 최적화가 더욱 중요해질 전망입니다. 향후 EU의 최종 법안 확정 시 부품 소싱 전략의 전면 재검토가 필요할 수 있습니다.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "EU의 산업가속화법(IAA)은 역내 제조업 보호를 위해 공공조달 및 보조금 지급 시 역내산 부품 사용 요건을 강화함",
+          "프랑스는 한국·일본산 부품의 역내산 인정에 강력히 반대하며 협상 난항 초래"
+        ],
+        "key_points": [
+          "한국·일본산 부품의 역내산 인정 협상 내년 1월로 연기",
+          "현대차·기아의 체코·슬로바키아 공장 및 튀르키예 공장 생산 차량의 보조금 수혜 불확실성 증대",
+          "현대모비스·현대위아의 유럽 현지 전동화 부품 공장 가동이 대응 변수로 작용"
+        ],
+        "what_to_watch": "내년 1월 리투아니아 의장국 하에서 진행될 EU 재협상 결과 및 한국산 부품 인정 여부",
+        "fact_check": "유럽의회 상임위는 배터리를 제외한 자동차 부품의 역내 조달 비율을 75%로 높이는 수정안을 가결한 바 있음."
+      },
+      "new_information": "",
+      "source_comparison": "녹색경제신문은 현대차그룹의 현지 부품 생산 시설을 통한 대응 가능성을 강조한 반면, 아시아투데이는 튀르키예 공장의 수출 타격 가능성과 EU 내 정치적 이해관계(프랑스·독일·이탈리아의 공동 절충안)를 상세히 보도함.",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "194657120c4ae4ff",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "1f88c599922c6222"
+    },
+    {
+      "id": "b430677efced6e",
+      "title": "U.S. Senate Unanimously Passes Bill Tightening Chip Export Controls on China - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWQ1aUVJN0VNakdSaURNUUdLTkZpUDBEQTdHUnJSOVRockpqQ3R0emNUS25kZXFsTlI5LVFKMlEzRDBVcVZ3TUNzeC0wNk05cU5STGltdDlzblkwY2oyVXpJMWwxXzF5TnplWnpKX1VqQXc3alRCWVUxYkNfdFg5T0hBQlNwd0RPZ2YyeElWRXFSbmthdVhodGhxc1ZNRDQ?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-22T10:17:45+09:00",
+      "rss_published": "2026-12-22T10:17:45+09:00",
+      "collected_at": "2026-12-22T11:47:28.069783+09:00",
+      "category": "경제·금융",
+      "description": "U.S. Senate Unanimously Passes Bill Tightening Chip Export Controls on China Seoul Economic Daily",
+      "priority_markets": [
+        "미국"
+      ],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "미국의 대중국 반도체 수출 통제 강화는 자동차 전장 부품 공급망에 직접적인 영향을 미치는 핵심 통상 정책임.",
+        "category": "자동차",
+        "event": {
+          "actor": "미국 상원",
+          "buyer": "",
+          "place": "중국",
+          "subject": "반도체 수출 통제",
+          "action": "법안 통과",
+          "period": "",
+          "event_date": "2026-12-22",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "미국 상원",
+        "buyer": "",
+        "place": "중국",
+        "subject": "반도체 수출 통제",
+        "action": "법안 통과",
+        "period": "",
+        "event_date": "2026-12-22",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n004",
+      "related_articles": [],
+      "original_url": "https://en.sedaily.com/society/2026/12/22/us-senate-unanimously-passes-bill-tightening-chip-export",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-22T10:17:45+09:00",
+      "source_excerpt": "| Summary | Save A A A ▲ AI PRISM* Personalized Economic Briefing * Editor's Note: AI PRISM (Personalized Report & Insight Summarizing Media) is an artificial intelligence-based personalized news recommendation and summary service developed with support from the Korea Press Foundation. It selects and provides six news items tailored to each reader type. [Key Issue Briefing] ■ Tighter U.S.-China Chip Export Controls: After the U.S. Senate unanimously passed a bill tightening export controls on AI chips bound for China, Beijing signaled \"resolute measures,\" reigniting tensions between the two countries. Global investors can stay with a strategy of keeping holdings tied to chip equipment and materials weighted at more than 70% toward the United States, South Korea and Taiwan, while capping China-related exposure at 10% or less, in preparation for a deeper split in U.S.-China supply chains. ■ Shift in Global Memory Chip Leadership: Counterpoint Research projected that Samsung Electronics' (005930) HBM market share will jump to 40% next year, overtaking SK hynix (000660) at 37% for the top spot. Global investors, who see HBM4 mass-production competitiveness as the key variable, need to raise Samsung Electronics' weighting within the chip sector from current levels while managing the risks of a technology transition through diversified investment across the three companies, including U.S.-based Micron (22% to 23%). ■ Crisis of Confidence in Digital Assets: Bitcoin posted a five-year real return of -2.2%, while gold returned 95.9% in real terms, reaffirming the edge of traditional safe-haven assets. Global investors would do well to trim crypto holdings as an inflation hedge and expand gold to 5-8% of their portfolios, supported by central bank purchase demand of 321 tons in the third quarter, up 42% from a year earlier. [News of Interest to Global Investors] ** 1. China Warns of \"Resolute Measures\" as U.S. Tightens Chip Export Controls ** - Key Summary: After the U.S. Senate unanimously passed bills tightening chip export controls on China, including the AI surveillance act, the chip security act and the MATCH act, China's Ministry of Foreign Affairs warned it would \"defend its sovereignty and security with resolute measures.\" With talk that the U.S. House of Representatives may also pass the bills soon, U.S.-China trade tensions are showing signs of flaring up again. The core provisions are restrictions on exports of Blackwell-class advanced AI chips and measures to block circumvention, while China has yet to disclose specific retaliatory steps. Global investors would do well to maintain their weighting in chip ETFs centered on the United States, Taiwan and South Korea in preparation for near-term volatility in chip supply chains, while trimming exposure to China-related tech stocks and securing a cash position of around 5% to hedge geopolitical risk. ** 2. Samsung to Take HBM Throne Next Year: \"Share to Hit 40% for No. 1\" ** - Key Summary: According to Counterpoint Research, Samsung Electronics' HBM market share is projected to surge from 31% this year to 40% next year, overtaking SK hynix, whose share is seen falling from 46% to 37%. The revenue-based gap also narrowed sharply from 33 percentage points in the third quarter of last year to 9 percentage points in the third quarter of this year, and the surge in HBM4's revenue share into double digits is cited as the key variable. Samsung Electronics is also expected to reclaim the throne in overall DRAM revenue share with 38%, ahead of SK hynix at 28%. Global investors, who expect HBM and DRAM supply shortages to persist next year due to U.S. restrictions on GPU exports to China, may consider a strategy of raising the memory chip sector to 15-20% of their global tech portfolios. ** 3. Billed as 'Digital Gold,' Bitcoin's Five-Year Real Return Turns Negative ** - Key Summary: Bitcoin rose just 13.5% in nominal terms over the past five years, but its real return came to -2.2% after accounting for inflation of 16.0%. Over the same period, gold rose 127.3% (95.9% in real terms) and the KOSPI gained 83.9% (58.5% in real terms), a stark contrast with bitcoin. Compounded by concerns that AI and quantum computing could neutralize cryptographic systems, bitcoin plunged from 178.01 million won in October last year to around 60.76 million won this month. According to the World Gold Council, central banks' net gold purchases in the third quarter reached 321 tons, up 42% from a year ea",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "미국 상원이 중국에 대한 AI 반도체 수출 통제를 강화하는 법안을 만장일치로 통과시켰습니다. 이에 중국 외교부가 강력한 대응을 예고하면서 미·중 간 무역 긴장이 다시 고조되고 있으며, 글로벌 공급망의 분절화가 가속화될 전망입니다.",
+      "impact": "반도체 공급망의 대중국 의존도를 낮추려는 미국의 정책이 강화됨에 따라, 자동차 산업 내 전장 부품 및 차량용 반도체 수급 전략에도 장기적인 영향이 예상됩니다. 지정학적 리스크 관리를 위한 공급망 다변화가 필수적입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "미국 정부의 대중국 기술 패권 경쟁 및 공급망 탈중국화 정책 지속",
+          "AI 반도체 및 관련 기술의 중국 유출 방지를 위한 법적 규제 강화"
+        ],
+        "key_points": [
+          "블랙웰급 첨단 AI 반도체 수출 제한 및 우회 수출 차단 조치",
+          "중국 외교부의 '단호한 조치' 예고로 미·중 무역 갈등 심화",
+          "글로벌 투자 전략에서 중국 관련 노출도 축소 권고"
+        ],
+        "what_to_watch": "미국 하원의 법안 통과 여부 및 중국의 구체적인 보복 조치 내용",
+        "fact_check": "해당 법안에는 AI 감시법, 반도체 보안법 등이 포함되어 있음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "ef43a1451bb93e5a",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "ed7b1941f9e16f07"
+    },
+    {
+      "id": "e9dba7c2959825",
+      "title": "Hyundai Glovis Teams With SK On to Build North American Battery Supply Chain - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0p2emhWNlp3WnZEREpJVm5CQnQ3dEdRY0kyRExMOVpvUk5KZ050dGJDOWZNcmhabElOSm42TnA1bkd5ZWVWLTY0XzdpdE9tV1lONmYzbXpuNXU1eGFLa1EwZ1pmMkJWWmllZXF6RU5FakhmeFE0LWlqOVNlYklwU3RORFRjNjZYYXI0cThGcXlZOUZwN3p2amkxakhUVE0?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-22T09:58:04+09:00",
+      "rss_published": "2026-12-22T09:58:04+09:00",
+      "collected_at": "2026-12-22T11:47:28.069783+09:00",
+      "category": "전동화",
+      "description": "Hyundai Glovis Teams With SK On to Build North American Battery Supply Chain Seoul Economic Daily",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대글로비스와 SK온의 북미 배터리 공급망 구축 협력은 자동차 산업의 핵심 공급망 변화로 매우 중요함.",
+        "category": "물류",
+        "event": {
+          "actor": "현대글로비스, SK온",
+          "buyer": "",
+          "place": "미국",
+          "subject": "북미 배터리 공급망",
+          "action": "협력",
+          "period": "",
+          "event_date": "2026-12-22",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대글로비스, SK온",
+        "buyer": "",
+        "place": "미국",
+        "subject": "북미 배터리 공급망",
+        "action": "협력",
+        "period": "",
+        "event_date": "2026-12-22",
+        "figures": ""
+      },
+      "work_category": "물류",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n005",
+      "related_articles": [],
+      "original_url": "https://en.sedaily.com/business/2026/12/22/hyundai-glovis-teams-with-sk-on-to-build-north-american",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-22T09:58:04+09:00",
+      "source_excerpt": "| Summary | Save A A A Ki Jeong-seong (right), head of Hyundai Glovis' Distribution Business Division, and Choi Sung-kook, head of SK On's PM Division, pose for a photo after signing a memorandum of understanding (MOU) to strengthen the competitiveness of the North American battery supply chain at SK On's Gwanhoon Campus in Jongno, Seoul, on Dec. 21. SK On Hyundai Glovis (086280) is joining hands with SK On to build a battery supply chain centered on North America. Hyundai Glovis said on Dec. 22 that it signed a memorandum of understanding (MOU) with SK On to strengthen the competitiveness of the North American electric vehicle (EV) battery supply chain, at SK On's Gwanhoon Campus in Jongno, Seoul, on Dec. 21. Ki Jeong-seong, head of Hyundai Glovis' Distribution Business Division, and Choi Sung-kook, head of SK On's PM Division, were among the officials from both companies who attended the signing ceremony. Based on the agreement, the two companies will step up efforts to build an integrated supply chain for EV batteries and energy storage systems (ESS) produced in the North American region. In the global battery market, the importance of a stable operating system has grown recently amid intensifying competition to secure raw materials and policies in various countries to localize supply chains. In North America in particular, battery production is rising quickly as the EV and ESS industries grow, making an efficient supply chain a key source of competitiveness. The two companies plan to cooperate on building logistics operations and an efficient inventory management system covering the entire process — from sourcing and supplying raw materials for EV batteries and ESS produced at SK On's plant in Georgia, in the United States, to selling batteries and ESS and collecting and recycling used batteries. Hyundai Glovis will draw on its global logistics network and supply chain operating capabilities. It will also pursue services such as international transport, local transport in North America and warehouse operations. The two sides will also cooperate on battery resource circulation. They plan to review systems for collecting, transporting and recycling process scrap generated during battery production as well as used batteries, and to develop related business models. The idea is to build a battery circulation system that runs from securing raw materials through production, use, collection and the resupply of recycled materials. \"Through cooperation with SK On, we plan to actively work not only on building a battery supply chain in the North American region but also on establishing a next-generation battery value chain that includes resource circulation,\" an official at Hyundai Glovis said. # HyundaiGlovis # SKOn # EVBattery # ESS # BatteryRecycling # SupplyChain Original reporting by Jang Hyun-ki for Seoul Economic Daily. AI-translated from Korean. Quotes from foreign sources are based on Korean-language reports and may not reflect exact original wording. View Korean original ↗ Translation Policy Watch · Seoul Economic Daily More → 0:26 Construction Loans Keep Shrinking at Non-Bank Lenders | December 22 2026 | Finance Daily 0:26 ← Back to Home",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "현대글로비스가 SK온과 북미 전기차 배터리 공급망 경쟁력 강화를 위한 업무협약(MOU)을 체결했습니다. 양사는 북미 지역 내 배터리 및 ESS 생산부터 물류, 재활용에 이르는 통합 공급망을 구축할 계획입니다.",
+      "impact": "현대글로비스의 물류 운영 역량과 SK온의 배터리 생산 거점이 결합되어 북미 시장 내 효율적인 공급망 운영이 가능해질 전망입니다. 이는 향후 현대차그룹의 북미 전동화 전략과 연계된 물류 인프라 강화로 이어질 수 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "북미 지역 내 전기차 및 ESS 산업 성장으로 인한 효율적인 물류 시스템 수요 증가",
+          "글로벌 배터리 시장의 원자재 확보 및 공급망 현지화 경쟁 심화"
+        ],
+        "key_points": [
+          "SK온 미국 조지아 공장 생산 배터리·ESS 물류 및 재고 관리 협력",
+          "국제 운송, 북미 현지 운송 및 창고 운영 서비스 제공",
+          "배터리 생산 공정 스크랩 및 폐배터리 수거·재활용을 포함한 자원 순환 체계 구축"
+        ],
+        "what_to_watch": "양사의 협력을 통한 구체적인 물류 거점 확보 및 재활용 비즈니스 모델의 실제 진척도",
+        "fact_check": "협약식은 12월 21일 서울 종로구 SK온 관훈캠퍼스에서 진행됨."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "695be808435d6b95",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "ac1096b15627009b"
+    },
+    {
+      "id": "6562e1296ca356",
+      "title": "'공급망 TF' 띄운 현대차, 원가 다이어트 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CTE5UblVtQktBV1VOOXRHWUx1dm1MM29GRFFBTkNNWmFSeUV5c0lDZFI3VDJlaEN3Y0RKMUZIeXdPU2RybkNWLUtlQVJFVVJBRTVDTVZybTZyV25YZmFnMWNYc1NRRmpsRktQWtIBckFVX3lxTFA3elZBSVhnYzlZeEI3YzFrMHlsSTZpTWxaY2hDWWFRbV9qRDMxU0pTNHJCZVd4d2VkQm92ZDctUnhGNnk1RThIZlVPRVZTTlpBTF95M09wMUJ2QVZoQ3hnY2N1c0tCaWlIM3JtYkpHMFZzQQ?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-22T03:45:00+09:00",
+      "rss_published": "2026-12-22T03:45:00+09:00",
+      "collected_at": "2026-12-22T06:47:27.466313+09:00",
+      "category": "CKD·물류",
+      "description": "'공급망 TF' 띄운 현대차, 원가 다이어트 머니투데이",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차의 공급망 관리 및 원가 절감을 위한 TF 구성은 생산 효율화와 직결되는 핵심 경영 활동임.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "대한민국",
+          "subject": "공급망 TF",
+          "action": "원가 절감 및 공급망 관리",
+          "period": "",
+          "event_date": "2026-12-22",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대차",
+        "buyer": "",
+        "place": "대한민국",
+        "subject": "공급망 TF",
+        "action": "원가 절감 및 공급망 관리",
+        "period": "",
+        "event_date": "2026-12-22",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n008",
+      "related_articles": [],
+      "original_url": "https://www.mt.co.kr/industry/2026/12/22/2026122119384852970",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-22T03:45:00+09:00",
+      "source_excerpt": "매출원가율 3년새 4.4P%↑… 가격경쟁 여력↓ 구매본부 산하 신설…원자재·부품 등 조달 관리 中 저가공세·美 관세 '이중압박' 대응 드라이브 지난달 25일 경기 평택시 포승읍 평택항에 차량이 세워져 있는 모습. /사진=(평택=뉴스1) 김영운 기자 현대자동차그룹이 구매본부 산하에 글로벌 공급망 관리를 전담하는 TF(태스크포스)를 두고 가동에 들어갔다. 중국 업체의 저가 공세와 미국 관세 부담이 겹치면서 구매 단계부터 원가 경쟁력을 높이고 부품을 안정적으로 수급하는게 중요해진데 따른 조치다. 21일 관련업계에 따르면 현대차 (314,250원 ▲250 +0.08%) 그룹은 최근 구매본부 산하에 'GSCM(글로벌 공급망관리) TF'를 신설했다. 글로벌 SCM 전략을 고도화해 구매 경쟁력을 강화하는데 초점이 맞춰진 조직이다. SCM은 원자재와 부품 조달부터 생산과 완성차 공급까지 이어지는 흐름을 관리하는 체계를 말한다. 구매 경쟁력은 원가 경쟁력과 직결된다. 부품을 얼마에 어디서 조달하느냐에 따라 차 1대를 만드는 비용이 달라져서다. 이미 중국 업체들은 배터리 소재부터 핵심 부품과 완성차 조립까지 묶어 생산 비용을 낮추고 있다. 포스코경영연구원이 삼성증권 자료로 원가 구조를 비교해 보니 기아 (107,600원 ▲4,400 +4.26%) 는 BYD보다 차 1대당 약 3100달러(약 410만원)를 재료비로 더 썼다. 가격을 무기로 한 중국차는 해외 시장을 빠르게 파고들고 있다. 한국자동차모빌리티산업협회(KAMA)에 따르면 올 상반기 글로벌 전기동력차 판매 상위 10개 그룹 가운데 6곳이 중국계였고 이들의 점유율은 1년 새 57.2%에서 62.3%로 높아졌다. 반면 현대차의 원가 부담은 커지고 있다. 현대차의 매출원가율은 2023년 3분기 79.4%에서 올해 3분기 83.8%로 3년 새 4.4%포인트(P) 뛰었다. 영업이익률은 지난해 1분기 8.2%에서 올해 3분기 5.9%로 내려앉았다. 원가가 오르면 중국차에 맞서 판매가격을 낮출 여지도 그만큼 좁아진다. 현대차는 지난 8월 CEO(최고경영자) 인베스터데이에서 2030년까지 매출원가율을 3%포인트 낮추겠다는 목표를 내놨다. 공급망 관리의 또 다른 축은 안정적인 부품 수급이다. 차 1대에는 3만여개의 부품이 들어가는 만큼 한 곳에서만 차질이 생겨도 생산 라인 전체가 멈출 수 있다. 2021~2022년 차량용 반도체 수급난 당시 완성차 업체들이 잇따라 감산에 들어간게 대표적이다. 올해는 중동 정세 불안으로 호르무즈 해협 통항이 원활하지 않으면서 해상 물류에도 차질이 빚어졌다. 미국 관세는 현지 조달의 중요성을 부각시켰다. 현대차·기아는 지난해 미국 관세로 총 7조2000억원의 비용을 떠안았다. 이에 현대차그룹은 조지아 메타플랜트(HMGMA)의 생산능력을 2028년까지 20만대 늘리는 2단계 증설을 추진하고 있다. 현대차는 울산에서 만들던 팰리세이드 하이브리드차 약 7만4000대를 내년부터 HMGMA에서 생산하고 투싼 하이브리드차도 앨라배마 공장에서 만들 계획이다. 현지 생산이 늘수록 부품을 미국 안에서 안정적으로 수급하는게 관건이다. 현대차 구매본부는 지난해 미국·멕시코에 진출했거나 진출을 검토 중인 2차 이하 협력사를 북미 현지 공급망에 편입하는 방안을 모색하기도 했다. 현대차그룹은 인사에서도 구매 역량을 강화하고 있다. 실제로 지난달 26일 사장단 인사에서 현대차 구매전략실장 출신인 백철승 현대트랜시스 대표(부사장)를 사장으로 승진시켜 현대모비스 (452,500원 ▲5,500 +1.23%) 대표에 선임했다. 후임 현대트랜시스 대표에도 박찬영 현대차 구매본부장(부사장)이 올랐다. 그룹의 핵심 구매통 2명이 모두 주요 부품 계열사 수장을 맡게 된 것이다.",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "현대차그룹이 구매본부 산하에 'GSCM(글로벌 공급망관리) TF'를 신설하고 원가 경쟁력 강화와 부품 수급 안정화에 나섰습니다. 중국 업체의 저가 공세와 미국 관세 부담에 대응하기 위해 구매 전략을 고도화하고, 주요 부품 계열사 인사를 통해 구매 역량을 강화하고 있습니다.",
+      "impact": "구매 단계부터 원가 경쟁력을 높이고 부품 조달 체계를 재정비함에 따라, 향후 현대모비스 등 부품 계열사의 공급망 관리 및 현지화 전략에 변화가 예상됩니다. 다만, 구체적인 CKD 물량이나 포장 인프라 투자 계획은 확인되지 않았습니다.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "매출원가율 상승(2023년 3분기 79.4% → 2026년 3분기 83.8%)으로 인한 가격 경쟁력 약화",
+          "중국 업체의 저가 공세 및 미국 관세 등 대외 환경 악화",
+          "차량용 반도체 수급난 및 중동 정세 불안 등 공급망 리스크 상존"
+        ],
+        "key_points": [
+          "구매본부 산하 GSCM TF 신설로 글로벌 SCM 전략 고도화",
+          "2030년까지 매출원가율 3%p 개선 목표",
+          "미국 HMGMA 생산능력 증설 및 현지 부품 조달 비중 확대 추진",
+          "구매 전략 전문가들을 주요 부품 계열사 대표로 배치"
+        ],
+        "what_to_watch": "GSCM TF의 구체적인 실행 방안과 이에 따른 부품 계열사(현대모비스 등)의 공급망 재편 및 현지화율 변화 여부.",
+        "fact_check": "현대차 매출원가율 3년 새 4.4%p 상승 및 영업이익률 하락 수치는 기사 내 인용된 수치임."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "f9f31bf9295db71d",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "dd3a0ea02b91da79"
     },
     {
       "id": "2315a64a9ccaf1",
@@ -268,6 +667,166 @@
       "retry_pending": false,
       "image_url": "",
       "persistent_event_id": "aa930b937d7d373f"
+    },
+    {
+      "id": "20f423c9ed4a2a",
+      "title": "기아, CES 2027서 신규 물류 로봇 공개…PBV·로보틱스 사업 연계 - 시사포커스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlZnJfLU5uZnZlcU5wSVJ6ak5VQ2ROMEtCMkVDOE9SMFRyQ1RJeWo0VjMtNEpQMXhVTy13RUxaQ2pQd0d5eUNsT3lWTDZteHJfd3lXcWh2dnpsa1ZkRHQySUZFdlJYWXI1aHVHZ1psMA?oc=5",
+      "source": "시사포커스",
+      "published": "2026-12-21T12:17:00+09:00",
+      "rss_published": "2026-12-21T12:17:54+09:00",
+      "collected_at": "2026-12-22T06:47:27.466313+09:00",
+      "category": "스크랩 추적",
+      "description": "기아, CES 2027서 신규 물류 로봇 공개…PBV·로보틱스 사업 연계 시사포커스",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "기아의 신규 물류 로봇 공개 및 PBV 사업 연계는 향후 물류 자동화 및 생산 효율화와 직결됨.",
+        "category": "물류",
+        "event": {
+          "actor": "기아",
+          "buyer": "",
+          "place": "",
+          "subject": "물류 로봇, PBV",
+          "action": "공개",
+          "period": "2027",
+          "event_date": "2026-12-21",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "기아",
+        "buyer": "",
+        "place": "",
+        "subject": "물류 로봇, PBV",
+        "action": "공개",
+        "period": "2027",
+        "event_date": "2026-12-21",
+        "figures": ""
+      },
+      "work_category": "물류",
+      "retry_pending": false,
+      "section": "산업·업무",
+      "editorial_score_ai": 70,
+      "event_cluster": "batch0-n015",
+      "related_articles": [],
+      "original_url": "https://www.sisafocus.co.kr/news/articleView.html?idxno=369292",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-21T12:17:00+09:00",
+      "source_excerpt": "이지스왑 상용화·아틀라스 물류 진출 방향 제시…PBV 콘셉트카 4종 첫선 기아의 PBV 기반 미래 모빌리티 비전을 담은 'CES 2027' 티저 이미지. (사진 / 기아) [시사포커스 / 이혜영 기자] 기아가 내년 1월 미국 라스베이거스에서 열리는 'CES 2027'에서 신규 물류 로봇을 선보이고 목적기반 모빌리티(PBV)와 로보틱스를 연계한 미래 모빌리티 사업 전략을 공개한다. 기아는 이번 CES에서 '고객의 모든 순간에서의 혁신(Every Journey, Unbound)'을 주제로 고객 맞춤형 PBV와 인공지능(AI)·로보틱스를 결합한 물류 사업, 미래 도시 및 일상 공간으로의 PBV 생태계 확장 방향을 제시한다고 21일 밝혔다. 앞서 기아는 CES 2024에서 PBV를 차량 그 이상의 플랫폼(Platform Beyond Vehicle)으로 재정의하고 미래 핵심 사업으로서의 비전과 사업 전략을 발표한 바 있다. 이번 전시에서는 현대차그룹이 CES 2026에서 선보인 AI·로보틱스 전략을 PBV 사업과 연계하는 방안을 소개한다. 기아는 차량의 용도에 따라 라이프 모듈을 교체하는 '이지스왑(Easy Swap)' 기술의 발전 방향과 상용화 전략을 공개할 예정이다. 이지스왑은 하나의 차량을 승객 운송이나 화물 배송 등 여러 목적으로 활용할 수 있도록 하는 기술이다. 로보틱스 분야에서는 제조 현장을 중심으로 활용돼 온 로봇 기술을 물류 산업으로 확대하기 위한 현대차그룹의 사업 전략과 피지컬 AI 기술의 발전 방향을 소개한다. 특히 휴머노이드 로봇 '아틀라스'의 물류 산업 진출 방향과 기술 고도화 전략을 발표하고 신규 물류 로봇도 공개할 예정이다. 기아는 내년 1월 6일부터 9일까지 라스베이거스 컨벤션센터 웨스트홀에 약 430평 규모의 전시 부스를 운영한다. CES 2024에서 축소 모형으로 선보였던 이지스왑 기술을 실물 크기의 '이지스왑 스테이션'으로 구현해 모듈 교체 과정을 시연하고 PBV 콘셉트카 4종도 최초 공개한다. 구체적인 사업 전략은 내년 1월 5일 오후 1시(현지시간) 라스베이거스 만달레이베이 컨벤션센터에서 열리는 '기아 CES 2027 미디어데이'에서 발표된다. 행사는 한국시간으로 6일 오전 6시 기아 글로벌 유튜브 채널을 통해 생중계된다. 관련기사 현대차·기아, '전기차 세액공제 혜택' 소비자·협력사로 확대 추진 현대차그룹, 2030년까지 8.5조원 상생 지원…미래차 생태계 강화 기아 슬로바키아 공장 20주년…27억 유로 투자·570만대 생산 기아, 멕시코 진출 11년 만에 누적 판매 100만대…브랜드 중 최단 키워드 #기아 #현대차그룹 #CES #CES2027 #PBV #로보틱스 #로봇 #물류로봇 #휴머노이드 #아틀라스 #피지컬AI #인공지능 #이지스왑 #미래모빌리티 #물류자동화 #시사포커스 #시사포커스TV 이혜영 기자 sisafocus02@sisafocus.co.kr 다른기사 보기 저작권자 © 시사포커스 무단전재 및 재배포 금지 [이슈] 석탄발전 11%↑…2040년 탈석탄 앞두고 대체전원 확보 과제 조희대 탄핵안 가결에 시국선언 잇따라…대학가 이어 고교까지 경주교육지원청, 학교운영위원 130여 명 역량강화 연수 국힘 \"한준호·강금실 지명 철회해야\"…靑 인사검증 시스템도 비판 [가보니] 쿠키가 빛나는 청계천…데브시스터즈, '2026 서울빛초롱축제' 참가 황희찬, 샬케 임대 후 12경기 만에 데뷔골… 팀은 3-1 승리 두산, 1994년생 오너가 5세 동반 승진…박상수·박상우 상무 선임 [이슈] 석탄발전 11%↑…2040년 탈석탄 앞두고 대체전원 확보 과제 댓글 내용입력 더보기 비밀번호 닫기 본문 / 400 비밀번호 닫기 내 댓글 모음 닫기",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "기아가 내년 1월 'CES 2027'에서 신규 물류 로봇을 공개하고, 목적기반 모빌리티(PBV)와 로보틱스를 연계한 미래 사업 전략을 발표합니다. 특히 휴머노이드 로봇 '아틀라스'의 물류 산업 진출 방향과 '이지스왑' 기술의 상용화 전략을 제시할 예정입니다.",
+      "impact": "기아의 PBV 생태계 확장은 향후 물류 자동화 및 모빌리티 서비스 분야에서 현대차그룹의 물류 인프라와 연계될 가능성이 있습니다. 다만, 현재로서는 완성차 물류 및 CKD 포장 공정과의 직접적인 연관성은 확인되지 않았습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "CES 2024에서 PBV를 차량 그 이상의 플랫폼으로 재정의",
+          "현대차그룹의 AI 및 로보틱스 기술 고도화 추진"
+        ],
+        "key_points": [
+          "이지스왑(Easy Swap) 기술의 발전 방향 및 상용화 전략 공개",
+          "휴머노이드 로봇 아틀라스의 물류 산업 진출 방향 제시",
+          "PBV 콘셉트카 4종 최초 공개"
+        ],
+        "what_to_watch": "CES 2027에서 공개될 신규 물류 로봇의 구체적인 기능과 제조·물류 현장 적용 가능성.",
+        "fact_check": "기아 CES 2027 미디어데이는 현지시간 1월 5일 오후 1시에 개최됨."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "3e04f90ecef3bbaa",
+      "image_url": "",
+      "persistent_event_id": "6cc97c341898dea2"
+    },
+    {
+      "id": "c38bbd7f70a00e",
+      "title": "[자동차 인사이드] 현대차·기아, 중국차 공세·EU 보호주의에 해외 생산전략 시험대 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdHc4bENhVUZzQjB6cE1qMzA5REI0NWVfdEstcHdtQ092c3dVdFdqX0tuTHQ4Z1cyZERTWGFkREZ6TzlIVW10UGxfUUZDN1U2UHRlekNBTldUd19HaVJoV2VTM2hYSHR3a2d6RmV5MnNacDVMdi1wYkMzWXFEUUt4Mw?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-22T07:14:00+09:00",
+      "rss_published": "2026-12-22T07:14:14+09:00",
+      "collected_at": "2026-12-22T11:47:28.069783+09:00",
+      "category": "자동차",
+      "description": "[자동차 인사이드] 현대차·기아, 중국차 공세·EU 보호주의에 해외 생산전략 시험대 글로벌이코노믹",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차·기아의 해외 생산 전략 및 통상 환경 변화를 다룬 분석 기사",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차, 기아",
+          "buyer": "",
+          "place": "해외",
+          "subject": "생산 전략",
+          "action": "전략 검토",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대차, 기아",
+        "buyer": "",
+        "place": "해외",
+        "subject": "생산 전략",
+        "action": "전략 검토",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n007",
+      "related_articles": [],
+      "original_url": "https://www.g-enews.com/article/World/2026/12/202612220703108932bd56fbc3c_1",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-22T07:14:00+09:00",
+      "source_excerpt": "브라질서 BYD에 추월…체코·슬로바키아 현지 판매 감소 EU 역내산 우대 협상 불발…한국산 자동차 부품 인정 불확실 해외공장 가동률 하락 속 신차·현지조달 전략 재점검 과제 [자동차 인사이드] 현대차·기아, 중국차 공세·EU 보호주의에 해외 생산전략 시험대 이미지 확대보기 현대자동차 체코 공장(HMMC)은 노쇼비체 산업단지에 본사를 두고 2006년 7월 7일에 설립되었으며 연간 생산 능력은 35만 대, 협력업체와 함께 약 1만 6000개의 일자리를 창출했다. 사진=현대자동차 유럽연합(EU)이 역내산 우대 입법과 자동차 탄소배출 규제 협상에서 합의점을 찾지 못하면서 현대차·기아의 유럽 생산·조달 전략을 둘러싼 통상 불확실성이 이어지게 됐다. 12월 21일(현지시각) 로이터와 파이낸셜타임스(FT), 유럽 통상 전문매체 라포르퇴르 등에 따르면 EU 회원국들은 상주대표위원회(COREPER)에서 산업가속화법(IAA) 공동 입장 도출에 실패했다. 앞서 18일 협상 교착이 한국에 알려졌으나, 이번 합의 불발로 한국산 부품의 유럽산 동등 대우 여부는 2027년 상반기 리투아니아 의장국 체제로 넘어가게 됐다. 이는 단순 완성차 판매를 넘어 한국 부품과 배터리 밸류체인의 유럽 수출, 유럽 현지 공장의 지원 자격과 원가 경쟁력에 영향을 미칠 수 있는 변수다. EU 보호주의 협상 결렬과 공급망의 간극 EU 집행위원회가 지난 3월 4일 제안한 산업가속화법(COM(2026) 100)은 공공조달과 보조금 지급 시 역내 생산과 저탄소 요건을 부여하는 법안이다. 한국산 차량의 일반 판매를 금지하거나 일괄 관세를 물리는 제도는 아니지만, 한국산 부품이 역내산으로 인정받지 못하면 현대차 체코·기아 슬로바키아 공장의 지원 자격과 국내 부품 수출에 부담이 커질 수 있다. 아일랜드 의장국이 한국·일본산 부품을 2030년까지 한시 인정하는 중재안을 냈으나 프랑스의 반대 등으로 무산됐다. 다만 같은 날 EU와 영국이 배터리 공급망 구축 지연을 이유로 전기차 10% 관세를 부르는 원산지 규정 강화를 2028년 말까지 2년 유예하기로 합의한 점은 주목할 대목이다. 유럽이 역내화를 압박하면서도 한국산 배터리와 부품 의존도를 단기간에 끊기 어려운 현실을 보여준다(단, EU·영국 무역협정 원산지 규정과 IAA 공공지원 요건은 별개 제도다). 수출 넘어 현지 완결형으로 진화하는 중국차 중국 자동차 기업의 공세는 단순 완성차 수출에서 해외 생산과 부품 공급망 구축으로 진화하고 있다. 브라질 자동차유통협회(FENABRAVE)가 12월 3일 발표한 공식 통계에 따르면 올해 1~11월 브라질 신규 등록(승용·경상용차 합산)에서 BYD는 21만 6732대(점유율 8.11%)를 기록하며 현대차(17만 4977대, 6.55%)를 4만 1755대 차이로 앞질렀다. 주목할 변화는 현지 생산 생태계다. BYD 브라질법인은 10월 26일 카마사리 공장의 용접·도장 공정 완공 임박과 1100명 이상의 신규 채용을 발표했고, 글로벌 부품사 넥스티어도 10월 20일 공장 인근 10km 지역에 전동식 조향 시스템 공장을 가동했다. 대외경제정책연구원(KIEP)이 지적한 중국 내 공급과잉이 수출 확대를 넘어 해외 현지 생산 거점화로 이어지고 있는 셈이다. 체코의 신차 전환과 멕시코의 반전 성적표 해외 생산거점의 현지 판매 감소가 곧장 공장 위기를 뜻하는 것은 아니다. 체코 자동차수입업협회(SDA) 관련 집계와 현지 인용 자료에 따르면 올해 1~11월 현대차 체코 등록 대수는 1만 4080대, 기아는 7972대로 시장 전체(-1.01%)보다 위축 흐름이 나타났으며, 전년 대비 감소율(-24.5%, -22.1%)은 SDA 원자료 추가 대조가 필요하다. 하지만 현대차 체코법인은 지난 7일 전체 생산량의 75%를 차지하는 5세대 투싼 양산 행사(내연기관·하이브리드 12월 15일, 플러그인 하이브리드 2027년 3월)를 열며 수출 전진기지 가동을 이어갔다. 멕시코 통계청(INEGI)의 12월 7일 발표는 이를 더 뚜렷하게 입증한다. 중국 지리자동차의 내수 판매가 4만 5570대(+143.4%)로 급증하는 동안 기아 멕시코 공장은 내수 판매(10만 4,058대, +3.3%)뿐 아니라 현지 생산(28만 6400대, +7.3%)과 수출(21만 6320대, +7.1%)을 동반 확대했다. 유럽자동차공업협회(ACEA)의 EU 27개국 1~10월 통계에서도 기아(35만 4391대, 점유율 3.7%)는 성장한 반면 현대차(30만 3943대, 3.2%)는 감소해 기업별·시장별 차별화가 뚜렷했다. 가동률 하락과 견조한 수익성 사이의 과제 업계와 시장 집계에 따르면 올해 1~9월 현대차 해외공장 평균 가동률은 80.7%(전년 대비 7.8%p 하락)였으며, 인도네시아(35.8%)와 베트남(41.0%) 공장 가동률도 낮은 수준에 머물렀다. 다만 이 수치는 금융감독원 전자공시(DART) 3분기 분기보고서 원문 대조를 거쳐 확정될 예정이다. 베트남 탄콩그룹 발표 기준 현대차 1~11월 누적 판매는 4만 2671대(MarkLines 집계 기준 전년 대비 -8.3%)에 그쳤고, 인도네시아 역시 중국 전기차 확대 속에서 경쟁 압박이 커지고 있다. 반면 기업 실적은 위기론과 거리가 있다. 현대차의 3분기 영업이익은 2.68조원(+5.5%), 기아는 1.82조원(+24.3%)으로 모두 전년 동기 대비 증가했다. iM증권과 한국신용평가는 미국·인도 시장의 중국차 진입 장벽과 양사의 높은 현금창출력을 방어 요인으로 평가한다. 한국 기업 영향: 확인된 사실과 분석 확인된 사실은 EU 입법 협상이 2027년으로 이월되며 정책 불확실성이 이어졌고, 브라질·동남아 등에서 중국차의 현지화 공세가 가시화됐다는 점이다. 근거 있는 분석으로 볼 때, 향후 한국 자동차산업의 핵심 리스크는 완성차 판매 감소보다 국내 부품 생태계 위축이다. 한국자동차모빌리티산업협회(KAMA)가 2027년 국내 생산(-1.2%)과 수출(-2.1%) 감소를 전망한 가운데, 해외 현지조달 압박이 커지면 국내에서 생산해 수출하는 핵심 부품 물량이 줄어들 가능성이 크다. 현대모비스 등 국내 부품사의 해외 동반 진출 속도와 신차 경쟁력 회복이 향후 실적의 관건이 될 전망이다. 진형근 글로벌이코노믹 기자 jinwook@g-enews.com",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "EU의 산업가속화법(IAA) 협상 결렬로 한국산 부품의 유럽 내 동등 대우 여부가 2027년 상반기로 이월되었습니다. 중국 자동차 기업들이 브라질 등 해외 현지 생산 거점을 빠르게 구축하며 현대차·기아의 점유율을 위협하는 가운데, 해외 공장 가동률 하락과 통상 불확실성이 겹치며 생산 전략 재점검이 요구되고 있습니다.",
+      "impact": "유럽 현지 공장의 지원 자격 및 국내 부품 수출에 대한 불확실성이 지속됨에 따라, 현대모비스 등 국내 부품사의 유럽 현지 공급망 전략에 차질이 발생할 수 있습니다. 중국의 현지화 공세는 글로벌 시장 내 한국 부품사의 수출 물량 감소로 이어질 위험이 있습니다.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "EU의 역내산 우대 입법 추진에 따른 통상 환경 변화",
+          "중국 자동차 기업의 해외 현지 생산 생태계 구축 가속화",
+          "현대차·기아의 해외 공장 가동률 하락 및 시장별 판매 실적 차별화"
+        ],
+        "key_points": [
+          "EU 산업가속화법 협상 결렬로 정책 불확실성 지속",
+          "BYD 등 중국 기업의 브라질 현지 생산 거점화 및 부품사 동반 진출",
+          "기아 멕시코 공장의 생산·수출 확대와 대조적인 유럽·동남아 공장 가동률 저하",
+          "국내 부품 생태계 위축 가능성 제기"
+        ],
+        "what_to_watch": "2027년 상반기 EU 의장국 체제에서의 통상 협상 결과 및 중국 기업의 해외 생산 거점 확대에 따른 현대차그룹의 대응 전략.",
+        "fact_check": "EU와 영국 간 전기차 관세 유예는 2028년 말까지 2년 연장됨."
+      },
+      "new_information": "EU 회원국들이 상주대표위원회(COREPER)에서 산업가속화법(IAA)에 대한 공동 입장을 도출하는 데 실패했습니다. 이에 따라 한국산 자동차 부품을 유럽산으로 동등하게 인정할지 여부에 대한 논의는 2027년 상반기 리투아니아 의장국 체제로 이관되었습니다.",
+      "source_comparison": "",
+      "news_relation": "후속보도",
+      "follow_up": {
+        "date": "2026-12-13",
+        "title": "EU 의회 ‘유럽산’ 차 부품 잠정 합의... 체코 현대차·슬로바키아 기아 숨통 - 글로벌이코노믹",
+        "summary": "EU 의회가 유럽산 자동차 부품 사용 요건에 대해 잠정 합의했습니다. 이번 합의는 유럽 내 생산 기지를 둔 현대차 체코 공장과 기아 슬로바키아 공장의 부품 조달 및 수출 경쟁력에 긍정적인 영향을 미칠 것으로 보입니다.",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWVTVWs0ZjdkOXoxR1hxZzhwWjNLbFp6QnowUUhhcUMwbE9HQTJyUnF1SmVBdFFPRFRwNTZsNFFJdmRMNXpSb1JPcWRLRThzX2NHU2xsaTFpeW54VTF1dVZWOV9WdkhKSWNTMmozaEFQeUR1V3paY3pGTGhxR042WVBn?oc=5"
+      },
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "177b727f26ffe634",
+      "event_root": "headline:9f117883d4cb4cd4b991",
+      "history_verified": true,
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "5da56fee075c4944"
     }
   ]
 }

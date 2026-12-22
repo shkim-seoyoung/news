@@ -4171,11 +4171,29 @@
       "summary": "EU 의회가 유럽산 자동차 부품 사용 요건에 대해 잠정 합의했습니다. 이번 합의는 유럽 내 생산 기지를 둔 현대차 체코 공장과 기아 슬로바키아 공장의 부품 조달 및 수출 경쟁력에 긍정적인 영향을 미칠 것으로 보입니다.",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWVTVWs0ZjdkOXoxR1hxZzhwWjNLbFp6QnowUUhhcUMwbE9HQTJyUnF1SmVBdFFPRFRwNTZsNFFJdmRMNXpSb1JPcWRLRThzX2NHU2xsaTFpeW54VTF1dVZWOV9WdkhKSWNTMmozaEFQeUR1V3paY3pGTGhxR042WVBn?oc=5",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-22",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWVTVWs0ZjdkOXoxR1hxZzhwWjNLbFp6QnowUUhhcUMwbE9HQTJyUnF1SmVBdFFPRFRwNTZsNFFJdmRMNXpSb1JPcWRLRThzX2NHU2xsaTFpeW54VTF1dVZWOV9WdkhKSWNTMmozaEFQeUR1V3paY3pGTGhxR042WVBn?oc=5"
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWVTVWs0ZjdkOXoxR1hxZzhwWjNLbFp6QnowUUhhcUMwbE9HQTJyUnF1SmVBdFFPRFRwNTZsNFFJdmRMNXpSb1JPcWRLRThzX2NHU2xsaTFpeW54VTF1dVZWOV9WdkhKSWNTMmozaEFQeUR1V3paY3pGTGhxR042WVBn?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdHc4bENhVUZzQjB6cE1qMzA5REI0NWVfdEstcHdtQ092c3dVdFdqX0tuTHQ4Z1cyZERTWGFkREZ6TzlIVW10UGxfUUZDN1U2UHRlekNBTldUd19HaVJoV2VTM2hYSHR3a2d6RmV5MnNacDVMdi1wYkMzWXFEUUt4Mw?oc=5"
       ],
-      "facts": []
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-22",
+          "fields": {
+            "actor": "현대차, 기아",
+            "buyer": "",
+            "place": "해외",
+            "subject": "생산 전략",
+            "action": "전략 검토",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "EU 회원국들이 상주대표위원회(COREPER)에서 산업가속화법(IAA)에 대한 공동 입장을 도출하는 데 실패했습니다. 이에 따라 한국산 자동차 부품을 유럽산으로 동등하게 인정할지 여부에 대한 논의는 2027년 상반기 리투아니아 의장국 체제로 이관되었습니다.",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdHc4bENhVUZzQjB6cE1qMzA5REI0NWVfdEstcHdtQ092c3dVdFdqX0tuTHQ4Z1cyZERTWGFkREZ6TzlIVW10UGxfUUZDN1U2UHRlekNBTldUd19HaVJoV2VTM2hYSHR3a2d6RmV5MnNacDVMdi1wYkMzWXFEUUt4Mw?oc=5"
+        }
+      ]
     },
     "headline:eeb5f1f080d965a2d363": {
       "id": "05c337b75f64e806",
@@ -5201,6 +5219,151 @@
         }
       ]
     },
+    "event-v13:현대모비스:미국:차세대샤시기술:시연:": {
+      "id": "a1b875ba6614d596",
+      "title": "현대모비스, 美서 차세대 샤시 기술 첫 시연…북미 완성차 빅3 공략 - 전자신문",
+      "summary": "현대모비스가 미국 미시간주 디트로이트에서 GM, 포드, 스텔란티스 등 북미 완성차 빅3를 대상으로 차세대 샤시 기술 시연 행사인 '모비스 드라이빙 익스피리언스'를 개최했습니다. 이번 행사는 북미 고객사와의 기술 협력을 강화하고 글로벌 수주를 확대하기 위한 전략적 행보로, 현대모비스는 올해 해외 완성차 수주액이 전년 대비 58% 증가한 145억 달러에 이를 것으로 전망했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EZFA5VHBUUlF2RzlhZF9FX2xqZTVxMnYyZzNFamgwUi1ZNk9GQmpqdEVpZmRfX3lfaFlQQmJnR09qcGFkQjI5Y2stSk5UUQ?oc=5",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EZFA5VHBUUlF2RzlhZF9FX2xqZTVxMnYyZzNFamgwUi1ZNk9GQmpqdEVpZmRfX3lfaFlQQmJnR09qcGFkQjI5Y2stSk5UUQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-22",
+          "fields": {
+            "actor": "현대모비스",
+            "buyer": "북미 완성차 빅3",
+            "place": "미국",
+            "subject": "차세대 샤시 기술",
+            "action": "시연",
+            "period": "",
+            "event_date": "2026-12-21",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EZFA5VHBUUlF2RzlhZF9FX2xqZTVxMnYyZzNFamgwUi1ZNk9GQmpqdEVpZmRfX3lfaFlQQmJnR09qcGFkQjI5Y2stSk5UUQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:프랑스정부:유럽:한국산자동차부품:규제:": {
+      "id": "1f88c599922c6222",
+      "title": "프랑스, 한국산 車부품에 제동…현대차·기아 유럽 공급망 변수 - 녹색경제신문",
+      "summary": "EU의 '산업가속화법(IAA)' 협상이 프랑스의 반대로 결렬되면서 한국산 자동차 부품의 역내산 인정 여부가 내년으로 미뤄졌습니다. 이로 인해 유럽 현지 생산 거점을 둔 현대차·기아의 공급망 전략에 불확실성이 커졌으며, 튀르키예 공장 생산 차량의 유럽 수출에도 차질이 우려됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jYTktMnkzMzB0R1hUc2JDR0h4TF9HWmpwcVdEX3FobTZ5dVVRZ2U5UDRxeUZzemlaMFZLYV9VQjdaLUNQdE1EQlV5cDZjZGVVSW4xVERfVFVtUElnbngtOTh6WjZSYXl1?oc=5",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jYTktMnkzMzB0R1hUc2JDR0h4TF9HWmpwcVdEX3FobTZ5dVVRZ2U5UDRxeUZzemlaMFZLYV9VQjdaLUNQdE1EQlV5cDZjZGVVSW4xVERfVFVtUElnbngtOTh6WjZSYXl1?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-22",
+          "fields": {
+            "actor": "프랑스 정부",
+            "buyer": "현대차, 기아",
+            "place": "유럽",
+            "subject": "한국산 자동차 부품",
+            "action": "규제",
+            "period": "",
+            "event_date": "2026-12-22",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jYTktMnkzMzB0R1hUc2JDR0h4TF9HWmpwcVdEX3FobTZ5dVVRZ2U5UDRxeUZzemlaMFZLYV9VQjdaLUNQdE1EQlV5cDZjZGVVSW4xVERfVFVtUElnbngtOTh6WjZSYXl1?oc=5"
+        }
+      ]
+    },
+    "event-v13:미국상원:중국:반도체수출통제:법안통과:": {
+      "id": "ed7b1941f9e16f07",
+      "title": "U.S. Senate Unanimously Passes Bill Tightening Chip Export Controls on China - Seoul Economic Daily",
+      "summary": "미국 상원이 중국에 대한 AI 반도체 수출 통제를 강화하는 법안을 만장일치로 통과시켰습니다. 이에 중국 외교부가 강력한 대응을 예고하면서 미·중 간 무역 긴장이 다시 고조되고 있으며, 글로벌 공급망의 분절화가 가속화될 전망입니다.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWQ1aUVJN0VNakdSaURNUUdLTkZpUDBEQTdHUnJSOVRockpqQ3R0emNUS25kZXFsTlI5LVFKMlEzRDBVcVZ3TUNzeC0wNk05cU5STGltdDlzblkwY2oyVXpJMWwxXzF5TnplWnpKX1VqQXc3alRCWVUxYkNfdFg5T0hBQlNwd0RPZ2YyeElWRXFSbmthdVhodGhxc1ZNRDQ?oc=5",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWQ1aUVJN0VNakdSaURNUUdLTkZpUDBEQTdHUnJSOVRockpqQ3R0emNUS25kZXFsTlI5LVFKMlEzRDBVcVZ3TUNzeC0wNk05cU5STGltdDlzblkwY2oyVXpJMWwxXzF5TnplWnpKX1VqQXc3alRCWVUxYkNfdFg5T0hBQlNwd0RPZ2YyeElWRXFSbmthdVhodGhxc1ZNRDQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-22",
+          "fields": {
+            "actor": "미국 상원",
+            "buyer": "",
+            "place": "중국",
+            "subject": "반도체 수출 통제",
+            "action": "법안 통과",
+            "period": "",
+            "event_date": "2026-12-22",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWQ1aUVJN0VNakdSaURNUUdLTkZpUDBEQTdHUnJSOVRockpqQ3R0emNUS25kZXFsTlI5LVFKMlEzRDBVcVZ3TUNzeC0wNk05cU5STGltdDlzblkwY2oyVXpJMWwxXzF5TnplWnpKX1VqQXc3alRCWVUxYkNfdFg5T0hBQlNwd0RPZ2YyeElWRXFSbmthdVhodGhxc1ZNRDQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대글로비스sk온:미국:북미배터리공급망:협력:": {
+      "id": "ac1096b15627009b",
+      "title": "Hyundai Glovis Teams With SK On to Build North American Battery Supply Chain - Seoul Economic Daily",
+      "summary": "현대글로비스가 SK온과 북미 전기차 배터리 공급망 경쟁력 강화를 위한 업무협약(MOU)을 체결했습니다. 양사는 북미 지역 내 배터리 및 ESS 생산부터 물류, 재활용에 이르는 통합 공급망을 구축할 계획입니다.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0p2emhWNlp3WnZEREpJVm5CQnQ3dEdRY0kyRExMOVpvUk5KZ050dGJDOWZNcmhabElOSm42TnA1bkd5ZWVWLTY0XzdpdE9tV1lONmYzbXpuNXU1eGFLa1EwZ1pmMkJWWmllZXF6RU5FakhmeFE0LWlqOVNlYklwU3RORFRjNjZYYXI0cThGcXlZOUZwN3p2amkxakhUVE0?oc=5",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0p2emhWNlp3WnZEREpJVm5CQnQ3dEdRY0kyRExMOVpvUk5KZ050dGJDOWZNcmhabElOSm42TnA1bkd5ZWVWLTY0XzdpdE9tV1lONmYzbXpuNXU1eGFLa1EwZ1pmMkJWWmllZXF6RU5FakhmeFE0LWlqOVNlYklwU3RORFRjNjZYYXI0cThGcXlZOUZwN3p2amkxakhUVE0?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-22",
+          "fields": {
+            "actor": "현대글로비스, SK온",
+            "buyer": "",
+            "place": "미국",
+            "subject": "북미 배터리 공급망",
+            "action": "협력",
+            "period": "",
+            "event_date": "2026-12-22",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0p2emhWNlp3WnZEREpJVm5CQnQ3dEdRY0kyRExMOVpvUk5KZ050dGJDOWZNcmhabElOSm42TnA1bkd5ZWVWLTY0XzdpdE9tV1lONmYzbXpuNXU1eGFLa1EwZ1pmMkJWWmllZXF6RU5FakhmeFE0LWlqOVNlYklwU3RORFRjNjZYYXI0cThGcXlZOUZwN3p2amkxakhUVE0?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차:대한민국:공급망tf:원가절감및공급망관리:": {
+      "id": "dd3a0ea02b91da79",
+      "title": "'공급망 TF' 띄운 현대차, 원가 다이어트 - 머니투데이",
+      "summary": "현대차그룹이 구매본부 산하에 'GSCM(글로벌 공급망관리) TF'를 신설하고 원가 경쟁력 강화와 부품 수급 안정화에 나섰습니다. 중국 업체의 저가 공세와 미국 관세 부담에 대응하기 위해 구매 전략을 고도화하고, 주요 부품 계열사 인사를 통해 구매 역량을 강화하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CTE5UblVtQktBV1VOOXRHWUx1dm1MM29GRFFBTkNNWmFSeUV5c0lDZFI3VDJlaEN3Y0RKMUZIeXdPU2RybkNWLUtlQVJFVVJBRTVDTVZybTZyV25YZmFnMWNYc1NRRmpsRktQWtIBckFVX3lxTFA3elZBSVhnYzlZeEI3YzFrMHlsSTZpTWxaY2hDWWFRbV9qRDMxU0pTNHJCZVd4d2VkQm92ZDctUnhGNnk1RThIZlVPRVZTTlpBTF95M09wMUJ2QVZoQ3hnY2N1c0tCaWlIM3JtYkpHMFZzQQ?oc=5",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CTE5UblVtQktBV1VOOXRHWUx1dm1MM29GRFFBTkNNWmFSeUV5c0lDZFI3VDJlaEN3Y0RKMUZIeXdPU2RybkNWLUtlQVJFVVJBRTVDTVZybTZyV25YZmFnMWNYc1NRRmpsRktQWtIBckFVX3lxTFA3elZBSVhnYzlZeEI3YzFrMHlsSTZpTWxaY2hDWWFRbV9qRDMxU0pTNHJCZVd4d2VkQm92ZDctUnhGNnk1RThIZlVPRVZTTlpBTF95M09wMUJ2QVZoQ3hnY2N1c0tCaWlIM3JtYkpHMFZzQQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-22",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "대한민국",
+            "subject": "공급망 TF",
+            "action": "원가 절감 및 공급망 관리",
+            "period": "",
+            "event_date": "2026-12-22",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CTE5UblVtQktBV1VOOXRHWUx1dm1MM29GRFFBTkNNWmFSeUV5c0lDZFI3VDJlaEN3Y0RKMUZIeXdPU2RybkNWLUtlQVJFVVJBRTVDTVZybTZyV25YZmFnMWNYc1NRRmpsRktQWtIBckFVX3lxTFA3elZBSVhnYzlZeEI3YzFrMHlsSTZpTWxaY2hDWWFRbV9qRDMxU0pTNHJCZVd4d2VkQm92ZDctUnhGNnk1RThIZlVPRVZTTlpBTF95M09wMUJ2QVZoQ3hnY2N1c0tCaWlIM3JtYkpHMFZzQQ?oc=5"
+        }
+      ]
+    },
     "event-v13:현대자동차그룹::공급망관리태스크포스:조직신설:": {
       "id": "a480f46138a5f64a",
       "title": "Hyundai Motor Group launches supply chain task force to strengthen cost competitiveness - 머니투데이",
@@ -5227,6 +5390,35 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OZlVBRTNLaDZVbFhqTUFEd21NcmdyeXR0QmJlVDMzNThwb0REZ295bWNCaUxxeUU4MGRUc2FPRl9OaUl5aVM5ZzNMNzZpQzhORUN3VGlzU3pSZzNua1hnaFM3aTdySXlfb1BVUHBnWHM?oc=5"
+        }
+      ]
+    },
+    "event-v13:기아::물류로봇pbv:공개:2027": {
+      "id": "6cc97c341898dea2",
+      "title": "기아, CES 2027서 신규 물류 로봇 공개…PBV·로보틱스 사업 연계 - 시사포커스",
+      "summary": "기아가 내년 1월 'CES 2027'에서 신규 물류 로봇을 공개하고, 목적기반 모빌리티(PBV)와 로보틱스를 연계한 미래 사업 전략을 발표합니다. 특히 휴머노이드 로봇 '아틀라스'의 물류 산업 진출 방향과 '이지스왑' 기술의 상용화 전략을 제시할 예정입니다.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlZnJfLU5uZnZlcU5wSVJ6ak5VQ2ROMEtCMkVDOE9SMFRyQ1RJeWo0VjMtNEpQMXhVTy13RUxaQ2pQd0d5eUNsT3lWTDZteHJfd3lXcWh2dnpsa1ZkRHQySUZFdlJYWXI1aHVHZ1psMA?oc=5",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlZnJfLU5uZnZlcU5wSVJ6ak5VQ2ROMEtCMkVDOE9SMFRyQ1RJeWo0VjMtNEpQMXhVTy13RUxaQ2pQd0d5eUNsT3lWTDZteHJfd3lXcWh2dnpsa1ZkRHQySUZFdlJYWXI1aHVHZ1psMA?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-22",
+          "fields": {
+            "actor": "기아",
+            "buyer": "",
+            "place": "",
+            "subject": "물류 로봇, PBV",
+            "action": "공개",
+            "period": "2027",
+            "event_date": "2026-12-21",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlZnJfLU5uZnZlcU5wSVJ6ak5VQ2ROMEtCMkVDOE9SMFRyQ1RJeWo0VjMtNEpQMXhVTy13RUxaQ2pQd0d5eUNsT3lWTDZteHJfd3lXcWh2dnpsa1ZkRHQySUZFdlJYWXI1aHVHZ1psMA?oc=5"
         }
       ]
     }
