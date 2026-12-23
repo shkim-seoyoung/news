@@ -4045,10 +4045,11 @@
       "summary": "EU 회원국들이 한국산 부품 등을 포함한 '메이드 인 유럽' 규정 적용에 대한 합의에 이르지 못했습니다. 관련 규제 논의가 지속될 것으로 보입니다.",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2T2o3WGpjYnBuMUYxRGRrLU1oVHkyRWNyOUQwX2QydXdkeWk0ck5yX2RVbURIN1BUQUVjUDFBa0tiUHpGTUlCdVhtNW84UQ?oc=5",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
       "sources": [
         "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2T2o3WGpjYnBuMUYxRGRrLU1oVHkyRWNyOUQwX2QydXdkeWk0ck5yX2RVbURIN1BUQUVjUDFBa0tiUHpGTUlCdVhtNW84UQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzY21xQlpvWXJWWWtqd2wyMHBFenk3dU50a1RCUGZDVmRsS3Q2VnR1dXJWQmFCVTlZcUdRdWs4Ym9BR2RqYTBScGNVYmU5UzJEaUE?oc=5"
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzY21xQlpvWXJWWWtqd2wyMHBFenk3dU50a1RCUGZDVmRsS3Q2VnR1dXJWQmFCVTlZcUdRdWs4Ym9BR2RqYTBScGNVYmU5UzJEaUE?oc=5",
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUVmE1TF8zM015UDItOFN5MUlJN0Z6NVVsdXZSYk1TMFpzOWVzYW83WGtWcllJZENaSldsREp0b1JjYTc5M1NpT2dRd01HdGN4bnVqektn?oc=5"
       ],
       "facts": [],
       "developments": [
@@ -4066,6 +4067,21 @@
           },
           "change": "튀르키예 정부가 EU의 '산업가속화법(IAA)' 내 '메이드 인 유럽' 규정에서 자국이 배제될 위기에 처하자 EU를 상대로 총력 로비를 벌이고 있습니다. 현대차 이즈미트 공장은 연간 20만 대 이상을 유럽으로 수출하고 있어 이번 규제 적용 시 직접적인 타격이 예상됩니다.",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzY21xQlpvWXJWWWtqd2wyMHBFenk3dU50a1RCUGZDVmRsS3Q2VnR1dXJWQmFCVTlZcUdRdWs4Ym9BR2RqYTBScGNVYmU5UzJEaUE?oc=5"
+        },
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "튀르키예",
+            "subject": "튀르키예 공장",
+            "action": "생산 전략 변경",
+            "period": "",
+            "event_date": "2026-12-22",
+            "figures": ""
+          },
+          "change": "EU의 '산업가속화법(IAA)' 내 '메이드 인 유럽' 규정에서 튀르키예가 제외될 위기에 처하자, 튀르키예 정부가 EU를 상대로 강력한 로비 활동을 전개하고 있습니다. 현대차 튀르키예 공장(HMTR)은 유럽 수출 거점으로서 이번 규제 적용 시 타격이 불가피한 상황입니다.",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUVmE1TF8zM015UDItOFN5MUlJN0Z6NVVsdXZSYk1TMFpzOWVzYW83WGtWcllJZENaSldsREp0b1JjYTc5M1NpT2dRd01HdGN4bnVqektn?oc=5"
         }
       ]
     },
@@ -5698,6 +5714,209 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NU2JudDJrYkYwWm92VDFib0pwTWhIbFE3eFJyb3duZDFycGZmUmFvenhSM3c1dDluWlljNDdsUUx1ZzVXaFd0MXNuVjVXUEhGbWZPNTlHSExuUXp4NWVELThuQVRRdWxBLUZz?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대모비스::비계열사수주:수주확대:2년": {
+      "id": "438e79055cff7cb7",
+      "title": "현대모비스, 현대차·기아 외 수주 2년 새 5.6배…독자 성장 가속 - PRESS9",
+      "summary": "현대모비스가 현대차·기아 의존도를 낮추고 글로벌 완성차 업체 대상 수주를 확대하며 독자 성장을 가속화하고 있습니다. 최근 2년 사이 비계열사 수주액이 5.6배 증가했으며, 북미 '빅3' 등 글로벌 시장 공략을 위해 현지 R&D 역량을 강화하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MZlcyTUdCamJhRHpQVnF2ZTdEOEkyTWdaM1VuRXozLWQyY3JqU2pzXzQxUC1RaXBhWU5iREcyXzhQcWFZakNDSEVuSkpkNXBVYXJRdFlJaU1IbUpmRWFxcUtlemRvdw?oc=5",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MZlcyTUdCamJhRHpQVnF2ZTdEOEkyTWdaM1VuRXozLWQyY3JqU2pzXzQxUC1RaXBhWU5iREcyXzhQcWFZakNDSEVuSkpkNXBVYXJRdFlJaU1IbUpmRWFxcUtlemRvdw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "현대모비스",
+            "buyer": "",
+            "place": "",
+            "subject": "비계열사 수주",
+            "action": "수주 확대",
+            "period": "2년",
+            "event_date": "2026-12-23",
+            "figures": "5.6배"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MZlcyTUdCamJhRHpQVnF2ZTdEOEkyTWdaM1VuRXozLWQyY3JqU2pzXzQxUC1RaXBhWU5iREcyXzhQcWFZakNDSEVuSkpkNXBVYXJRdFlJaU1IbUpmRWFxcUtlemRvdw?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차:인도:인도법인경영진:인사교체:": {
+      "id": "ff05e1ce2c7381c7",
+      "title": "순이익 24% 꺾인 현대차 인도법인, 재무·품질·생산 수장 물갈이 - 한국신용신문",
+      "summary": "현대차 인도법인이 최근 분기 순이익 24% 감소 등 수익성 악화에 대응하기 위해 재무, 품질, 생산 부문 수장을 전격 교체했습니다. 특히 타타모터스 출신 전문가를 생산 부문장에 선임하여 푸네 신공장의 안정화와 생산 능력 확대를 꾀하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yU21HRW9vYko0blpmaE1BUVRuaDBUc1YxNjJXMHMzVmhWSjBhLV9HeThva2RUQ3FzOWt3TGxuR3BMckJoOGJSX082RVlJcEgxSHRpUml4TWFQVklOQXlDWm1UNjJubmJLTjJN?oc=5",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yU21HRW9vYko0blpmaE1BUVRuaDBUc1YxNjJXMHMzVmhWSjBhLV9HeThva2RUQ3FzOWt3TGxuR3BMckJoOGJSX082RVlJcEgxSHRpUml4TWFQVklOQXlDWm1UNjJubmJLTjJN?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "인도",
+            "subject": "인도법인 경영진",
+            "action": "인사 교체",
+            "period": "",
+            "event_date": "2026-12-23",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yU21HRW9vYko0blpmaE1BUVRuaDBUc1YxNjJXMHMzVmhWSjBhLV9HeThva2RUQ3FzOWt3TGxuR3BMckJoOGJSX082RVlJcEgxSHRpUml4TWFQVklOQXlDWm1UNjJubmJLTjJN?oc=5"
+        }
+      ]
+    },
+    "event-v13:멕시코항만당국:멕시코:항만및통관시스템:물류지연해소및운영개선:": {
+      "id": "9dee299de7a4d0ba",
+      "title": "Puertos y aduanas en México: claves contra demoras - Mexico Business News",
+      "summary": "멕시코의 항만 및 세관 운영 효율화가 물류 지연 해소를 위한 핵심 과제로 부상하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM21DVjJqSWJQOGt5cWZWeVB5am52LTN4WFhaQzdwYVJ1Rk9pTnRqcWFFd3UyYXBTTTBfTVNMVzlxRXVmU2ZvQnIwVmljQXZnaEt2YUJFeEJ6NFRCQUtreEpFbG5JeHBuRm9EZ2ZoSVpXTTV2ZE0xd2FQaWg1b0ZFcVJYRFFaUWk0OGVPWW1vazZsUUtlNWc4b25vSk1yWFBkRUVabFluSXh1QQ?oc=5",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM21DVjJqSWJQOGt5cWZWeVB5am52LTN4WFhaQzdwYVJ1Rk9pTnRqcWFFd3UyYXBTTTBfTVNMVzlxRXVmU2ZvQnIwVmljQXZnaEt2YUJFeEJ6NFRCQUtreEpFbG5JeHBuRm9EZ2ZoSVpXTTV2ZE0xd2FQaWg1b0ZFcVJYRFFaUWk0OGVPWW1vazZsUUtlNWc4b25vSk1yWFBkRUVabFluSXh1QQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "멕시코 항만당국",
+            "buyer": "",
+            "place": "멕시코",
+            "subject": "항만 및 통관 시스템",
+            "action": "물류 지연 해소 및 운영 개선",
+            "period": "",
+            "event_date": "2026-12-23",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM21DVjJqSWJQOGt5cWZWeVB5am52LTN4WFhaQzdwYVJ1Rk9pTnRqcWFFd3UyYXBTTTBfTVNMVzlxRXVmU2ZvQnIwVmljQXZnaEt2YUJFeEJ6NFRCQUtreEpFbG5JeHBuRm9EZ2ZoSVpXTTV2ZE0xd2FQaWg1b0ZFcVJYRFFaUWk0OGVPWW1vazZsUUtlNWc4b25vSk1yWFBkRUVabFluSXh1QQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:인도:인도:무역물류경로:경로변경:2026": {
+      "id": "6f393ab9063507ef",
+      "title": "How West Asia's Shipping Crisis Forced A Rerouting Of India's Trade In 2026 - The Core",
+      "summary": "2026년 서아시아 지역의 해운 위기로 인해 인도의 무역 경로가 재편되고 있다. 지정학적 불안정이 글로벌 공급망과 인도 수출입 물류에 미치는 영향이 커지고 있다.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3FmRnRUdFRMTXpVUXFha0h4UXI2VzR3V0wzenNieFBWcUUzenFFSVp4Q1ctdXJRazlINzNZUWlOcEhGNEt4STMtdTZyTkZCMkFmc2lySFNOREpRUFA3eHZDdFNTcTRkOUhSU1FBSTRZUml0Mm0zVkVqd1ZCclMzMHBUaG5tV1Y4bXhWVVBucG5Ib3FFdVhLamdaNTdNTlNrUVdsMDFqcGFXcURYRldjQ2Zn?oc=5",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3FmRnRUdFRMTXpVUXFha0h4UXI2VzR3V0wzenNieFBWcUUzenFFSVp4Q1ctdXJRazlINzNZUWlOcEhGNEt4STMtdTZyTkZCMkFmc2lySFNOREpRUFA3eHZDdFNTcTRkOUhSU1FBSTRZUml0Mm0zVkVqd1ZCclMzMHBUaG5tV1Y4bXhWVVBucG5Ib3FFdVhLamdaNTdNTlNrUVdsMDFqcGFXcURYRldjQ2Zn?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "인도",
+            "buyer": "",
+            "place": "인도",
+            "subject": "무역 물류 경로",
+            "action": "경로 변경",
+            "period": "2026",
+            "event_date": "2026-12-23",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3FmRnRUdFRMTXpVUXFha0h4UXI2VzR3V0wzenNieFBWcUUzenFFSVp4Q1ctdXJRazlINzNZUWlOcEhGNEt4STMtdTZyTkZCMkFmc2lySFNOREpRUFA3eHZDdFNTcTRkOUhSU1FBSTRZUml0Mm0zVkVqd1ZCclMzMHBUaG5tV1Y4bXhWVVBucG5Ib3FFdVhLamdaNTdNTlNrUVdsMDFqcGFXcURYRldjQ2Zn?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차::판매목표:조정:2027": {
+      "id": "4214c4e7b5f4256f",
+      "title": "토요타, 내년 하이브리드 530만대 '사상 최대' 생산...판매 목표 낮춘 현대차와 대조 - 생생비즈플러스",
+      "summary": "토요타가 2027년 하이브리드차 생산량을 사상 최대인 530만대로 확대하고 전체 생산 1000만대 회복을 추진한다. 반면 현대차는 올해 글로벌 판매 목표를 400만대로 하향 조정하며 하이브리드 비중 확대 전략을 병행하고 있다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xaFpOWTFPMjhNazhKSE5fUXMwZ29XMFhOVThzaDFnVG80VzNRNGNJV09aMlhzdTNxOGJQMHk3WlB1RFdJSnNuLXFzYlpyMDNBN3U2RXlnanJfQ3lyTWg4TXN5MGs0dVBJRzV0SQ?oc=5",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xaFpOWTFPMjhNazhKSE5fUXMwZ29XMFhOVThzaDFnVG80VzNRNGNJV09aMlhzdTNxOGJQMHk3WlB1RFdJSnNuLXFzYlpyMDNBN3U2RXlnanJfQ3lyTWg4TXN5MGs0dVBJRzV0SQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "",
+            "subject": "판매 목표",
+            "action": "조정",
+            "period": "2027",
+            "event_date": "2026-12-23",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xaFpOWTFPMjhNazhKSE5fUXMwZ29XMFhOVThzaDFnVG80VzNRNGNJV09aMlhzdTNxOGJQMHk3WlB1RFdJSnNuLXFzYlpyMDNBN3U2RXlnanJfQ3lyTWg4TXN5MGs0dVBJRzV0SQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:sk이노베이션::skiet:합병:": {
+      "id": "98fd8f5009f86314",
+      "title": "SK Innovation, SKIET Merger Approved - THE ELEC, Korea Electronics Industry Media",
+      "summary": "SK이노베이션과 SK아이이테크놀로지(SKIET)의 합병안이 승인되었다. 양사의 결합을 통해 배터리 소재 사업의 효율성 제고가 기대된다.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qVlYyM1M0WXhqZHhRYno3dV9QZDE5NEZqXzRhQ2lpeHpMT0RUMDE3dmk2TmNmMGlySXY0QVpVTlhOY1RiejhQN0N5THo4MGZDRHpieWNPanJzcm5iX3YxRGRNM0RUMW8?oc=5",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qVlYyM1M0WXhqZHhRYno3dV9QZDE5NEZqXzRhQ2lpeHpMT0RUMDE3dmk2TmNmMGlySXY0QVpVTlhOY1RiejhQN0N5THo4MGZDRHpieWNPanJzcm5iX3YxRGRNM0RUMW8?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "SK이노베이션",
+            "buyer": "",
+            "place": "",
+            "subject": "SKIET",
+            "action": "합병",
+            "period": "",
+            "event_date": "2026-12-23",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qVlYyM1M0WXhqZHhRYno3dV9QZDE5NEZqXzRhQ2lpeHpMT0RUMDE3dmk2TmNmMGlySXY0QVpVTlhOY1RiejhQN0N5THo4MGZDRHpieWNPanJzcm5iX3YxRGRNM0RUMW8?oc=5"
+        }
+      ]
+    },
+    "event-v13:창청자동차:한국:suv:시장진출:": {
+      "id": "2799af89cdd26799",
+      "title": "中 창청자동차 한국 진출 채비…오프로드 SUV 시장 주목 - 스페셜경제",
+      "summary": "중국 창청자동차가 한국 시장 진출을 준비 중이며, 특히 오프로드 SUV 시장을 겨냥하고 있다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83OC1FX1dxaWNJUXlORm95SjdIRERiZWZtVm5sUlk5OTZLVUdCQXEtSGpvS1NZcFJ2dGQxWFRmdTZpRXhFRWQyOFBHNWQ3WXJIeUE2XzBWN2lNM0t3M3A5Z1hNWTYzRlRvaWYtbg?oc=5",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE83OC1FX1dxaWNJUXlORm95SjdIRERiZWZtVm5sUlk5OTZLVUdCQXEtSGpvS1NZcFJ2dGQxWFRmdTZpRXhFRWQyOFBHNWQ3WXJIeUE2XzBWN2lNM0t3M3A5Z1hNWTYzRlRvaWYtbg?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "창청자동차",
+            "buyer": "",
+            "place": "한국",
+            "subject": "SUV",
+            "action": "시장 진출",
+            "period": "",
+            "event_date": "2026-12-23",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83OC1FX1dxaWNJUXlORm95SjdIRERiZWZtVm5sUlk5OTZLVUdCQXEtSGpvS1NZcFJ2dGQxWFRmdTZpRXhFRWQyOFBHNWQ3WXJIeUE2XzBWN2lNM0t3M3A5Z1hNWTYzRlRvaWYtbg?oc=5"
         }
       ]
     }
