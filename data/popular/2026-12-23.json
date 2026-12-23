@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T11:48:49.704684+09:00",
+  "source_url": "https://news.naver.com/main/ranking/popularDay.naver",
+  "articles": [
+    {
+      "id": "726a862b1fe833",
+      "title": "한은 세종, 농협 전북 간다…공공기관 174곳 지방 이전",
+      "url": "https://n.news.naver.com/article/020/0003771903",
+      "source": "동아일보",
+      "collected_at": "2026-12-23T11:48:49.704684+09:00",
+      "summary": "정부가 한국은행을 포함한 수도권 소재 공공기관 174곳의 지방 이전을 추진한다고 발표했습니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-23T10:15:10+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/020/2026/12/23/0003771903_001_20261223114815597.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "feb972d981a5ea",
+      "title": "[속보] ‘할리우드의 전설’ 클린트 이스트우드 별세…향년 96세",
+      "url": "https://n.news.naver.com/article/005/0001892963",
+      "source": "국민일보",
+      "collected_at": "2026-12-23T11:48:49.704684+09:00",
+      "summary": "할리우드의 전설적인 배우이자 감독인 클린트 이스트우드가 향년 96세로 별세했습니다.",
+      "category": "국제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-23T10:50:09+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/005/2026/12/23/0001892963_001_20261223111713374.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "234574c7fa2281",
+      "title": "\"4인 가족이면 960만원 들어온다\"…내년부터 매달 '1인당 20만원' 주는 지자체",
+      "url": "https://n.news.naver.com/article/277/0005859921",
+      "source": "아시아경제",
+      "collected_at": "2026-12-23T11:48:49.704684+09:00",
+      "summary": "내년부터 특정 지자체에서 1인당 매달 20만 원을 지급하는 지원 정책을 시행할 예정입니다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-22T21:59:42+09:00",
+      "date_status": "date_verified",
+      "image_url": "",
+      "importance": "보통"
+    }
+  ],
+  "note": "네이버 언론사별 인기 기사 참고 후 AI 재선정. 전체 통합 인기 순위가 아님. 제목 기반 요약."
+}
