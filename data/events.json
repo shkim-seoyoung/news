@@ -5491,9 +5491,10 @@
       "summary": "현대자동차 인도법인(HMIE)이 텔랑가나주 상가레디 지역에 165만㎡ 규모의 주행시험장 부지를 최종 확보했습니다. 이번 부지 확보로 전기차 등 미래 모빌리티 연구개발 및 특화 모델 개발을 위한 통합 R&D 센터 건립이 본격화될 전망입니다.",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JMkduTHdjUkYzcEpzZi1nZHI0NjZkRjNCTFk1cVJUMlJnN0JaNVJGRGVYUmc1TkpfQzlTYW92ekFGYXZkUDRiZHhRUW1wa3ZLaFBiYkVJTkluR0gyM2FVVVBhbEM1NWtjdllV?oc=5",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "sources": [
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JMkduTHdjUkYzcEpzZi1nZHI0NjZkRjNCTFk1cVJUMlJnN0JaNVJGRGVYUmc1TkpfQzlTYW92ekFGYXZkUDRiZHhRUW1wa3ZLaFBiYkVJTkluR0gyM2FVVVBhbEM1NWtjdllV?oc=5"
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JMkduTHdjUkYzcEpzZi1nZHI0NjZkRjNCTFk1cVJUMlJnN0JaNVJGRGVYUmc1TkpfQzlTYW92ekFGYXZkUDRiZHhRUW1wa3ZLaFBiYkVJTkluR0gyM2FVVVBhbEM1NWtjdllV?oc=5",
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMmp3STVGMU5oeVh1LTRQRG5ndFpfVWU0VUJCcmItb2tjN2JabGZqWFgweDdkUk1MSUxMTHlBRzBWQ2ItVGRCeUdGSlUwVG95UnpRSW5QTHNDUElOLVE?oc=5"
       ],
       "facts": [],
       "developments": [
@@ -5511,6 +5512,21 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JMkduTHdjUkYzcEpzZi1nZHI0NjZkRjNCTFk1cVJUMlJnN0JaNVJGRGVYUmc1TkpfQzlTYW92ekFGYXZkUDRiZHhRUW1wa3ZLaFBiYkVJTkluR0gyM2FVVVBhbEM1NWtjdllV?oc=5"
+        },
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "인도",
+            "subject": "R&D 센터",
+            "action": "부지 확보",
+            "period": "",
+            "event_date": "2026-12-23",
+            "figures": "50만평"
+          },
+          "change": "현대차 인도법인이 텔랑가나주 상가레디 지역 내 165만㎡ 규모의 주행시험장 부지 배정 통지서를 최종 수령했습니다. 이는 지난 9일 착공한 글로벌 R&D 센터의 핵심 시설로, 2028년 말 가동을 목표로 합니다.",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMmp3STVGMU5oeVh1LTRQRG5ndFpfVWU0VUJCcmItb2tjN2JabGZqWFgweDdkUk1MSUxMTHlBRzBWQ2ItVGRCeUdGSlUwVG95UnpRSW5QTHNDUElOLVE?oc=5"
         }
       ]
     },
@@ -5746,6 +5762,35 @@
         }
       ]
     },
+    "event-v13:현대차:인도:인도법인지휘부:경영진교체및조직개편:": {
+      "id": "d01ffc38617866a7",
+      "title": "현대차, 인도 재무·품질·생산 지휘부 일괄 '물갈이'…기술인재 육성 재단도 설립 추진 - 더구루",
+      "summary": "현대차 인도법인이 재무, 품질, 생산 부문의 주요 경영진을 일괄 교체하며 리더십을 재정비했습니다. 또한, 현지 기술인재 육성과 사회공헌 활동을 전담할 비영리법인 설립을 추진하여 인도 사업의 내실을 다질 계획입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51cU0tWHE5VEpaQmRkdVZaVnZoeS1qUzMzQVNxQ1I0QlNjSF9oV0ZfS1V6ZzA0Y2pxMVRRNTVBcWxpeUxRUHRoU0Z4aHFmaURyTHRYanhiald5aGE0TXI1dw?oc=5",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51cU0tWHE5VEpaQmRkdVZaVnZoeS1qUzMzQVNxQ1I0QlNjSF9oV0ZfS1V6ZzA0Y2pxMVRRNTVBcWxpeUxRUHRoU0Z4aHFmaURyTHRYanhiald5aGE0TXI1dw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "인도",
+            "subject": "인도 법인 지휘부",
+            "action": "경영진 교체 및 조직 개편",
+            "period": "",
+            "event_date": "2026-12-24",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51cU0tWHE5VEpaQmRkdVZaVnZoeS1qUzMzQVNxQ1I0QlNjSF9oV0ZfS1V6ZzA0Y2pxMVRRNTVBcWxpeUxRUHRoU0Z4aHFmaURyTHRYanhiald5aGE0TXI1dw?oc=5"
+        }
+      ]
+    },
     "event-v13:현대차:인도:인도법인경영진:인사교체:": {
       "id": "ff05e1ce2c7381c7",
       "title": "순이익 24% 꺾인 현대차 인도법인, 재무·품질·생산 수장 물갈이 - 한국신용신문",
@@ -5801,6 +5846,64 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM21DVjJqSWJQOGt5cWZWeVB5am52LTN4WFhaQzdwYVJ1Rk9pTnRqcWFFd3UyYXBTTTBfTVNMVzlxRXVmU2ZvQnIwVmljQXZnaEt2YUJFeEJ6NFRCQUtreEpFbG5JeHBuRm9EZ2ZoSVpXTTV2ZE0xd2FQaWg1b0ZFcVJYRFFaUWk0OGVPWW1vazZsUUtlNWc4b25vSk1yWFBkRUVabFluSXh1QQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차기아:유럽:판매실적:판매량변동:2026년11월": {
+      "id": "9c11d6aef87dd0f3",
+      "title": "현대차, 11월 유럽 판매 20% 감소…기아는 10% 증가 - 연합뉴스",
+      "summary": "11월 유럽 시장에서 현대차의 판매량은 전년 동기 대비 19.9% 감소했으나, 기아는 9.9% 증가하며 엇갈린 실적을 보였습니다. 유럽 전체 시장이 7.3% 성장했음에도 현대차·기아 합산 점유율은 6.5%로 0.9%포인트 하락했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCYlk3bEZyNU9obzhuVTRPOGRhQUJSaGR4YzVkVVI2NlpxMDgxdFBmSHhMNS01X2ZlMndtejU5bEJfQlZ6eTdzZEdWb1I0OGZEcG1UWFFHOGstV03SAWBBVV95cUxPRkZpUTlJSDh2d2cyZ200U0xMcFRldWVTT0NETVJTQmRkcGpwWlBmUFFsTXUxZXA0LUpQcHh5X2NVQkNWM0xaMVhCRVltT3EyamxIYW5Oa19mZTlfNnpiV20?oc=5",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCYlk3bEZyNU9obzhuVTRPOGRhQUJSaGR4YzVkVVI2NlpxMDgxdFBmSHhMNS01X2ZlMndtejU5bEJfQlZ6eTdzZEdWb1I0OGZEcG1UWFFHOGstV03SAWBBVV95cUxPRkZpUTlJSDh2d2cyZ200U0xMcFRldWVTT0NETVJTQmRkcGpwWlBmUFFsTXUxZXA0LUpQcHh5X2NVQkNWM0xaMVhCRVltT3EyamxIYW5Oa19mZTlfNnpiV20?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "현대차, 기아",
+            "buyer": "",
+            "place": "유럽",
+            "subject": "판매 실적",
+            "action": "판매량 변동",
+            "period": "2026년 11월",
+            "event_date": "2026-12-22",
+            "figures": "현대차 20% 감소, 기아 10% 증가"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCYlk3bEZyNU9obzhuVTRPOGRhQUJSaGR4YzVkVVI2NlpxMDgxdFBmSHhMNS01X2ZlMndtejU5bEJfQlZ6eTdzZEdWb1I0OGZEcG1UWFFHOGstV03SAWBBVV95cUxPRkZpUTlJSDh2d2cyZ200U0xMcFRldWVTT0NETVJTQmRkcGpwWlBmUFFsTXUxZXA0LUpQcHh5X2NVQkNWM0xaMVhCRVltT3EyamxIYW5Oa19mZTlfNnpiV20?oc=5"
+        }
+      ]
+    },
+    "headline:e2569d69fff760d6a95f": {
+      "id": "e963870cc94f51a1",
+      "title": "미국이 오만만에서 해상 봉쇄망을 뚫고 들어온 상선을 공격했다. - Vietnam.vn",
+      "summary": "미국 중부사령부(CENTCOM)는 12월 22일 오만만에서 상선 M/V 켄 G호를 공격해 무력화했다고 발표했습니다. 이번 사건은 중동 지역 내 긴장이 고조되는 가운데 발생한 해상 안보 관련 이슈입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWsyaHd2Q2ZFbU5fZ3N6Q1ZBeXNGNGpaOEZheEpNWlhCRWlqYW9ZRklQRkUtbGZmRHpPamFibXM1OEFRZ3pvWndCMzZPSmR0alpFZ3NhcnBJaEFJZFRWdC1ZYkVkUjVEMjBPVHFyRzdpNGNUb2txS0l1TGl3LTFnUHhvWXR5V3lFZVBOVV9UQ25tbVd0X01VenJ5dXgzWnFKYlE?oc=5",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWsyaHd2Q2ZFbU5fZ3N6Q1ZBeXNGNGpaOEZheEpNWlhCRWlqYW9ZRklQRkUtbGZmRHpPamFibXM1OEFRZ3pvWndCMzZPSmR0alpFZ3NhcnBJaEFJZFRWdC1ZYkVkUjVEMjBPVHFyRzdpNGNUb2txS0l1TGl3LTFnUHhvWXR5V3lFZVBOVV9UQ25tbVd0X01VenJ5dXgzWnFKYlE?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-24",
+          "fields": {
+            "actor": "미국",
+            "buyer": "",
+            "place": "오만만",
+            "subject": "상선",
+            "action": "공격",
+            "period": "",
+            "event_date": "2026-12-23",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWsyaHd2Q2ZFbU5fZ3N6Q1ZBeXNGNGpaOEZheEpNWlhCRWlqYW9ZRklQRkUtbGZmRHpPamFibXM1OEFRZ3pvWndCMzZPSmR0alpFZ3NhcnBJaEFJZFRWdC1ZYkVkUjVEMjBPVHFyRzdpNGNUb2txS0l1TGl3LTFnUHhvWXR5V3lFZVBOVV9UQ25tbVd0X01VenJ5dXgzWnFKYlE?oc=5"
         }
       ]
     },
