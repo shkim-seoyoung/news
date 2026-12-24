@@ -6022,6 +6022,267 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83OC1FX1dxaWNJUXlORm95SjdIRERiZWZtVm5sUlk5OTZLVUdCQXEtSGpvS1NZcFJ2dGQxWFRmdTZpRXhFRWQyOFBHNWQ3WXJIeUE2XzBWN2lNM0t3M3A5Z1hNWTYzRlRvaWYtbg?oc=5"
         }
       ]
+    },
+    "event-v13:현대차기아::신차및pbv:생산및출시:2027": {
+      "id": "83981bf3358364ab",
+      "title": "현대차·기아, 2027년 신차 공세…SUV 완전변경부터 PBV까지 총력전 - 이데일리",
+      "summary": "현대차와 기아가 2027년을 목표로 SUV 완전변경 모델과 목적기반차량(PBV) 등 신차 라인업을 대폭 강화한다. 현대차는 하이브리드 및 주행거리 연장형 전기차(EREV)를, 기아는 PV5·PV7 등 PBV 라인업을 앞세워 글로벌 시장 점유율 확대와 실적 반등을 노린다.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMC1TS2FFOHNJUFBnNFdnQW9JRUtSWWoyNDA5anI2TmRpQVhwbWY4elNpYlFDQlVLT1JObG1YaWlMODJMc1BCUjFGTzlYNFhoZmF4TlhyUHFwSWZfVUFOQlpvXzhLa09wbzltUHQ0d3dUM0l5WVJpaFVyNC1LejZ3Ug?oc=5",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMC1TS2FFOHNJUFBnNFdnQW9JRUtSWWoyNDA5anI2TmRpQVhwbWY4elNpYlFDQlVLT1JObG1YaWlMODJMc1BCUjFGTzlYNFhoZmF4TlhyUHFwSWZfVUFOQlpvXzhLa09wbzltUHQ0d3dUM0l5WVJpaFVyNC1LejZ3Ug?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-25",
+          "fields": {
+            "actor": "현대차, 기아",
+            "buyer": "",
+            "place": "",
+            "subject": "신차 및 PBV",
+            "action": "생산 및 출시",
+            "period": "2027",
+            "event_date": "2026-12-24",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMC1TS2FFOHNJUFBnNFdnQW9JRUtSWWoyNDA5anI2TmRpQVhwbWY4elNpYlFDQlVLT1JObG1YaWlMODJMc1BCUjFGTzlYNFhoZmF4TlhyUHFwSWZfVUFOQlpvXzhLa09wbzltUHQ0d3dUM0l5WVJpaFVyNC1LejZ3Ug?oc=5"
+        }
+      ]
+    },
+    "event-v13:빈패스트:멕시코:생산기지:확대:": {
+      "id": "684efa347b8f048d",
+      "title": "[자동차] 빈패스트, 인도·인도네시아 이어 멕시코로… 글로벌 생산망 확대 - 굿모닝베트남미디어",
+      "summary": "베트남 전기차 업체 빈패스트가 멕시코 아과스칼리엔테스에 위치한 COMPAS 공장을 인수하며 글로벌 생산 거점을 확대한다. 2027년 1분기 거래 완료 후 설비 개선을 거쳐 2027년 말부터 전기차 조립을 시작할 계획이다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oVUlxQnRZQklTd2J3T1VsWGgyTEV3QlV3SnB3YXotQnFtVVZtTXpjM0Q2Z0xHSlJnMHRvYUtoUnFYWkpiM2wwVUJhUEFwaFVwM1ZtNEo5clhWaHB4blp2QUdyWTB0TUl6MnRJUU9JWk8?oc=5",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oVUlxQnRZQklTd2J3T1VsWGgyTEV3QlV3SnB3YXotQnFtVVZtTXpjM0Q2Z0xHSlJnMHRvYUtoUnFYWkpiM2wwVUJhUEFwaFVwM1ZtNEo5clhWaHB4blp2QUdyWTB0TUl6MnRJUU9JWk8?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-25",
+          "fields": {
+            "actor": "빈패스트",
+            "buyer": "",
+            "place": "멕시코",
+            "subject": "생산기지",
+            "action": "확대",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oVUlxQnRZQklTd2J3T1VsWGgyTEV3QlV3SnB3YXotQnFtVVZtTXpjM0Q2Z0xHSlJnMHRvYUtoUnFYWkpiM2wwVUJhUEFwaFVwM1ZtNEo5clhWaHB4blp2QUdyWTB0TUl6MnRJUU9JWk8?oc=5"
+        }
+      ]
+    },
+    "headline:226ba88fa302aa300da8": {
+      "id": "038a70d4f8afbf47",
+      "title": "Shipping Association Head Warns of Freight Rate Pressure From 2027 Oversupply - Seoul Economic Daily",
+      "summary": "한국선주협회 박정석 회장은 2027년 대형 선박 인도량 급증에 따른 선복량 과잉으로 운임 하락 압력이 거세질 것이라고 경고했다. 지정학적 리스크와 미국의 관세 정책 등 불확실성이 겹치며 해운 업계의 반등 모멘텀이 부족한 상황이다.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSVFFVmFZVGRuRF9SV3JTMFUtb3liVWpQelVfc0d3elE2S0NUaFFmSHZreW8wbzVudGJwN25mUFd1LW5JNzdCYjFPREdRbmJFWnZiTzhfWV9LNWZTU0FRQllHRkhPLTNMc3BqR2xqS1BNTTFiYy1aRnNVZTEtdnNDY1NsZlpFMVlEb0Z4VFNEWnJ2M2N2N0hRX0xSSmpYQQ?oc=5",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxQSVFFVmFZVGRuRF9SV3JTMFUtb3liVWpQelVfc0d3elE2S0NUaFFmSHZreW8wbzVudGJwN25mUFd1LW5JNzdCYjFPREdRbmJFWnZiTzhfWV9LNWZTU0FRQllHRkhPLTNMc3BqR2xqS1BNTTFiYy1aRnNVZTEtdnNDY1NsZlpFMVlEb0Z4VFNEWnJ2M2N2N0hRX0xSSmpYQQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-25",
+          "fields": {
+            "actor": "해운협회",
+            "buyer": "",
+            "place": "",
+            "subject": "운임",
+            "action": "압박 경고",
+            "period": "2027",
+            "event_date": "2026-12-24",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSVFFVmFZVGRuRF9SV3JTMFUtb3liVWpQelVfc0d3elE2S0NUaFFmSHZreW8wbzVudGJwN25mUFd1LW5JNzdCYjFPREdRbmJFWnZiTzhfWV9LNWZTU0FRQllHRkhPLTNMc3BqR2xqS1BNTTFiYy1aRnNVZTEtdnNDY1NsZlpFMVlEb0Z4VFNEWnJ2M2N2N0hRX0xSSmpYQQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대글로비스::글로벌물류:다각화:": {
+      "id": "17d0153b77adce3c",
+      "title": "현대글로비스, 그룹 생산기지 재편에 글로벌 물류 다각화 - 스페셜경제",
+      "summary": "현대글로비스가 그룹의 글로벌 생산 기지 재편 전략에 발맞춰 물류 다각화를 추진합니다. 생산 거점 변화에 따른 효율적인 공급망 관리와 글로벌 물류 네트워크 최적화에 집중할 계획입니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DOEpUOGFNWUJsS2luNXhJSXZicHVsd044bFpweHJ2WVhCU2tLbTc2VDMxVHk4RjJLSjBtVHg1QkRzQXpOcFdfQkpJdW8tWk50YWt6aWFpdGk0NHQ3VmFZWVNTS0wxYjI2Sm9WZw?oc=5",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DOEpUOGFNWUJsS2luNXhJSXZicHVsd044bFpweHJ2WVhCU2tLbTc2VDMxVHk4RjJLSjBtVHg1QkRzQXpOcFdfQkpJdW8tWk50YWt6aWFpdGk0NHQ3VmFZWVNTS0wxYjI2Sm9WZw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-25",
+          "fields": {
+            "actor": "현대글로비스",
+            "buyer": "",
+            "place": "",
+            "subject": "글로벌 물류",
+            "action": "다각화",
+            "period": "",
+            "event_date": "2026-12-24",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DOEpUOGFNWUJsS2luNXhJSXZicHVsd044bFpweHJ2WVhCU2tLbTc2VDMxVHk4RjJLSjBtVHg1QkRzQXpOcFdfQkpJdW8tWk50YWt6aWFpdGk0NHQ3VmFZWVNTS0wxYjI2Sm9WZw?oc=5"
+        }
+      ]
+    },
+    "event-v13:엠티알:한국:스타리아ev:인도:": {
+      "id": "e83e31595cbccbe8",
+      "title": "엠티알, 스타리아 EV 기반 어린이 통학차 '키디온' 1호차 인도 - 모토야",
+      "summary": "현대차 스타리아 EV 기반의 어린이 통학차 '키디온' 1호차가 인도되었습니다. 엠티알이 개발한 이 차량은 11인승 및 15인승으로 구성되며, 12월 판매 개시 후 약 40대가 판매되었습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90YUItWks4YlgwNmtxUjlFbVE4QmJORFBOcWRCMEdYdElHM0lIVG0wbEl4M1NLbTFVX0FJVXBXcTdQRVZBdDBtTVhkTHNuQ2ZrMlNDYlFhYkF6WnQtWjcxNjVROXZEY2xDaEE?oc=5",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE90YUItWks4YlgwNmtxUjlFbVE4QmJORFBOcWRCMEdYdElHM0lIVG0wbEl4M1NLbTFVX0FJVXBXcTdQRVZBdDBtTVhkTHNuQ2ZrMlNDYlFhYkF6WnQtWjcxNjVROXZEY2xDaEE?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-25",
+          "fields": {
+            "actor": "엠티알",
+            "buyer": "",
+            "place": "한국",
+            "subject": "스타리아 EV",
+            "action": "인도",
+            "period": "",
+            "event_date": "2026-12-24",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90YUItWks4YlgwNmtxUjlFbVE4QmJORFBOcWRCMEdYdElHM0lIVG0wbEl4M1NLbTFVX0FJVXBXcTdQRVZBdDBtTVhkTHNuQ2ZrMlNDYlFhYkF6WnQtWjcxNjVROXZEY2xDaEE?oc=5"
+        }
+      ]
+    },
+    "event-v13:도요타닛산:중국:전략적제휴:협력검토:": {
+      "id": "a6e7814581ad7636",
+      "title": "도요타ㆍ닛산, 70년 라이벌 손잡나⋯中 공세에 ‘적과의 동침’ - 이투데이",
+      "summary": "일본 자동차 산업의 라이벌인 도요타와 닛산이 중국 전기차 업체의 공세와 내연기관 시장 축소에 대응하기 위해 엔진 및 하이브리드 시스템 분야에서 제휴를 논의 중이다. 이번 협력은 과거 도요타의 기술 표준화를 위한 공격적 제휴와 달리, 일본차의 경쟁력과 생산 기반을 지키기 위한 방어적 성격이 강하다.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByTm1LZ0d3TlpyblRqUWxSa1kwOV9jbGlrS1BIbU9oaFlCM2JPakIwLU4ycDNiNl9OcmNZR2RDTTUxWlpreGxBemZUV1BpTFE0a0hwMg?oc=5",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByTm1LZ0d3TlpyblRqUWxSa1kwOV9jbGlrS1BIbU9oaFlCM2JPakIwLU4ycDNiNl9OcmNZR2RDTTUxWlpreGxBemZUV1BpTFE0a0hwMg?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-25",
+          "fields": {
+            "actor": "도요타, 닛산",
+            "buyer": "",
+            "place": "중국",
+            "subject": "전략적 제휴",
+            "action": "협력 검토",
+            "period": "",
+            "event_date": "2026-12-24",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByTm1LZ0d3TlpyblRqUWxSa1kwOV9jbGlrS1BIbU9oaFlCM2JPakIwLU4ycDNiNl9OcmNZR2RDTTUxWlpreGxBemZUV1BpTFE0a0hwMg?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차:뉴질랜드:신규법인설립:법인설립:": {
+      "id": "e61537024114fd23",
+      "title": "현대차, 뉴질랜드에 100% 신규 법인 설립…직접 판매 나서나 - 리드경제",
+      "summary": "현대자동차가 뉴질랜드에 지분 100%를 보유한 신규 법인 '현대 뉴질랜드'를 설립했습니다. 기존 현지 유통사를 통한 판매 방식에서 본사 직접 통제 체제로 전환하여 판매 부진을 타개하려는 전략으로 풀이됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WMllOb1VKRUhEN3NIRjlGLUhua3EzMmdCUkdZOHhkT0pRN0NBVXNiWFhCWmpYeU1GRTBLRm9wbHBYR1c3Si0zNmg4VFRBZlcwME9rVVlLSUhXRUJCRWdEN1hGQnlWd2dIcm44MmhqTHM?oc=5",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WMllOb1VKRUhEN3NIRjlGLUhua3EzMmdCUkdZOHhkT0pRN0NBVXNiWFhCWmpYeU1GRTBLRm9wbHBYR1c3Si0zNmg4VFRBZlcwME9rVVlLSUhXRUJCRWdEN1hGQnlWd2dIcm44MmhqTHM?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-25",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "뉴질랜드",
+            "subject": "신규 법인 설립",
+            "action": "법인 설립",
+            "period": "",
+            "event_date": "2026-12-24",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WMllOb1VKRUhEN3NIRjlGLUhua3EzMmdCUkdZOHhkT0pRN0NBVXNiWFhCWmpYeU1GRTBLRm9wbHBYR1c3Si0zNmg4VFRBZlcwME9rVVlLSUhXRUJCRWdEN1hGQnlWd2dIcm44MmhqTHM?oc=5"
+        }
+      ]
+    },
+    "event-v13:한화에어로스페이스:인도:k9자주포공장:수출거점전환검토:": {
+      "id": "398a3f954289cf39",
+      "title": "한화에어로·L&T, 인도 K9 자주포 공장 '공동 생산 수출 거점' 전환 검토 - 더구루",
+      "summary": "한화에어로스페이스와 L&T가 인도 내 K9 자주포 생산 거점인 하지라 공장을 제3국 수출을 위한 글로벌 허브로 전환하는 방안을 검토 중입니다. 인도 정부의 현지화율 요구(70%)에 따른 수익성 저하를 공동 생산 및 수출 확대로 상쇄하려는 전략입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qOXl0dXJ1UXo3ZjZKbjZ3RlZsaXpkX003SGg5b3NIempoczctQlF2bTJfUEdkcTNiSDhPcDdJUGYzUHRuSkVPQ0trLXphempZVDBjbXpyR3Fqc2tDRWc?oc=5",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qOXl0dXJ1UXo3ZjZKbjZ3RlZsaXpkX003SGg5b3NIempoczctQlF2bTJfUEdkcTNiSDhPcDdJUGYzUHRuSkVPQ0trLXphempZVDBjbXpyR3Fqc2tDRWc?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-25",
+          "fields": {
+            "actor": "한화에어로스페이스",
+            "buyer": "",
+            "place": "인도",
+            "subject": "K9 자주포 공장",
+            "action": "수출 거점 전환 검토",
+            "period": "",
+            "event_date": "2026-12-24",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qOXl0dXJ1UXo3ZjZKbjZ3RlZsaXpkX003SGg5b3NIempoczctQlF2bTJfUEdkcTNiSDhPcDdJUGYzUHRuSkVPQ0trLXphempZVDBjbXpyR3Fqc2tDRWc?oc=5"
+        }
+      ]
+    },
+    "event-v13:미국중국:미국중국:무역휴전:연장:": {
+      "id": "cc89480d1c133057",
+      "title": "[외환] 미·중 무역휴전 연장…원·달러 환율 3.5원 하락 - 자본시장뉴스",
+      "summary": "미국과 중국이 내년 1월 만료 예정이었던 무역휴전을 6개월 연장하기로 합의했다. 이로 인해 글로벌 통상 불확실성이 완화되며 원·달러 환율이 3.5원 하락하는 등 금융 시장에 영향을 미쳤다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fY3ZrLTVVZnhtRGpocm1naDBqX2JmSDAwUmR2QnBmanRKQUZ4OFJaSmQ2UVktT1lybGRzS0w2VUhTVUEzMHVTUjYtOW1rMVA0WnZzZTN0ZGpMb2ZkbXpQbTRLa2hRYjBs?oc=5",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fY3ZrLTVVZnhtRGpocm1naDBqX2JmSDAwUmR2QnBmanRKQUZ4OFJaSmQ2UVktT1lybGRzS0w2VUhTVUEzMHVTUjYtOW1rMVA0WnZzZTN0ZGpMb2ZkbXpQbTRLa2hRYjBs?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-25",
+          "fields": {
+            "actor": "미국, 중국",
+            "buyer": "",
+            "place": "미국, 중국",
+            "subject": "무역휴전",
+            "action": "연장",
+            "period": "",
+            "event_date": "2026-12-24",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fY3ZrLTVVZnhtRGpocm1naDBqX2JmSDAwUmR2QnBmanRKQUZ4OFJaSmQ2UVktT1lybGRzS0w2VUhTVUEzMHVTUjYtOW1rMVA0WnZzZTN0ZGpMb2ZkbXpQbTRLa2hRYjBs?oc=5"
+        }
+      ]
     }
   }
 }
