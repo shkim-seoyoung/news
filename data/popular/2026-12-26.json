@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T06:48:46.028411+09:00",
+  "source_url": "https://news.naver.com/main/ranking/popularDay.naver",
+  "articles": [
+    {
+      "id": "26c68efa428602",
+      "title": "신입 연봉 1억7000만원, 베테랑은 9억…美서 귀해진 이 직업",
+      "url": "https://n.news.naver.com/article/025/0003575265",
+      "source": "중앙일보",
+      "collected_at": "2026-12-26T06:48:46.028411+09:00",
+      "summary": "미국 내 특정 직업군에서 신입 연봉이 1억 7천만 원, 베테랑의 경우 9억 원에 달하는 등 고소득 전문직에 대한 수요가 급증하고 있습니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-25T22:57:27+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/025/2026/12/25/0003575265_001_20261226063442712.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "b33eff997208ff",
+      "title": "강풍 몰아친 제주 항공편 126편 결항…지붕 날아가고 차량 파손(종합)",
+      "url": "https://n.news.naver.com/article/001/0016520606",
+      "source": "연합뉴스",
+      "collected_at": "2026-12-26T06:48:46.028411+09:00",
+      "summary": "강풍으로 인해 제주 공항의 항공편 126편이 결항되었으며 지붕 파손 및 차량 피해 등 시설물 피해가 잇따랐습니다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-25T21:23:23+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/001/2026/12/25/PYH2026040909390005600_P4_20261225212421860.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "3b10489c347641",
+      "title": "코스닥 승강제에 사이드카 손질…달라지는 내년 증시",
+      "url": "https://n.news.naver.com/article/422/0000939698",
+      "source": "연합뉴스TV",
+      "collected_at": "2026-12-26T06:48:46.028411+09:00",
+      "summary": "내년부터 코스닥 시장의 승강제 도입과 사이드카 제도 정비 등 증시 운영 방식에 변화가 있을 예정입니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-25T10:29:11+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/422/2026/12/25/1680953_1798161387_20261225102911783.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "eb50d3d1cd87bd",
+      "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
+      "url": "https://n.news.naver.com/article/030/0003500832",
+      "source": "전자신문",
+      "collected_at": "2026-12-26T06:48:46.028411+09:00",
+      "summary": "코스피 지수가 5000선 아래로 하락하는 등 시장 변동성이 커지자 국민연금이 국내 주식 투자 한도를 축소하기로 결정했습니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-25T21:28:19+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/030/2026/12/25/0003500832_001_20261225212819917.jpg?type=w800",
+      "importance": "보통"
+    }
+  ],
+  "note": "네이버 언론사별 인기 기사 참고 후 AI 재선정. 전체 통합 인기 순위가 아님. 제목 기반 요약."
+}
