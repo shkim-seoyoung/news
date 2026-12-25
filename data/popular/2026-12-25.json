@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T06:49:02.513819+09:00",
+  "updated_at": "2026-12-25T11:48:53.359025+09:00",
   "source_url": "https://news.naver.com/main/ranking/popularDay.naver",
   "articles": [
     {
@@ -75,7 +75,7 @@
       "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
       "published": "2026-12-24T21:40:34+09:00",
       "date_status": "date_verified",
-      "image_url": "",
+      "image_url": "https://imgnews.pstatic.net/image/448/2026/12/24/2026122490275_thumb_214637_20261224215027392.jpg?type=w800",
       "importance": "보통"
     },
     {
@@ -136,6 +136,66 @@
       "published": "2026-12-24T17:16:07+09:00",
       "date_status": "date_verified",
       "image_url": "https://imgnews.pstatic.net/image/009/2026/12/24/0005782459_001_20261224171607840.png?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "409c1cd4966fa9",
+      "title": "현대차·기아 턱밑까지 왔다던 중국차…EU서 이미 40만대 앞서",
+      "url": "https://n.news.naver.com/article/417/0001169159",
+      "source": "시대신문",
+      "collected_at": "2026-12-25T11:48:53.359025+09:00",
+      "summary": "중국 자동차 브랜드가 유럽 시장에서 현대차·기아보다 40만 대 더 많은 판매량을 기록하며 추격세를 넘어선 것으로 나타났습니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-24T15:49:14+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/417/2026/12/24/0001169159_001_20261224162618285.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "f160222c3a7c4a",
+      "title": "하이브리드 감면 끝, 전기차도 깎인다…친환경차 ‘세제 혜택’ 새해부터 뚝",
+      "url": "https://n.news.naver.com/article/032/0003491228",
+      "source": "경향신문",
+      "collected_at": "2026-12-25T11:48:53.359025+09:00",
+      "summary": "새해부터 하이브리드 차량에 대한 감면 혜택이 종료되고 전기차 관련 세제 혜택도 축소될 예정입니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-25T06:00:00+09:00",
+      "date_status": "date_verified",
+      "image_url": "",
+      "importance": "보통"
+    },
+    {
+      "id": "9f847d1b80b949",
+      "title": "네덜란드 법원, 메타 AI안경 판매 중단 명령 “사생활 침해 우려”",
+      "url": "https://n.news.naver.com/article/032/0003491258",
+      "source": "경향신문",
+      "collected_at": "2026-12-25T11:48:53.359025+09:00",
+      "summary": "네덜란드 법원이 사생활 침해 우려를 이유로 메타의 AI 안경에 대해 판매 중단 명령을 내렸습니다.",
+      "category": "국제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-25T10:01:00+09:00",
+      "date_status": "date_verified",
+      "image_url": "",
+      "importance": "보통"
+    },
+    {
+      "id": "6387074c84f454",
+      "title": "성탄절 ‘최강 한파’에 서해안과 제주도엔 ‘대설’ [930 날씨]",
+      "url": "https://n.news.naver.com/article/056/0012320318",
+      "source": "KBS",
+      "collected_at": "2026-12-25T11:48:53.359025+09:00",
+      "summary": "성탄절을 맞아 전국에 최강 한파가 닥친 가운데 서해안과 제주도를 중심으로 많은 눈이 내리고 있습니다.",
+      "category": "생활·문화",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-25T09:30:39+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/056/2026/12/25/0012320318_001_20261225093712011.jpg?type=w800",
       "importance": "보통"
     }
   ],
