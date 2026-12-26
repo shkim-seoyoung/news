@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T06:48:47.138475+09:00",
+  "source_url": "https://news.naver.com/main/ranking/popularDay.naver",
+  "articles": [
+    {
+      "id": "adc4bbad40f70a",
+      "title": "울릉도 43.8㎝ '눈 폭탄'…전라·충청권 밤에 눈 더 온다",
+      "url": "https://n.news.naver.com/article/660/0000124493",
+      "source": "kbc광주방송",
+      "collected_at": "2026-12-27T06:48:47.138475+09:00",
+      "summary": "울릉도에 43.8cm의 기록적인 폭설이 내린 가운데, 전라 및 충청권에도 추가적인 강설이 예보되었습니다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-26T21:04:12+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/660/2026/12/26/0000124493_001_20261226231309264.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "f8c26597359e00",
+      "title": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저",
+      "url": "https://n.news.naver.com/article/018/0006431049",
+      "source": "이데일리",
+      "collected_at": "2026-12-27T06:48:47.138475+09:00",
+      "summary": "삼성전자의 외국인 지분율이 금융위기 수준으로 하락하며 17년 만에 최저치를 기록했습니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-26T16:09:10+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/018/2026/12/26/0006431049_001_20261226161510146.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "fa3d3baedd588f",
+      "title": "제설차도 넘어진 폭설‥호남에 첫 대설재난문자",
+      "url": "https://n.news.naver.com/article/214/0001544556",
+      "source": "MBC",
+      "collected_at": "2026-12-27T06:48:47.138475+09:00",
+      "summary": "호남 지역에 기록적인 폭설로 인해 첫 대설재난문자가 발송되었으며, 제설차마저 전복되는 등 피해가 잇따르고 있습니다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-26T20:02:43+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/214/2026/12/26/tmddk307_20261226_200750_0c4da3e8_20261226200908486.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "4c5b9321442a30",
+      "title": "활주로 내리려다 '휘청'…\"밤새 기다렸는데\" 200편 결항",
+      "url": "https://n.news.naver.com/article/055/0001413291",
+      "source": "SBS",
+      "collected_at": "2026-12-27T06:48:47.138475+09:00",
+      "summary": "기습적인 폭설과 한파로 인해 전국 공항에서 항공기 200여 편이 결항하며 승객들이 큰 불편을 겪고 있습니다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-26T20:03:27+09:00",
+      "date_status": "date_verified",
+      "image_url": "",
+      "importance": "보통"
+    }
+  ],
+  "note": "네이버 언론사별 인기 기사 참고 후 AI 재선정. 전체 통합 인기 순위가 아님. 제목 기반 요약."
+}

@@ -4790,11 +4790,29 @@
       "summary": "기아가 인도네시아에서 카렌스 EV 양산을 시작하며 현지화율 80% 달성 시점을 기존 계획보다 4년 앞당겼다. 이는 인도네시아를 거점으로 한 동남아 전기차 시장 공략 가속화를 의미한다.",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BdUtYRkFGS0J6cXktTE1KOTZxMFpIM25MWU1NdnpSNm1aVDU3T0htR3BmVDBpZ2FtSURJellUWkFucURmcVRyb3gtZ0V0WjVhbUVBRkw1Ri1NMUNPSi1HZXI1MTh1cl9UU2JF?oc=5",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "sources": [
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BdUtYRkFGS0J6cXktTE1KOTZxMFpIM25MWU1NdnpSNm1aVDU3T0htR3BmVDBpZ2FtSURJellUWkFucURmcVRyb3gtZ0V0WjVhbUVBRkw1Ri1NMUNPSi1HZXI1MTh1cl9UU2JF?oc=5"
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BdUtYRkFGS0J6cXktTE1KOTZxMFpIM25MWU1NdnpSNm1aVDU3T0htR3BmVDBpZ2FtSURJellUWkFucURmcVRyb3gtZ0V0WjVhbUVBRkw1Ri1NMUNPSi1HZXI1MTh1cl9UU2JF?oc=5",
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DWkhXLU9YTnNLSFdPbHBFSVB5XzZxYjlGSXVCcFYzdWdmb05nemYxaFR3dnYycWlqMjVYRS1COEtqNEdWdGF0QkdROERTcS1DLV9MUzM2bVg4WEFRQW5ibVZRWQ?oc=5"
       ],
-      "facts": []
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-27",
+          "fields": {
+            "actor": "기아",
+            "buyer": "",
+            "place": "인도네시아",
+            "subject": "카렌스 EV",
+            "action": "현지 생산 및 인도 개시",
+            "period": "",
+            "event_date": "2026-12-26",
+            "figures": "현지화율 80%"
+          },
+          "change": "기아의 인도네시아산 '카렌스 EV'가 현지 고객 인도를 시작함. 현지화율 80%를 달성하여 2030년 인도네시아 정부 요건을 4년 앞당겨 충족함.",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DWkhXLU9YTnNLSFdPbHBFSVB5XzZxYjlGSXVCcFYzdWdmb05nemYxaFR3dnYycWlqMjVYRS1COEtqNEdWdGF0QkdROERTcS1DLV9MUzM2bVg4WEFRQW5ibVZRWQ?oc=5"
+        }
+      ]
     },
     "headline:7c2c5150a54a048561c3": {
       "id": "c3c09f5c5e9431f3",
@@ -6590,6 +6608,64 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hWUpiVXdBQTVHNlN6WEYxQlVuNlBIWk5nMkNsNDZyZnFOa3hDZDFJNVh6LWY5T0JMOS0xSUQ2bm5HTFhoMVlIdWViTEU3bFQ2QlQ4UXFualVEZVRNem03TXprbE5tUDdQdzVJ?oc=5"
+        }
+      ]
+    },
+    "event-v13:토요타:미국:자동차판매:판매량감소:": {
+      "id": "1f5997be3fc2fc20",
+      "title": "토요타가 셀리카라는 이름을 \"부활\"시켰지만, 미국 자동차 판매량은 4년 만에 처음으로 감소했다. - Vietnam.vn",
+      "summary": "토요타가 셀리카 브랜드를 부활시켜 2027년 WRC 복귀를 준비 중이나, 미국 내 판매량은 4년 만에 감소했습니다. 한편, 폭스바겐은 중국 개발 전기차를 베트남에 수출하고, 현대차는 2028년형 싼타페의 대대적인 상품성 개선을 예고했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekkzZHA2MFdrcVFvel9UMm9GQlpSS0FKWkE4Mkw5R0F0Tko2ZkxHV01JU0R5Y1htY21CaEdCOFJDaWxlaHpsR0dOVEFicnE3WjdEZ1Znd1h5SHd0OXhRbkVKYVVFWnFOdlhnYnA0QWFmWDJ0S3NsQmdkYlJMVGgxNkR2QVI4Q25ldUNBWFNMN0FHdGkxMFBUVXU0cVE?oc=5",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekkzZHA2MFdrcVFvel9UMm9GQlpSS0FKWkE4Mkw5R0F0Tko2ZkxHV01JU0R5Y1htY21CaEdCOFJDaWxlaHpsR0dOVEFicnE3WjdEZ1Znd1h5SHd0OXhRbkVKYVVFWnFOdlhnYnA0QWFmWDJ0S3NsQmdkYlJMVGgxNkR2QVI4Q25ldUNBWFNMN0FHdGkxMFBUVXU0cVE?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-27",
+          "fields": {
+            "actor": "토요타",
+            "buyer": "",
+            "place": "미국",
+            "subject": "자동차 판매",
+            "action": "판매량 감소",
+            "period": "",
+            "event_date": "2026-12-26",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekkzZHA2MFdrcVFvel9UMm9GQlpSS0FKWkE4Mkw5R0F0Tko2ZkxHV01JU0R5Y1htY21CaEdCOFJDaWxlaHpsR0dOVEFicnE3WjdEZ1Znd1h5SHd0OXhRbkVKYVVFWnFOdlhnYnA0QWFmWDJ0S3NsQmdkYlJMVGgxNkR2QVI4Q25ldUNBWFNMN0FHdGkxMFBUVXU0cVE?oc=5"
+        }
+      ]
+    },
+    "event-v13:닛산:일본:사업협력:협상:": {
+      "id": "507e45f848348d4e",
+      "title": "중국차 공세에 무너진 닛산…도요타·혼다와 동시 협상 - 한국경제",
+      "summary": "중국 자동차 업체의 공세로 경영난을 겪는 닛산이 도요타와 하이브리드 기술 제휴를, 혼다와는 자본 제휴 및 경영 통합을 동시에 논의 중입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWZTNEZmQ4cGhsOFlIQkJjTWxwLUozWXpZcHlOUDUxbVQwU2ltc003eFdIYlIxczdVNEFYZlZZRE9NSmxrOTROU1d4WHhHLUNxR1Etbm9XOHVEdw?oc=5",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWZTNEZmQ4cGhsOFlIQkJjTWxwLUozWXpZcHlOUDUxbVQwU2ltc003eFdIYlIxczdVNEFYZlZZRE9NSmxrOTROU1d4WHhHLUNxR1Etbm9XOHVEdw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-27",
+          "fields": {
+            "actor": "닛산",
+            "buyer": "",
+            "place": "일본",
+            "subject": "사업 협력",
+            "action": "협상",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWZTNEZmQ4cGhsOFlIQkJjTWxwLUozWXpZcHlOUDUxbVQwU2ltc003eFdIYlIxczdVNEFYZlZZRE9NSmxrOTROU1d4WHhHLUNxR1Etbm9XOHVEdw?oc=5"
         }
       ]
     }
