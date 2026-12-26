@@ -6448,6 +6448,35 @@
         }
       ]
     },
+    "event-v13:중국자동차기업:해외:해외생산공장:생산확대:2028": {
+      "id": "133917aa605133a4",
+      "title": "[자동차인사이드] 중국차, 해외 공장 130곳 돌파…2028년 467만대 생산·관세 회피 가속 - 글로벌이코노믹",
+      "summary": "중국 자동차 기업들이 수출 중심에서 현지 생산 체제로 전환하며 해외 생산 기지를 130곳 이상으로 확대하고 있습니다. 2028년까지 중국차의 해외 생산능력은 467만 대에 이를 것으로 전망되며, 동남아·중남미·유럽 등 현대차·기아의 주요 거점과 겹치는 지역에서의 경쟁이 심화될 것으로 보입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUdaVVJrMVJOYklmM3pZTTFYaGdtR2hxSDE3aGYwdXJjVko5QnBQWlBBc3BPVld2ZElFZklmQ2RlOTZ2RmlZdWVnWW5LbnQzMVVrS1dNWlZaS2wwdnViUkVLNU5fV1lHYUI1VU0xUnF2ZFFMWnhlSTE2OG13MFE3ZVRB?oc=5",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUdaVVJrMVJOYklmM3pZTTFYaGdtR2hxSDE3aGYwdXJjVko5QnBQWlBBc3BPVld2ZElFZklmQ2RlOTZ2RmlZdWVnWW5LbnQzMVVrS1dNWlZaS2wwdnViUkVLNU5fV1lHYUI1VU0xUnF2ZFFMWnhlSTE2OG13MFE3ZVRB?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-26",
+          "fields": {
+            "actor": "중국 자동차 기업",
+            "buyer": "",
+            "place": "해외",
+            "subject": "해외 생산 공장",
+            "action": "생산 확대",
+            "period": "2028",
+            "event_date": "2026-12-26",
+            "figures": "130곳, 467만대"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUdaVVJrMVJOYklmM3pZTTFYaGdtR2hxSDE3aGYwdXJjVko5QnBQWlBBc3BPVld2ZElFZklmQ2RlOTZ2RmlZdWVnWW5LbnQzMVVrS1dNWlZaS2wwdnViUkVLNU5fV1lHYUI1VU0xUnF2ZFFMWnhlSTE2OG13MFE3ZVRB?oc=5"
+        }
+      ]
+    },
     "event-v13:아우디:미국:현지생산:생산개시:": {
       "id": "89af5fd7ce905ef7",
       "title": "아우디 美 첫 생산···K부품에 새 판 열린다 - 서울파이낸스",
