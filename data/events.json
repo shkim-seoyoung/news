@@ -4915,11 +4915,29 @@
       "summary": "도널드 트럼프 미국 대통령의 긴축 정책과 통상 압박 기조가 이어지면서 미국 증시와 코스피가 동반 요동치고 있다. 글로벌 경제 정책의 불확실성이 금융 시장의 변동성을 키우고 있다.",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56WXF0ZTBnLUtCTnRQejFnVm5iQTdmWVVabGFCSVpOTk4yMThHYUFsZGE2eE45RHNvODJGdzlLdkFQZnhwaEthQg?oc=5",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-28",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56WXF0ZTBnLUtCTnRQejFnVm5iQTdmWVVabGFCSVpOTk4yMThHYUFsZGE2eE45RHNvODJGdzlLdkFQZnhwaEthQg?oc=5"
+        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56WXF0ZTBnLUtCTnRQejFnVm5iQTdmWVVabGFCSVpOTk4yMThHYUFsZGE2eE45RHNvODJGdzlLdkFQZnhwaEthQg?oc=5",
+        "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Rbzg3Qk9maVRxWW5HV3RHNVdXbThBak1fdVdjNlM0VlpvNnp5RWZjV0QzaFVjcXc0dWxRTWxBcktZUmdMOWw0?oc=5"
       ],
-      "facts": []
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-28",
+          "fields": {
+            "actor": "트럼프",
+            "buyer": "",
+            "place": "미국",
+            "subject": "통상 정책",
+            "action": "압박",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "트럼프 행정부의 대중국 반도체 수출통제 강화법 서명 예정 및 미·중 무역휴전 6개월 연장 소식이 시장 변수로 부각되었습니다. 코스피는 12월 들어 5000~5300선에서 등락을 반복하며 변동성이 확대되었습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Rbzg3Qk9maVRxWW5HV3RHNVdXbThBak1fdVdjNlM0VlpvNnp5RWZjV0QzaFVjcXc0dWxRTWxBcktZUmdMOWw0?oc=5"
+        }
+      ]
     },
     "headline:b313aa898f0ea6130960": {
       "id": "47c8b71844b9a03d",
@@ -6724,6 +6742,180 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWZTNEZmQ4cGhsOFlIQkJjTWxwLUozWXpZcHlOUDUxbVQwU2ltc003eFdIYlIxczdVNEFYZlZZRE9NSmxrOTROU1d4WHhHLUNxR1Etbm9XOHVEdw?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차기아:해외:현지화전략:생산최적화:2027": {
+      "id": "a2f0cc2c12ff630c",
+      "title": "[2027 K-자동차, 성장의 해법] ① 중국차 해외 생산 560만대 시대…현대차·기아 '현지화'가 승부처 - 뉴스핌",
+      "summary": "중국 자동차 업체들이 수출 중심에서 현지 생산 전략으로 전환하며 2030년 해외 생산량이 560만 대에 이를 것으로 전망됩니다. 현대차·기아는 글로벌 생산 체계와 부품 공급망을 활용한 현지화 및 제조 경쟁력 강화가 필수적인 과제로 떠올랐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EbXVmVWlVcXZpalNONU0zY3BEQi1ialdZZThCU21vSmJtNU9zNkVkWHVPQ1pwdVlKSkdka09jYVdXUUFONV9Zd194Q2lzN0RzWm5yTkJXaFVCeUtH?oc=5",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EbXVmVWlVcXZpalNONU0zY3BEQi1ialdZZThCU21vSmJtNU9zNkVkWHVPQ1pwdVlKSkdka09jYVdXUUFONV9Zd194Q2lzN0RzWm5yTkJXaFVCeUtH?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-28",
+          "fields": {
+            "actor": "현대차·기아",
+            "buyer": "",
+            "place": "해외",
+            "subject": "현지화 전략",
+            "action": "생산 최적화",
+            "period": "2027",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EbXVmVWlVcXZpalNONU0zY3BEQi1ialdZZThCU21vSmJtNU9zNkVkWHVPQ1pwdVlKSkdka09jYVdXUUFONV9Zd194Q2lzN0RzWm5yTkJXaFVCeUtH?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차:인도:아이오닉p:배터리공급망변경:": {
+      "id": "644b5bb33dcbcd6d",
+      "title": "인도산 기다리다 놓친다…현대차 '아이오닉 P' 中 배터리로 선공 - 한국신용신문",
+      "summary": "현대차가 2027년 1월 인도 출시 예정인 소형 전기 SUV '아이오닉 P' 초기 물량에 중국 에스볼트(SVOLT) 배터리를 탑재합니다. 인도 현지 파트너인 엑사이드의 양산 지연에 따른 신차 출시 일정 준수를 위한 우회 전략입니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zMENBWDF2SDA3OTNsZURwMlpwZFREZ2xWSG9MZHpwNVk2RTQ4S1Fmby1wcktqVFh0NW5HLWozbnhiTkxraHBhZjM0eVgxMURYbmJZQjZScmVSSkZveVZJeUF5dUg2UFNRVERZ?oc=5",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zMENBWDF2SDA3OTNsZURwMlpwZFREZ2xWSG9MZHpwNVk2RTQ4S1Fmby1wcktqVFh0NW5HLWozbnhiTkxraHBhZjM0eVgxMURYbmJZQjZScmVSSkZveVZJeUF5dUg2UFNRVERZ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-28",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "인도",
+            "subject": "아이오닉 P",
+            "action": "배터리 공급망 변경",
+            "period": "",
+            "event_date": "2026-12-27",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zMENBWDF2SDA3OTNsZURwMlpwZFREZ2xWSG9MZHpwNVk2RTQ4S1Fmby1wcktqVFh0NW5HLWozbnhiTkxraHBhZjM0eVgxMURYbmJZQjZScmVSSkZveVZJeUF5dUg2UFNRVERZ?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차::하이브리드:수익성목표설정:2030": {
+      "id": "8418211c9e6d068a",
+      "title": "Hyundai Hybrids Accelerate, Targeting 9% Operating Margin by 2030 - Seoul Economic Daily",
+      "summary": "현대차는 하이브리드 판매 확대와 고수익 모델 중심의 전략을 통해 2030년 영업이익률 목표를 9% 이상으로 상향했습니다. 글로벌 불확실성 속에서도 하이브리드 판매 비중을 높여 수익성을 방어하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUJFem1RNGVTSTFwV1JUMzljQW0wOW56QXVCWnF2ZmR0UWJVZkxNbXFGS3NfbTNhaDRDbXpDOEktNFRWUEhWc2dxNnVRMzBFY3QzYkp2N3J2MkVGZjBNazIwd1NkWVhpb0MwNFg5cFphSFNSWGptS1NIVmo5WktaZmdWX0FpenRSMU92bXJYYWxCZm1Fb3NrVldrR2E4UQ?oc=5",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUJFem1RNGVTSTFwV1JUMzljQW0wOW56QXVCWnF2ZmR0UWJVZkxNbXFGS3NfbTNhaDRDbXpDOEktNFRWUEhWc2dxNnVRMzBFY3QzYkp2N3J2MkVGZjBNazIwd1NkWVhpb0MwNFg5cFphSFNSWGptS1NIVmo5WktaZmdWX0FpenRSMU92bXJYYWxCZm1Fb3NrVldrR2E4UQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-28",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "",
+            "subject": "하이브리드",
+            "action": "수익성 목표 설정",
+            "period": "2030",
+            "event_date": "2026-12-27",
+            "figures": "영업이익률 9%"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUJFem1RNGVTSTFwV1JUMzljQW0wOW56QXVCWnF2ZmR0UWJVZkxNbXFGS3NfbTNhaDRDbXpDOEktNFRWUEhWc2dxNnVRMzBFY3QzYkp2N3J2MkVGZjBNazIwd1NkWVhpb0MwNFg5cFphSFNSWGptS1NIVmo5WktaZmdWX0FpenRSMU92bXJYYWxCZm1Fb3NrVldrR2E4UQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차기아:대한민국해외:생산량:생산비중변화:": {
+      "id": "497f1f70b9547948",
+      "title": "현대차 기아 해외 생산 367만대 뛰는데, 국내 생산 410만대 갇혔다 - 센머니",
+      "summary": "현대차·기아의 해외 생산은 확대되는 반면 국내 생산은 410만 대 수준에 정체되어 있습니다. 수출 단가는 상승했으나 물량 둔화와 해외 현지 생산 대체 영향으로 국내 생산 기반의 부담이 가중되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VMy1naUpFbWpVODd3OWE2RlJQMElYUUxHbHcxTzl4SzV1b09GeGVoR1FhWVRLby0yN3BqcVE5Y3hkSHA3WWd1V2gwS2ZUMzA?oc=5",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VMy1naUpFbWpVODd3OWE2RlJQMElYUUxHbHcxTzl4SzV1b09GeGVoR1FhWVRLby0yN3BqcVE5Y3hkSHA3WWd1V2gwS2ZUMzA?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-28",
+          "fields": {
+            "actor": "현대차, 기아",
+            "buyer": "",
+            "place": "대한민국, 해외",
+            "subject": "생산량",
+            "action": "생산 비중 변화",
+            "period": "",
+            "event_date": "2026-12-27",
+            "figures": "해외 367만대, 국내 410만대"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VMy1naUpFbWpVODd3OWE2RlJQMElYUUxHbHcxTzl4SzV1b09GeGVoR1FhWVRLby0yN3BqcVE5Y3hkSHA3WWd1V2gwS2ZUMzA?oc=5"
+        }
+      ]
+    },
+    "event-v13:메르세데스벤츠:미국독일대한민국:eqb:배터리리콜:": {
+      "id": "4dbf846830d24b28",
+      "title": "Mercedes-Benz EQB Battery Fire Recall Sparks U.S. Class Action and German Refund Ruling — Why Is South Korea Different? - 뉴스스페이스",
+      "summary": "메르세데스-벤츠가 EQB 전기 SUV의 고전압 배터리 화재 위험과 관련해 미국과 독일에서 리콜 및 소송에 직면했다. 한국 시장의 EQB 모델은 배터리 공급사가 달라 이번 리콜 대상에서 제외되었다.",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90dnhxLVVvZ1J2bGtVSTFHWWgyUmJYamhaY3BoTzlLSy03dk1RUVNkakNzcEIybjlCOWRWdWRIVXlZV2tfU0lzczBPMFFFZFBGZUFoWkNxMHI2Y2xXbkhNRA?oc=5",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90dnhxLVVvZ1J2bGtVSTFHWWgyUmJYamhaY3BoTzlLSy03dk1RUVNkakNzcEIybjlCOWRWdWRIVXlZV2tfU0lzczBPMFFFZFBGZUFoWkNxMHI2Y2xXbkhNRA?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-28",
+          "fields": {
+            "actor": "메르세데스-벤츠",
+            "buyer": "",
+            "place": "미국, 독일, 대한민국",
+            "subject": "EQB",
+            "action": "배터리 리콜",
+            "period": "",
+            "event_date": "2026-12-27",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90dnhxLVVvZ1J2bGtVSTFHWWgyUmJYamhaY3BoTzlLSy03dk1RUVNkakNzcEIybjlCOWRWdWRIVXlZV2tfU0lzczBPMFFFZFBGZUFoWkNxMHI2Y2xXbkhNRA?oc=5"
+        }
+      ]
+    },
+    "headline:c4093fe50b903d08a554": {
+      "id": "3391c39209c1fdd3",
+      "title": "데이터센터 냉각·전기차 열관리 확대로 루프 냉각수 제품 시장 2035년까지 성장 - IndexBox",
+      "summary": "데이터센터 냉각 및 전기차 열관리 수요 증가로 글로벌 루프 냉각수 제품 시장이 2035년까지 연평균 한 자릿수 후반에서 두 자릿수 초반의 성장세를 보일 전망이다. 시장 성숙에 따라 애프터마켓과 교체 부품 수요가 전체 시장의 상당 부분을 차지할 것으로 예상된다.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaUg4WThIRnFMZzRJYTU3ZVphMkFYSUx6X3U0OWpQWlkzZEdXZFd6Z1dmbEVTQndjSDQ4N1FfTllONU9sTUl1QUZueHlIYjI4M2Z3NjJxNlJoQmpUOFV2UnR6aDBYTXlfWUxaZzlDQ0JoMlEycEd0UHVrZ3RJdDRFbVJfT2tjR3Zlc0J3R3Q1VURfdjk3c09mNnYtdFlUTlhJV21HTi1iMTROa012cWhkdE56SWdPQ1prMURUQUtsWUNTOURwYVRpVlBiR1doSExjUHJKdGtzZVExZw?oc=5",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaUg4WThIRnFMZzRJYTU3ZVphMkFYSUx6X3U0OWpQWlkzZEdXZFd6Z1dmbEVTQndjSDQ4N1FfTllONU9sTUl1QUZueHlIYjI4M2Z3NjJxNlJoQmpUOFV2UnR6aDBYTXlfWUxaZzlDQ0JoMlEycEd0UHVrZ3RJdDRFbVJfT2tjR3Zlc0J3R3Q1VURfdjk3c09mNnYtdFlUTlhJV21HTi1iMTROa012cWhkdE56SWdPQ1prMURUQUtsWUNTOURwYVRpVlBiR1doSExjUHJKdGtzZVExZw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-28",
+          "fields": {
+            "actor": "",
+            "buyer": "",
+            "place": "",
+            "subject": "루프 냉각수 제품",
+            "action": "시장 성장 전망",
+            "period": "2035",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaUg4WThIRnFMZzRJYTU3ZVphMkFYSUx6X3U0OWpQWlkzZEdXZFd6Z1dmbEVTQndjSDQ4N1FfTllONU9sTUl1QUZueHlIYjI4M2Z3NjJxNlJoQmpUOFV2UnR6aDBYTXlfWUxaZzlDQ0JoMlEycEd0UHVrZ3RJdDRFbVJfT2tjR3Zlc0J3R3Q1VURfdjk3c09mNnYtdFlUTlhJV21HTi1iMTROa012cWhkdE56SWdPQ1prMURUQUtsWUNTOURwYVRpVlBiR1doSExjUHJKdGtzZVExZw?oc=5"
         }
       ]
     }
