@@ -1,24 +1,102 @@
 {
   "date": "2026-12-27",
   "health": {
-    "rss": 94,
-    "candidates": 113,
-    "published": 3,
-    "added": 3,
-    "pending": 2,
+    "rss": 87,
+    "candidates": 116,
+    "published": 5,
+    "added": 2,
+    "pending": 4,
     "stages": {
-      "editorial_excluded": 96,
-      "date_verified": 5,
-      "accepted": 3,
-      "history_repeat": 4,
-      "date_unverified": 5
+      "editorial_excluded": 101,
+      "date_verified": 3,
+      "date_unverified": 8,
+      "history_repeat": 1,
+      "accepted": 2,
+      "repeat_locked": 1
     },
     "ai_blocked": false
   },
-  "updated_at": "2026-12-27T06:47:29.323067+09:00",
-  "article_count": 3,
+  "updated_at": "2026-12-27T11:47:28.035181+09:00",
+  "article_count": 5,
   "ai_enabled": true,
   "articles": [
+    {
+      "id": "acb78769f11c75",
+      "title": "[초점] 현대차 인도 부품 현지화 83%…한국 중소기업의 활로는 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX05MTWlnRkxBZFA0Q09Jd3BHNkRaU1FYTmJFTFpfbng3dUdXdHBVY0twUm5IMC1aVURtMTlmTGg2N0cySGFPelVsbXdWeU83Z2FxbzV0N1BzbHViUjl0N1JTRjVaTlQwdDhzc3dXZ082Mk9GVkFnYzVNSFlSak5tYXhR?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-26T11:54:00+09:00",
+      "rss_published": "2026-12-26T11:54:53+09:00",
+      "collected_at": "2026-12-27T06:47:29.323067+09:00",
+      "category": "자동차",
+      "description": "[초점] 현대차 인도 부품 현지화 83%…한국 중소기업의 활로는 글로벌이코노믹",
+      "priority_markets": [
+        "인도"
+      ],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차 인도 공장의 부품 현지화율은 공급망 전략의 핵심 지표로 매우 중요함.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대자동차",
+          "buyer": "",
+          "place": "인도",
+          "subject": "부품 현지화",
+          "action": "현지화율 83% 달성",
+          "period": "",
+          "event_date": "2026-12-26",
+          "figures": "83%"
+        }
+      },
+      "event_data": {
+        "actor": "현대자동차",
+        "buyer": "",
+        "place": "인도",
+        "subject": "부품 현지화",
+        "action": "현지화율 83% 달성",
+        "period": "",
+        "event_date": "2026-12-26",
+        "figures": "83%"
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 109,
+      "event_cluster": "batch0-n004",
+      "related_articles": [],
+      "original_url": "https://www.g-enews.com/article/World/2026/12/2026122611523248999a1f309431_1",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-26T11:54:00+09:00",
+      "source_excerpt": "김경훈 대외경제정책연구원 팀장, 한·인도 대기업에 구매 품목·협력사 선정 기준 안내 제안 [초점] 현대차 인도 부품 현지화 83%…한국 중소기업의 활로는 이미지 확대보기 지난 2008년 2월 2일(현지시각) 인도 첸나이 인근 스리페룸부두르 현대자동차 제2공장에서 근로자들이 자동차를 조립하고 있다. 사진=로이터 현대자동차 인도법인의 1차 협력업체 기준 현지 부품 조달률이 83%에 이르렀다. 인도에서 생산 규모를 키우면서 고부가가치 부품과 철강도 현지 협력사에서 더 많이 사들이고 있다. 한국 중소기업이 인도 제조업체에 전문 부품을 공급할 기회를 넓히려면 양국 대기업이 어떤 부품을 구매하고 어떤 기준으로 협력사를 선정하는지 구체적으로 알려야 한다고 김경훈 대외경제정책연구원 인도남아시아팀장이 제안했다. 인도 경제지 이코노믹타임스의 제조업 전문매체 ET매뉴팩처링은 김 팀장이 뉴델리에서 열린 글로벌 제조업 콘퍼런스에서 현대차의 현지 조달 사례를 소개하며 이같이 제안했다고 26일(현지시각) 보도했다. ◇현대차 세계 생산량의 5분의 1이 인도산 김 팀장은 “현대차는 인도 내수시장을 겨냥해 첸나이에 진출했다. 이후 인도를 세계 각지에 자동차를 공급하는 거점으로 키우고 성장에 필요한 공급망도 현지에 구축했다”고 말했다. 인도는 현대차의 최대 해외 생산기지로 연간 생산능력이 100만대에 육박한다. 지난해 현대차가 전 세계에서 생산한 자동차 가운데 인도 공장에서 만든 차량의 비중은 20%에 가까웠다. 김 팀장은 한국 제조업체들이 인도에서 생산을 늘릴수록 현지 협력사를 육성하고 기술인력을 양성할 필요성도 커진다고 설명했다. 인도 기업은 현지 사업 경험과 거래처, 협력업체 네트워크 갖추고 있고 한국 기업은 생산 기술과 해외 판로를 제공할 수 있다는 것이다. ◇인도는 거래처 연결하고 한국은 공장 입지 선정 지원 한국의 인도 투자액은 3년 연속 7억달러(약 9363억원)를 넘었다. 김 팀장에 따르면 지난해까지 3년간 연평균 투자액과 한국 기업이 인도에 새로 설립한 법인 수는 각각 사상 최대를 기록했다. 김 팀장은 한국 중소기업의 인도 진출을 돕기 위해 양국 정부가 역할을 나눌 것을 제안했다. 인도 정부는 한국 중소기업을 현지 제조업체나 사업 파트너와 직접 연결하고 한국 정부는 인도에 공장을 지을 부지를 물색하는 기업에 현지 시장 정보와 실무 지원을 제공하는 방식이다. 양국 대기업에는 구매할 부품의 사양과 함께 협력사로 선정되려면 어떤 기술 수준과 생산·관리 요건을 갖춰야 하는지 중소기업에 안내할 것을 주문했다. 김 팀장은 인도에 한국 기업을 위한 산업단지가 조성되면 한국 중소 제조업체들이 기존 산업 기반을 활용할 수 있어 현지에 자리 잡기가 한결 수월해질 것으로 내다봤다. 김현철 글로벌이코노믹 기자 rock@g-enews.com",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "현대차 인도법인의 1차 협력업체 기준 현지 부품 조달률이 83%에 도달했습니다. 대외경제정책연구원은 한국 중소기업의 인도 진출을 위해 양국 정부의 실무 지원과 대기업의 구매 기준 안내가 필요하다고 제안했습니다.",
+      "impact": "현대차의 인도 현지화 전략이 고도화됨에 따라, 국내 부품사의 인도 동반 진출 시 현지 공급망 편입을 위한 기술 수준 및 관리 요건 충족이 더욱 중요해질 전망입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "현대차 인도법인은 연간 100만 대 생산능력을 갖춘 최대 해외 생산기지로 성장함.",
+          "인도 정부의 현지화 정책과 현대차의 공급망 내재화 전략이 맞물려 현지 조달률이 상승 중."
+        ],
+        "key_points": [
+          "현대차 인도법인 1차 협력사 현지 부품 조달률 83% 기록.",
+          "한국 중소기업 진출을 위해 양국 정부의 산업단지 조성 및 실무 지원 필요성 제기.",
+          "대기업의 구매 품목 및 협력사 선정 기준에 대한 투명한 정보 공유 제안."
+        ],
+        "what_to_watch": "현대차의 인도 현지 공급망 내 한국 중소기업의 신규 진입 및 현지 협력사와의 기술 협력 확대 여부.",
+        "fact_check": "현대차 인도법인의 1차 협력사 현지 부품 조달률 83%는 대외경제정책연구원 김경훈 팀장이 글로벌 제조업 콘퍼런스에서 언급한 내용임."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "03371a0f44c7a8db",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "510f6507f0e0d1d1"
+    },
     {
       "id": "464b0ca596ef6d",
       "title": "기아, '인도네시아 생산' 카렌스 EV 인도 개시…현지화율 80% 달성 - 더구루",
@@ -100,6 +178,81 @@
       "retry_pending": false,
       "image_url": "",
       "persistent_event_id": "46e7ca39f1e7d15e"
+    },
+    {
+      "id": "7c1d4361cd8781",
+      "title": "Cheaper Freight, Costlier Surprises: Seven Dates That Will Decide Shipping and Ports in 2027 - Portogente",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPU1hLeXZLMks4ZTdiMFlZWWpPVGVOQWFKM1Q5YWd2UHRxUkxuRVNEZjdaRnI4TV9GOWpEVXppclNpX1JxcWVRblh4X08tVHo0T24xbHNiaEdHZnFnYW1KMVdfd3pqem1pX2dxUWo3VWhydFB0M19Da1JRNG9Jdmc3WmhvendMbnN0eFktODBpVVNzSk53cFlETGNfeVh1MmJZbV8zeTJHVS04d3NXV2hMMDdfQWk0TUlsLTFrUERzd0FLR2REYUZUWUlUNElCNGJGQS1MQWplRk1zb0k5a1FRdmg1OTYtajll?oc=5",
+      "source": "Portogente",
+      "published": "2026-12-27T06:43:08+09:00",
+      "rss_published": "2026-12-27T06:43:08+09:00",
+      "collected_at": "2026-12-27T11:47:28.035181+09:00",
+      "category": "CKD·물류",
+      "description": "Cheaper Freight, Costlier Surprises: Seven Dates That Will Decide Shipping and Ports in 2027 Portogente",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "2027년 항만 및 물류 환경 변화를 다루고 있어 공급망 관점에서 참고 가치가 있음.",
+        "category": "물류",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "항만 및 물류",
+          "action": "전망",
+          "period": "2027",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "항만 및 물류",
+        "action": "전망",
+        "period": "2027",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "물류",
+      "section": "산업·업무",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n007",
+      "related_articles": [],
+      "original_url": "https://portogente.com.br/noticias/transporte-logistica/118338-cheaper-freight-costlier-surprises-seven-dates-that-will-decide-shipping-and-ports-in-2027",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-27T06:43:08+09:00",
+      "source_excerpt": "INTERNATIONAL PORTS & LOGISTICS PortBiz | Portogente Almost every forecaster expects container rates to fall next year. Almost every one of them also warns that the road down will be rough. This last column of 2026 reads the year ahead through three lenses: the market, the calendar and the quay. Portbiz The industry closes 2026 in an unusual position. It has just posted some of the strongest carrier results in years, with Maersk, Hapag-Lloyd, ONE, ZIM and COSCO all lifting their forecasts. It has also just ordered more ships than ever. Linerlytica put the containership orderbook at a record 16.8 million TEU in mid-December, equal to 48.1 per cent of the existing fleet, after fresh orders from Yang Ming and Maersk. Those two facts frame everything that follows. The profits of 2026 were built on scarcity: ships that sat in queues, voyages that were longer than they needed to be, ports that ran too close to capacity. The orders of 2026 will deliver abundance. Between them lies the year this column tries to map. Three themes ran through the column in 2026: disruption turning into profit, regulation and politics arriving at the terminal gate, and terminals turning into strategic assets. All three lead into 2027. The first sets the mood, which is cheaper freight and costlier surprises. The second supplies the calendar, seven dates and deadlines that will decide how the year goes. The third explains what lasts after the rates have moved: who controls the quay. The market: cheaper is not the same as calmer Start with where the market stands. Drewry's World Container Index was above $4,000 per 40ft container in November and early December, more than twice its level a year earlier, and it was splitting in two. In the week to December 3 Asia to Europe rates jumped, with Shanghai to Genoa up 16 per cent, while rates to the United States kept sliding. The forecasts for the year ahead agree on direction and differ on size. Xeneta's Ocean Outlook for 2027 projects spot rates about 30 per cent below their third quarter 2026 level and long term contract rates about 5 per cent lower, with demand growing between 2.5 and 4 per cent. Flexport says futures curves imply declines of 14 to 30 per cent. A freight industry briefing attributes to Drewry a decline of 21.5 per cent in global rates, though that figure comes from a secondary source. UNCTAD, in its annual review, expects world seaborne trade to recover to growth of 3.2 per cent in 2027 after a flat 2026. The reason is supply. BIMCO expects containership capacity to grow by about 9 per cent in 2027. Drewry projects net fleet growth of 8.8 per cent in 2027, 12.1 per cent in 2028 and 10 per cent in 2029, and calls overcapacity unavoidable. Sea-Intelligence has said it could peak next year at levels last seen in the 2016 price wars. The carriers most committed to growth are also the ones with the fullest orderbooks: according to a November analysis, COSCO's orderbook equals 50.4 per cent of its fleet, Maersk's and MSC's each 44.6 per cent, and CMA CGM's 37.5 per cent. The other great release of supply is the Red Sea. The Alphaliner consultancy, as cited in an industry outlook, estimates that 63 per cent of Far East to Europe capacity has already moved back to the Suez route. Drewry counted 57 containership transits in the week to November 15, up 73 per cent on a year earlier, and estimated that about 60 per cent of Asia to Europe capacity was using the canal. Maersk and Hapag-Lloyd are moving three more Gemini services back, with starting dates of December 4, December 20 and January 14, though Maersk says the dates depend on Red Sea stability. Linerlytica expects a full scale return in the first quarter. Here is where cheaper stops meaning calmer. Four warnings run through the forecasts. The first is that the transition itself disrupts. Returning ships arrive in bunches, and Flexport estimated in November that arrivals at northern European ports were running at 129 per cent of typical capacity. Drewry's own illustration of why this matters is memorable: at 75 per cent berth utilisation, a one day terminal disruption takes about two days to recover from, and at 90 per cent it takes about seven. Linerlytica counted more than 4.3 million TEU waiting to berth worldwide in September, about 12.4 per cent of the fleet. Falling freight rates and congested terminals are not alternatives. They can coexist. The second is that forecasts like these have been wrong before. Xeneta itself notes that a ",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "2027년 글로벌 해운 시장은 컨테이너선 공급 과잉으로 인해 운임 하락이 예상되나, 시장 변동성은 여전히 높을 것으로 전망됩니다. 선사들의 기록적인 신조선 발주 물량이 시장에 본격적으로 유입되면서 공급 능력이 약 9% 증가할 것으로 보입니다.",
+      "impact": "해상 운임 하락은 수출입 물류비용 절감에 긍정적이나, 선복량 과잉에 따른 해운 시장의 불확실성이 상존하므로 CKD 물류 계획 수립 시 운임 변동성 관리가 필요합니다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "2026년 해운사들은 높은 수익을 기록했으나, 이는 항만 적체 등 공급 부족에 기인함.",
+          "선사들의 기록적인 신조선 발주로 인해 2027년 이후 공급 과잉이 불가피한 상황."
+        ],
+        "key_points": [
+          "2027년 글로벌 컨테이너선 공급 능력 약 9% 증가 예상.",
+          "주요 분석기관들은 2027년 운임이 2026년 3분기 대비 14~30% 하락할 것으로 전망.",
+          "해운 시장의 공급 과잉으로 인한 운임 하락과 시장 변동성 확대 가능성."
+        ],
+        "what_to_watch": "글로벌 선사들의 공급 과잉 대응을 위한 노선 조정 및 운임 정책 변화.",
+        "fact_check": "BIMCO는 2027년 컨테이너선 공급 능력이 약 9% 증가할 것으로, Drewry는 8.8% 증가할 것으로 각각 전망함."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "a8ff4b6d61606955",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "ed502a41709285c9"
     },
     {
       "id": "477db686060143",
