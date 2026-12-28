@@ -6963,6 +6963,267 @@
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaUg4WThIRnFMZzRJYTU3ZVphMkFYSUx6X3U0OWpQWlkzZEdXZFd6Z1dmbEVTQndjSDQ4N1FfTllONU9sTUl1QUZueHlIYjI4M2Z3NjJxNlJoQmpUOFV2UnR6aDBYTXlfWUxaZzlDQ0JoMlEycEd0UHVrZ3RJdDRFbVJfT2tjR3Zlc0J3R3Q1VURfdjk3c09mNnYtdFlUTlhJV21HTi1iMTROa012cWhkdE56SWdPQ1prMURUQUtsWUNTOURwYVRpVlBiR1doSExjUHJKdGtzZVExZw?oc=5"
         }
       ]
+    },
+    "event-v13:현대차:해외:생산확대:생산거점이전:": {
+      "id": "3fe2d64b11d9d08c",
+      "title": "[오늘의 경제뉴스] 현대차 해외 생산 확대…국내 자동차 부품업계 일감 '비상' - 뉴스버스",
+      "summary": "현대차그룹의 해외 생산 확대와 부품 현지 조달 비중 상향으로 국내 부품업계의 일감 감소 우려가 커지고 있습니다. 내년 자동차 수출 및 국내 생산이 감소할 것으로 전망되는 가운데, 중소 부품사들은 초기 투자 비용 부담으로 해외 동반 진출에 어려움을 겪고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZjhLQWJRc1pURFpsdDFJWVFQT0lXbVZLelF1WjAxZFYtU3BFakJ5dUtSMU1VbkJsdU13TXZocU1zdWNtZTdVUVhNRVhySVhnSGZHMG95alBuRW5fbVI1UEpHU1JiV1lWX2fSAW5BVV95cUxOMXl0VklfMUpfLTYtS0xmQno2bnMzOHkzdzJEM3czMURlSHdLOVJ5N0tIZTNjUWh0SUJiZmd1OWZWcGplMFFHZTNqclhmcEJxX0piNlVYMWpLYkxLaGdmcGt6SXlaTXpLYWx6U3k5UQ?oc=5",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZjhLQWJRc1pURFpsdDFJWVFQT0lXbVZLelF1WjAxZFYtU3BFakJ5dUtSMU1VbkJsdU13TXZocU1zdWNtZTdVUVhNRVhySVhnSGZHMG95alBuRW5fbVI1UEpHU1JiV1lWX2fSAW5BVV95cUxOMXl0VklfMUpfLTYtS0xmQno2bnMzOHkzdzJEM3czMURlSHdLOVJ5N0tIZTNjUWh0SUJiZmd1OWZWcGplMFFHZTNqclhmcEJxX0piNlVYMWpLYkxLaGdmcGt6SXlaTXpLYWx6U3k5UQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-29",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "해외",
+            "subject": "생산 확대",
+            "action": "생산 거점 이전",
+            "period": "",
+            "event_date": "2026-12-28",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZjhLQWJRc1pURFpsdDFJWVFQT0lXbVZLelF1WjAxZFYtU3BFakJ5dUtSMU1VbkJsdU13TXZocU1zdWNtZTdVUVhNRVhySVhnSGZHMG95alBuRW5fbVI1UEpHU1JiV1lWX2fSAW5BVV95cUxOMXl0VklfMUpfLTYtS0xmQno2bnMzOHkzdzJEM3czMURlSHdLOVJ5N0tIZTNjUWh0SUJiZmd1OWZWcGplMFFHZTNqclhmcEJxX0piNlVYMWpLYkxLaGdmcGt6SXlaTXpLYWx6U3k5UQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차:한국:제네시스gv90:생산및인도:": {
+      "id": "3e2502b5eeb8a2fc",
+      "title": "최고 2억원대 제네시스 'GV90' 지난달까지 313대 생산…첫 고객 인도 '초읽기' - 뉴시스",
+      "summary": "제네시스의 첫 초대형 플래그십 전기 SUV인 GV90이 울산 전기차 전용 신공장에서 생산을 시작하며 이번 주 첫 고객 인도를 앞두고 있습니다. 11월 말까지 누적 313대가 생산되었으며, 11월 출시 후 계약 대수는 1,500여 대를 기록했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PaVhQZDB6R2JPLW5LUnRhbVVqc1VOaGlOZVNCdEtObE9tbTFUTzQ5b2kzbkxNaEt3cGFKanEzUFlxQW4tZFlMc2lZSEJjcnlfbzdGZUNjZmtuaXpPWUxzZ9IBeEFVX3lxTE9GcENIcnFuemZtVFlCNEdsamR3dUc1RXN2YVpybHVzS3Btam1aNnNrLUpILVRvc2tHLXRVUEUzRlFJbV9mN3hSOTBwRG42alRaUzYxczAzdnY2REM5QkJjeWFSLWkxSjZwNG9kUXBTZGE4aVcxRVVrdg?oc=5",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PaVhQZDB6R2JPLW5LUnRhbVVqc1VOaGlOZVNCdEtObE9tbTFUTzQ5b2kzbkxNaEt3cGFKanEzUFlxQW4tZFlMc2lZSEJjcnlfbzdGZUNjZmtuaXpPWUxzZ9IBeEFVX3lxTE9GcENIcnFuemZtVFlCNEdsamR3dUc1RXN2YVpybHVzS3Btam1aNnNrLUpILVRvc2tHLXRVUEUzRlFJbV9mN3hSOTBwRG42alRaUzYxczAzdnY2REM5QkJjeWFSLWkxSjZwNG9kUXBTZGE4aVcxRVVrdg?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-29",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "한국",
+            "subject": "제네시스 GV90",
+            "action": "생산 및 인도",
+            "period": "",
+            "event_date": "2026-12-29",
+            "figures": "313대"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PaVhQZDB6R2JPLW5LUnRhbVVqc1VOaGlOZVNCdEtObE9tbTFUTzQ5b2kzbkxNaEt3cGFKanEzUFlxQW4tZFlMc2lZSEJjcnlfbzdGZUNjZmtuaXpPWUxzZ9IBeEFVX3lxTE9GcENIcnFuemZtVFlCNEdsamR3dUc1RXN2YVpybHVzS3Btam1aNnNrLUpILVRvc2tHLXRVUEUzRlFJbV9mN3hSOTBwRG42alRaUzYxczAzdnY2REM5QkJjeWFSLWkxSjZwNG9kUXBTZGE4aVcxRVVrdg?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대위아::자동차부품제조로봇도입:생산자동화:": {
+      "id": "eb08df035b39cf22",
+      "title": "Hyundai Wia Turns to Robots for Auto Parts Manufacturing - Seoul Economic Daily",
+      "summary": "현대위아가 AI 스타트업 카본식스와 협력하여 제조 현장에 특화된 '물리 AI' 자동화 솔루션을 개발 중입니다. 이는 2028년까지 완전 무인 공장인 '다크 팩토리 247'을 구현하기 위한 핵심 전략으로, 우선 자동차 부품 생산 라인에 적용될 예정입니다.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEJEZ3BVY0NjNkFEd1ppa0VQOEZGeEgxdE8tNmhEeDBtUnpLb0JJR0gzMko3dk1Mc3ZyYkVjWWFxZS1ZUDFFRDJldTZ5UHJuV21Ndk1QUnFrbVpQcEtkWUlMRVBWWmFmVk85bmhUb3NyYnJ6OFVvT2V3clVSZ2NOMk8td19EV25XTEI0QXUtXzJvcGF4cHh6TDA2WE5melJ0?oc=5",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEJEZ3BVY0NjNkFEd1ppa0VQOEZGeEgxdE8tNmhEeDBtUnpLb0JJR0gzMko3dk1Mc3ZyYkVjWWFxZS1ZUDFFRDJldTZ5UHJuV21Ndk1QUnFrbVpQcEtkWUlMRVBWWmFmVk85bmhUb3NyYnJ6OFVvT2V3clVSZ2NOMk8td19EV25XTEI0QXUtXzJvcGF4cHh6TDA2WE5melJ0?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-29",
+          "fields": {
+            "actor": "현대위아",
+            "buyer": "",
+            "place": "",
+            "subject": "자동차 부품 제조 로봇 도입",
+            "action": "생산 자동화",
+            "period": "",
+            "event_date": "2026-12-28",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEJEZ3BVY0NjNkFEd1ppa0VQOEZGeEgxdE8tNmhEeDBtUnpLb0JJR0gzMko3dk1Mc3ZyYkVjWWFxZS1ZUDFFRDJldTZ5UHJuV21Ndk1QUnFrbVpQcEtkWUlMRVBWWmFmVk85bmhUb3NyYnJ6OFVvT2V3clVSZ2NOMk8td19EV25XTEI0QXUtXzJvcGF4cHh6TDA2WE5melJ0?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대자동차::하이브리드배터리:공급및제조:": {
+      "id": "6ef030da24b6fd9c",
+      "title": "Who Makes Hyundai Hybrid Batteries & Where Are They Manufactured? - SlashGear",
+      "summary": "현대차그룹의 하이브리드 및 전기차 배터리 공급망은 모델과 생산 지역에 따라 다변화되어 있습니다. 미국 생산 모델은 SK온 배터리를 주로 사용하며, 현대모비스는 스페인, 체코, 인도 등 글로벌 거점에서 배터리 시스템 어셈블리(BSA)를 생산하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3k0QmRLUVd3SS1xRHE1ZWRtZkU2WGlNTFN4Mk1hTWJaZU9zODVGY2wtTHdCbXlXdGNBc3N3MW9UUERkaUxRNGJRODdLRzN6T0VValdjamdkZ19TbUQ4d215dFNORlFIVXdNaC1vdUM3MnhtbjFOLXN2d013WHVURTduVTJvQXdVbW04dkd3dWE5dw?oc=5",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3k0QmRLUVd3SS1xRHE1ZWRtZkU2WGlNTFN4Mk1hTWJaZU9zODVGY2wtTHdCbXlXdGNBc3N3MW9UUERkaUxRNGJRODdLRzN6T0VValdjamdkZ19TbUQ4d215dFNORlFIVXdNaC1vdUM3MnhtbjFOLXN2d013WHVURTduVTJvQXdVbW04dkd3dWE5dw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-29",
+          "fields": {
+            "actor": "현대자동차",
+            "buyer": "",
+            "place": "",
+            "subject": "하이브리드 배터리",
+            "action": "공급 및 제조",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3k0QmRLUVd3SS1xRHE1ZWRtZkU2WGlNTFN4Mk1hTWJaZU9zODVGY2wtTHdCbXlXdGNBc3N3MW9UUERkaUxRNGJRODdLRzN6T0VValdjamdkZ19TbUQ4d215dFNORlFIVXdNaC1vdUM3MnhtbjFOLXN2d013WHVURTduVTJvQXdVbW04dkd3dWE5dw?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차:인도:수익성:전망:3년": {
+      "id": "98615cf3f861f03f",
+      "title": "현대차, 인도 시장 공략에도 수익성 뒷걸음…순이익 3년 연속 감소 전망 - 이코노미트리뷴",
+      "summary": "현대차 인도법인의 2027회계연도 순이익이 3년 연속 감소할 것으로 전망되며 수익성 악화가 우려되고 있습니다. 신형 SUV '바이욘'의 판매 부진과 크레타·베뉴에 대한 높은 의존도가 주요 원인으로 지목되었습니다. 현대차는 내년 1월 바이욘 CNG 모델 및 보급형 전기 SUV 출시를 통해 실적 반등을 꾀할 계획입니다.",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OSjU2d29PQy14REt4WHp3Z0F0a2dObl9MOXk2TFpHcm5vX2YxdTEzV25zWDJxVE83aHl1ZXBrWkxBYUlTYXNwUjJ4cWFvVEhoeXFPZmNPcVRxRk4wWkEtUU9lSHVOWGtFdXhkdUpyMFJUX1EyN1pR?oc=5",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OSjU2d29PQy14REt4WHp3Z0F0a2dObl9MOXk2TFpHcm5vX2YxdTEzV25zWDJxVE83aHl1ZXBrWkxBYUlTYXNwUjJ4cWFvVEhoeXFPZmNPcVRxRk4wWkEtUU9lSHVOWGtFdXhkdUpyMFJUX1EyN1pR?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-29",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "인도",
+            "subject": "수익성",
+            "action": "전망",
+            "period": "3년",
+            "event_date": "2026-12-28",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OSjU2d29PQy14REt4WHp3Z0F0a2dObl9MOXk2TFpHcm5vX2YxdTEzV25zWDJxVE83aHl1ZXBrWkxBYUlTYXNwUjJ4cWFvVEhoeXFPZmNPcVRxRk4wWkEtUU9lSHVOWGtFdXhkdUpyMFJUX1EyN1pR?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차그룹::원가경쟁력확보:전략수립:": {
+      "id": "8b42905eb7b9b454",
+      "title": "한·중 車 경쟁 격화…현대차그룹, 원가 경쟁력 확보 총력 - 매일일보",
+      "summary": "현대차그룹이 중국 자동차 업체들의 가격 경쟁력 공세에 대응하기 위해 원가 절감에 총력을 기울이고 있습니다. 부품 현지 조달 확대, 생산공정 자동화, 협력사 기술 지원 등을 통해 3년 내 중국 업체와의 원가 격차를 좁히겠다는 전략입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LRlJ5OVZEcUFrQ091dTNPN0hra1J4aXZWMkh6UlQ2eGdrYjJIOFczX0Q1UFZTZUQ4eU8xWHgyLWx1SVBrRlp4Z1kxMGIyRTBza2oySjE4aGdFbFpmTEh5RE8wLVU?oc=5",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LRlJ5OVZEcUFrQ091dTNPN0hra1J4aXZWMkh6UlQ2eGdrYjJIOFczX0Q1UFZTZUQ4eU8xWHgyLWx1SVBrRlp4Z1kxMGIyRTBza2oySjE4aGdFbFpmTEh5RE8wLVU?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-29",
+          "fields": {
+            "actor": "현대차그룹",
+            "buyer": "",
+            "place": "",
+            "subject": "원가 경쟁력 확보",
+            "action": "전략 수립",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LRlJ5OVZEcUFrQ091dTNPN0hra1J4aXZWMkh6UlQ2eGdrYjJIOFczX0Q1UFZTZUQ4eU8xWHgyLWx1SVBrRlp4Z1kxMGIyRTBza2oySjE4aGdFbFpmTEh5RE8wLVU?oc=5"
+        }
+      ]
+    },
+    "event-v13:중국전기차:한국:전기차판매:시장점유율변화:2027": {
+      "id": "ac33f0f5989843a3",
+      "title": "중국산 전기차 침공 가속…국산차 판매 ‘후진’, 내년도 가시밭길 - 한겨레",
+      "summary": "중국산 전기차의 글로벌 침공과 국내 시장 점유율 확대로 인해 국산차 업계의 입지가 좁아지고 있습니다. 내년에도 수출 및 생산 전망이 어두운 가운데, 현대차그룹은 자율주행 기술 격차 해소와 전동화 전략 재정비에 집중하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOMG1ZOWdOa0U5X0VFV3NkVE1PQ05oWDBjLTRwOUVRLUxLQm1oYk9WTGk5d2Q4ZlRNeThMUkgxTWUtcVM0SWZRMkg2Zm5RU1l5SUI0Vm5EOWNrcXFibHJIa2ln?oc=5",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOMG1ZOWdOa0U5X0VFV3NkVE1PQ05oWDBjLTRwOUVRLUxLQm1oYk9WTGk5d2Q4ZlRNeThMUkgxTWUtcVM0SWZRMkg2Zm5RU1l5SUI0Vm5EOWNrcXFibHJIa2ln?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-29",
+          "fields": {
+            "actor": "중국 전기차",
+            "buyer": "",
+            "place": "한국",
+            "subject": "전기차 판매",
+            "action": "시장 점유율 변화",
+            "period": "2027",
+            "event_date": "2026-12-28",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOMG1ZOWdOa0U5X0VFV3NkVE1PQ05oWDBjLTRwOUVRLUxLQm1oYk9WTGk5d2Q4ZlRNeThMUkgxTWUtcVM0SWZRMkg2Zm5RU1l5SUI0Vm5EOWNrcXFibHJIa2ln?oc=5"
+        }
+      ]
+    },
+    "headline:ee63c8b23c4249b57885": {
+      "id": "88769b98fa9b9fbd",
+      "title": "진도 해상 선박 충돌사고 여파…제주까지 기름 유입에 정부 긴급 대응 - 서울뉴스통신",
+      "summary": "전남 진도 해상에서 발생한 선박 충돌 사고로 유출된 기름이 제주 해역까지 확산되어 정부가 긴급 방제 및 대응 상황 점검에 나섰습니다. 약 422㎘의 기름이 유출된 것으로 추정되며 추가 해양오염 방지에 총력을 기울이고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45TklEdVJad1VadHRTQ2k0ZnJFWDE0MnFNWjN5RUtOU1RpN2NSVkZ1b2laN0RBNmNENDJwTXBnUHAyQkJRMk00SU1FRWRhR01sbl9pNThVZ2N5UUlpSW5saXo1b3BXci1nM3JhUQ?oc=5",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE45TklEdVJad1VadHRTQ2k0ZnJFWDE0MnFNWjN5RUtOU1RpN2NSVkZ1b2laN0RBNmNENDJwTXBnUHAyQkJRMk00SU1FRWRhR01sbl9pNThVZ2N5UUlpSW5saXo1b3BXci1nM3JhUQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-29",
+          "fields": {
+            "actor": "",
+            "buyer": "",
+            "place": "진도",
+            "subject": "선박 충돌 사고",
+            "action": "물류 차질",
+            "period": "",
+            "event_date": "2026-12-28",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45TklEdVJad1VadHRTQ2k0ZnJFWDE0MnFNWjN5RUtOU1RpN2NSVkZ1b2laN0RBNmNENDJwTXBnUHAyQkJRMk00SU1FRWRhR01sbl9pNThVZ2N5UUlpSW5saXo1b3BXci1nM3JhUQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:byd:중국:로봇사업:협력:": {
+      "id": "5a974e13a2301c66",
+      "title": "中 BYD, 호라이즌과 손잡고 로봇사업 승부수…현대차와 물밑 경쟁 - 토요경제",
+      "summary": "중국 BYD가 자율주행 반도체 기업 호라이즌로보틱스와 5년간 로봇 사업 협력을 위한 전략적 제휴를 체결했다. 양사는 자율주행 및 차량용 반도체 협력을 넘어 로봇 등 체화형 AI 분야로 사업을 확장하며, BYD는 호라이즌의 신주 인수를 통해 지분율을 확대할 계획이다.",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuM2Y4NWxmeDV2cndxazJzYzBtUmJhZ1Q4ak1LM2tiWTAzcmJmNEVjOEVEVjdIRGtVN3RZNXppS0xOM3BrSHlKQUZSUTl0ajdkQVIxOF8xTHlKYXBsdE1rTNIBb0FVX3lxTFBJcFY5UWZsMnVEYkZCeXc5a0dXb0xEYlNBbFFkTWpIVllNZy04cURpN043dTNTTWxVOVBRdzJQTVN1VV82akx5TFloU2xseHY1Z05OMEFkZXp4RTcyWWJnTmFGcVhqUndmZkJQMmN4TQ?oc=5",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuM2Y4NWxmeDV2cndxazJzYzBtUmJhZ1Q4ak1LM2tiWTAzcmJmNEVjOEVEVjdIRGtVN3RZNXppS0xOM3BrSHlKQUZSUTl0ajdkQVIxOF8xTHlKYXBsdE1rTNIBb0FVX3lxTFBJcFY5UWZsMnVEYkZCeXc5a0dXb0xEYlNBbFFkTWpIVllNZy04cURpN043dTNTTWxVOVBRdzJQTVN1VV82akx5TFloU2xseHY1Z05OMEFkZXp4RTcyWWJnTmFGcVhqUndmZkJQMmN4TQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-29",
+          "fields": {
+            "actor": "BYD",
+            "buyer": "",
+            "place": "중국",
+            "subject": "로봇 사업",
+            "action": "협력",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuM2Y4NWxmeDV2cndxazJzYzBtUmJhZ1Q4ak1LM2tiWTAzcmJmNEVjOEVEVjdIRGtVN3RZNXppS0xOM3BrSHlKQUZSUTl0ajdkQVIxOF8xTHlKYXBsdE1rTNIBb0FVX3lxTFBJcFY5UWZsMnVEYkZCeXc5a0dXb0xEYlNBbFFkTWpIVllNZy04cURpN043dTNTTWxVOVBRdzJQTVN1VV82akx5TFloU2xseHY1Z05OMEFkZXp4RTcyWWJnTmFGcVhqUndmZkJQMmN4TQ?oc=5"
+        }
+      ]
     }
   }
 }

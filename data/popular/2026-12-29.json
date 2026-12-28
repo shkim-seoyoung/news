@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T06:48:52.666509+09:00",
+  "source_url": "https://news.naver.com/main/ranking/popularDay.naver",
+  "articles": [
+    {
+      "id": "6601aa049dffa9",
+      "title": "미국, 쿠바 전격 공습...쿠바 \"확전 피할 것\"",
+      "url": "https://n.news.naver.com/article/052/0002453155",
+      "source": "YTN",
+      "collected_at": "2026-12-29T06:48:52.666509+09:00",
+      "summary": "미국이 쿠바를 전격 공습한 가운데, 쿠바 정부는 확전을 피하겠다는 입장을 밝혔습니다.",
+      "category": "국제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-29T00:21:08+09:00",
+      "date_status": "date_verified",
+      "image_url": "",
+      "importance": "보통"
+    },
+    {
+      "id": "227a964e0fddd3",
+      "title": "'재판관 회피' 없이 조희대 탄핵심판...오늘 첫 변론준비기일",
+      "url": "https://n.news.naver.com/article/052/0002453160",
+      "source": "YTN",
+      "collected_at": "2026-12-29T06:48:52.666509+09:00",
+      "summary": "조희대 대법원장에 대한 탄핵심판 첫 변론준비기일이 회피 절차 없이 진행되었습니다.",
+      "category": "정치",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-29T01:07:13+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/052/2026/12/29/202612290107132603_t_20261229011013905.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "3e6f771c68d2ef",
+      "title": "SK하이닉스, HBM4E 세계 최초 양산…삼성 추격에 맞불",
+      "url": "https://n.news.naver.com/article/648/0000053831",
+      "source": "비즈워치",
+      "collected_at": "2026-12-29T06:48:52.666509+09:00",
+      "summary": "SK하이닉스가 HBM4E를 세계 최초로 양산하며 삼성전자의 추격에 대응하고 있습니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-28T08:43:13+09:00",
+      "date_status": "date_verified",
+      "image_url": "",
+      "importance": "보통"
+    },
+    {
+      "id": "34f8af57b06222",
+      "title": "포항 호미곶 해맞이축전 전면취소 \"체감온도 영하 10도 이하\"",
+      "url": "https://n.news.naver.com/article/422/0000940534",
+      "source": "연합뉴스TV",
+      "collected_at": "2026-12-29T06:48:52.666509+09:00",
+      "summary": "영하 10도 이하의 강추위 예보로 인해 포항 호미곶 해맞이축전이 전면 취소되었습니다.",
+      "category": "생활·문화",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-28T17:53:13+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/422/2026/12/28/AKR20261228175238eKI_01_i_20261228175313892.jpg?type=w800",
+      "importance": "보통"
+    }
+  ],
+  "note": "네이버 언론사별 인기 기사 참고 후 AI 재선정. 전체 통합 인기 순위가 아님. 제목 기반 요약."
+}
