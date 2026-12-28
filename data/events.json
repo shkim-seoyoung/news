@@ -5865,10 +5865,11 @@
       "summary": "현대차 인도법인이 최근 분기 순이익 24% 감소 등 수익성 악화에 대응하기 위해 재무, 품질, 생산 부문 수장을 전격 교체했습니다. 특히 타타모터스 출신 전문가를 생산 부문장에 선임하여 푸네 신공장의 안정화와 생산 능력 확대를 꾀하고 있습니다.",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yU21HRW9vYko0blpmaE1BUVRuaDBUc1YxNjJXMHMzVmhWSjBhLV9HeThva2RUQ3FzOWt3TGxuR3BMckJoOGJSX082RVlJcEgxSHRpUml4TWFQVklOQXlDWm1UNjJubmJLTjJN?oc=5",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "sources": [
         "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yU21HRW9vYko0blpmaE1BUVRuaDBUc1YxNjJXMHMzVmhWSjBhLV9HeThva2RUQ3FzOWt3TGxuR3BMckJoOGJSX082RVlJcEgxSHRpUml4TWFQVklOQXlDWm1UNjJubmJLTjJN?oc=5",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ncEUtR1dZX3ItNnBZZENvSVJnNlotbW8wRDhhMVV6a21ielJ1TXhNVm9tSnBEVjhldHJaUzNSN0RUUHJVNDhGQlg1SUhQX0lvR1JPS0p4RVI1ai1paldxamJZSDFjNDQzdmc?oc=5"
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ncEUtR1dZX3ItNnBZZENvSVJnNlotbW8wRDhhMVV6a21ielJ1TXhNVm9tSnBEVjhldHJaUzNSN0RUUHJVNDhGQlg1SUhQX0lvR1JPS0p4RVI1ai1paldxamJZSDFjNDQzdmc?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sX3plQzZxSnpTanRKNDBGWFI1ZGY1TGpRTFlWcGRtaTRGT2s1dGRZVXJ1VTNFTWpCWVdBYkZ0RUZiM1FpVU5zak1tbVh0Z3c2QU1tYTRyY2FILVpMOXNiT0VnYVI3bDV4bHJOOHZtOEM?oc=5"
       ],
       "facts": [],
       "developments": [
@@ -5901,6 +5902,21 @@
           },
           "change": "현대차 인도법인이 재무(CFO 윤일선), 품질(이영우), 생산(샴 싱) 부문의 핵심 경영진을 교체했습니다. 이는 역대 최대 매출에도 불구하고 원자재 가격 상승으로 인한 수익성 악화를 개선하기 위한 조치입니다.",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ncEUtR1dZX3ItNnBZZENvSVJnNlotbW8wRDhhMVV6a21ielJ1TXhNVm9tSnBEVjhldHJaUzNSN0RUUHJVNDhGQlg1SUhQX0lvR1JPS0p4RVI1ai1paldxamJZSDFjNDQzdmc?oc=5"
+        },
+        {
+          "day": "2026-12-28",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "인도",
+            "subject": "인도 경영 체계 재편 및 전동화 전략",
+            "action": "경영 체계 재편",
+            "period": "",
+            "event_date": "2026-12-28",
+            "figures": ""
+          },
+          "change": "현대차 인도법인은 윤일선 신임 CFO, 이영우 품질 부문 책임자, 샴 싱 생산 부문 책임자를 선임하며 경영진을 재편했습니다. 또한 내년 1월 16일 인도 전략형 소형 전기 SUV '아이오닉 P'를 공개할 예정입니다.",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sX3plQzZxSnpTanRKNDBGWFI1ZGY1TGpRTFlWcGRtaTRGT2s1dGRZVXJ1VTNFTWpCWVdBYkZ0RUZiM1FpVU5zak1tbVh0Z3c2QU1tYTRyY2FILVpMOXNiT0VnYVI3bDV4bHJOOHZtOEM?oc=5"
         }
       ]
     },
@@ -6742,6 +6758,35 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWZTNEZmQ4cGhsOFlIQkJjTWxwLUozWXpZcHlOUDUxbVQwU2ltc003eFdIYlIxczdVNEFYZlZZRE9NSmxrOTROU1d4WHhHLUNxR1Etbm9XOHVEdw?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차현대모비스현대위아에코프로비엠:체코:차세대전기차생산및현지양산망구축:생산및투자:": {
+      "id": "c41d760cc5161146",
+      "title": "현대차, 체코서 차세대 전기차 생산 추진··모비스·위아·에코프로비엠도 현지 양산망 구축 - 데이터투자",
+      "summary": "현대자동차가 2027년부터 2030년까지 체코 노쇼비체 공장에 약 1조 1700억 원을 투자해 차세대 전기차 생산라인을 현대화하고 증설합니다. 유럽연합(EU)의 역내 부품 비율 규제 강화에 대응해 현대모비스, 현대위아, 에코프로비엠 등 국내 부품·소재 기업들도 유럽 현지 양산 체계를 확대하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80aVF2cDZDRmRGa2JsZVkxdWpHRFR3YllNMi1ZRTNJaEc2aUI5dnRuMlU4V3NYZzlqUEcwMmY0THZERkI5Tnp5anY1eXpCREcza0hOdlpTa0szT19TSGowY2V5TDhuVWIxNUpRQVUwUFNwUnc?oc=5",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE80aVF2cDZDRmRGa2JsZVkxdWpHRFR3YllNMi1ZRTNJaEc2aUI5dnRuMlU4V3NYZzlqUEcwMmY0THZERkI5Tnp5anY1eXpCREcza0hOdlpTa0szT19TSGowY2V5TDhuVWIxNUpRQVUwUFNwUnc?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-28",
+          "fields": {
+            "actor": "현대차, 현대모비스, 현대위아, 에코프로비엠",
+            "buyer": "",
+            "place": "체코",
+            "subject": "차세대 전기차 생산 및 현지 양산망 구축",
+            "action": "생산 및 투자",
+            "period": "",
+            "event_date": "2026-12-28",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80aVF2cDZDRmRGa2JsZVkxdWpHRFR3YllNMi1ZRTNJaEc2aUI5dnRuMlU4V3NYZzlqUEcwMmY0THZERkI5Tnp5anY1eXpCREcza0hOdlpTa0szT19TSGowY2V5TDhuVWIxNUpRQVUwUFNwUnc?oc=5"
         }
       ]
     },
