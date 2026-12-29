@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T06:48:52.666509+09:00",
+  "updated_at": "2026-12-29T11:48:25.910259+09:00",
   "source_url": "https://news.naver.com/main/ranking/popularDay.naver",
   "articles": [
     {
@@ -15,7 +15,7 @@
       "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
       "published": "2026-12-29T00:21:08+09:00",
       "date_status": "date_verified",
-      "image_url": "",
+      "image_url": "https://imgnews.pstatic.net/image/052/2026/12/29/202612290021088214_t_20261229003008258.jpg?type=w800",
       "importance": "보통"
     },
     {
@@ -45,7 +45,7 @@
       "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
       "published": "2026-12-28T08:43:13+09:00",
       "date_status": "date_verified",
-      "image_url": "",
+      "image_url": "https://imgnews.pstatic.net/image/648/2026/12/28/0000053831_001_20261228084313223.jpg?type=w800",
       "importance": "보통"
     },
     {
@@ -61,6 +61,111 @@
       "published": "2026-12-28T17:53:13+09:00",
       "date_status": "date_verified",
       "image_url": "https://imgnews.pstatic.net/image/422/2026/12/28/AKR20261228175238eKI_01_i_20261228175313892.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "0b91195ea94e4c",
+      "title": "이 대통령, ‘제주항공 참사’ 2주기에 “깊이 사죄…의혹 끝까지 밝혀낼 것”",
+      "url": "https://n.news.naver.com/article/028/0002838970",
+      "source": "한겨레",
+      "collected_at": "2026-12-29T11:48:25.910259+09:00",
+      "summary": "이 대통령이 제주항공 참사 2주기를 맞아 희생자들을 추모하며 철저한 진상 규명을 약속했다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-29T09:54:12+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/028/2026/12/29/0002838970_001_20261229101009512.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "cdd02f3d29df39",
+      "title": "“천둥인 줄” 공습 뒤 조용한 아바나…교민들 “석유·약 끊길까 걱정”",
+      "url": "https://n.news.naver.com/article/028/0002838972",
+      "source": "한겨레",
+      "collected_at": "2026-12-29T11:48:25.910259+09:00",
+      "summary": "미국의 공습 이후 쿠바 아바나 현지 교민들이 생필품 및 의약품 공급 중단 등 치안 불안을 우려하고 있다.",
+      "category": "국제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-29T09:58:15+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/028/2026/12/29/0002838972_001_20261229100809497.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "c7662a6f2722a0",
+      "title": "캄보디아서 구금된 경주시 공무원···결국 ‘인신매매 미수’ 혐의 현지 재판행",
+      "url": "https://n.news.naver.com/article/032/0003491698",
+      "source": "경향신문",
+      "collected_at": "2026-12-29T11:48:25.910259+09:00",
+      "summary": "캄보디아에서 구금되었던 경주시 공무원이 인신매매 미수 혐의로 현지 재판을 받게 되었다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-28T17:46:00+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/032/2026/12/28/0003491698_001_20261228222609421.png?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "8d11c8552aa6bb",
+      "title": "서울 마곡역에 처음 등장한 ‘제설로봇’···스스로 눈 쓸고 제설제 뿌렸다[서울25]",
+      "url": "https://n.news.naver.com/article/032/0003491848",
+      "source": "경향신문",
+      "collected_at": "2026-12-29T11:48:25.910259+09:00",
+      "summary": "서울 마곡역에 자율주행 제설로봇이 도입되어 스스로 눈을 치우고 제설제를 살포하는 등 스마트 제설 작업이 시작되었다.",
+      "category": "생활·문화",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-29T08:18:00+09:00",
+      "date_status": "date_verified",
+      "image_url": "",
+      "importance": "보통"
+    },
+    {
+      "id": "4de3bd4de726b2",
+      "title": "배달기사 노조 \"전국에 천룡인 아파트 263곳…오토바이 제한하는 곳이 77%\"",
+      "url": "https://n.news.naver.com/article/586/0000145217",
+      "source": "시사저널",
+      "collected_at": "2026-12-29T11:48:25.910259+09:00",
+      "summary": "배달기사 노조가 전국 아파트 단지 중 상당수가 오토바이 출입을 제한하고 있어 배달 노동자의 이동권이 침해받고 있다고 주장했다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-28T16:53:11+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/586/2026/12/28/0000145217_001_20261228165311320.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "0eb65b333f11e0",
+      "title": "“객실 사정으로 예약이 취소됐습니다”…함부로 했다간 숙박비 2배 배상",
+      "url": "https://n.news.naver.com/article/009/0005783879",
+      "source": "매일경제",
+      "collected_at": "2026-12-29T11:48:25.910259+09:00",
+      "summary": "숙박업소의 일방적인 예약 취소 시 소비자에게 숙박비의 2배를 배상해야 한다는 규정이 강조되고 있다.",
+      "category": "생활·문화",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-29T06:12:15+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/009/2026/12/29/0005783879_001_20261229061215815.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "1697b3e587c840",
+      "title": "[속보]이 대통령 “조직 이기주의·상식 밖 억지 주장엔 흔들림 없어야”…공공기관 이전 의지 강조",
+      "url": "https://n.news.naver.com/article/032/0003491864",
+      "source": "경향신문",
+      "collected_at": "2026-12-29T11:48:25.910259+09:00",
+      "summary": "이 대통령이 공공기관 지방 이전 과정에서 발생하는 조직 이기주의와 억지 주장에 흔들림 없이 정책을 추진하겠다는 의지를 밝혔다.",
+      "category": "정치",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-29T10:21:00+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/032/2026/12/29/0003491864_001_20261229102217520.jpeg?type=w800",
       "importance": "보통"
     }
   ],
