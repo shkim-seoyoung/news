@@ -6783,9 +6783,10 @@
       "summary": "현대자동차가 2027년부터 2030년까지 체코 노쇼비체 공장에 약 1조 1700억 원을 투자해 차세대 전기차 생산라인을 현대화하고 증설합니다. 유럽연합(EU)의 역내 부품 비율 규제 강화에 대응해 현대모비스, 현대위아, 에코프로비엠 등 국내 부품·소재 기업들도 유럽 현지 양산 체계를 확대하고 있습니다.",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80aVF2cDZDRmRGa2JsZVkxdWpHRFR3YllNMi1ZRTNJaEc2aUI5dnRuMlU4V3NYZzlqUEcwMmY0THZERkI5Tnp5anY1eXpCREcza0hOdlpTa0szT19TSGowY2V5TDhuVWIxNUpRQVUwUFNwUnc?oc=5",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
       "sources": [
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE80aVF2cDZDRmRGa2JsZVkxdWpHRFR3YllNMi1ZRTNJaEc2aUI5dnRuMlU4V3NYZzlqUEcwMmY0THZERkI5Tnp5anY1eXpCREcza0hOdlpTa0szT19TSGowY2V5TDhuVWIxNUpRQVUwUFNwUnc?oc=5"
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE80aVF2cDZDRmRGa2JsZVkxdWpHRFR3YllNMi1ZRTNJaEc2aUI5dnRuMlU4V3NYZzlqUEcwMmY0THZERkI5Tnp5anY1eXpCREcza0hOdlpTa0szT19TSGowY2V5TDhuVWIxNUpRQVUwUFNwUnc?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXdraURoTXBuT2R0YmJrb19WbElqeHY5X0dYRURndE5vMWJKZlBCV3g3a0lGT2NvM1dKUFhoRmVicHZ1dFA5TllXdDNFN0NsZzVxMDZYWFRXYmRxbnhTNWNoMGUyOTdiaW1KYjlxNTJ5RG5rNEpsRnhVT1pEN181dw?oc=5"
       ],
       "facts": [],
       "developments": [
@@ -6803,6 +6804,21 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80aVF2cDZDRmRGa2JsZVkxdWpHRFR3YllNMi1ZRTNJaEc2aUI5dnRuMlU4V3NYZzlqUEcwMmY0THZERkI5Tnp5anY1eXpCREcza0hOdlpTa0szT19TSGowY2V5TDhuVWIxNUpRQVUwUFNwUnc?oc=5"
+        },
+        {
+          "day": "2026-12-30",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "체코",
+            "subject": "전기차 3종 생산",
+            "action": "생산 전환",
+            "period": "",
+            "event_date": "2026-12-29",
+            "figures": ""
+          },
+          "change": "현대차 체코 공장의 순이익이 약 60% 급감했으며, 2030년까지 전기차 3종 생산을 목표로 8억 2,000만 유로를 투자할 계획입니다. 또한 2027년부터 2030년까지 적용될 단체협약을 통해 기본급을 누적 16.5% 인상하기로 합의했습니다.",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXdraURoTXBuT2R0YmJrb19WbElqeHY5X0dYRURndE5vMWJKZlBCV3g3a0lGT2NvM1dKUFhoRmVicHZ1dFA5TllXdDNFN0NsZzVxMDZYWFRXYmRxbnhTNWNoMGUyOTdiaW1KYjlxNTJ5RG5rNEpsRnhVT1pEN181dw?oc=5"
         }
       ]
     },
@@ -7283,6 +7299,93 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuM2Y4NWxmeDV2cndxazJzYzBtUmJhZ1Q4ak1LM2tiWTAzcmJmNEVjOEVEVjdIRGtVN3RZNXppS0xOM3BrSHlKQUZSUTl0ajdkQVIxOF8xTHlKYXBsdE1rTNIBb0FVX3lxTFBJcFY5UWZsMnVEYkZCeXc5a0dXb0xEYlNBbFFkTWpIVllNZy04cURpN043dTNTTWxVOVBRdzJQTVN1VV82akx5TFloU2xseHY1Z05OMEFkZXp4RTcyWWJnTmFGcVhqUndmZkJQMmN4TQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대모비스현대트랜시스:미국:ces:경영진행보및사업전략발표:": {
+      "id": "a7bf5ccafefa2b2a",
+      "title": "현대모비스·트랜시스 새 수장, CES서 첫 행보…로봇·전동화 고객 넓힌다 - 딜사이트",
+      "summary": "현대차그룹 경영진이 내년 1월 CES 2027에 참석해 미래 모빌리티 전략을 발표한다. 기아는 PBV와 로보틱스 결합 기술을, 현대모비스는 27종의 신기술과 로봇 액추에이터 양산 계획을 공개할 예정이다.",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81VzFfY2Y1TW91ajNjaFM2cDlqa2drZmhHcDA1U19CZEpxdDNvRU5RZlQwZUgwMXduLWVnRk84NFBUb1NfaXlMN1J2d1JFc2c?oc=5",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81VzFfY2Y1TW91ajNjaFM2cDlqa2drZmhHcDA1U19CZEpxdDNvRU5RZlQwZUgwMXduLWVnRk84NFBUb1NfaXlMN1J2d1JFc2c?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-30",
+          "fields": {
+            "actor": "현대모비스, 현대트랜시스",
+            "buyer": "",
+            "place": "미국",
+            "subject": "CES",
+            "action": "경영진 행보 및 사업 전략 발표",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81VzFfY2Y1TW91ajNjaFM2cDlqa2drZmhHcDA1U19CZEpxdDNvRU5RZlQwZUgwMXduLWVnRk84NFBUb1NfaXlMN1J2d1JFc2c?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차기아:베트남:자동차판매:판매실적발표:2026년111월": {
+      "id": "1d62ffb766b027d1",
+      "title": "현대차, 올 베트남 자동차 판매량 8% 줄었지만 11개월 누적 3위, 기아는 6위 - 파이낸셜뉴스",
+      "summary": "현대차와 기아의 2026년 1~11월 베트남 누적 판매량이 각각 3위와 6위를 기록했다. 현대차는 전년 대비 8% 감소했으나 SUV 라인업을 중심으로 상위권을 유지하고 있다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9scHVlQ2J2UndJY1NnTnNQOGYzVkt0cG1WSi11Y2YtWEhsZHgyTFljbFVLVk5FdHZQZ0hOZWxOQmZpdEVPYi12dkthWU1HY3BfcWxJM1FKcTBUQQ?oc=5",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9scHVlQ2J2UndJY1NnTnNQOGYzVkt0cG1WSi11Y2YtWEhsZHgyTFljbFVLVk5FdHZQZ0hOZWxOQmZpdEVPYi12dkthWU1HY3BfcWxJM1FKcTBUQQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-30",
+          "fields": {
+            "actor": "현대차, 기아",
+            "buyer": "",
+            "place": "베트남",
+            "subject": "자동차 판매",
+            "action": "판매 실적 발표",
+            "period": "2026년 1~11월",
+            "event_date": "2026-12-29",
+            "figures": "8% 감소"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9scHVlQ2J2UndJY1NnTnNQOGYzVkt0cG1WSi11Y2YtWEhsZHgyTFljbFVLVk5FdHZQZ0hOZWxOQmZpdEVPYi12dkthWU1HY3BfcWxJM1FKcTBUQQ?oc=5"
+        }
+      ]
+    },
+    "event-v13:르노코리아:부산:부산공장:생산전략:": {
+      "id": "273e3ae8c60ec698",
+      "title": "남의 차로 버티는 르노코리아, 부산공장 딜레마 - 한국금융신문",
+      "summary": "르노코리아 부산공장이 자체 브랜드 수출 부진을 폴스타4 위탁생산으로 상쇄하고 있다. 올해 1~11월 수출의 절반 이상이 폴스타4가 차지했으나, 미국 규제 등으로 인한 공급망 리스크가 변수로 떠올랐다.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xTGZSdUIxMkJ4bEsyX1ZkSldvS0NiZ2tGNmhtOGxnUHlDMHpwRTd2dkhVaVI4c0dmalYzN18yejBmazNsY3R3RlZ2M054dzNVbENyekx6Z3Q5NzNQME44SjREdEZnaWE4UE5nUm9fcmU0ZGRhZXNnblVZMXI?oc=5",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xTGZSdUIxMkJ4bEsyX1ZkSldvS0NiZ2tGNmhtOGxnUHlDMHpwRTd2dkhVaVI4c0dmalYzN18yejBmazNsY3R3RlZ2M054dzNVbENyekx6Z3Q5NzNQME44SjREdEZnaWE4UE5nUm9fcmU0ZGRhZXNnblVZMXI?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-30",
+          "fields": {
+            "actor": "르노코리아",
+            "buyer": "",
+            "place": "부산",
+            "subject": "부산공장",
+            "action": "생산 전략",
+            "period": "",
+            "event_date": "2026-12-29",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xTGZSdUIxMkJ4bEsyX1ZkSldvS0NiZ2tGNmhtOGxnUHlDMHpwRTd2dkhVaVI4c0dmalYzN18yejBmazNsY3R3RlZ2M054dzNVbENyekx6Z3Q5NzNQME44SjREdEZnaWE4UE5nUm9fcmU0ZGRhZXNnblVZMXI?oc=5"
         }
       ]
     }
