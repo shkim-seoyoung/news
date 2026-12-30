@@ -1,0 +1,4360 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T11:47:29.992882+09:00",
+  "health": {
+    "rss": 141,
+    "candidates": 210,
+    "published": 6,
+    "added": 2,
+    "pending": 0,
+    "stages": {
+      "editorial_excluded": 188,
+      "history_repeat": 3,
+      "date_unverified": 8,
+      "date_outside_window": 1,
+      "date_verified": 8,
+      "accepted": 2
+    },
+    "ai_blocked": false
+  },
+  "internal_pending": [],
+  "candidates": [
+    {
+      "title": "[2027 K-자동차, 성장의 해법] ② 현대차그룹, 한국을 미래차 제조 허브로 - 뉴스핌",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "기업 홍보성 기사로 구체적인 투자나 생산 계획이 명시되지 않음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[2027 생생 車산업 전망]④ 美 관세 부담 부품·타이어, 내년엔 '현지 생산'이 성적 가른다 - 생생비즈플러스",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "산업 전망 기사로 구체적인 기업의 현지화 투자 계획이 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "나주, 1조4천800억 인공태양 사업 본격화…국가 핵융합 산업거점 조성 속도 - www.ppss.kr",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 에너지 산업 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "최고 2억원대 제네시스 'GV90' 지난달까지 313대 생산…첫 고객 인도 '초읽기' - 뉴시스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "현대차 제네시스 GV90의 구체적인 생산 수량 및 인도 시점 확인.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "한국",
+          "subject": "제네시스 GV90",
+          "action": "생산 및 인도",
+          "period": "",
+          "event_date": "2026-12-29",
+          "figures": "313대"
+        }
+      },
+      "stage": "history_repeat",
+      "original_url": "https://www.newsis.com/view/NISX20261228_0003926333",
+      "published": "2026-12-29T05:00:00+09:00",
+      "publisher_published": "2026-12-29T05:00:00+09:00",
+      "rss_published": "2026-12-29T05:00:00+09:00",
+      "date_status": "date_verified",
+      "prior_title": "최고 2억원대 제네시스 'GV90' 지난달까지 313대 생산…첫 고객 인도 '초읽기' - 뉴시스",
+      "new_fact": "",
+      "exact_repeat": true
+    },
+    {
+      "title": "Proveedores Tier 2 en Nuevo León: ¿qué oportunidades destacan rumbo a 2027? - Líder Empresarial",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "멕시코 누에보레온 지역의 2차 협력사 공급망 기회 분석.",
+        "category": "자동차",
+        "event": {
+          "actor": "Tier 2 협력사",
+          "buyer": "",
+          "place": "멕시코",
+          "subject": "부품 공급망",
+          "action": "현지화",
+          "period": "2027",
+          "event_date": "2026-12-29",
+          "figures": ""
+        }
+      },
+      "stage": "date_unverified",
+      "original_url": "https://www.liderempresarial.com/proveedores-tier-2-en-nuevo-leon-que-oportunidades-destacan-rumbo-a-2027/",
+      "published": "2026-12-29T04:39:22+09:00",
+      "publisher_published": null,
+      "rss_published": "2026-12-29T04:39:22+09:00",
+      "date_status": "date_unverified",
+      "report_count": 2,
+      "group_id": "9bc6d4ef425d3e"
+    },
+    {
+      "title": "GAIL seeks partner companies for LNG ship-to-ship transfer - The Economic Times",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 LNG 운송 관련 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "EXCLUSIVE INTERVIEW: Sheikh Hasina's Failed Return to Bangladesh - Business Upturn",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치 관련 기사로 업무와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[글로벌 차(車) 재편] 현대차·토요타·폭스바겐, 중국서 40% 급감하자 ‘중국 기술 역수출’ 승부수 - 초이스스탁US",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "현대차의 중국 시장 전략 변화 및 기술 역수출 관련 내용.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "중국",
+          "subject": "기술 역수출",
+          "action": "사업 전략 변경",
+          "period": "",
+          "event_date": "2026-12-29",
+          "figures": ""
+        }
+      },
+      "stage": "date_outside_window",
+      "original_url": "https://www.choicestock.co.kr/stock/news_view/224055?bu=",
+      "published": "2026-12-29T03:30:00+09:00",
+      "publisher_published": "2026-12-30T11:48:18+09:00",
+      "rss_published": "2026-12-29T03:30:00+09:00",
+      "date_status": "date_outside_window",
+      "report_count": 0,
+      "group_id": "c6d3b0b0b57611"
+    },
+    {
+      "title": "미국 원단 펼침 기계 시장: 규모, 동향 및 2035까지의 예측 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 섬유 기계 시장 전망임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "2026 대통령 해외순방··· 정상외교, 국익 지평 넓혔다 : 네이버 블로그 - Naver Blog",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치 외교 관련 기사로 업무와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "외환｜원·달러 환율 1300원선 시험대…반도체 달러, 강달러에 맞선다 - OBC 뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "일반 경제 시황 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "떠난 외국인 돌아올까…삼성전자 주주환원에 쏠린 눈 - 뉴시스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "주가 및 주주환원 관련 기사로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "국민연금·외환당국, 650억 달러 스와프 1년 연장 - 데일리25",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "거시 경제 정책 기사로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Avizoran mejor año para las autopartes; Proveeduría Tier 2 - Periódico Zócalo",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "멕시코 부품 공급망(Tier 2) 전망 기사.",
+        "category": "자동차",
+        "event": {
+          "actor": "Tier 2 협력사",
+          "buyer": "",
+          "place": "멕시코",
+          "subject": "부품 공급",
+          "action": "시장 전망",
+          "period": "2027",
+          "event_date": "2026-12-28",
+          "figures": ""
+        }
+      },
+      "stage": "date_unverified",
+      "original_url": "https://www.zocalo.com.mx/avizoran-mejor-ano-para-las-autopartes-proveeduria-tier-2/",
+      "published": "2026-12-28T19:19:05+09:00",
+      "publisher_published": null,
+      "rss_published": "2026-12-28T19:19:05+09:00",
+      "date_status": "date_unverified",
+      "report_count": 2,
+      "group_id": "9bc6d4ef425d3e"
+    },
+    {
+      "title": "중국산 전기차 침공 가속…국산차 판매 ‘후진’, 내년도 가시밭길 - 한겨레",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 55,
+        "reason": "중국산 전기차 유입에 따른 국내 시장 판매 영향 분석.",
+        "category": "자동차",
+        "event": {
+          "actor": "중국 전기차",
+          "buyer": "",
+          "place": "한국",
+          "subject": "전기차 판매",
+          "action": "시장 점유율 변화",
+          "period": "2027",
+          "event_date": "2026-12-28",
+          "figures": ""
+        }
+      },
+      "stage": "date_verified",
+      "original_url": "https://www.hani.co.kr/arti/economy/car/1294026.html",
+      "published": "2026-12-28T18:22:00+09:00",
+      "publisher_published": "2026-12-28T18:22:00+09:00",
+      "rss_published": "2026-12-28T19:16:00+09:00",
+      "date_status": "date_verified"
+    },
+    {
+      "title": "현대차그룹, 美 충돌 안전 평가 3년 연속 글로벌 최다 수상 - 시사신문",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "홍보성 수상 실적 기사로 실제 생산/공급 변화와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "배준영 의원, 2년 연속 국정감사 우수의원상 수상 - 인천신문",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치인의 수상 소식으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Hyundai Wia Turns to Robots for Auto Parts Manufacturing - Seoul Economic Daily",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "현대위아의 자동차 부품 제조 공정 로봇 도입은 생산 효율화 및 자동화 관련 변화로 유의미함.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대위아",
+          "buyer": "",
+          "place": "",
+          "subject": "자동차 부품 제조 로봇 도입",
+          "action": "생산 자동화",
+          "period": "",
+          "event_date": "2026-12-28",
+          "figures": ""
+        }
+      },
+      "stage": "date_verified",
+      "original_url": "https://en.sedaily.com/business/2026/12/28/hyundai-wia-turns-to-robots-for-auto-parts-manufacturing",
+      "published": "2026-12-28T18:01:53+09:00",
+      "publisher_published": "2026-12-28T18:01:53+09:00",
+      "rss_published": "2026-12-28T18:01:53+09:00",
+      "date_status": "date_verified"
+    },
+    {
+      "title": "세계 지방정부 2500곳의 기후 협의체 '이클레이', 한국사무소 전남광주로 - 폴리뉴스 Polinews",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "기후 협의체 사무소 이전으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "\"반도체 산업 같은 '초크포인트' 지켜야…노사안정·교육시스템 개선이 정부 할 일\" - 한국경제",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "산업 전반에 대한 일반적인 제언으로 구체적인 자동차 산업 변화가 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "금리·환율 흔들릴수록… 절세구조·자산배분에 집중해야 [PB의 머니 레시피] - 파이낸셜뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "금융 자산 관리 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "전남광주특별시, 이클레이 한국사무소 유치 - 광주드림",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "지방정부의 사무소 유치로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차, 인도 시장 공략에도 수익성 뒷걸음…순이익 3년 연속 감소 전망 - 이코노미트리뷴",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차의 인도 시장 수익성 전망은 현지 생산 및 사업 전략 변화와 연관되어 평가 대상임.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "인도",
+          "subject": "수익성",
+          "action": "전망",
+          "period": "3년",
+          "event_date": "2026-12-28",
+          "figures": ""
+        }
+      },
+      "stage": "date_verified",
+      "original_url": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904787",
+      "published": "2026-12-28T17:33:00+09:00",
+      "publisher_published": "2026-12-28T17:33:00+09:00",
+      "rss_published": "2026-12-28T17:33:26+09:00",
+      "date_status": "date_verified"
+    },
+    {
+      "title": "진도 해상 선박 충돌사고 여파…제주까지 기름 유입에 정부 긴급 대응 - 서울뉴스통신",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 55,
+        "reason": "해상 선박 사고는 물류 및 항만 운영에 영향을 줄 수 있는 잠재적 리스크임.",
+        "category": "물류",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "진도",
+          "subject": "선박 충돌 사고",
+          "action": "물류 차질",
+          "period": "",
+          "event_date": "2026-12-28",
+          "figures": ""
+        }
+      },
+      "stage": "date_verified",
+      "original_url": "https://www.snakorea.com/news/articleView.html?idxno=1075109",
+      "published": "2026-12-28T17:20:00+09:00",
+      "publisher_published": "2026-12-28T17:20:00+09:00",
+      "rss_published": "2026-12-28T17:20:00+09:00",
+      "date_status": "date_verified"
+    },
+    {
+      "title": "[마켓펄스] 개인 2조원 차익실현 매물에 코스피 ‘출렁’ - 투데이신문",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 시황 및 개인 투자자 동향으로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "K뷰티 수출 22% 성장도 보수적…코스맥스·한국콜마 생산능력 확 키운다 - 핀포인트뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "화장품 산업 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "AI 투자에 빚내는 빅테크..증권사 판매 美회사채 안전할까 - 포쓰저널",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "빅테크 및 금융 시장 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Indonesian Rupiah remains subdued due to concerns over fiscal policy, MSCI index status - tmgm.com",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "인도네시아 환율 및 경제 지표 관련 기사로 자동차 산업과 직접적 연관성 부족.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "인도네시아",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "2026-12-28",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "위성곤 지사, 민주당 지도부 만나 제주 발전 대책 지원 요청 - 서귀포신문",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "지역 정치인의 행보로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "코스피 ‘1월 효과’ 통할까…외국인 복귀 3대 조건은 ‘SOX·환율·VKOSPI' - 한국경제",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 시황 및 시장 전망으로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "탄핵규탄 행진 마친 장동혁 \"대학생 시국선언, 어른들이 이어받아서 결과 내야\" - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치적 행보 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[법률칼럼] 외국인 정치활동 금지규정 헌법불합치 결정 (2) - 재외동포신문",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "법률 칼럼으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "공공기관 지방이전 '찌라시' 주의보…정부·靑 '가짜뉴스' 엄정 대응 - 스트레이트뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "공공기관 이전 관련 가짜뉴스 대응으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[증시 레이더] 코스피 2.05% 급락⋯반도체·자동차주 동반 약세 - 포커스온경제",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 시황으로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "김민석 \"청년에게 가장 중요하고 시급한 문제는 일자리\"...2030 이탈 막기 나선 당정 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "자동차 산업과 무관한 일반 정치 뉴스입니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "정부 \"세종 이전 반대하는 한국은행의 5가지 주장은 가짜뉴스\" - 메트로세종",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "자동차 산업과 무관한 공공기관 이전 관련 뉴스입니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한은, 발권 요구 거절해 보복성 지방이전?…정부 \"허위사실 엄정대응\" - 주간조선",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "자동차 산업과 무관한 공공기관 이전 관련 뉴스입니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "인간형 로봇용 프레임리스 토크 모터 시장 규모, 2026년 8,860만 달러 및 73% 성장률 전망｜QYResearch - note",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "로봇 부품 시장 전망으로 자동차 생산/공급과 직접적인 연관성이 부족합니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "목포시, 고유가 피해지원금 집행 우수단체 선정 - 아시아뉴스통신",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "자동차 산업과 무관한 지자체 행정 뉴스입니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[숫자로 돌아본 2026 금융] '1555.8→1314.4'...요동친 달러·원환율, 연고점比 최고 15.5% 반락 - 오피니언뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 금융 시황 및 환율 정보입니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[데스크칼럼] 대한민국에는 왜 이렇게 A 씨가 많을까 - 비즈한국",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "칼럼으로 업무와 무관합니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "에쓰퍼트,AI 재무플랫폼 개발로 금융관리 혁신 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "일반 IT/금융 솔루션 개발 뉴스입니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "산업 현장의 최종 사용 부품 생산 확대에 힘입어 2035년까지 성장하는 선택적 레이저 소결 장비 시장 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "산업 장비 시장 전망 보고서로 구체적인 생산 변화가 아닙니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한·중 車 경쟁 격화…현대차그룹, 원가 경쟁력 확보 총력 - 매일일보",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차그룹의 원가 경쟁력 확보 전략은 생산 및 공급망 관리의 핵심 요소입니다.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차그룹",
+          "buyer": "",
+          "place": "",
+          "subject": "원가 경쟁력 확보",
+          "action": "전략 수립",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "date_verified",
+      "original_url": "https://www.m-i.kr/news/articleView.html?idxno=2031815",
+      "published": "2026-12-28T13:59:54+09:00",
+      "publisher_published": "2026-12-28T13:59:54+09:00",
+      "rss_published": "2026-12-28T13:59:54+09:00",
+      "date_status": "date_verified"
+    },
+    {
+      "title": "경주시·외교부·주캄보디아 한국대사관 등 공조, ＂조속 귀환 위해 최선＂ - KPI뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 사건입니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "포니에서 아틀라스까지…환갑 앞둔 현대차, 정의선의 '넥스트 레벨' - 블로터",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "기업 홍보성 기사로 구체적인 생산/투자 변화가 없습니다.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "中 BYD, 호라이즌과 손잡고 로봇사업 승부수…현대차와 물밑 경쟁 - 토요경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 55,
+        "reason": "경쟁사(BYD)의 로봇 사업 진출에 따른 현대차의 대응 구도 언급.",
+        "category": "자동차",
+        "event": {
+          "actor": "BYD",
+          "buyer": "",
+          "place": "중국",
+          "subject": "로봇 사업",
+          "action": "협력",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "date_verified",
+      "original_url": "https://sateconomy.co.kr/news/view/1065586535933638",
+      "published": "2026-12-28T13:15:24+09:00",
+      "publisher_published": "2026-12-28T13:15:24+09:00",
+      "rss_published": "2026-12-28T13:15:24+09:00",
+      "date_status": "date_verified"
+    },
+    {
+      "title": "[정치 talk] 균형발전 명분과 현실 사이 - 공공뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치적 논평입니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[사설] 금감원은 서울, 한국은행은 세종?…원칙 잃은 공공기관 지방이전 - ESG경제",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "공공기관 이전 관련 사설입니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "\"AI 거품 터지면 한국 경제 직격탄…세계에서 가장 큰 충격\" - ABC뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "거시 경제 전망으로 자동차 산업에 대한 구체적 영향이 없습니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한국은행 세종 이전... '법 개정'이 관건 - 굿모닝충청",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "공공기관 이전 관련 뉴스입니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "“1330원 정말 싸” 줍줍하는 개미들 많더니…내년 환율 1200원대 간다고? - 서울경제",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 환율 전망 기사입니다.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "일본 경제산업상 “자동차 업계 협력 움직임 긍정적” - 다나와 자동차",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "자동차 업계의 일반적인 협력 언급으로 구체적인 생산, 투자, 공급 변화가 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "일본",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Chips and Shipbuilding Brighten in 2027, While Chemicals, Steel, Autos Dim - Seoul Economic Daily",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "산업 전반에 대한 단순 전망 기사로 구체적인 기업 활동이나 공급망 변화가 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "2027",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "세기총 “한국교회, 정치적 이해관계 아닌 공의와 사랑 선포해야” - 기독교한국신문",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 종교/사회 뉴스.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "기아 유럽 현지 조달 70% 맞췄는데…EU 기준 75% 상향 추진에 부담 - 센머니",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "EU의 현지 조달 기준 상향 추진은 기아의 유럽 생산 전략 및 공급망 관리에 직접적인 영향을 미치는 통상 정책 변화로 핵심 뉴스임.",
+        "category": "자동차",
+        "event": {
+          "actor": "기아",
+          "buyer": "",
+          "place": "유럽",
+          "subject": "현지 조달 비율",
+          "action": "기준 상향 대응",
+          "period": "",
+          "event_date": "2026-12-29",
+          "figures": "75%"
+        }
+      },
+      "stage": "date_verified",
+      "original_url": "https://www.senmoney.co.kr/news/100430",
+      "published": "2026-12-29T11:20:00+09:00",
+      "publisher_published": "2026-12-29T11:20:00+09:00",
+      "rss_published": "2026-12-29T11:20:02+09:00",
+      "date_status": "date_verified"
+    },
+    {
+      "title": "[환율 전망] 가뜩이나 예민한 원화, 쿠바가 긁는 중 - KB Think",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "단순 환율 전망 기사로 자동차 산업의 직접적인 생산/공급 변화와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "2026년, 반도체 통화가 된 한국 원화 - KB Think",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "거시 경제 분석 기사로 자동차 산업의 구체적 변화를 다루지 않음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한국은행 보복성 지방 이전 주장 확산…정부 “사실 아냐, 가짜뉴스 엄정 대응” - 위키트리",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치적 이슈로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "코스피, 배당락에도 반등…외국인 매수에 SK닉스 3%대↑ - 한국경제",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 시황 기사로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "\"대한민국 빙상의 새 심장으로\"…김원기, 국제스케이트장 유치 총력 - 한국경제",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "스포츠 시설 유치 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차 창립 59주년…새만금에 로봇 연 3만대 공장 짓는다 - 자본시장뉴스",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "현대차의 새만금 로봇 공장 신설은 생산 시설 투자 변화로 중요함.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "새만금",
+          "subject": "로봇 공장",
+          "action": "신설",
+          "period": "",
+          "event_date": "2026-12-29",
+          "figures": "3만대"
+        }
+      },
+      "stage": "date_verified",
+      "original_url": "https://www.jabon.co.kr/news/articleView.html?idxno=10671",
+      "published": "2026-12-29T09:30:00+09:00",
+      "publisher_published": "2026-12-29T09:30:00+09:00",
+      "rss_published": "2026-12-29T10:34:50+09:00",
+      "date_status": "date_verified"
+    },
+    {
+      "title": "공정 설비 증설에 글로벌 냉각수 순환 시스템 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "일반적인 산업 전망 보고서로 구체적인 자동차 생산 변화와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Hyundai Motor Turns 60 Next Year. How Will Chung Euisun Overcome Challenges at Home and Abroad? - 인사이트코리아",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "기업 홍보성 및 일반적인 경영 전망 기사로 구체적인 변화가 없음.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[국내 증시 브리핑] 개인 양도세 매도 완화에 반등…코스피 5198.51 마감 - 센머니",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 시황 기사로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "홍성 서부해안, '대한민국 관광도로' 됐다 - m.ctnews.kr",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "관광 도로 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[마켓펄스] 미·쿠바 긴장에도 코스피 상승…반도체 대형주 강세 - 투데이신문",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 시황 기사로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "2027년 글로벌 자동차산업 전망 - https://www.ilabor.org/",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "일반적인 산업 전망 보고서로 제외.",
+        "category": "자동차",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "대만증권거래소 총경리 “K증시 참고해 내년 밸류업 지수 구상” ［2027 신년기획］ - 매일경제 마켓",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "증권 시장 밸류업 관련 기사로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "\"한은, 돈 안 찍어줘서 세종 간다고?\"…'정치 보복설'에 정면 반박한 국토부 - 파이낸셜뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치적 이슈로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "빌 게이츠, '로비 가능' 비영리단체 '조용히' 설립…13조원 출연 - 연합뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "일반 경제/사회 기사로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "코스피 배당락과 14조원 배당금의 교차…연말 증시와 환율의 변수 - 시사프리즘",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 시황 기사로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "트럼프의 금리 압박에 달러·국채 출렁…외국인 자금 돌아올까 - 핀포인트뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 시황 기사로 제외.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "자동차 오래 탈수록 웃는다… 자동차 부품주 매수 기회 오나 - 핀포인트뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 주가 시황 및 투자 권유 기사로 업무 관련성이 낮음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "서울 도심 사무실 4만7000평 빈다? 이 대통령 \"비라고 공공기관 이전하는 것\" - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "자동차 산업과 무관한 정치 및 공공기관 이전 관련 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "반도체 쏠림 넘어야 산다…2027 증시, 외국인·금리·AI가 분수령 - 뉴시안",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "거시 경제 및 증시 전망 기사로 업무 관련성 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "코티나 조립하던 현대차···환갑 앞두고 로봇 사업 속도 - 서울파이낸스",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "로봇 사업 전략에 관한 내용으로 자동차 생산 현장 변화와 직접적인 연관성이 부족함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "미국증시, 쿠바 공습에 하락 후 낙폭 축소…환율 1340원 돌파·금시세·국제유가 하락 - 톱스타뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "국제 정세 및 금융 시장 동향으로 자동차 산업 직접 영향 확인 불가.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "미 국채 금리 5% 고착과 반도체 수출통제법이 흔든 글로벌 증시 - 머니터링",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "거시 경제 및 반도체 수출 통제 관련 기사로 자동차 산업 직접 영향 확인 불가.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Hyundai Wia Builds In-House 'Physical AI' for Smart Factory Push - Seoul Economic Daily",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "현대위아의 스마트 팩토리 AI 기술 개발은 자동차 생산 공정 효율화와 관련 있으나, 구체적인 생산/투자 변화로 보기 어려움.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대위아",
+          "buyer": "",
+          "place": "",
+          "subject": "Physical AI",
+          "action": "개발",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "韓 가동 로봇 2026년 정점…HD현대·두산로보틱스 'AI 전환' 기회 - 파이낸셜포스트",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "로봇 산업 전반의 전망 기사로 자동차 생산 변화와 무관.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "\"쌀 때 사두자\" 너도나도 모으더니…115조원 뭉칫돈 쌓였다 [분석+] - 한국경제",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "금융 시장 자금 흐름 분석 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[오늘의 주요일정] 정치·정부 (29일, 화) - Queen 이코노미퀸",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "일반 정치 일정.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "EXCLUSIVE INTERVIEW: Sheikh Hasina's Failed Return to Bangladesh - Business Upturn",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "국제 정치 사건.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "\"AI 혁명 앞으로 9년 더 갈 것… 새해 IT·헬스케어株 유망\" - 조선일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "IT/헬스케어 주식 전망 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "일본 경제산업상 “자동차 업계 협력 움직임 긍정적” - 다나와 자동차",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "일본 자동차 업계의 일반적인 협력 언급으로 구체적인 생산/공급 변화가 없음.",
+        "category": "자동차",
+        "event": {
+          "actor": "일본 자동차 업계",
+          "buyer": "",
+          "place": "일본",
+          "subject": "업계 협력",
+          "action": "긍정적 평가",
+          "period": "",
+          "event_date": "2026-12-28",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[2027 K-자동차, 성장의 해법] (完) AI 촉발 車원가 상승...현대차그룹 '피지컬 AI'로 돌파구 찾는다 - 뉴스핌",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 50,
+        "reason": "기술적 방향성에 대한 언급이나 구체적인 생산/공급 변화가 없음.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차그룹",
+          "buyer": "",
+          "place": "",
+          "subject": "피지컬 AI",
+          "action": "기술 도입",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "전기차·에너지저장 수요에 글로벌 폴리프로필렌-폴리에틸렌 라미네이트 시장 2035년까지 성장 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시장 전망 보고서로 업무 연관성 낮음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "모듈링크, 장애인·고령자 이동수단에 ‘링콜’ 부착… 사고 나면 119 자동 연결 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "자동차 부품 공급보다는 안전 장치 서비스에 가까움.",
+        "category": "기타",
+        "event": {
+          "actor": "모듈링크",
+          "buyer": "",
+          "place": "",
+          "subject": "링콜",
+          "action": "부착",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "미국 자동차 폴리머 부품 시장: 규모, 동향 및 2035까지의 예측 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시장 전망 보고서로 업무 연관성 낮음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "장보고-N, 성공의 열쇠는 경험이다 [무기로 읽는 세상] - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "방산 관련 기사로 업무 무관.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[전망 2027·자동차 진단①] 세계 車 판매 2.3% 증가·한국 생산 1.2% 감소 전망 - 글로벌이코노믹",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "일반적인 산업 전망치로 구체적인 기업 활동 변화가 없음.",
+        "category": "자동차",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "한국",
+          "subject": "자동차 생산",
+          "action": "전망",
+          "period": "2027",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[전망 2027·피지컬AI 리포트①] 스마트 로봇 540억달러 전망…현대차·토요타 공장 전략 - 초이스스탁US",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "산업 전망 보고서로 구체적인 현대차의 공장 가동 변화가 명시되지 않음.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "",
+          "subject": "스마트 로봇",
+          "action": "공장 전략",
+          "period": "2027",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "중국인들 이렇게까지?…“한국에 돈 벌러 왔다” 고무보트 타고 440km 건너 제주로 [오늘의 그날] - 서울경제",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "사회 사건으로 업무 무관.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대모비스·트랜시스 새 수장, CES서 첫 행보…로봇·전동화 고객 넓힌다 : 네이버 블로그 - Naver Blog",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "현대모비스 및 현대트랜시스 핵심 경영진 변경 후 첫 행보 및 사업 방향성 제시.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대모비스, 현대트랜시스",
+          "buyer": "",
+          "place": "미국",
+          "subject": "CES",
+          "action": "경영진 행보 및 사업 전략 발표",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "date_unverified",
+      "original_url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224535954787&redirect=Dlog",
+      "published": "2026-12-29T23:38:17+09:00",
+      "publisher_published": null,
+      "rss_published": "2026-12-29T23:38:17+09:00",
+      "date_status": "date_unverified",
+      "report_count": 1,
+      "group_id": "0c64409c5af103"
+    },
+    {
+      "title": "미국 에스터 수지 잉크 비히클 시장: 규모, 동향 및 2035까지의 예측 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "화학 소재 시장 전망으로 업무 무관.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "모쓰, 탄소복합재 함정 프로펠러 분야 독보적 기술력 보유 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "방산 관련 기사로 업무 무관.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "위랩, 특허 ‘삼백초추출물’로 알레르기 비염 케어 솔루션 제시 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "식품/바이오 관련 기사로 업무 무관.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현대차그룹, 해외 증설 속 한국 미래차 제조 허브 전략 가속 - Dosya Haber",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차그룹의 국내 생산 허브 전략에 대한 언급이 있으나 구체적인 투자나 생산 계획의 변화가 명시되지 않음.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차그룹",
+          "buyer": "",
+          "place": "한국",
+          "subject": "미래차 제조 허브",
+          "action": "전략 강화",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "history_repeat",
+      "original_url": "https://dosyahaber.com/post/ko-2120b9f5-17537384630342",
+      "published": "2026-12-29T22:02:00.291850+09:00",
+      "publisher_published": "2026-12-29T22:02:00.291850+09:00",
+      "rss_published": "2026-12-29T22:02:00+09:00",
+      "date_status": "date_verified",
+      "prior_title": "[오늘의 경제뉴스] 현대차 해외 생산 확대…국내 자동차 부품업계 일감 '비상' - 뉴스버스",
+      "new_fact": "현대차그룹이 글로벌 공급과잉과 보호무역주의에 대응하기 위해 미국·인도 등 해외 생산 거점 확대와 국내 미래차 제조 허브 구축을 병행하는 투트랙 전략을 공식화했습니다."
+    },
+    {
+      "title": "2027년 산업기상도, 섬유패션 ‘흐림’…K뷰티는 성장 지속 - 한국섬유신문",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "섬유/뷰티 산업 전망으로 업무 무관.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "엔엠, AI 접목한 자생 생물자원서 기능성 소재 발굴 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "바이오 소재 관련 기사로 업무 무관.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "미국 국채 10년물 금리 5.1%…연말 반등한 한국 증시, 장기채 투자자의 계산법 - 미디어원",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "금융 시장 시황으로 업무 무관.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "에스에이치엠디,AI가 뇌혈류에서 미세색전 신호 찾아내 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "의료기기 관련 기술 뉴스로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "민주당 외교안보통일자문회의, 민주연구원 공동 '이재명 정부 3년 차 외교안보 전략' 토론회 개최! - 경기종합뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치권 외교안보 전략 토론회로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "“원칙도, 기준도 없는 공공기관 이전계획, 경남도민은 거부한다” - 경남일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "공공기관 이전 관련 지역 이슈로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "서한, 균열보수와 도장 마감을 통합한 공법 선봬 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "건설 공법 관련 뉴스로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[병오년을 관통한 10대 뉴스-자동차] 관세에 치이고 중국에 쫓기고…기로에 선 車산업 - 월요신문",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "자동차 산업에 대한 단순 종합 전망 기사로, 구체적인 생산, 투자, 공급망 변화 정보가 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "이태영 전 건보공단 지사장, 민주당 중앙당 정책자문위원 합류 - 공뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "인사 관련 뉴스로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "양구 가볼 만한 곳, 예술과 생태문화가 어우러진 관광 명소 - 톱스타뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "관광지 소개로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "전기화 확산에 안전 시험 수요 늘며 누설전류 시험기 시장 2035년까지 성장 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시장 전망 보고서로 구체적인 생산/투자 변화가 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "국회 찾은 고교생들 \"후생가외\" 일침…대법원장 탄핵 규탄 - 한국경제",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치적 사건으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "이 대통령 ​​​​​​​“합리적 우려, 국가 정책에 반영을” - 경남일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정치적 발언으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "인천시의회, 대한민국시도의회운영위원장협의회 제5차 임시회 개최 - 더글로벌타임즈",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "지방의회 행사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "How shipping lines turned global disruption into pricing power - The Loadstar",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "글로벌 해운 물류 차질 및 운임 영향 분석으로 물류 공급망 관점에서 유의미함.",
+        "category": "물류",
+        "event": {
+          "actor": "해운사",
+          "buyer": "",
+          "place": "글로벌",
+          "subject": "해운 물류",
+          "action": "운임 결정력 강화",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "date_unverified",
+      "original_url": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/",
+      "published": "2026-12-29T18:02:39+09:00",
+      "publisher_published": null,
+      "rss_published": "2026-12-29T18:02:39+09:00",
+      "date_status": "date_unverified",
+      "report_count": 1,
+      "group_id": "19f9438ce4e1e2"
+    },
+    {
+      "title": "[이슈플러스] 외국인 복귀 조건 ‘美 금리 4.8%’…내년 2분기 분수령 - 서울경제TV",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "거시경제 전망으로 자동차 산업에 대한 직접적인 영향 언급이 부족함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "정부, 중앙행정기관 44개 세종 이전 대비 범정부 종합지원대책 확정 - 세종인뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정부 기관 이전으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "TV CHOSUN [스피드퀸] 돌아온 '스피드퀸' 전이경 감독, 경기 중 왈칵 눈물... \"안 울려고 고개 돌렸는데\" - 더글로벌타임즈",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "스포츠 예능 프로그램으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "12월 29일 모닝브리프｜뉴욕증시 하락·코스피 배당락 점검 - 미디어원",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 시황 정보로 업무 관련 구체적 변화 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "현지시간 28일 뉴욕증시 3대지수 일제히 하락 마감 [투자 노하우] - SBS Biz",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 증시 시황으로 업무 관련 구체적 변화 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "글로벌 거점 재편…'선택과 집중' 원년 - 톱데일리",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "글로벌 거점 재편은 생산 및 공급망 변화와 직결되므로 후보군으로 분류.",
+        "category": "자동차",
+        "event": {
+          "actor": "기업",
+          "buyer": "",
+          "place": "글로벌",
+          "subject": "글로벌 거점",
+          "action": "재편",
+          "period": "2027",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "date_unverified",
+      "original_url": "https://www.topdaily.kr/articles/113688",
+      "published": "2026-12-29T16:47:00+09:00",
+      "publisher_published": null,
+      "rss_published": "2026-12-29T16:47:00+09:00",
+      "date_status": "date_unverified",
+      "report_count": 1,
+      "group_id": "fcc42e4c51fcc8"
+    },
+    {
+      "title": "[증시분석] 코스피 5,238 반등, 코스닥 3.27% 급등…외국인은 왜 현물을 팔고 선물을 샀나 - 강릉뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 증시 분석으로 업무 관련 구체적 변화 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "CES 2027三星LG现代人形机器人将进工厂物流 - 汽车之家",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "현대차의 공장 물류 자동화를 위한 휴머노이드 로봇 도입 계획은 생산 효율화 및 스마트 팩토리 전환의 구체적 변화로 판단됨.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "",
+          "subject": "공장 물류 휴머노이드 로봇",
+          "action": "도입",
+          "period": "2027",
+          "event_date": "2026-12-29",
+          "figures": ""
+        }
+      },
+      "stage": "date_unverified",
+      "original_url": "https://chejiahao.autohome.com.cn/info/27210635",
+      "published": "2026-12-29T16:13:35+09:00",
+      "publisher_published": null,
+      "rss_published": "2026-12-29T16:13:35+09:00",
+      "date_status": "date_unverified",
+      "report_count": 1,
+      "group_id": "e213ac277c1caf"
+    },
+    {
+      "title": "중국산 전기차에 밀린 현대차, 5대 전략으로 맞서지만… - 민중의소리",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차의 중국 시장 대응 전략 변화는 생산 및 시장 점유율과 직결된 중요 사안이나, 구체적인 실행 계획이 다소 포괄적임.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "중국",
+          "subject": "5대 전략",
+          "action": "대응",
+          "period": "2027",
+          "event_date": "2026-12-29",
+          "figures": ""
+        }
+      },
+      "stage": "date_unverified",
+      "original_url": "https://vop.co.kr/A00001698375.html",
+      "published": "2026-12-29T16:11:18+09:00",
+      "publisher_published": null,
+      "rss_published": "2026-12-29T16:11:18+09:00",
+      "date_status": "date_unverified"
+    },
+    {
+      "title": "\"더는 안 밀린다\"… 글로벌車, 中 가격공습에 새해 '신차 맞불' - 매일경제",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 55,
+        "reason": "글로벌 자동차 업계의 신차 출시를 통한 가격 경쟁 대응은 산업 전반의 흐름이나, 특정 기업의 구체적 생산 변화가 명시되지 않음.",
+        "category": "자동차",
+        "event": {
+          "actor": "글로벌 자동차 기업",
+          "buyer": "",
+          "place": "",
+          "subject": "신차",
+          "action": "출시",
+          "period": "2027",
+          "event_date": "2026-12-29",
+          "figures": ""
+        }
+      },
+      "stage": "date_unverified",
+      "original_url": "https://www.mk.co.kr/news/business/12245126",
+      "published": "2026-12-29T16:01:43+09:00",
+      "publisher_published": null,
+      "rss_published": "2026-12-29T16:01:43+09:00",
+      "date_status": "date_unverified",
+      "report_count": 1,
+      "group_id": "5dd8d76d4e6e6a"
+    },
+    {
+      "title": "338호 정치특집) 트럼프 중간선거 이후, 한미동맹은 어디로 향하는가 - 시사매거진",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "자동차 산업과 직접적인 관련이 없는 정치 분석 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "배당락도 못 막은 반등…코스피 1.93% 올라 5238, 코스닥 3.27%↑ - 데일리머니",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 시황 정보로 업무 관련성이 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "338호 정치 줌인) 이재명 정부 2년 차, 국정개혁·민생경제·외교안보…2026년 성과와 2027년 국정 과제 - 시사매거진",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "정부 국정 과제 및 성과 분석으로 자동차 산업의 구체적 변화를 다루지 않음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "338호 정치인사이드) 협치인가 대결인가…2027년 821조 원 예산전쟁 확장재정과 재정건전성 사이, 여야의 선택이 대한민국의 미래를 가른다 - 시사매거진",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "국가 예산 관련 정치 기사로 산업별 구체적 영향이 명시되지 않음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "338호 사회 진단) 대한민국 사회는 왜 갈등과 불신의 늪에 빠졌나 - 시사매거진",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "사회 갈등 진단 기사로 업무 관련성 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "효성굿스프링스 형상기억합금 펌프, 차세대 원전시장 도전 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "원자력 발전 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "조지연 의원, 자동차부품기업 로봇산업 전환 지원법 발의 - 토요경제",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "자동차 부품 기업의 로봇 산업 전환 지원법 발의는 정책적 논의 단계이며, 실제 생산 현장의 즉각적인 변화로 보기 어려움.",
+        "category": "기타",
+        "event": {
+          "actor": "조지연 의원",
+          "buyer": "",
+          "place": "대한민국",
+          "subject": "자동차부품기업 로봇산업 전환 지원법",
+          "action": "발의",
+          "period": "",
+          "event_date": "2026-12-29",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "338호 경제인사이드) 코스피 급등락·환율 불안…2027 금융시장의 방향을 묻다 - 시사매거진",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "금융 시장 전망 기사로 자동차 산업의 생산/공급 변화와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[넷제로뉴스 2026 연말 특별기획] 뜨거워진 지구, 팩트로 다시 읽다 ⑦기업과 공급망 - 넷제로뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "공급망 전반에 대한 일반적인 기획 기사로 구체적인 자동차 산업의 변화를 다루지 않음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "올윈에어, 세계 유일 AI 기반 항공부가서비스 플랫폼 구축… AI가 일행 좌석 추천 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "항공 산업 관련 서비스 플랫폼 구축으로 자동차 산업 및 물류와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "오세훈 “지지하면 친구, 반대하면 장애물…전근대적 리더십” - 주간한국",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "국내 정치 관련 뉴스로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[숫자로 돌아본 2026 금융] '2.50→3.25'...1.75p 높아진 기준금리, 고달픈 서민의 삶 (2편) - 오피니언뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "금융 시장 결산 및 금리 관련 일반 경제 뉴스로 자동차 산업 직접 영향 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Cuba Strikes Over Minerals? Trump Faces New Conflict-of-Interest Claims - Seoul Economic Daily",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "광물 관련 파업 및 정치적 갈등을 다루고 있으나, 자동차 공급망에 미치는 구체적 영향이 명시되지 않음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[산업총평 자동차] 수출은 가속, 내수는 제동…성장공식 ‘변곡점’ - 한스경제",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "자동차 산업의 수출/내수 현황을 나열한 종합 기사로, 구체적인 기업의 생산/투자 변화가 포함되지 않음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "대한민국",
+          "subject": "자동차 산업",
+          "action": "분석",
+          "period": "2026",
+          "event_date": "2026-12-29",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[김원득의 국제정치논단 ①] 이란에 이어 쿠바까지, 트럼프의 무력외교와 세계평화의 위기 - 뉴스N연합",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "국제 정치 논평으로 자동차 산업 및 물류와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Korea Zinc Develops Composite Copper Foil for Industrial Drones - Seoul Economic Daily",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "자동차 산업과 직접적인 연관성이 낮은 드론용 부품 소재 개발 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "고려아연",
+          "buyer": "",
+          "place": "",
+          "subject": "복합 동박",
+          "action": "개발",
+          "period": "",
+          "event_date": "2026-12-29",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "길곡면 천복농원, 대한민국 대표과일 선발대회 상금 장학금으로 기탁 - 내외경제TV",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 농업 관련 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[2027 산업기상도②] 수출 호황 속 제조업 한파…자동차·철강·석화 돌파구 - 대한데일리",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "산업 전반에 대한 포괄적인 전망 기사로 구체적인 생산/투자 변화가 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[아듀! 2026] 중국차 한국 공습…'테슬라·BYD' 판매돌풍, 현대차 위기론 - 주간한국",
+      "assessment": {
+        "section": "제외",
+        "score": 45,
+        "reason": "시장 경쟁 상황에 대한 분석 기사로 구체적인 기업의 생산/투자 변화가 없음.",
+        "category": "자동차",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "한국",
+          "subject": "자동차 시장",
+          "action": "시장 분석",
+          "period": "2026년",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "카리나, 세계서 가장 아름다운 얼굴 2위에… 1위는? - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "연예 관련 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[SF 2027 전망] 2027년에도 이어질 ‘미완의 전쟁’ - 시큐리티팩트",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "산업 전망 및 일반 시사 기사로 업무 관련성이 낮음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "테트라히드로피롤 업계 동향: 2026년 시장 규모 1억 2,100만 달러 전망｜QYResearch - note",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "특정 화학 물질 시장 전망으로 자동차 산업과 직접적인 연관성이 부족함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "임이자 \"李 정부, 민생·안보 총체적 난국\" - 국제뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치 관련 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "공공기관 지방이전 반발 확산…이재명 “머뭇거림 없이 시행” - 포쓰저널",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치 관련 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[최신 예측] 타이어 시장 규모, 2026년 2,024억 8,800만 달러 달성｜연평균 성장률 3.1% 전망｜QYResearch - note",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "단순 산업 전망 보고서로 구체적인 공급망 변화가 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "타이어 시장",
+          "action": "시장 전망",
+          "period": "2026년",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[특별기고] 김부유 회장, 한국사회복지협의회 지방이전 관련 정책 대안 제시 - 세종인뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "사회복지 관련 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "4년 넘게 질주한 美 증시…내년 ＇삼중고＇ 직면 - 한국경제TV",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 주가 시황 및 경제 전망 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "미국",
+          "subject": "증시",
+          "action": "전망",
+          "period": "2027년",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[김삼기 컬럼] 하늘도 바다도 지하도 뚫렸다, 철길은 안전한가:시사앤피플 - 시사앤피플",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "칼럼 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "세계질서의 균열, 카오스는 시작됐는가 - 한국공공정책신문",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "국제 정세 분석 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "트럼프의 쿠바 공습에도 글로벌 금융시장 제한적 충격…한국 증시, 달러 강세·지정학적 리스크 주목 - THE NEWS",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "지정학적 리스크에 따른 금융시장 영향 분석으로 자동차 산업 직접 영향 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "'서울 도심 사무실 4만평 빈다'는 보도에, 이 대통령 \"비라고 공공기관 이전하는 것\" - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치 관련 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "포드 코티나 조립하던 현대차···환갑 앞두고 로봇 사업 속도 - 서울파이낸스",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "과거 회고 및 로봇 사업 중심의 기사로, 현재 자동차 생산 및 공급망 변화와 직접적인 관련이 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "김민석 \"반도체 초과 세수로 더 직접적인 정책 수단 고민\" - 대전일보",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "반도체 세수 관련 정치적 발언으로 자동차 산업의 직접적인 생산/공급 변화와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "LG双足机器人爬楼梯 现代Atlas搬货 CES 2027 - 汽车之家",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "로봇 기술 전시 관련 기사로, 자동차 생산 현장의 실질적인 변화나 공급망 이슈와는 거리가 있음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "전북 신임 소방공무원 149명 임용…재난현장 투입 - 전민일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 지역 사회 뉴스임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "국힘, '서울잔류' 산은 노조 與후원에 \"지방이전이 자리장사냐\" - 연합뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 정치/금융 공공기관 이전 관련 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "국힘 \"노조의 `정치 세력화`로 부산 이전 막은 산은…정부 `내편 챙기기` 자리장사\" - 국제신문",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 정치/금융 공공기관 이전 관련 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "11월 산업생산 0.6% 반등…소매판매·설비투자는 두 달째 감소 - 우리경제신문",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "국내 산업생산 지표로 거시 경제 흐름 파악용.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "한국",
+          "subject": "산업생산",
+          "action": "지표 발표",
+          "period": "2026-11",
+          "event_date": "2026-12-30",
+          "figures": "0.6%"
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "美 추가 금리 인상 전망에 '킹달러'…11년 만에 최대폭 상승 - 한국경제",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "환율 변동은 수출입 물류 및 원가에 영향을 미치는 주요 경제 지표임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "미국",
+          "subject": "환율",
+          "action": "상승",
+          "period": "",
+          "event_date": "2026-12-30",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Australian Dollar declines below 0.6500 ahead of Fed Minutes - tmgm.com",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "해외 환율 시황으로 업무 관련성 낮음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[2026 금융·증권 10대 뉴스] 코스피 9114 찍고 4697까지…급등락 속에 바뀐 자본시장 규칙 - 폴리뉴스 Polinews",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "금융/증권 시장 결산 기사로 업무 관련성 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "'크로스2', 글로벌 흥행 청신호… 공개 3일 만 비영어 영화 2위 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "엔터테인먼트 산업 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[환율 전망] 외환시장, 길어진 만큼 깊어졌을까? - KB Think",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "단순 환율 전망 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "인천, G20 2028 정상회의 유치, 청소년도 나섰다 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "국제회의 유치 관련 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[속보] 대전 중구 선화동 건물 화재… 재난문자 발송 - 금강일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "지역 화재 사고.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "제네시스 GV90 일반 인도 시작 누적 생산 313대 - 기독일보",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차 제네시스 GV90의 실제 생산 및 인도 시작 정보로 우선순위 높음.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대자동차",
+          "buyer": "",
+          "place": "한국",
+          "subject": "제네시스 GV90",
+          "action": "생산 및 인도",
+          "period": "",
+          "event_date": "2026-12-30",
+          "figures": "313대"
+        }
+      },
+      "stage": "history_repeat",
+      "original_url": "https://www.christiandaily.co.kr/news/170117",
+      "published": "2026-12-30T10:23:52+09:00",
+      "publisher_published": "2026-12-30T10:23:52+09:00",
+      "rss_published": "2026-12-30T10:23:52+09:00",
+      "date_status": "date_verified",
+      "prior_title": "최고 2억원대 제네시스 'GV90' 지난달까지 313대 생산…첫 고객 인도 '초읽기' - 뉴시스",
+      "new_fact": ""
+    },
+    {
+      "title": "산은은 서울 스테이 , 한은은 세종으로 …이상한 결정의 '미스터리' - 논객닷컴",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "금융기관 이전 관련 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[종합] 생산 반등에도 소비·투자 '뒷걸음'…소매판매 6년9개월 만에 전 품목 부진 - 뉴스핌",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "국내 소비 및 투자 지표로 산업 전반의 경기 상황 파악용.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "한국",
+          "subject": "소비 및 투자",
+          "action": "부진",
+          "period": "",
+          "event_date": "2026-12-30",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "Chips Fall as Battery Stocks Rally; LG Energy Solution Jumps Over 4% - Seoul Economic Daily",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "배터리 관련 기업의 주가 및 시장 동향으로 공급망 관련 참고 가능.",
+        "category": "자동차",
+        "event": {
+          "actor": "LG에너지솔루션",
+          "buyer": "",
+          "place": "",
+          "subject": "배터리",
+          "action": "주가 상승",
+          "period": "",
+          "event_date": "2026-12-30",
+          "figures": "4%"
+        }
+      },
+      "stage": "accepted",
+      "original_url": "https://en.sedaily.com/market/2026/12/30/chips-fall-as-battery-stocks-rally-lg-energy-solution-jumps",
+      "published": "2026-12-30T10:15:15+09:00",
+      "publisher_published": "2026-12-30T10:15:15+09:00",
+      "rss_published": "2026-12-30T10:15:15+09:00",
+      "date_status": "date_verified",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스 - 동아일보",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "제조업 생산 지표로 산업 동향 파악용.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "한국",
+          "subject": "제조업",
+          "action": "생산 감소",
+          "period": "2026-11",
+          "event_date": "2026-12-30",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[위클리오늘] 코스피 5100선 출발···환율 1330원대 - 위클리오늘",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "단순 시황 나열 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "정치후원 독려한 산은은 서울, 독립성 외친 한은은 세종…엇갈린 지방 이전 잣대 - 조세일보",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "자동차 산업과 무관한 공공기관 이전 관련 정치 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "대구 고령자 3953명 운전면허 반납했으나 지원금 못 받았다... 하중환 \"국비지원 확대해야\" - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "자동차 산업 생산 및 공급과 무관한 고령자 면허 반납 정책임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "김정은, 한국을 '무조건 배척'…미국엔 적대정책 철회 조건 제시 - 국제뉴스",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "국제 정세 변화이나 자동차 산업에 직접적인 영향이 명시되지 않음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "美 국채금리 상승에도 환율, 1330원대 중반 등락 - 아주경제",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "환율 변동은 자동차 수출입에 영향을 주나, 단순 시황 정보로 판단됨.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "로봇·드론으로 산업단지 재난 대응… 산단공 4년 연속 우수기관 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "자동차 산업과 무관한 로봇/드론 활용 산업단지 재난 대응임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한국가스공사, 재난관리 대통령 표창 2관왕… 에너지 안보 역량 입증 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "에너지 공사 관련 표창으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "美 관세·中 경쟁 심화…자동차 부품株, 내년 '옥석 가리기' 본격화 - 뉴시스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "부품주에 대한 단순 주가 시황 및 전망 기사로 업무 관련성이 낮음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "민주평통 선양협의회 초청 관저 만찬(12.28) 상세보기|공관활동 | 주선양 대한민국 총영사관 - Mofa.go.kr",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "공관 활동 홍보성 기사로 업무와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[미르의 알기쉬운 비즈니스]전기차 불황에 버린 분리막 공장…AI 시대 새 주인 만났다 - 미디어펜",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "전기차 불황에 따른 분리막 공장 용도 변경으로, 자동차 생산 직접 영향이 낮음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "미국 인프라 투자 늘면 철강 수요도 뛴다…현대제철·세아제강 '눈길' - 핀포인트뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "철강 산업 전망 기사로 자동차 산업 직접 영향이 부족함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "11월 산업생산 0.6% 반등… 소비·투자 두 달 연속 감소 - 한국일보",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "산업생산 지표는 자동차 산업의 거시적 환경을 반영하나 구체적 사건이 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "한서희 \"필로폰 투약 후회…딸 변하는 모습 보는 母 슬펐다\" - 한국경제",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "사회면 사건으로 업무와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "12월 30일 모닝브리프｜뉴욕 하락·코스피 마지막 장 점검 - 미디어원",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 시황 및 모닝브리프 종합 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[YE추적] “정치를 대국적으로” “수준 낮은 대통령”…대학생들, 정부·여당 직격 - 영남이코노믹",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치적 견해를 다룬 기사로 업무와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[단독]국회예산결산특위 방문단장 자격으로 4박 6일 일정…현대차 HTWO·이항·DJI·BYD·텐센트 방문 - 지이코노미",
+      "assessment": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "국회 방문단이 현대차 HTWO 시설을 방문한 건으로, 정책적 교류 차원에서 후보군으로 분류.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "한국",
+          "subject": "HTWO",
+          "action": "시설 방문",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "accepted",
+      "original_url": "https://www.geconomy.co.kr/mobile/article.html?no=327246",
+      "published": "2026-12-30T07:38:20+09:00",
+      "publisher_published": "2026-12-30T07:38:20+09:00",
+      "rss_published": "2026-12-30T07:38:20+09:00",
+      "date_status": "date_verified",
+      "prior_title": "",
+      "new_fact": ""
+    },
+    {
+      "title": "Foreigners Dump 700 Billion Won of Chip Giants, Buy Batteries and Biotech - Seoul Economic Daily",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 및 외국인 투자 동향 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "美 국채금리 '껑충'...달러 '절상' vs 국제 금값·유가 '뚝' - 초이스경제",
+      "assessment": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "국제 유가 및 환율 변동은 물류 및 원가에 영향을 미치는 요소임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[사설] 재판관 회피 없이 시작 헌재 탄핵심판, 신속한 결정 내려라 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치적 탄핵 심판 관련 사설임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "박정 의원 주최, 이재명 정부 3년 차 외교안보 전략 토론회 개최 - 파주민보",
+      "assessment": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치 토론회 개최 기사로 업무와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[朝鮮칼럼] 정치가 금융을 뒤흔든 한 해 - 조선일보",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "금융 정책에 대한 일반적인 칼럼으로 자동차 산업의 직접적인 영향이 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "남영테크,친환경 아스팔트 첨가제로 도로 포장 혁신 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "건설 자재 관련 기사로 자동차 생산 및 공급망과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "서한, 균열보수와 도장 마감을 통합한 공법 선봬 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "건설 공법 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "산업 자동화 확산에 힘입어 글로벌 광학식 습도 센서 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 산업 전망 보고서로 자동차 산업의 구체적 변화와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "중국의 영토 없는 팽창주의 - 브런치",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "국제 정세에 관한 일반적인 분석 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "\"한은 세종 가는데... 여의도 남은 산은, 비결은 노동자 정치세력화 전략\" - 파이낸셜뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "금융권 노동 이슈로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "李대통령 “세종 제2집무실, 속도감 있게 진행” 지시 - 시사저널",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "정부 청사 이전 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "국회입법조사처, 국내 실정 반영한 합리적 미디어 통합 규제 체계 마련 제언 - 한국미래일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "미디어 규제 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "LG双足机器人爬楼梯 现代Atlas搬货 CES 2027 - 汽车之家",
+      "assessment": {
+        "section": "제외",
+        "score": 40,
+        "reason": "로봇 기술 관련 기사로 자동차 생산 공정의 직접적인 변화로 보기 어려움.",
+        "category": "기타",
+        "event": {
+          "actor": "현대자동차",
+          "buyer": "",
+          "place": "",
+          "subject": "Atlas 로봇",
+          "action": "전시",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "서왕진 “산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선 안 돼” - 전기신문",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "산업용 전기요금 관련 논의이나 자동차 산업에 특화된 영향이 명시되지 않음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "李 대통령 \"부동산 투기 핵심은 금융\"… 이번엔 대출 차등화 카드 - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "부동산 금융 정책으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "제2국무회의까지 만들었지만… 지방공무원 10명 중 7명 \"중앙·지방 관계 수직적\" - 한국일보",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "지방 행정 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "波士顿动力招募机器人手项目主管 计划推进Atlas量产 - 凤凰网",
+      "assessment": {
+        "section": "제외",
+        "score": 30,
+        "reason": "로봇 기업의 채용 및 양산 계획으로 자동차 산업의 직접적인 생산 변화와는 거리가 있음.",
+        "category": "기타",
+        "event": {
+          "actor": "보스턴 다이내믹스",
+          "buyer": "",
+          "place": "",
+          "subject": "Atlas",
+          "action": "양산 추진",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "2026 대통령 해외순방··· 정상외교, 국익 지평 넓혔다 - 블로그",
+      "assessment": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정상 외교 홍보성 기사로 구체적인 산업 변화가 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "미국 자분탐상검사 장비 시장: 규모, 동향 및 2035까지의 예측 - IndexBox",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 산업 전망 보고서로 자동차 산업의 구체적 변화와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    },
+    {
+      "title": "[숫자로 돌아본 2026 금융] '1555.8→1314.4'...요동친 달러·원환율, 연고점比 최고 15.5% 반락 (1편) - 오피니언뉴스",
+      "assessment": {
+        "section": "제외",
+        "score": 20,
+        "reason": "환율 시황 분석으로 자동차 산업의 구체적 공급망 변화와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "stage": "editorial_excluded"
+    }
+  ]
+}

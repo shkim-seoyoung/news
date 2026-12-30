@@ -7360,6 +7360,64 @@
         }
       ]
     },
+    "event-v13:lg에너지솔루션::배터리:주가상승:": {
+      "id": "8497f9ca7ce9284b",
+      "title": "Chips Fall as Battery Stocks Rally; LG Energy Solution Jumps Over 4% - Seoul Economic Daily",
+      "summary": "중국 정부의 배터리 생산 과잉 해소 정책과 수출용 리튬이온 배터리에 대한 부가가치세 환급 폐지 소식에 국내 이차전지 관련주가 강세를 보였다. 또한 쿠바의 니켈·코발트 공급 차질 우려가 원자재 가격 반등 기대로 이어지며 투자 심리에 영향을 미쳤다.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3lXczM1YXEyUW5ILUV2Vm0zWjZ4Zk5pNm9WOUt2WXFpUVZobDV4NG1wQWF1V290YU5zSHpMaENiY2UxV1BsQ3JndVdCYy1kb215NnIyVmF1M29HdFVFdHctQmdRVnVYZmFzSUoyemNYSzhGVjV3S3ZaaXJWdDZMd05EblpzOVZIVjhKS2VMTzBMRmpZZm52VndIWkU2b1FUVGc?oc=5",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3lXczM1YXEyUW5ILUV2Vm0zWjZ4Zk5pNm9WOUt2WXFpUVZobDV4NG1wQWF1V290YU5zSHpMaENiY2UxV1BsQ3JndVdCYy1kb215NnIyVmF1M29HdFVFdHctQmdRVnVYZmFzSUoyemNYSzhGVjV3S3ZaaXJWdDZMd05EblpzOVZIVjhKS2VMTzBMRmpZZm52VndIWkU2b1FUVGc?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-30",
+          "fields": {
+            "actor": "LG에너지솔루션",
+            "buyer": "",
+            "place": "",
+            "subject": "배터리",
+            "action": "주가 상승",
+            "period": "",
+            "event_date": "2026-12-30",
+            "figures": "4%"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3lXczM1YXEyUW5ILUV2Vm0zWjZ4Zk5pNm9WOUt2WXFpUVZobDV4NG1wQWF1V290YU5zSHpMaENiY2UxV1BsQ3JndVdCYy1kb215NnIyVmF1M29HdFVFdHctQmdRVnVYZmFzSUoyemNYSzhGVjV3S3ZaaXJWdDZMd05EblpzOVZIVjhKS2VMTzBMRmpZZm52VndIWkU2b1FUVGc?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차:한국:htwo:시설방문:": {
+      "id": "d68f721dbc319a45",
+      "title": "[단독]국회예산결산특위 방문단장 자격으로 4박 6일 일정…현대차 HTWO·이항·DJI·BYD·텐센트 방문 - 지이코노미",
+      "summary": "어기구 국회의원이 국회예산결산특별위원회 방문단장 자격으로 중국 광둥성을 방문해 현대차 HTWO, 이항, DJI, BYD, 텐센트 등 주요 기업의 현황을 시찰했다. 이번 방문은 중국 첨단산업의 발전 현황을 파악하고 현지 진출 국내 기업에 대한 국회 차원의 지원 방안을 모색하기 위해 진행되었다.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kNXZucHRIbEhJNUVodmFCLXUtRVFlSGw0UkNMTmxZRmdxdHdZeDlna1dEWnVxQkJlbVR4aHk3enRyMkZ3R0FkUTl0c3BuUXQ3WEJZdkU0VllHYWFSSmtFLWs3NWJUcTA?oc=5",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kNXZucHRIbEhJNUVodmFCLXUtRVFlSGw0UkNMTmxZRmdxdHdZeDlna1dEWnVxQkJlbVR4aHk3enRyMkZ3R0FkUTl0c3BuUXQ3WEJZdkU0VllHYWFSSmtFLWs3NWJUcTA?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-30",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "한국",
+            "subject": "HTWO",
+            "action": "시설 방문",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kNXZucHRIbEhJNUVodmFCLXUtRVFlSGw0UkNMTmxZRmdxdHdZeDlna1dEWnVxQkJlbVR4aHk3enRyMkZ3R0FkUTl0c3BuUXQ3WEJZdkU0VllHYWFSSmtFLWs3NWJUcTA?oc=5"
+        }
+      ]
+    },
     "event-v13:르노코리아:부산:부산공장:생산전략:": {
       "id": "273e3ae8c60ec698",
       "title": "남의 차로 버티는 르노코리아, 부산공장 딜레마 - 한국금융신문",

@@ -1,25 +1,23 @@
 {
   "date": "2026-12-30",
   "health": {
-    "rss": 148,
-    "candidates": 215,
-    "published": 4,
-    "added": 4,
+    "rss": 141,
+    "candidates": 210,
+    "published": 6,
+    "added": 2,
     "pending": 0,
     "stages": {
-      "editorial_excluded": 185,
-      "date_verified": 13,
-      "history_repeat": 2,
+      "editorial_excluded": 188,
+      "history_repeat": 3,
       "date_unverified": 8,
       "date_outside_window": 1,
-      "eligible": 1,
-      "accepted": 4,
-      "repeat_locked": 1
+      "date_verified": 8,
+      "accepted": 2
     },
     "ai_blocked": false
   },
-  "updated_at": "2026-12-30T06:47:25.979241+09:00",
-  "article_count": 4,
+  "updated_at": "2026-12-30T11:47:29.992882+09:00",
+  "article_count": 6,
   "ai_enabled": true,
   "articles": [
     {
@@ -254,6 +252,156 @@
       "retry_pending": false,
       "image_url": "",
       "persistent_event_id": "1d62ffb766b027d1"
+    },
+    {
+      "id": "7b8d3d7b9adeee",
+      "title": "Chips Fall as Battery Stocks Rally; LG Energy Solution Jumps Over 4% - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3lXczM1YXEyUW5ILUV2Vm0zWjZ4Zk5pNm9WOUt2WXFpUVZobDV4NG1wQWF1V290YU5zSHpMaENiY2UxV1BsQ3JndVdCYy1kb215NnIyVmF1M29HdFVFdHctQmdRVnVYZmFzSUoyemNYSzhGVjV3S3ZaaXJWdDZMd05EblpzOVZIVjhKS2VMTzBMRmpZZm52VndIWkU2b1FUVGc?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-30T10:15:15+09:00",
+      "rss_published": "2026-12-30T10:15:15+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "전동화",
+      "description": "Chips Fall as Battery Stocks Rally; LG Energy Solution Jumps Over 4% Seoul Economic Daily",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "배터리 관련 기업의 주가 및 시장 동향으로 공급망 관련 참고 가능.",
+        "category": "자동차",
+        "event": {
+          "actor": "LG에너지솔루션",
+          "buyer": "",
+          "place": "",
+          "subject": "배터리",
+          "action": "주가 상승",
+          "period": "",
+          "event_date": "2026-12-30",
+          "figures": "4%"
+        }
+      },
+      "event_data": {
+        "actor": "LG에너지솔루션",
+        "buyer": "",
+        "place": "",
+        "subject": "배터리",
+        "action": "주가 상승",
+        "period": "",
+        "event_date": "2026-12-30",
+        "figures": "4%"
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n004",
+      "related_articles": [],
+      "original_url": "https://en.sedaily.com/market/2026/12/30/chips-fall-as-battery-stocks-rally-lg-energy-solution-jumps",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-30T10:15:15+09:00",
+      "source_excerpt": "| Summary | Save A A A A view of EcoPro's headquarters in Ochang. EcoPro Secondary battery shares including LG Energy Solution (373220), EcoPro (086520) and EcoPro BM (247540) are rallying. The gains are attributed to growing expectations that Korean manufacturers will reap spillover benefits after the Chinese government said it would correct excess battery production capacity. According to the Korea Exchange, LG Energy Solution was trading at 369,500 won as of 9:59 a.m. on Dec. 30, up 4.23% from the previous session. EcoPro BM rose 6.70% to 111,400 won, while EcoPro gained 5.98% to 78,000 won. At the same time, Samsung Electronics and SK hynix were down 2.13% and 3.03%, respectively. Secondary battery stocks also surged the previous day. Samsung SDI soared 11.89%, while EcoPro BM (7.85%), EcoPro (7.60%) and LG Energy Solution (3.65%) all closed higher. China's production adjustment policy is cited as the driving force behind the share gains. At a recent meeting in Beijing, China's Ministry of Industry and Information Technology presented capacity control in the solar and lithium battery industries as a key task for next year. Chinese manufacturers have rapidly expanded factories and flooded the market with cheap batteries. Expectations that reduced Chinese output would weaken price competition and improve profitability at Korean producers are seen as lifting the shares. Another measure that would reduce the price competitiveness of Chinese-made batteries is also set to take effect. Starting in January, China will abolish a system that refunded value-added tax on exports of lithium-ion batteries for electric vehicles and energy storage systems (ESS). Without the VAT rebate, Chinese firms are expected to have less room to lower export prices. Secondary battery-related shares also surged the previous day. Samsung SDI soared 11.89%, while EcoPro BM (7.85%), EcoPro (7.60%) and LG Energy Solution (3.65%) closed higher. Concerns that supplies of nickel and cobalt, key battery raw materials, could shrink after the United States struck Cuban military facilities on Dec. 28 local time also had an impact. Cuba is a major producer of nickel and cobalt. Expectations of a rebound in raw material prices are also seen as drawing demand from investors seeking to buy up shares that had fallen sharply. # LGEnergySolution # EcoPro # EcoProBM # SamsungSDI # BatteryStocks # KOSPI Original reporting by Lee Young-ho for Seoul Economic Daily. AI-translated from Korean. Quotes from foreign sources are based on Korean-language reports and may not reflect exact original wording. View Korean original ↗ Translation Policy Watch · Seoul Economic Daily More → 0:56 Trump Calls Cuba Strike 'Phase One' — But Was the Drone Threat Even Real? 0:56 ← Back to Home",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "중국 정부의 배터리 생산 과잉 해소 정책과 수출용 리튬이온 배터리에 대한 부가가치세 환급 폐지 소식에 국내 이차전지 관련주가 강세를 보였다. 또한 쿠바의 니켈·코발트 공급 차질 우려가 원자재 가격 반등 기대로 이어지며 투자 심리에 영향을 미쳤다.",
+      "impact": "중국산 배터리의 가격 경쟁력 약화로 국내 배터리 제조사의 수익성 개선 기대감이 형성되었다. 다만, 원자재 공급망 불안정성은 향후 배터리 제조 원가에 변수로 작용할 수 있어 모니터링이 필요하다.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "중국 공업정보화부의 태양광 및 리튬 배터리 산업 생산능력 통제 방침 발표",
+          "2026년 1월부터 중국의 전기차 및 ESS용 리튬이온 배터리 수출 부가가치세 환급 제도 폐지 예정"
+        ],
+        "key_points": [
+          "중국발 공급 과잉 해소 기대에 따른 LG에너지솔루션, 에코프로, 에코프로비엠 등 주가 상승",
+          "미국의 쿠바 군사시설 타격으로 인한 니켈·코발트 공급망 위축 우려",
+          "중국산 배터리 수출 가격 경쟁력 하락 전망"
+        ],
+        "what_to_watch": "중국 배터리 생산 통제 정책의 실제 이행 수준과 글로벌 배터리 원자재 가격 변동 추이",
+        "fact_check": "중국은 2026년 1월부터 리튬이온 배터리 수출 부가가치세 환급 제도를 폐지할 예정임"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "8117dd835c75c5c2",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "8497f9ca7ce9284b"
+    },
+    {
+      "id": "e5ea8f01fd1eca",
+      "title": "[단독]국회예산결산특위 방문단장 자격으로 4박 6일 일정…현대차 HTWO·이항·DJI·BYD·텐센트 방문 - 지이코노미",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kNXZucHRIbEhJNUVodmFCLXUtRVFlSGw0UkNMTmxZRmdxdHdZeDlna1dEWnVxQkJlbVR4aHk3enRyMkZ3R0FkUTl0c3BuUXQ3WEJZdkU0VllHYWFSSmtFLWs3NWJUcTA?oc=5",
+      "source": "지이코노미",
+      "published": "2026-12-30T07:38:20+09:00",
+      "rss_published": "2026-12-30T07:38:20+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "자동차",
+      "description": "[단독]국회예산결산특위 방문단장 자격으로 4박 6일 일정…현대차 HTWO·이항·DJI·BYD·텐센트 방문 지이코노미",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "국회 방문단이 현대차 HTWO 시설을 방문한 건으로, 정책적 교류 차원에서 후보군으로 분류.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "한국",
+          "subject": "HTWO",
+          "action": "시설 방문",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대차",
+        "buyer": "",
+        "place": "한국",
+        "subject": "HTWO",
+        "action": "시설 방문",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n005",
+      "related_articles": [],
+      "original_url": "https://www.geconomy.co.kr/mobile/article.html?no=327246",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-30T07:38:20+09:00",
+      "source_excerpt": "지이코노미 이우영 기자 |어기구 국회의원(더불어민주당·충남 당진시)이 국회예산결산특별위원회 방문단장 자격으로 중국 화남지방의 정치·경제·행정·문화 중심지이자 중국 제조업의 심장으로 불리는 광둥성을 4박 6일간 방문하고 귀국길에 올랐다. 국회 기후에너지환경노동위원회 소속인 어기구 국회의원의 이번 방문은 중국의 첨단산업 발전 현황을 직접 살펴보고 현지에 진출한 국내 기업과 기관의 상황을 파악해 국회 차원의 지원방안을 모색하기 위해 마련됐다. 광둥성은 인구 약 1억 2,700만 명으로, 2023년 기준 국내총생산(GDP)이 13조 5,673억 위안에 달하는 중국 최대 경제 규모의 성급 행정구역이다. AI와 반도체, 드론, 자동차, 신재생에너지, 수소경제 등 첨단제조산업을 중심으로 산업 경쟁력을 확대하고 있다. 어 의원은 올해 APEC 개최도시인 선전과 광저우를 중심으로 중국 혁신산업의 성장 현장을 둘러보고 글로벌 시장에서 경쟁력을 확보한 주요 기업들의 기술과 사업 전략을 살펴봤다. 첫 일정으로 광저우에 위치한 현대자동차 수소연료전지시스템 생산법인 HTWO를 방문했다. 어 의원은 세계 최대 수소 생산국인 중국 시장 공략을 위해 현지에서 사업을 추진하고 있는 현대차 관계자들을 격려하고, 2025년 공장 준공 이후 사업실적과 중국의 수소차 지원정책, 중국 정부와의 협력관계 등에 대해 의견을 나눴다. 현대차그룹 최초의 해외 수소연료전지 연구개발·생산·판매법인인 중국 HTWO는 수소(Hydrogen)와 인류(Humanity)의 의미를 담고 있다. 연간 6,500대 규모의 수소연료전지시스템 생산능력을 갖추고 있으며, 중국 내 수소연료전지시스템 외자기업 가운데 누적판매 1위를 기록하고 있다. 이어 광저우에 있는 중국 최대 무인 드론항공기 제조기업 이항(E-HANG)을 방문해 도심항공모빌리티(UAM) 산업의 기술 수준과 상용화 가능성을 살펴봤다. 어 의원은 무인 드론항공기의 경제성과 상용화 전망을 비롯해 중국의 관련 규제와 정책 동향 등에 대해 논의했다. 이항은 도심항공모빌리티 분야 세계 10대 기업으로 꼽히는 미국 나스닥 상장기업이다. 중국 최초로 자율 여객 드론 운항인증서를 획득하고 세계 최초로 상업 운항을 시작했으며, 한국을 포함한 21개국에서 7만6,000회 이상의 시험비행 경험을 보유하고 있다. 선전으로 이동한 어 의원은 세계 드론 시장을 주도하는 디제이아이(DJI)를 방문했다. 농업용과 의료용, 택배용, 산불감시용 등 다양한 산업 분야에 활용되는 드론을 살펴보고 기술 경쟁력과 산업 활용 가능성을 확인했다. DJI는 세계 드론 시장의 약 50%를 점유하고 있으며, 소비자용과 산업용 드론을 중심으로 글로벌 시장에서 높은 경쟁력을 확보하고 있다. 세계 전기차 시장을 주도하는 비야디(BYD) 방문도 이어졌다. 어 의원은 배터리 기업에서 출발해 글로벌 자동차 기업으로 성장한 BYD의 경쟁력과 중국 전기차 시장 동향, 자율주행 기술 및 관련 제도 등에 대해 의견을 나눴다. BYD는 2024년 전기차 178만 대를 판매하며 세계 전기차 시장에서 선두권에 올랐다. 자체 개발한 자율주행 시스템 '갓츠 아이(God's Eye)'를 전 모델에 무료 탑재하는 방안을 추진하고 있으며, 5분 충전으로 400㎞를 주행할 수 있는 메가와트급 초고속 충전기술을 개발하는 등 전기차 기술 경쟁력을 확대하고 있다. 어 의원은 이어 선전에 본사를 둔 글로벌 IT기업 텐센트(Tencent)를 찾아 중국의 AI 산업과 디지털 플랫폼 성장 전략을 살펴봤다. 위챗의 성공 요인과 중국의 AI 기술 동향, 한국 기업과의 협력 가능성 등을 주제로 현지 관계자들과 논의를 진행했다. 1998년 선전에서 설립된 텐센트는 위챗과 QQ를 운영하는 중국 대표 IT기업으로, AI와 스마트 솔루션, 게임, 클라우드, 핀테크 등 다양한 분야에서 사업을 펼치고 있다. 위챗 월간 이용자는 10억 명 이상이며, 글로벌 게임 시장에서도 영향력을 확대하고 있다. 이번 방문을 통해 어 의원은 광둥성과 선전이 중국 첨단산업의 중심지로 성장한 배경과 글로벌 기업들의 경쟁력을 확인했다. 중국에는 '중국의 수천 년 역사를 알고 싶으면 시안을, 수백 년의 역사는 베이징을, 현재를 알고 싶으면 상하이를, 미래를 알고 싶으면 중국의 실리콘밸리인 선전을 보라'는 말이 있다. 실제로 선전에는 텐센트와 화웨이, BYD, DJI 등 중국을 대표하는 첨단기업들의 본사와 연구센터가 자리 잡고 있다. 1980년 중국 최초의 경제특구로 지정된 이후 개혁개방의 출발점이 된 선전은 이제 첨단기술과 제조업 혁신을 이끄는 글로벌 산업도시로 성장했다. 어 의원은 이번 현장 방문을 통해 중국 첨단기업들의 기술 발전 속도와 산업 생태계의 경쟁력을 직접 확인하는 한편, 중국 시장에서 경쟁하고 있는 우리나라 제조업의 현실과 향후 대응 방향에 대해서도 고민하게 됐다고 밝혔다. 특히 수소와 전기차, 드론, AI 등 미래 산업 분야에서 중국 기업들의 기술 개발과 시장 확대가 빠르게 진행되고 있는 만큼 국내 기업의 기술 경쟁력 확보와 해외시장 진출을 위한 정책적 지원의 중요성도 확인했다. 어기구 의원은 “중국의 미래를 보려면 선전을 보라는 말처럼 이번 방문에서 첨단 기술로 무장한 중국 기업들의 성장과 산업 경쟁력을 직접 확인할 수 있었다”며 “1980년 중국 최초 경제특구로 지정된 선전이 앞으로 어디까지 발전할지 주목된다”고 밝혔다. 이어 “텐센트와 화웨이, BYD, DJI 등 글로벌 시장을 선도하는 중국 기업들의 성장세를 보면서 우리나라 제조업이 중국과의 치열한 경쟁 속에서 어떻게 경쟁력을 확보하고 나아가야 할지 큰 숙제를 안고 돌아간다”며 “현지에 진출한 국내 기업들이 안정적으로 사업을 확대할 수 있도록 국회 차원의 지원방안도 지속적으로 모색하겠다”고 말했다.",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "어기구 국회의원이 국회예산결산특별위원회 방문단장 자격으로 중국 광둥성을 방문해 현대차 HTWO, 이항, DJI, BYD, 텐센트 등 주요 기업의 현황을 시찰했다. 이번 방문은 중국 첨단산업의 발전 현황을 파악하고 현지 진출 국내 기업에 대한 국회 차원의 지원 방안을 모색하기 위해 진행되었다.",
+      "impact": "현대차의 중국 내 수소연료전지 생산법인인 HTWO의 사업 현황과 중국 정부의 수소차 지원 정책을 확인했다. 향후 중국 내 수소 및 전기차 시장 경쟁 심화에 따른 국내 제조업의 대응 전략과 정책적 지원 필요성이 강조되었다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "어기구 의원의 중국 광둥성 4박 6일 방문",
+          "중국 첨단산업(수소, 전기차, 드론, AI) 현장 시찰 및 국내 기업 지원 방안 모색"
+        ],
+        "key_points": [
+          "현대차 HTWO 광저우 법인 방문: 연간 6,500대 생산능력 및 중국 내 수소연료전지 외자기업 누적판매 1위 확인",
+          "중국 주요 기업 시찰: 이항(UAM), DJI(드론), BYD(전기차), 텐센트(IT/AI)의 기술력 및 시장 전략 파악",
+          "중국 선전·광저우 중심의 첨단산업 생태계 경쟁력 확인"
+        ],
+        "what_to_watch": "중국 정부의 수소차 및 전기차 지원 정책 변화와 이에 따른 현대차 HTWO의 현지 사업 전략 대응",
+        "fact_check": "현대차 HTWO는 현대차그룹 최초의 해외 수소연료전지 연구개발·생산·판매법인임"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "79c8c3f956cec524",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "d68f721dbc319a45"
     },
     {
       "id": "b91feb768d22d4",

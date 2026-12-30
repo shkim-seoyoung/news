@@ -6651,7 +6651,23 @@
       },
       "work_category": "기타",
       "second_pass": true,
-      "retry_pending": true
+      "retry_pending": true,
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 30,
+        "reason": "자동차 산업에 대한 단순 종합 전망 기사로, 구체적인 생산, 투자, 공급망 변화 정보가 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      }
     },
     {
       "id": "6f98a567652eac",
@@ -9049,6 +9065,2061 @@
         "section": "제외",
         "score": 10,
         "reason": "단순 주가 시황 프로그램으로 업무 뉴스 가치가 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "e31d3feec005c9",
+      "title": "국힘, '서울잔류' 산은 노조 與후원에 \"지방이전이 자리장사냐\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RdWE2SjZIczM4MG9handHWndUYlhSOTl2RjAtSktVZTB5QWtYVkM5a0hIQ2RHejVoQ2F3RzJPU005OXhRUjNKT3pmd2tPQ2x4LXpucEhTampKaGfSAWBBVV95cUxNTl82TmRVZFI1bjdVay1YQ08xblg0eG9zUTJ2QjQzTUc4WEY2ZDVZQUJ5Zi1LVzVKb25jQ2JkRDVOdGs5MXRZTUVVemtfdXItMTJEV2ExVmZYdmdsZ19RdUc?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-30T11:37:00+09:00",
+      "rss_published": "2026-12-30T11:37:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "국힘, '서울잔류' 산은 노조 與후원에 \"지방이전이 자리장사냐\" 연합뉴스",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 정치/금융 공공기관 이전 관련 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "2a44cd1343aecb",
+      "title": "국힘 \"노조의 `정치 세력화`로 부산 이전 막은 산은…정부 `내편 챙기기` 자리장사\" - 국제신문",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT0d4ZXlTYUxxQmxaT2d4VlN3a0NpRFlYM295amZwLXlrSmgyc2ZiSG0yemc4a0VQeDhFcjlEUV82WXFtUzMwWkdvZ0VTUWlPNjlva3ZTTjB3S1A3elRlLVFsbXNZWHg0X0lxeTdHb0dHWXVaNWdjYnEyLU1vSVl1V0t5WUlaZDlaZ2tmaGtn?oc=5",
+      "source": "국제신문",
+      "published": "2026-12-30T11:26:00+09:00",
+      "rss_published": "2026-12-30T11:26:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "국힘 \"노조의 `정치 세력화`로 부산 이전 막은 산은…정부 `내편 챙기기` 자리장사\" 국제신문",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "자동차 산업과 무관한 정치/금융 공공기관 이전 관련 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "99730fdc77c8fa",
+      "title": "11월 산업생산 0.6% 반등…소매판매·설비투자는 두 달째 감소 - 우리경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oRHZkUEJMNXVYcVlueVZDVFRQTmFnTE8yRXlUSVJBOVg0dTBnWmkyS2RjRl9mS1NMLWc5YkRyVHBfVjlxZlkzR1lERzBDRjdMal93TDRFclU?oc=5",
+      "source": "우리경제신문",
+      "published": "2026-12-30T11:11:30+09:00",
+      "rss_published": "2026-12-30T11:11:30+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "자동차",
+      "description": "11월 산업생산 0.6% 반등…소매판매·설비투자는 두 달째 감소 우리경제신문",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "국내 산업생산 지표로 거시 경제 흐름 파악용.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "한국",
+          "subject": "산업생산",
+          "action": "지표 발표",
+          "period": "2026-11",
+          "event_date": "2026-12-30",
+          "figures": "0.6%"
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "한국",
+        "subject": "산업생산",
+        "action": "지표 발표",
+        "period": "2026-11",
+        "event_date": "2026-12-30",
+        "figures": "0.6%"
+      },
+      "work_category": "자동차"
+    },
+    {
+      "id": "711b1b44901b95",
+      "title": "美 추가 금리 인상 전망에 '킹달러'…11년 만에 최대폭 상승 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qRGppUmlPZGxDRVY5X05WRXp0UFp3VWVhejlqQWQzb3lUWW5vdkdVcXpadnVod2M2bVhXbUJnRjhvMDU3Rm56M0drLTNPOVdRampRMFVyNEN0dw?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-30T11:01:29+09:00",
+      "rss_published": "2026-12-30T11:01:29+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "경제·금융",
+      "description": "美 추가 금리 인상 전망에 '킹달러'…11년 만에 최대폭 상승 한국경제",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "환율 변동은 수출입 물류 및 원가에 영향을 미치는 주요 경제 지표임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "미국",
+          "subject": "환율",
+          "action": "상승",
+          "period": "",
+          "event_date": "2026-12-30",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "미국",
+        "subject": "환율",
+        "action": "상승",
+        "period": "",
+        "event_date": "2026-12-30",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "6b4bde9ea12dce",
+      "title": "Australian Dollar declines below 0.6500 ahead of Fed Minutes - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlc1bGtSeWJsY0dQekwtbjF3MlNhNktJSlhrbUp5Nnd5OE1GUUJYSnc1MW5hSnVqQmFzWEV3UWFaQ0U0NkhBamttUDVJdkFhSlJPc3ktMUxSRUpfQU1ZblpLSV91dzFxX2dXb2k5U0ZjcVp1X0tJTnFWYUotcDkyaE5sdXM3OVlwRGh2N0xZblBCeVRraVlQVnZCVDJKLVVfbWNYOVpSU0ZGMkxUNHRkNTZGWXd0al8wMklmYmNUaTA1bVk?oc=5",
+      "source": "tmgm.com",
+      "published": "2026-12-30T11:00:41+09:00",
+      "rss_published": "2026-12-30T11:00:41+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "경제·금융",
+      "description": "Australian Dollar declines below 0.6500 ahead of Fed Minutes tmgm.com",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "해외 환율 시황으로 업무 관련성 낮음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "11a5669f72ee34",
+      "title": "[2026 금융·증권 10대 뉴스] 코스피 9114 찍고 4697까지…급등락 속에 바뀐 자본시장 규칙 - 폴리뉴스 Polinews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80VUhRWUVGRUpLUDVQdHVSaFJlMzdSVDRvVy1nU2xnSmxqVGdOVTJSMTRCMTZaR2VsdnQwMTZIZnY0WDRPYkZwR1ZQcUZoTFZwc2JhN004YUhhUy01bXBhRTFzaUE2VktUUVFWOG13?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "published": "2026-12-30T10:47:37+09:00",
+      "rss_published": "2026-12-30T10:47:37+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "경제·금융",
+      "description": "[2026 금융·증권 10대 뉴스] 코스피 9114 찍고 4697까지…급등락 속에 바뀐 자본시장 규칙 폴리뉴스 Polinews",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "금융/증권 시장 결산 기사로 업무 관련성 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "0e5958625525c8",
+      "title": "'크로스2', 글로벌 흥행 청신호… 공개 3일 만 비영어 영화 2위 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvVWhUVHQ0NnZKSVhKVzhYb3Z6SWpEOW9GS2RyMkplVEI1cjYzZF9JS0p6NmlXR0pfVHRkSkg4LUFnUUJUTVlWem5lLXZ6SnlTTjU2Y0t6UjBsTFowa2sxQUpPdGtxb25QRlpBd0t30gFzQVVfeXFMT2xPbHUxUHFjRE9RY0ZrQU9MZzJRVGh2VUtLZG1rV1RhT1U0Q0FHQ1R6MWFRNFVmbzY5OVUzUll4WkM0azlPUTNDSTZIVTlyWGpIMXlpeFY1NWY1WTZxZ01xWWt5dUs3WGN6V2hoc2dfRVdkTQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-30T10:45:00+09:00",
+      "rss_published": "2026-12-30T10:45:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "'크로스2', 글로벌 흥행 청신호… 공개 3일 만 비영어 영화 2위 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "엔터테인먼트 산업 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "6cf1db7bbb4626",
+      "title": "[환율 전망] 외환시장, 길어진 만큼 깊어졌을까? - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54WDhCREEtVjZYdnFwOWZSY3ZmZTJuSFItS1Exa1VKR2Z6VjlGN2FmcF9naDRLZXFTQjFxTENUajBWTmlpMDN0TTYyakxlWjB6MlBpeWJ1NHVOR3o4ckNoLQ?oc=5",
+      "source": "KB Think",
+      "published": "2026-12-30T10:35:45+09:00",
+      "rss_published": "2026-12-30T10:35:45+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "경제·금융",
+      "description": "[환율 전망] 외환시장, 길어진 만큼 깊어졌을까? KB Think",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "단순 환율 전망 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "c1fb11273488c3",
+      "title": "인천, G20 2028 정상회의 유치, 청소년도 나섰다 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90bEpIaEFtOWc0QUFha1BTeXRSejBZRm1ZX3ZXOUluZjFoZTJrMnl4V1k2dVJhNWJNQXpWZE9DVUtmb0I1ZFdMbmNoNWptMkdQRDFjNFZPS08yeElLazF4cVRqQ1ZPelNTeGlCRlZR0gFzQVVfeXFMTkpnVGxqR3lTWTlsaGc1OUN6OWNONlR1TmpwZnBvbVNRTC1HaDE3NDZjLXEtT0h0OUpLOS16T01DQW5LbXNxX0xobjJ4UkZ2NklEclcxODh4Q0dLN0U1M3hlbmlvMHFnd2Fhb3dWM18wY3JMQQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-30T10:30:00+09:00",
+      "rss_published": "2026-12-30T10:30:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "인천, G20 2028 정상회의 유치, 청소년도 나섰다 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "국제회의 유치 관련 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "1cb6dd4be66a69",
+      "title": "[속보] 대전 중구 선화동 건물 화재… 재난문자 발송 - 금강일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwY3VUcTNITFpULVJhU19ybHhrUTg5bXZrM1JPcnhjcFpMMnhidGpGRWljbnp1TVRnYUNBV1o2T1RnV21DWXVhOUg3YW5pNGEtNHlGbGdWZGxmU1lVc0lkYjJhLUR6WkREZUE?oc=5",
+      "source": "금강일보",
+      "published": "2026-12-30T10:24:16+09:00",
+      "rss_published": "2026-12-30T10:24:16+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "[속보] 대전 중구 선화동 건물 화재… 재난문자 발송 금강일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "지역 화재 사고.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "02044b59b2a90f",
+      "title": "제네시스 GV90 일반 인도 시작 누적 생산 313대 - 기독일보",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YWUp1bDFHelZHTklVeE5BTjN1dkxCTURMNmRyTHY3bDV0cHRZbTdFR283VGY3MEJJeXVNN3QwZUo2YTV6MFFBb3RRMk9pSndVOVJ4ZkRHRdIBXEFVX3lxTFAyeFJyMVNCQk1QTV80MGMxMFlLdlBBR3p6WWRzdDNTazNOOTAxaEhtaEJuOUhMeTJfUnNMT3ZnUDFHb09TVVFUWndLWVlhblB2cVgyUHZMZDlzVXZx?oc=5",
+      "source": "기독일보",
+      "published": "2026-12-30T10:23:52+09:00",
+      "rss_published": "2026-12-30T10:23:52+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "자동차",
+      "description": "제네시스 GV90 일반 인도 시작 누적 생산 313대 기독일보",
+      "priority_markets": [
+        "인도"
+      ],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "현대차 제네시스 GV90의 실제 생산 및 인도 시작 정보로 우선순위 높음.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대자동차",
+          "buyer": "",
+          "place": "한국",
+          "subject": "제네시스 GV90",
+          "action": "생산 및 인도",
+          "period": "",
+          "event_date": "2026-12-30",
+          "figures": "313대"
+        }
+      },
+      "event_data": {
+        "actor": "현대자동차",
+        "buyer": "",
+        "place": "한국",
+        "subject": "제네시스 GV90",
+        "action": "생산 및 인도",
+        "period": "",
+        "event_date": "2026-12-30",
+        "figures": "313대"
+      },
+      "work_category": "자동차"
+    },
+    {
+      "id": "32d2b0977ab9df",
+      "title": "산은은 서울 스테이 , 한은은 세종으로 …이상한 결정의 '미스터리' - 논객닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56Szl2cHZYUTcyaEJFWkN2eWh6N1IxWE92bDRLY2F4VXl0b3ZnOW0zNWNYYnJIdmtSekpjblVhVTVUNko1U1ViNl9iS0h6R0lXSWtsaHhJRGFuOHJnTkFkVkctekdxQ3lVV0E?oc=5",
+      "source": "논객닷컴",
+      "published": "2026-12-30T10:19:27+09:00",
+      "rss_published": "2026-12-30T10:19:27+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "산은은 서울 스테이 , 한은은 세종으로 …이상한 결정의 '미스터리' 논객닷컴",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "금융기관 이전 관련 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "bb9c3161c9fb93",
+      "title": "[종합] 생산 반등에도 소비·투자 '뒷걸음'…소매판매 6년9개월 만에 전 품목 부진 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBndHVZMVRnZmNDUkpyM2RJZVJLQkxmMG43b3kxNGhiM1JRdEFNSEVXNi1uM2JLanJ6V1hHTWZKOW5YR1czZFRXam1jSXhuY0c3Z2ZBOVIxMVUxME0t?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-30T10:18:00+09:00",
+      "rss_published": "2026-12-30T10:18:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "자동차",
+      "description": "[종합] 생산 반등에도 소비·투자 '뒷걸음'…소매판매 6년9개월 만에 전 품목 부진 뉴스핌",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "국내 소비 및 투자 지표로 산업 전반의 경기 상황 파악용.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "한국",
+          "subject": "소비 및 투자",
+          "action": "부진",
+          "period": "",
+          "event_date": "2026-12-30",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "한국",
+        "subject": "소비 및 투자",
+        "action": "부진",
+        "period": "",
+        "event_date": "2026-12-30",
+        "figures": ""
+      },
+      "work_category": "자동차"
+    },
+    {
+      "id": "7b8d3d7b9adeee",
+      "title": "Chips Fall as Battery Stocks Rally; LG Energy Solution Jumps Over 4% - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3lXczM1YXEyUW5ILUV2Vm0zWjZ4Zk5pNm9WOUt2WXFpUVZobDV4NG1wQWF1V290YU5zSHpMaENiY2UxV1BsQ3JndVdCYy1kb215NnIyVmF1M29HdFVFdHctQmdRVnVYZmFzSUoyemNYSzhGVjV3S3ZaaXJWdDZMd05EblpzOVZIVjhKS2VMTzBMRmpZZm52VndIWkU2b1FUVGc?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-30T10:15:15+09:00",
+      "rss_published": "2026-12-30T10:15:15+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "전동화",
+      "description": "Chips Fall as Battery Stocks Rally; LG Energy Solution Jumps Over 4% Seoul Economic Daily",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "배터리 관련 기업의 주가 및 시장 동향으로 공급망 관련 참고 가능.",
+        "category": "자동차",
+        "event": {
+          "actor": "LG에너지솔루션",
+          "buyer": "",
+          "place": "",
+          "subject": "배터리",
+          "action": "주가 상승",
+          "period": "",
+          "event_date": "2026-12-30",
+          "figures": "4%"
+        }
+      },
+      "event_data": {
+        "actor": "LG에너지솔루션",
+        "buyer": "",
+        "place": "",
+        "subject": "배터리",
+        "action": "주가 상승",
+        "period": "",
+        "event_date": "2026-12-30",
+        "figures": "4%"
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n004",
+      "related_articles": [],
+      "original_url": "https://en.sedaily.com/market/2026/12/30/chips-fall-as-battery-stocks-rally-lg-energy-solution-jumps",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-30T10:15:15+09:00",
+      "source_excerpt": "| Summary | Save A A A A view of EcoPro's headquarters in Ochang. EcoPro Secondary battery shares including LG Energy Solution (373220), EcoPro (086520) and EcoPro BM (247540) are rallying. The gains are attributed to growing expectations that Korean manufacturers will reap spillover benefits after the Chinese government said it would correct excess battery production capacity. According to the Korea Exchange, LG Energy Solution was trading at 369,500 won as of 9:59 a.m. on Dec. 30, up 4.23% from the previous session. EcoPro BM rose 6.70% to 111,400 won, while EcoPro gained 5.98% to 78,000 won. At the same time, Samsung Electronics and SK hynix were down 2.13% and 3.03%, respectively. Secondary battery stocks also surged the previous day. Samsung SDI soared 11.89%, while EcoPro BM (7.85%), EcoPro (7.60%) and LG Energy Solution (3.65%) all closed higher. China's production adjustment policy is cited as the driving force behind the share gains. At a recent meeting in Beijing, China's Ministry of Industry and Information Technology presented capacity control in the solar and lithium battery industries as a key task for next year. Chinese manufacturers have rapidly expanded factories and flooded the market with cheap batteries. Expectations that reduced Chinese output would weaken price competition and improve profitability at Korean producers are seen as lifting the shares. Another measure that would reduce the price competitiveness of Chinese-made batteries is also set to take effect. Starting in January, China will abolish a system that refunded value-added tax on exports of lithium-ion batteries for electric vehicles and energy storage systems (ESS). Without the VAT rebate, Chinese firms are expected to have less room to lower export prices. Secondary battery-related shares also surged the previous day. Samsung SDI soared 11.89%, while EcoPro BM (7.85%), EcoPro (7.60%) and LG Energy Solution (3.65%) closed higher. Concerns that supplies of nickel and cobalt, key battery raw materials, could shrink after the United States struck Cuban military facilities on Dec. 28 local time also had an impact. Cuba is a major producer of nickel and cobalt. Expectations of a rebound in raw material prices are also seen as drawing demand from investors seeking to buy up shares that had fallen sharply. # LGEnergySolution # EcoPro # EcoProBM # SamsungSDI # BatteryStocks # KOSPI Original reporting by Lee Young-ho for Seoul Economic Daily. AI-translated from Korean. Quotes from foreign sources are based on Korean-language reports and may not reflect exact original wording. View Korean original ↗ Translation Policy Watch · Seoul Economic Daily More → 0:56 Trump Calls Cuba Strike 'Phase One' — But Was the Drone Threat Even Real? 0:56 ← Back to Home",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "중국 정부의 배터리 생산 과잉 해소 정책과 수출용 리튬이온 배터리에 대한 부가가치세 환급 폐지 소식에 국내 이차전지 관련주가 강세를 보였다. 또한 쿠바의 니켈·코발트 공급 차질 우려가 원자재 가격 반등 기대로 이어지며 투자 심리에 영향을 미쳤다.",
+      "impact": "중국산 배터리의 가격 경쟁력 약화로 국내 배터리 제조사의 수익성 개선 기대감이 형성되었다. 다만, 원자재 공급망 불안정성은 향후 배터리 제조 원가에 변수로 작용할 수 있어 모니터링이 필요하다.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "중국 공업정보화부의 태양광 및 리튬 배터리 산업 생산능력 통제 방침 발표",
+          "2026년 1월부터 중국의 전기차 및 ESS용 리튬이온 배터리 수출 부가가치세 환급 제도 폐지 예정"
+        ],
+        "key_points": [
+          "중국발 공급 과잉 해소 기대에 따른 LG에너지솔루션, 에코프로, 에코프로비엠 등 주가 상승",
+          "미국의 쿠바 군사시설 타격으로 인한 니켈·코발트 공급망 위축 우려",
+          "중국산 배터리 수출 가격 경쟁력 하락 전망"
+        ],
+        "what_to_watch": "중국 배터리 생산 통제 정책의 실제 이행 수준과 글로벌 배터리 원자재 가격 변동 추이",
+        "fact_check": "중국은 2026년 1월부터 리튬이온 배터리 수출 부가가치세 환급 제도를 폐지할 예정임"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "8117dd835c75c5c2",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "8497f9ca7ce9284b"
+    },
+    {
+      "id": "7678f2a5377229",
+      "title": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WdDdLWkFUVXN2b2ZPM0tfckkwWGk0WU9rc2wxcGlnMGxQT2dnWW1MUGZIaGl3aW1OM2hsMFg4OVNFdU1XWGpWdHU5bmZjQ0pWR0hfMEE0VjduNEdTaEFHZnFEOE5BY25wN2lYQlBmZTg5amZfU1HSAWZBVV95cUxOdFVzQjdETHhyWUViaFVpSWZxMGx2OU1naDJuYlhvTXFNWTYwV3V3QUhqRGpHcWpxYk9jVDNTN2lvUktoMDhWOGx1WWRDTmVHbjRHMzhnS1oyZzlpZk9pRHdaODVSc3c?oc=5",
+      "source": "동아일보",
+      "published": "2026-12-30T10:14:48+09:00",
+      "rss_published": "2026-12-30T10:14:48+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "자동차",
+      "description": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스 동아일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "제조업 생산 지표로 산업 동향 파악용.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "한국",
+          "subject": "제조업",
+          "action": "생산 감소",
+          "period": "2026-11",
+          "event_date": "2026-12-30",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "한국",
+        "subject": "제조업",
+        "action": "생산 감소",
+        "period": "2026-11",
+        "event_date": "2026-12-30",
+        "figures": ""
+      },
+      "work_category": "자동차"
+    },
+    {
+      "id": "7b51fcc0ff26b3",
+      "title": "[위클리오늘] 코스피 5100선 출발···환율 1330원대 - 위클리오늘",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xVHN0VDNzdHhReUlpQVdObmhDc3BkWEIwVmtaZEM5M0pWTXozSVAxZnB5d2ZzSEltZXozYlRQeE9naUMzaGhCa2tQZUs4ODlydFFVRHVYRThyOVFZN0IzMjhfZU9Pb3hJMzFHVkt3?oc=5",
+      "source": "위클리오늘",
+      "published": "2026-12-30T10:07:04+09:00",
+      "rss_published": "2026-12-30T10:07:04+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "경제·금융",
+      "description": "[위클리오늘] 코스피 5100선 출발···환율 1330원대 위클리오늘",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "단순 시황 나열 기사.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "d54f24c4f59d20",
+      "title": "정치후원 독려한 산은은 서울, 독립성 외친 한은은 세종…엇갈린 지방 이전 잣대 - 조세일보",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkZG1FMVFKWXRZMDdNSUdyNkVYWENTXy10bTE4SDFERlR0NC1scVphX1lycjdlb21EQTk3RzQydFBPVzdFamZ4RGF5NFRQZDFEZXZmS1BMY3Y1YVhYX1R3TUpubHpQTEkyeG82eHYtb3JSczh5?oc=5",
+      "source": "조세일보",
+      "published": "2026-12-30T10:00:48+09:00",
+      "rss_published": "2026-12-30T10:00:48+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "정치후원 독려한 산은은 서울, 독립성 외친 한은은 세종…엇갈린 지방 이전 잣대 조세일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 20,
+        "reason": "자동차 산업과 무관한 공공기관 이전 관련 정치 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "b67def0237c0aa",
+      "title": "대구 고령자 3953명 운전면허 반납했으나 지원금 못 받았다... 하중환 \"국비지원 확대해야\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfaU0td2p6NkZoVVlmQ2dzQmtnS1ZfMFhITHVSaEZpeV8xSDRxTzgyMkVuVE81T2ZrVURXcmxOVURvclgtYUp2Z2ttTHZYcGw5SGR5d1QyeTgyckxldnpfcklCR3o0VlI2eVZTODBn0gFzQVVfeXFMT21FZ18teE9pamh1NnJ4MTJNNDA0NXkzN3pOQVkxelVESEp4cE1DeHlQX0tMOC10bFFUcURSMEFPc2NHUHJncFFudWQxQ05BNFBVT04zTy1LYzFXR1J3YXRXQkExcHUwV0RhV29haEo1U3VTSQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-30T10:00:00+09:00",
+      "rss_published": "2026-12-30T10:00:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "대구 고령자 3953명 운전면허 반납했으나 지원금 못 받았다... 하중환 \"국비지원 확대해야\" 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 20,
+        "reason": "자동차 산업 생산 및 공급과 무관한 고령자 면허 반납 정책임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "142e7537ce56ab",
+      "title": "김정은, 한국을 '무조건 배척'…미국엔 적대정책 철회 조건 제시 - 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpbUtYSlg3b01TUXZmWFFVSkhGV3BsYWQ4d0dfWWYxRGRwUENheTlWc0pLRnpzRFFGOW91VHNSNXhST1ZEc3hhcHpaVWQyQ0tPTHRDQ3JZdC1kRmdnTHhTRDFmWGpzQlNwcTBVWkJR?oc=5",
+      "source": "국제뉴스",
+      "published": "2026-12-30T09:48:18+09:00",
+      "rss_published": "2026-12-30T09:48:18+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "김정은, 한국을 '무조건 배척'…미국엔 적대정책 철회 조건 제시 국제뉴스",
+      "priority_markets": [
+        "미국"
+      ],
+      "editorial_cache_v3": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "국제 정세 변화이나 자동차 산업에 직접적인 영향이 명시되지 않음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "6fb004a0b3a573",
+      "title": "美 국채금리 상승에도 환율, 1330원대 중반 등락 - 아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0RnNzVDIyOHNsOTVCVTkzUzBucTR5R0s3Nk9iY3RTcTZGaFF5ZC1MM191RmhDMVc1N0VPd3VMRXJudUlPT0dnQUgwVGVIOTZPbUVwc2duUDRhdw?oc=5",
+      "source": "아주경제",
+      "published": "2026-12-30T09:36:49+09:00",
+      "rss_published": "2026-12-30T09:36:49+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "경제·금융",
+      "description": "美 국채금리 상승에도 환율, 1330원대 중반 등락 아주경제",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "환율 변동은 자동차 수출입에 영향을 주나, 단순 시황 정보로 판단됨.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "c3dc653d744410",
+      "title": "로봇·드론으로 산업단지 재난 대응… 산단공 4년 연속 우수기관 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpRVFmR2xMQzhNMzRuYlh2Yi0tMGlSSUVtY3FuTXE3SE50RURSdlR0R0NJMFZ2Vi01RUVfTnRHUEdHWXd4RXh5Mzg3d3RMbHYwaUdxZGR0eXhiZURIOFh0Ti1PSjlfbk1ZVFpwWVFB0gFzQVVfeXFMUDc0b3hzdzJ5YmlueW5TeXlWQ3lGZUFyV0M0SERiNTFtZmc0R0p6dUJpdXZlc2w2LUw3U01mOXZfb3BQYVYtbHpVMXA1QmxxSGVGSFJpSk5aMFNNNTRxNzI4MTVsSjZFbl9jeGJTN09BdHdPSQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-30T09:35:00+09:00",
+      "rss_published": "2026-12-30T09:35:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "로봇·드론으로 산업단지 재난 대응… 산단공 4년 연속 우수기관 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 10,
+        "reason": "자동차 산업과 무관한 로봇/드론 활용 산업단지 재난 대응임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "8c8091ee7dac86",
+      "title": "한국가스공사, 재난관리 대통령 표창 2관왕… 에너지 안보 역량 입증 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yOHN6Y3ZMQXpQUEhGa0tubU5MamhzczJtOC1mdXpXVXdvUVNXRVJLbTkxcS1IQ2hfcFR4NTc0Vy1mOWxOZm1mV05SSmZwc0QxX1I3ZkdnMWpmOEF6OTBWQU1LVGJOLWgtMXRkdl9B0gFzQVVfeXFMTjdoaS1BMGJZODBKdEI5dkR4eWk1T3IxSGxodHlFcW5NSWpSRzJxU1JzMTZSTHFhV2RTaDRDUjBINVI1TFp2dUZNQmdReHBCaC12eG1fYW5tMWx0MHpRYlJYVmpoVFpyMHhlZmZxYmJ0RmRiOA?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-30T09:30:00+09:00",
+      "rss_published": "2026-12-30T09:30:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "한국가스공사, 재난관리 대통령 표창 2관왕… 에너지 안보 역량 입증 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 10,
+        "reason": "에너지 공사 관련 표창으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "0cdc3a08de1cab",
+      "title": "美 관세·中 경쟁 심화…자동차 부품株, 내년 '옥석 가리기' 본격화 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40V09nU2NBUlN2eHNqSWhDbmdxSl91Y1JCamFoYzBzWHZyU091ODE2MGJySy1OaHZJNG52LWNXVEN2VHBYdjdSR0h4WDJReXR6SjBPRlRLSlhVVXZKel96ddIBeEFVX3lxTFBBMXNqckxIeDNrOWY4RUV3MFlQdHpONjZ5QUxMN0M3OHVMRUZrbnQ4TjhjWS1qYnRBdzBPc3k3WlZoYWhTNFktOF9jc0J4RWo5VVc1NkJOWUpBV0NPbm1XLWR3Q3RRN3FsVlhyZklLRUhJc2JhYnlOeA?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-30T09:18:41+09:00",
+      "rss_published": "2026-12-30T09:18:41+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "자동차",
+      "description": "美 관세·中 경쟁 심화…자동차 부품株, 내년 '옥석 가리기' 본격화 뉴시스",
+      "priority_markets": [],
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타",
+      "second_pass": true,
+      "retry_pending": true
+    },
+    {
+      "id": "51cf1800c12416",
+      "title": "민주평통 선양협의회 초청 관저 만찬(12.28) 상세보기|공관활동 | 주선양 대한민국 총영사관 - Mofa.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2cV96QW1YSzVCZHF1ODZZeG43U1dDNGVOR0N1dktXdHVLTnBkcWdNUWJTWWR0dHVtaDBaLUdENkwwNHZfZDJJUmJ1Ylg4azRrRFFTT3VhaXVlRHpPXy05WDEwaWRvYWFVSjJESzlmMXZXYmVZTTZLag?oc=5",
+      "source": "Mofa.go.kr",
+      "published": "2026-12-30T09:02:22+09:00",
+      "rss_published": "2026-12-30T09:02:22+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "민주평통 선양협의회 초청 관저 만찬(12.28) 상세보기|공관활동 | 주선양 대한민국 총영사관 Mofa.go.kr",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "공관 활동 홍보성 기사로 업무와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "677b20f7ec4d76",
+      "title": "[미르의 알기쉬운 비즈니스]전기차 불황에 버린 분리막 공장…AI 시대 새 주인 만났다 - 미디어펜",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QVDI3T2dfclFHNUNSS2tROEZrTUM4YVg3d1NyWi1Ibkg4V0pNaGxJUHMxWFVTR1FXWGhqanVMYzZ3MVhSYnVhRXhMcmUtMmlNazNFYtIBWEFVX3lxTE5qYjNuLVZFWlFtQ2R2UWMyZXJfT0EtZEc0SG1laEJ4MFBUN2ZibEw5ZDA3eFZob2RkWWhDVjR1SWlVc3FJUEJ3cm5LT1IybUFmdnUyV0RXLU0?oc=5",
+      "source": "미디어펜",
+      "published": "2026-12-30T08:57:20+09:00",
+      "rss_published": "2026-12-30T08:57:20+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "전동화",
+      "description": "[미르의 알기쉬운 비즈니스]전기차 불황에 버린 분리막 공장…AI 시대 새 주인 만났다 미디어펜",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 30,
+        "reason": "전기차 불황에 따른 분리막 공장 용도 변경으로, 자동차 생산 직접 영향이 낮음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "0e4cf060570674",
+      "title": "미국 인프라 투자 늘면 철강 수요도 뛴다…현대제철·세아제강 '눈길' - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PTlhIT1BUY3ptN1VwYmV4S0Zzb0pCUlloTnIwdzcweVlPRE5PdE9qRFM2U3ppaDJGYndZemF5RkZkbHNUTnhTZ1BGOEdMdnl6bzJjRnI0OXVBZmpQWFdPVkQzUWkycEZzUU9INmdNcFAyeFE?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-30T08:23:17+09:00",
+      "rss_published": "2026-12-30T08:23:17+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "자동차",
+      "description": "미국 인프라 투자 늘면 철강 수요도 뛴다…현대제철·세아제강 '눈길' 핀포인트뉴스",
+      "priority_markets": [
+        "미국"
+      ],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 30,
+        "reason": "철강 산업 전망 기사로 자동차 산업 직접 영향이 부족함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "e92767676964e1",
+      "title": "11월 산업생산 0.6% 반등… 소비·투자 두 달 연속 감소 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWFCZi1ha3dXdFlCVHMzS1Q0NHR4UExVQXN0bkdVSW9JNi0zSDJYS2M0WnViS3JXc0VYV3JTLTlnMVdQSVVPcVlTVlRyOXhVdmMxc2o4X2JqQy16aUo5SmFpLTRkRUtaY3JPRXhqeTZ0QUg1a1JoXzJhY1poVTFiTmdjb0dESlpkTEVqYzlfYm_SAXNBVV95cUxNTzZ3a3RrM2x6WFRLcG1mWTRZb195N044c2lNUWlPc1gwNy11aHBNTXFpNWpyYTFfQzhudHc5empnUlJWMWRacU5LV0JnVko3eWRiVF9iUnhZZDlCMkVHaU12cGhJYWtsd3B5Z0JnTFRzY3Iw?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-30T08:00:00+09:00",
+      "rss_published": "2026-12-30T08:00:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "자동차",
+      "description": "11월 산업생산 0.6% 반등… 소비·투자 두 달 연속 감소 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "일반 뉴스",
+        "score": 50,
+        "reason": "산업생산 지표는 자동차 산업의 거시적 환경을 반영하나 구체적 사건이 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "자동차"
+    },
+    {
+      "id": "742da498391b92",
+      "title": "한서희 \"필로폰 투약 후회…딸 변하는 모습 보는 母 슬펐다\" - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4OE1zcXNzT1I0Z3dEaXoxQ0EyallVc3BwSXVHd3AwUHQ2YU94WWhTUzBzckxxRjM2bzRHal92blhZMm96U1hpVl9NODdZN0p3NWdRRG5icjhpdw?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-30T07:59:43+09:00",
+      "rss_published": "2026-12-30T07:59:43+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "한서희 \"필로폰 투약 후회…딸 변하는 모습 보는 母 슬펐다\" 한국경제",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "사회면 사건으로 업무와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "8293ff8c85a7f6",
+      "title": "12월 30일 모닝브리프｜뉴욕 하락·코스피 마지막 장 점검 - 미디어원",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00LVRCSkZGLV84NEFuOS1nVGVDaEpWT3NTLTJpdVRSUzctYXJhdEFORjI2Sy1VWUhTXzlvN2dlMGVvb2JGZWdPTjBXRmpkdXY0aF9CV2FwYW56QklybkV1VVo5MDBkR1RtaWw0RXhhVEc?oc=5",
+      "source": "미디어원",
+      "published": "2026-12-30T07:48:15+09:00",
+      "rss_published": "2026-12-30T07:48:15+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "경제·금융",
+      "description": "12월 30일 모닝브리프｜뉴욕 하락·코스피 마지막 장 점검 미디어원",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 시황 및 모닝브리프 종합 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "f3ff3b7163ac8e",
+      "title": "[YE추적] “정치를 대국적으로” “수준 낮은 대통령”…대학생들, 정부·여당 직격 - 영남이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GODROeVY5N0dYREZtM3ZfaFhsV0Q0NkJrS0FsVi1SMkVrM3BjMVJvVkdHUFV6TnB4RUtPR0UyX21zdGw5MDJ6R3lXOWluVElxYkk3aGhnLXJQU0F2TlI0d9IBZEFVX3lxTFBLSDdlZmJKT2tNTkhDTEtERVE2dXJlaXBNVlpCOWdzNmZSYVJHR0tqUkpJc1FmVEtNc3A3bUZjLThQZWRvbU9tRi1DX1pKSkY1Uk9zdVlOcGlBck96YXdVRTgwcWY?oc=5",
+      "source": "영남이코노믹",
+      "published": "2026-12-30T07:43:49+09:00",
+      "rss_published": "2026-12-30T07:43:49+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "[YE추적] “정치를 대국적으로” “수준 낮은 대통령”…대학생들, 정부·여당 직격 영남이코노믹",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치적 견해를 다룬 기사로 업무와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "e5ea8f01fd1eca",
+      "title": "[단독]국회예산결산특위 방문단장 자격으로 4박 6일 일정…현대차 HTWO·이항·DJI·BYD·텐센트 방문 - 지이코노미",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kNXZucHRIbEhJNUVodmFCLXUtRVFlSGw0UkNMTmxZRmdxdHdZeDlna1dEWnVxQkJlbVR4aHk3enRyMkZ3R0FkUTl0c3BuUXQ3WEJZdkU0VllHYWFSSmtFLWs3NWJUcTA?oc=5",
+      "source": "지이코노미",
+      "published": "2026-12-30T07:38:20+09:00",
+      "rss_published": "2026-12-30T07:38:20+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "자동차",
+      "description": "[단독]국회예산결산특위 방문단장 자격으로 4박 6일 일정…현대차 HTWO·이항·DJI·BYD·텐센트 방문 지이코노미",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "국회 방문단이 현대차 HTWO 시설을 방문한 건으로, 정책적 교류 차원에서 후보군으로 분류.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "한국",
+          "subject": "HTWO",
+          "action": "시설 방문",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대차",
+        "buyer": "",
+        "place": "한국",
+        "subject": "HTWO",
+        "action": "시설 방문",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n005",
+      "related_articles": [],
+      "original_url": "https://www.geconomy.co.kr/mobile/article.html?no=327246",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-30T07:38:20+09:00",
+      "source_excerpt": "지이코노미 이우영 기자 |어기구 국회의원(더불어민주당·충남 당진시)이 국회예산결산특별위원회 방문단장 자격으로 중국 화남지방의 정치·경제·행정·문화 중심지이자 중국 제조업의 심장으로 불리는 광둥성을 4박 6일간 방문하고 귀국길에 올랐다. 국회 기후에너지환경노동위원회 소속인 어기구 국회의원의 이번 방문은 중국의 첨단산업 발전 현황을 직접 살펴보고 현지에 진출한 국내 기업과 기관의 상황을 파악해 국회 차원의 지원방안을 모색하기 위해 마련됐다. 광둥성은 인구 약 1억 2,700만 명으로, 2023년 기준 국내총생산(GDP)이 13조 5,673억 위안에 달하는 중국 최대 경제 규모의 성급 행정구역이다. AI와 반도체, 드론, 자동차, 신재생에너지, 수소경제 등 첨단제조산업을 중심으로 산업 경쟁력을 확대하고 있다. 어 의원은 올해 APEC 개최도시인 선전과 광저우를 중심으로 중국 혁신산업의 성장 현장을 둘러보고 글로벌 시장에서 경쟁력을 확보한 주요 기업들의 기술과 사업 전략을 살펴봤다. 첫 일정으로 광저우에 위치한 현대자동차 수소연료전지시스템 생산법인 HTWO를 방문했다. 어 의원은 세계 최대 수소 생산국인 중국 시장 공략을 위해 현지에서 사업을 추진하고 있는 현대차 관계자들을 격려하고, 2025년 공장 준공 이후 사업실적과 중국의 수소차 지원정책, 중국 정부와의 협력관계 등에 대해 의견을 나눴다. 현대차그룹 최초의 해외 수소연료전지 연구개발·생산·판매법인인 중국 HTWO는 수소(Hydrogen)와 인류(Humanity)의 의미를 담고 있다. 연간 6,500대 규모의 수소연료전지시스템 생산능력을 갖추고 있으며, 중국 내 수소연료전지시스템 외자기업 가운데 누적판매 1위를 기록하고 있다. 이어 광저우에 있는 중국 최대 무인 드론항공기 제조기업 이항(E-HANG)을 방문해 도심항공모빌리티(UAM) 산업의 기술 수준과 상용화 가능성을 살펴봤다. 어 의원은 무인 드론항공기의 경제성과 상용화 전망을 비롯해 중국의 관련 규제와 정책 동향 등에 대해 논의했다. 이항은 도심항공모빌리티 분야 세계 10대 기업으로 꼽히는 미국 나스닥 상장기업이다. 중국 최초로 자율 여객 드론 운항인증서를 획득하고 세계 최초로 상업 운항을 시작했으며, 한국을 포함한 21개국에서 7만6,000회 이상의 시험비행 경험을 보유하고 있다. 선전으로 이동한 어 의원은 세계 드론 시장을 주도하는 디제이아이(DJI)를 방문했다. 농업용과 의료용, 택배용, 산불감시용 등 다양한 산업 분야에 활용되는 드론을 살펴보고 기술 경쟁력과 산업 활용 가능성을 확인했다. DJI는 세계 드론 시장의 약 50%를 점유하고 있으며, 소비자용과 산업용 드론을 중심으로 글로벌 시장에서 높은 경쟁력을 확보하고 있다. 세계 전기차 시장을 주도하는 비야디(BYD) 방문도 이어졌다. 어 의원은 배터리 기업에서 출발해 글로벌 자동차 기업으로 성장한 BYD의 경쟁력과 중국 전기차 시장 동향, 자율주행 기술 및 관련 제도 등에 대해 의견을 나눴다. BYD는 2024년 전기차 178만 대를 판매하며 세계 전기차 시장에서 선두권에 올랐다. 자체 개발한 자율주행 시스템 '갓츠 아이(God's Eye)'를 전 모델에 무료 탑재하는 방안을 추진하고 있으며, 5분 충전으로 400㎞를 주행할 수 있는 메가와트급 초고속 충전기술을 개발하는 등 전기차 기술 경쟁력을 확대하고 있다. 어 의원은 이어 선전에 본사를 둔 글로벌 IT기업 텐센트(Tencent)를 찾아 중국의 AI 산업과 디지털 플랫폼 성장 전략을 살펴봤다. 위챗의 성공 요인과 중국의 AI 기술 동향, 한국 기업과의 협력 가능성 등을 주제로 현지 관계자들과 논의를 진행했다. 1998년 선전에서 설립된 텐센트는 위챗과 QQ를 운영하는 중국 대표 IT기업으로, AI와 스마트 솔루션, 게임, 클라우드, 핀테크 등 다양한 분야에서 사업을 펼치고 있다. 위챗 월간 이용자는 10억 명 이상이며, 글로벌 게임 시장에서도 영향력을 확대하고 있다. 이번 방문을 통해 어 의원은 광둥성과 선전이 중국 첨단산업의 중심지로 성장한 배경과 글로벌 기업들의 경쟁력을 확인했다. 중국에는 '중국의 수천 년 역사를 알고 싶으면 시안을, 수백 년의 역사는 베이징을, 현재를 알고 싶으면 상하이를, 미래를 알고 싶으면 중국의 실리콘밸리인 선전을 보라'는 말이 있다. 실제로 선전에는 텐센트와 화웨이, BYD, DJI 등 중국을 대표하는 첨단기업들의 본사와 연구센터가 자리 잡고 있다. 1980년 중국 최초의 경제특구로 지정된 이후 개혁개방의 출발점이 된 선전은 이제 첨단기술과 제조업 혁신을 이끄는 글로벌 산업도시로 성장했다. 어 의원은 이번 현장 방문을 통해 중국 첨단기업들의 기술 발전 속도와 산업 생태계의 경쟁력을 직접 확인하는 한편, 중국 시장에서 경쟁하고 있는 우리나라 제조업의 현실과 향후 대응 방향에 대해서도 고민하게 됐다고 밝혔다. 특히 수소와 전기차, 드론, AI 등 미래 산업 분야에서 중국 기업들의 기술 개발과 시장 확대가 빠르게 진행되고 있는 만큼 국내 기업의 기술 경쟁력 확보와 해외시장 진출을 위한 정책적 지원의 중요성도 확인했다. 어기구 의원은 “중국의 미래를 보려면 선전을 보라는 말처럼 이번 방문에서 첨단 기술로 무장한 중국 기업들의 성장과 산업 경쟁력을 직접 확인할 수 있었다”며 “1980년 중국 최초 경제특구로 지정된 선전이 앞으로 어디까지 발전할지 주목된다”고 밝혔다. 이어 “텐센트와 화웨이, BYD, DJI 등 글로벌 시장을 선도하는 중국 기업들의 성장세를 보면서 우리나라 제조업이 중국과의 치열한 경쟁 속에서 어떻게 경쟁력을 확보하고 나아가야 할지 큰 숙제를 안고 돌아간다”며 “현지에 진출한 국내 기업들이 안정적으로 사업을 확대할 수 있도록 국회 차원의 지원방안도 지속적으로 모색하겠다”고 말했다.",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "어기구 국회의원이 국회예산결산특별위원회 방문단장 자격으로 중국 광둥성을 방문해 현대차 HTWO, 이항, DJI, BYD, 텐센트 등 주요 기업의 현황을 시찰했다. 이번 방문은 중국 첨단산업의 발전 현황을 파악하고 현지 진출 국내 기업에 대한 국회 차원의 지원 방안을 모색하기 위해 진행되었다.",
+      "impact": "현대차의 중국 내 수소연료전지 생산법인인 HTWO의 사업 현황과 중국 정부의 수소차 지원 정책을 확인했다. 향후 중국 내 수소 및 전기차 시장 경쟁 심화에 따른 국내 제조업의 대응 전략과 정책적 지원 필요성이 강조되었다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "어기구 의원의 중국 광둥성 4박 6일 방문",
+          "중국 첨단산업(수소, 전기차, 드론, AI) 현장 시찰 및 국내 기업 지원 방안 모색"
+        ],
+        "key_points": [
+          "현대차 HTWO 광저우 법인 방문: 연간 6,500대 생산능력 및 중국 내 수소연료전지 외자기업 누적판매 1위 확인",
+          "중국 주요 기업 시찰: 이항(UAM), DJI(드론), BYD(전기차), 텐센트(IT/AI)의 기술력 및 시장 전략 파악",
+          "중국 선전·광저우 중심의 첨단산업 생태계 경쟁력 확인"
+        ],
+        "what_to_watch": "중국 정부의 수소차 및 전기차 지원 정책 변화와 이에 따른 현대차 HTWO의 현지 사업 전략 대응",
+        "fact_check": "현대차 HTWO는 현대차그룹 최초의 해외 수소연료전지 연구개발·생산·판매법인임"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "79c8c3f956cec524",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "d68f721dbc319a45"
+    },
+    {
+      "id": "b34b3bbc106b2a",
+      "title": "Foreigners Dump 700 Billion Won of Chip Giants, Buy Batteries and Biotech - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeV81NUx2MlJsdkM1TFpTTW94WEJScVAzQnczMVRKSVhOMU1BTDFQdjIxaWdzYkREaUdoUmF0RWxtVHRETnUxTFNfdGwxbFkzLThseW9oMUlUNmlmdVdRY2pPQ081NmthWjFEU0ptYV84NHc4b3NvQjZway1OUHN2NmIwTHplc3RZaDZKOW9iaENfS01MUWc?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-30T07:00:20+09:00",
+      "rss_published": "2026-12-30T07:00:20+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "전동화",
+      "description": "Foreigners Dump 700 Billion Won of Chip Giants, Buy Batteries and Biotech Seoul Economic Daily",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 10,
+        "reason": "단순 주가 및 외국인 투자 동향 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "aba551aec9040b",
+      "title": "美 국채금리 '껑충'...달러 '절상' vs 국제 금값·유가 '뚝' - 초이스경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94RlB5TXRRTms0VFZlVXZsb29hN0JHTnc2Sm9wMFp6cG1sT3k1ai1qRVgtZW8wRHBvUW9FemJYaU9EbmhsdTVNQURWTjlpSS0zbnM1TnBfVkc1aFExYUtqeklGdzVVY3p4ektfb3VnWS3SAXNBVV95cUxPaFhRTVpCUnJ3eUZoSTJwMGFWNkM0WlhlMGJHbkdoU1hnOWo2aE9tN3ZNdTF6U1dZWlFXSEdwNVFGQ2l6cmpZY0R4NUVWM292cVcxWFc3T09wTnNYbzQ4VXh3WDZyU25mWWJVa193TVgxdnZj?oc=5",
+      "source": "초이스경제",
+      "published": "2026-12-30T06:59:28+09:00",
+      "rss_published": "2026-12-30T06:59:28+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "경제·금융",
+      "description": "美 국채금리 '껑충'...달러 '절상' vs 국제 금값·유가 '뚝' 초이스경제",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "일반 뉴스",
+        "score": 40,
+        "reason": "국제 유가 및 환율 변동은 물류 및 원가에 영향을 미치는 요소임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "810073eaab63ed",
+      "title": "[사설] 재판관 회피 없이 시작 헌재 탄핵심판, 신속한 결정 내려라 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CcXppM2lPRnZBTUtiT3c2TjF1VHdIb3dhZXBKQzU2anZiWUV5b0ItbGxMMVl5aVJRTF83b1I2cGxEUUxyWHozMnUyVU45Z1N5SnFKX2RUdXFSbjluMEQzUTJCMXVUVEJOQ1RiY0xB0gFzQVVfeXFMTTExcnN2UnFJYXJyNDBlUUwzSzBoSS0waWllb0JWdjE4V2lxWDU2T2dKQTdnTWNBYy13enJ3dzl4MXNibDFlRmZ6NHpBZjRBUl95MXlEcmRmMVN4LXNHWnEyU1FQNVljNlc4RGt1cmRjNHkxWQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-30T00:10:00+09:00",
+      "rss_published": "2026-12-30T00:10:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "[사설] 재판관 회피 없이 시작 헌재 탄핵심판, 신속한 결정 내려라 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치적 탄핵 심판 관련 사설임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "5ac9148517082a",
+      "title": "박정 의원 주최, 이재명 정부 3년 차 외교안보 전략 토론회 개최 - 파주민보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqMkJ2cGRVM3llREFnR2FmOU1aYWx6NDhSY1hoTUJiTlJFS1hjdzdzOUFHTXNrVzNwbWtRNlA1dDBZcXJSYWplTklkR1gxTXVUdVZQTENFWHd6RHU0OWppeGNtTWhmNE5TMEQw?oc=5",
+      "source": "파주민보",
+      "published": "2026-12-30T00:06:50+09:00",
+      "rss_published": "2026-12-30T00:06:50+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "박정 의원 주최, 이재명 정부 3년 차 외교안보 전략 토론회 개최 파주민보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 0,
+        "reason": "정치 토론회 개최 기사로 업무와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "a35d05b72c85e3",
+      "title": "[朝鮮칼럼] 정치가 금융을 뒤흔든 한 해 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQWhVVV9lR0hFZlN3Yjh0aFVyYzFmS2JKTGFCQ2hVVWZjaG5DSjZiQlRFOXQ5NFhyRGs3T25FVTMzT3hlTGxNMnVHd0VBNDFEcGI5TUJsTVBwVGp1ZVVYZzdRbWFzWEI2bnpUdGlDTDVqUGxXN3BJM0dXT19OMmtaUVI3b1NPTGp5Y19z?oc=5",
+      "source": "조선일보",
+      "published": "2026-12-29T23:55:00+09:00",
+      "rss_published": "2026-12-29T23:55:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "[朝鮮칼럼] 정치가 금융을 뒤흔든 한 해 조선일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 20,
+        "reason": "금융 정책에 대한 일반적인 칼럼으로 자동차 산업의 직접적인 영향이 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "5797c5395fabe7",
+      "title": "남영테크,친환경 아스팔트 첨가제로 도로 포장 혁신 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNeGhWSDBkdk11LXFkVWcwVUVQR25nbVk4a3prdnB1aHF0cklmZE9jNE9KdkxIUjJ0Nl9DY0o1cUFMZjEzaE91TU4zZWVtS0VoN0ZZaWxVdV80T0pCNGlQV1Vpalk1YmpkOWs1MXRn0gFzQVVfeXFMT2RlSnNnQ2ZXazRkUVlpSWI3eGQ0SHhVTjZ4WlZfcTh0OEVfVzdrSXBoS3hTc3Z0Q05nYTlLUGJ1X0tibTd5YXdaTTFvZjJTX0JZdS1ZMUpWQnMtNzZkS0t6bE5CSG8zWHhrLTYySWkxU1lRcw?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-29T20:50:00+09:00",
+      "rss_published": "2026-12-29T20:50:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "남영테크,친환경 아스팔트 첨가제로 도로 포장 혁신 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 10,
+        "reason": "건설 자재 관련 기사로 자동차 생산 및 공급망과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "f11a060a45d87e",
+      "title": "서한, 균열보수와 도장 마감을 통합한 공법 선봬 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqZVp0SG1sRURubFg0VkdTMmg2NHpVQW9vbFV0Y3l5eUxkblBlRldvQV9CR2hoTldXVk5oVTVFdjM3cm1kQURNVDIteWE2dGtkRVRiRWNyNDd0bHpVM1dWeUpJaXc4WUxnZ0pmSmVB0gFzQVVfeXFMTWtPWFR1eXM2elFEdzhiQWo4QV9LbVMyTS1IQnJqa2t4SDFaTWQ0VmVUVmNqMTJZOE5LYjIzTU53dFlPMk8tWDc1VnV4aEY1MjBCc3czdmRYQkNENGxuYmtuaEw0by1obTNTZkVtT0p2QXBuRQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-29T19:50:00+09:00",
+      "rss_published": "2026-12-29T19:50:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "서한, 균열보수와 도장 마감을 통합한 공법 선봬 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 10,
+        "reason": "건설 공법 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "87dd1e9fd9069b",
+      "title": "산업 자동화 확산에 힘입어 글로벌 광학식 습도 센서 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRnU4T3A0dnJ5NkI5Ty1RUDlVMVFkOUVMaUV2Q3NoZTVPSVRWMVY4dU5TOWlhWWEzb3YxdUk2TGdDVEtsZUVXWS1URTZYdU13aXd4Q2o1WWU0V3BSTmpBdVNGT0lrQ2hZQXVYN1UxNU9NZXE5NTlFeTRCTTFiZlVTdmNOVmlSMjdHbjMtU2Z3dk9Qdnh4SkxrNFd6a3VnWlhYYzVLeXZWV3RfWHl6RFJmcS1VaTFzbElGdW5LcmF3?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-29T19:31:18+09:00",
+      "rss_published": "2026-12-29T19:31:18+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "자동차",
+      "description": "산업 자동화 확산에 힘입어 글로벌 광학식 습도 센서 시장, 2035년까지 성장 전망 - 뉴스 및 통계 IndexBox",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 산업 전망 보고서로 자동차 산업의 구체적 변화와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "bdd80bb47f09b7",
+      "title": "중국의 영토 없는 팽창주의 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5IQXJNQnBJamNoUGZYWU5OMjI5dUkxQjdwaHJZak80aW1McXl3WmlXZUhhVnBTN3ZTMzJmOGxpaXhMSFFhVnYwZ2hR?oc=5",
+      "source": "브런치",
+      "published": "2026-12-29T18:15:46+09:00",
+      "rss_published": "2026-12-29T18:15:46+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "중국의 영토 없는 팽창주의 브런치",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 10,
+        "reason": "국제 정세에 관한 일반적인 분석 기사임.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "559e7180a115e8",
+      "title": "\"한은 세종 가는데... 여의도 남은 산은, 비결은 노동자 정치세력화 전략\" - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HMUhNVkhsUUVQYVktd2JRM0dIOWV2WUR2bWtJM2dqLVRZLVpqZ2xZRDBGVGNxQ3VUdVlBcjhlU3p3aFVrT2VUTnRSUi1HNTV4bWZTZ0I4Qm9fUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-29T18:10:40+09:00",
+      "rss_published": "2026-12-29T18:10:40+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "\"한은 세종 가는데... 여의도 남은 산은, 비결은 노동자 정치세력화 전략\" 파이낸셜뉴스",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 10,
+        "reason": "금융권 노동 이슈로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "5acc5e3dd841eb",
+      "title": "李대통령 “세종 제2집무실, 속도감 있게 진행” 지시 - 시사저널",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FOVZwRkdWd0lqZ1B6ZnFyaDBjdFQ5cDYzM2k0UnZUY1FycWFXeEVpczV1Qndid1NSTFpSMHE5WXc3bi1TQjNfejNWN0laUnVPLU1hSF9tdFJSYlFEQzJGdTVmaE1KT2tvdWRvb1h6WdIBc0FVX3lxTE40RTEwNjNyd1NoeXRCOU83RjlWcmRrTnc4a2gwN21McUpEaFN3THMyNkd1aFU5MXVqTDV4NXhNVU9hSk9WR2NFR2RkbFRtdUpFeDRlVWhTOWxZR2lsRHBFbWtDOHh2YkcyZFN1VEVyTk9feU0?oc=5",
+      "source": "시사저널",
+      "published": "2026-12-29T18:02:49+09:00",
+      "rss_published": "2026-12-29T18:02:49+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "李대통령 “세종 제2집무실, 속도감 있게 진행” 지시 시사저널",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 20,
+        "reason": "정부 청사 이전 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "4342075baf3962",
+      "title": "국회입법조사처, 국내 실정 반영한 합리적 미디어 통합 규제 체계 마련 제언 - 한국미래일보",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UTTBTTHhyeHgtWFpnci1jbk10MV84U0t6S2U1WFBoZnNfa2Z6WFhEaUxBU0hnVmQ0aU1rY2o3NTNQeVB1S0Q2NllCUG0tSGlWcnBmMU53UDhPdmNzUUNaT1RUV2FDNWlBZlhnN2hDejB4dw?oc=5",
+      "source": "한국미래일보",
+      "published": "2026-12-29T17:56:33+09:00",
+      "rss_published": "2026-12-29T17:56:33+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "국회입법조사처, 국내 실정 반영한 합리적 미디어 통합 규제 체계 마련 제언 한국미래일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 10,
+        "reason": "미디어 규제 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "5ed4257febb011",
+      "title": "LG双足机器人爬楼梯 现代Atlas搬货 CES 2027 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QZFhpRkc3cUVUNDA4cll5THpWbjlsTmJnOXdMeFhPR3BzbDEyOUw2aTBvYUJJUXRWMW9odXUtLVF6YXZHUTNlYnV6dlIxWFVyYzdXWUdud0xSNFdGWFNRUFZNN0JxTlE?oc=5",
+      "source": "汽车之家",
+      "published": "2026-12-29T16:38:24+09:00",
+      "rss_published": "2026-12-29T16:38:24+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "해외·China Beijing",
+      "description": "LG双足机器人爬楼梯 现代Atlas搬货 CES 2027 汽车之家",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 40,
+        "reason": "로봇 기술 관련 기사로 자동차 생산 공정의 직접적인 변화로 보기 어려움.",
+        "category": "기타",
+        "event": {
+          "actor": "현대자동차",
+          "buyer": "",
+          "place": "",
+          "subject": "Atlas 로봇",
+          "action": "전시",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대자동차",
+        "buyer": "",
+        "place": "",
+        "subject": "Atlas 로봇",
+        "action": "전시",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "c6064f845e4d36",
+      "title": "서왕진 “산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선 안 돼” - 전기신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wT0NVTHNTRXZicU5FUV96RVZGOGNURzNISmZPY2RiZE8ycUtJLURBbXlVaWs5amtpM3BHTXE5T3o5azFZSk16TzJLZTZpdTdiendsb1cwUGhldC1rOVI4UERJeDV4SUFnYUtpa9IBcEFVX3lxTE5MQ0JPcTJ0ek83RnRieEluNlJLdU8xbUZJbGdKMnYyQm9QcFdFRzZ4TzJFV3ZiNFNVZXhhMllnUFI3T0pveGpYcjNTRE1ra0EzNkxuSkFEMjJWUVlCU05DMnBRS1dJV1B5SklIXzV2ZWU?oc=5",
+      "source": "전기신문",
+      "published": "2026-12-29T16:29:23+09:00",
+      "rss_published": "2026-12-29T16:29:23+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "서왕진 “산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선 안 돼” 전기신문",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 30,
+        "reason": "산업용 전기요금 관련 논의이나 자동차 산업에 특화된 영향이 명시되지 않음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "7260d9b5e5cba1",
+      "title": "李 대통령 \"부동산 투기 핵심은 금융\"… 이번엔 대출 차등화 카드 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXQThqTFd4UGtGRDVIWlB0bDRhS3ZNeXRjU1A5REo1WFpQX3lQaGpXNVdFdGVncV9tcjRyQnJGSzJmM2NQbnhFWmpHT01mSTF6ZFA3TThRN3FkR0lmQlRBczV0YUc1Vzh4V0pza25n0gFzQVVfeXFMTVNWYWVxLWlNSHd1RmhfNGFENW93R0IteDI5UjZVdnhZSHFUX1lmdldJM3RhLTRSZ3hnWkJhVTRkVEw3bEdZQzkzd25rb2JkVHNHYm1tRXFVYURyMFNpUG9rU0pTWTFObnJ5NVdnMHJkVnRXbw?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-29T16:18:00+09:00",
+      "rss_published": "2026-12-29T16:18:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "국내 주요 사건",
+      "description": "李 대통령 \"부동산 투기 핵심은 금융\"… 이번엔 대출 차등화 카드 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 20,
+        "reason": "부동산 금융 정책으로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "e892dd0d5c3d2f",
+      "title": "제2국무회의까지 만들었지만… 지방공무원 10명 중 7명 \"중앙·지방 관계 수직적\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPY1NNTkk0OWQ2MC1iemtvdmVTbHZkdW8wZ1pLQzdxd0xpX3owdFo3bFVELUpLUWcxSGxZZGZ0V0xnZWFkUzhZODhzbTVOVl8tSWpKWE53TTNmeGJtNVhCcVNyWVFvZ2NpaExkQ21n?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-29T14:44:00+09:00",
+      "rss_published": "2026-12-29T14:44:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "제2국무회의까지 만들었지만… 지방공무원 10명 중 7명 \"중앙·지방 관계 수직적\" 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 10,
+        "reason": "지방 행정 관련 기사로 자동차 산업과 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "4e4150548fa8e8",
+      "title": "波士顿动力招募机器人手项目主管 计划推进Atlas量产 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NMzZTUElwbzB1bENpZ1FBNC1CVzZKRmRudkdXcUUzellsQWFxcHZPbG40YzhDbzRLTG5BUDRIcE4zQjdjOXl0WEdKS1M?oc=5",
+      "source": "凤凰网",
+      "published": "2026-12-29T06:19:00+09:00",
+      "rss_published": "2026-12-29T06:19:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "해외·China Beijing",
+      "description": "波士顿动力招募机器人手项目主管 计划推进Atlas量产 凤凰网",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 30,
+        "reason": "로봇 기업의 채용 및 양산 계획으로 자동차 산업의 직접적인 생산 변화와는 거리가 있음.",
+        "category": "기타",
+        "event": {
+          "actor": "보스턴 다이내믹스",
+          "buyer": "",
+          "place": "",
+          "subject": "Atlas",
+          "action": "양산 추진",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "보스턴 다이내믹스",
+        "buyer": "",
+        "place": "",
+        "subject": "Atlas",
+        "action": "양산 추진",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "2503e5337592c3",
+      "title": "2026 대통령 해외순방··· 정상외교, 국익 지평 넓혔다 - 블로그",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0waTRsSDJlTmtHYTUwdmVPUnZ1Nmo4ZnFPdVhGaEFoaXoyVTEwa25JQWQ2QlVaWG5manAtUEZLTEhVYnhUVFowekVhMXBTOGZ4d1NqQ3RMVTlrdGp4UUo5RENFM0pobmJobmJrTzlMa0xGblRBbTdfeEN2Zkx1UQ?oc=5",
+      "source": "블로그",
+      "published": "2026-12-28T18:30:59+09:00",
+      "rss_published": "2026-12-28T18:30:59+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "정치·정책",
+      "description": "2026 대통령 해외순방··· 정상외교, 국익 지평 넓혔다 블로그",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 10,
+        "reason": "정상 외교 홍보성 기사로 구체적인 산업 변화가 없음.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "6b4679659deafd",
+      "title": "미국 자분탐상검사 장비 시장: 규모, 동향 및 2035까지의 예측 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY1BsSU1xalRWUHBXWkVBUWxkRWIycE1ZVzJOQnU1Y3VNU2JYSjd5bGNDZ2h4MVFnLUIyN0ozUUZqbXY0a3paM25kcnhZNnFhSWExVUxTeGFCTXdGeVpkamFoaDBOSl8wUFBTQnFDWW11TlRTMUZ4UW9qZUIybTF2YWQ2T3F1cDZnSmIxN3B4NTFLUEZoa1JGby1FT2l5OWJiNkZXMjJ3R0xObS1oODNwbWd1b25MRVEta3JUUlZhUjhrQlBRTF9CeVhqVWwwUQ?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-28T17:00:00+09:00",
+      "rss_published": "2026-12-28T17:00:00+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "자동차",
+      "description": "미국 자분탐상검사 장비 시장: 규모, 동향 및 2035까지의 예측 IndexBox",
+      "priority_markets": [
+        "미국"
+      ],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 20,
+        "reason": "단순 산업 전망 보고서로 자동차 산업의 구체적 변화와 무관함.",
+        "category": "기타",
+        "event": {
+          "actor": "",
+          "buyer": "",
+          "place": "",
+          "subject": "",
+          "action": "",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "",
+        "buyer": "",
+        "place": "",
+        "subject": "",
+        "action": "",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "기타"
+    },
+    {
+      "id": "ef02ba376a1f5a",
+      "title": "[숫자로 돌아본 2026 금융] '1555.8→1314.4'...요동친 달러·원환율, 연고점比 최고 15.5% 반락 (1편) - 오피니언뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDUUwzTmxzLUFXak5VYk5UNk5KRWVrTm9tTUtPcEUzME1ZQndGSFFpU2dkRjAwaHo5VzRrZ3c1VlJHeVc3akZ4UFYwaVJoWjUtbDRteEh3WWE4QVFuLVphV2cyamNYN2xCRjdjN2E3bGlUQQ?oc=5",
+      "source": "오피니언뉴스",
+      "published": "2026-12-28T15:05:36+09:00",
+      "rss_published": "2026-12-28T15:05:36+09:00",
+      "collected_at": "2026-12-30T11:47:29.992882+09:00",
+      "category": "경제·금융",
+      "description": "[숫자로 돌아본 2026 금융] '1555.8→1314.4'...요동친 달러·원환율, 연고점比 최고 15.5% 반락 (1편) 오피니언뉴스",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "제외",
+        "score": 20,
+        "reason": "환율 시황 분석으로 자동차 산업의 구체적 공급망 변화와 무관함.",
         "category": "기타",
         "event": {
           "actor": "",
