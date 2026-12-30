@@ -5559,10 +5559,11 @@
       "summary": "현대자동차 인도법인(HMIE)이 텔랑가나주 상가레디 지역에 165만㎡ 규모의 주행시험장 부지를 최종 확보했습니다. 이번 부지 확보로 전기차 등 미래 모빌리티 연구개발 및 특화 모델 개발을 위한 통합 R&D 센터 건립이 본격화될 전망입니다.",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JMkduTHdjUkYzcEpzZi1nZHI0NjZkRjNCTFk1cVJUMlJnN0JaNVJGRGVYUmc1TkpfQzlTYW92ekFGYXZkUDRiZHhRUW1wa3ZLaFBiYkVJTkluR0gyM2FVVVBhbEM1NWtjdllV?oc=5",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-31",
       "sources": [
         "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JMkduTHdjUkYzcEpzZi1nZHI0NjZkRjNCTFk1cVJUMlJnN0JaNVJGRGVYUmc1TkpfQzlTYW92ekFGYXZkUDRiZHhRUW1wa3ZLaFBiYkVJTkluR0gyM2FVVVBhbEM1NWtjdllV?oc=5",
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMmp3STVGMU5oeVh1LTRQRG5ndFpfVWU0VUJCcmItb2tjN2JabGZqWFgweDdkUk1MSUxMTHlBRzBWQ2ItVGRCeUdGSlUwVG95UnpRSW5QTHNDUElOLVE?oc=5"
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMmp3STVGMU5oeVh1LTRQRG5ndFpfVWU0VUJCcmItb2tjN2JabGZqWFgweDdkUk1MSUxMTHlBRzBWQ2ItVGRCeUdGSlUwVG95UnpRSW5QTHNDUElOLVE?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yTzZxcFdERGo5d3MzVDVNYWozUjFxN2pvN2dsZU9PVTFBbXptX0hkdnprRUR1aXNjLUZfVzU1cmxNOU5PZTFpRDRqbmVDU011RmdWZjRuclkyZnZfMkdXbVVmU25zYTdPSG84?oc=5"
       ],
       "facts": [],
       "developments": [
@@ -5595,6 +5596,21 @@
           },
           "change": "현대차 인도법인이 텔랑가나주 상가레디 지역 내 165만㎡ 규모의 주행시험장 부지 배정 통지서를 최종 수령했습니다. 이는 지난 9일 착공한 글로벌 R&D 센터의 핵심 시설로, 2028년 말 가동을 목표로 합니다.",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMmp3STVGMU5oeVh1LTRQRG5ndFpfVWU0VUJCcmItb2tjN2JabGZqWFgweDdkUk1MSUxMTHlBRzBWQ2ItVGRCeUdGSlUwVG95UnpRSW5QTHNDUElOLVE?oc=5"
+        },
+        {
+          "day": "2026-12-31",
+          "fields": {
+            "actor": "현대차",
+            "buyer": "",
+            "place": "인도",
+            "subject": "R&D 거점",
+            "action": "부지 확보",
+            "period": "",
+            "event_date": "2026-12-31",
+            "figures": "165만㎡"
+          },
+          "change": "현대차 인도법인 자회사 HMIE가 텔랑가나주 상가레디 지역의 165만㎡ 부지에 대한 최종 할당 통지서를 수령하며, 2028년 가동을 목표로 한 글로벌 R&D 센터 및 주행시험장 구축 프로젝트가 구체화됨.",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yTzZxcFdERGo5d3MzVDVNYWozUjFxN2pvN2dsZU9PVTFBbXptX0hkdnprRUR1aXNjLUZfVzU1cmxNOU5PZTFpRDRqbmVDU011RmdWZjRuclkyZnZfMkdXbVVmU25zYTdPSG84?oc=5"
         }
       ]
     },
@@ -7444,6 +7460,93 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xTGZSdUIxMkJ4bEsyX1ZkSldvS0NiZ2tGNmhtOGxnUHlDMHpwRTd2dkhVaVI4c0dmalYzN18yejBmazNsY3R3RlZ2M054dzNVbENyekx6Z3Q5NzNQME44SjREdEZnaWE4UE5nUm9fcmU0ZGRhZXNnblVZMXI?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차그룹:한국:미래차제조허브:전략강화:": {
+      "id": "471064976274f297",
+      "title": "현대차그룹, 해외 증설 속 한국 미래차 제조 허브 전략 가속 - Dosya Haber",
+      "summary": "현대차그룹이 미국과 인도 등 해외 생산 거점 확대와 동시에 국내 미래차 제조 허브 구축을 병행하는 투트랙 전략을 가속화하고 있습니다. 글로벌 공급과잉과 보호무역주의 강화에 대응하여 국내 생산 경쟁력을 유지하고 미래차 핵심 거점으로서의 위상을 확보하려는 의도입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KbkZoRndTUlRvRHlxM3pMakU3WllYOHVFVlJzb18zMXZtVDRWbTVFX09WLXlQXy1Ta3ZJVkxwSVJrWFlzY2g3RDFZbmRFUkhUMlFaY3BVUVlwanFvZzAxNmkzb2w?oc=5",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KbkZoRndTUlRvRHlxM3pMakU3WllYOHVFVlJzb18zMXZtVDRWbTVFX09WLXlQXy1Ta3ZJVkxwSVJrWFlzY2g3RDFZbmRFUkhUMlFaY3BVUVlwanFvZzAxNmkzb2w?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-31",
+          "fields": {
+            "actor": "현대차그룹",
+            "buyer": "",
+            "place": "한국",
+            "subject": "미래차 제조 허브",
+            "action": "전략 강화",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KbkZoRndTUlRvRHlxM3pMakU3WllYOHVFVlJzb18zMXZtVDRWbTVFX09WLXlQXy1Ta3ZJVkxwSVJrWFlzY2g3RDFZbmRFUkhUMlFaY3BVUVlwanFvZzAxNmkzb2w?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차그룹:미국:시장점유율:추월:": {
+      "id": "fbc4990447058a90",
+      "title": "Asia's Big 3 Set to Overtake Detroit Big 3 in U.S. for First Time - Seoul Economic Daily",
+      "summary": "2026년 미국 자동차 시장에서 현대차그룹을 포함한 아시아 3사(토요타, 현대차, 혼다)의 합산 점유율이 사상 처음으로 미국 디트로이트 빅3(GM, 포드, 스텔란티스)를 추월할 전망입니다. 미국 업체들이 고수익 픽업트럭과 SUV에 집중하는 사이, 아시아 업체들은 하이브리드 모델을 앞세워 시장 점유율을 확대했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNE96VVpCU0UxRURRa2VJZ0RnQlh2NmNHR0ZTVUV5X0Q5M1lCNjQtNm5VeVVILTFrVGtPQ2VrYWVpRDBVV2w3VWhwcDRBUU5VbnhUYU0zNHBMVlZSVnVBWE84R2oxaFRDOWdLTEs3aC13NE1fYzVQb1BRZVo1REtWSTNHRzkwbWVGZmFsZEcyc0FyOUJaSzRJdXluaTVydw?oc=5",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxPNE96VVpCU0UxRURRa2VJZ0RnQlh2NmNHR0ZTVUV5X0Q5M1lCNjQtNm5VeVVILTFrVGtPQ2VrYWVpRDBVV2w3VWhwcDRBUU5VbnhUYU0zNHBMVlZSVnVBWE84R2oxaFRDOWdLTEs3aC13NE1fYzVQb1BRZVo1REtWSTNHRzkwbWVGZmFsZEcyc0FyOUJaSzRJdXluaTVydw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-31",
+          "fields": {
+            "actor": "현대차그룹",
+            "buyer": "",
+            "place": "미국",
+            "subject": "시장 점유율",
+            "action": "추월",
+            "period": "",
+            "event_date": "2026-12-31",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNE96VVpCU0UxRURRa2VJZ0RnQlh2NmNHR0ZTVUV5X0Q5M1lCNjQtNm5VeVVILTFrVGtPQ2VrYWVpRDBVV2w3VWhwcDRBUU5VbnhUYU0zNHBMVlZSVnVBWE84R2oxaFRDOWdLTEs3aC13NE1fYzVQb1BRZVo1REtWSTNHRzkwbWVGZmFsZEcyc0FyOUJaSzRJdXluaTVydw?oc=5"
+        }
+      ]
+    },
+    "event-v13:폭스바겐:유럽:id업:출시:2027": {
+      "id": "02e526e1e93f9bab",
+      "title": "폭스바겐 2만유로대 소형 전기차 이름은 'ID. 업'...2027년 유럽 출시 - 생생비즈플러스",
+      "summary": "폭스바겐이 2027년 유럽 시장 출시를 목표로 하는 2만 유로대 소형 전기차의 명칭을 'ID. 업(ID. Up)'으로 확정했습니다. 리비안의 소프트웨어를 탑재하고 1회 충전 시 최소 250km 주행이 가능할 것으로 예상되며, 유럽 내 보급형 전기차 시장을 공략할 계획입니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxUWlfc242SDN4dTd6NTNBajM2UjBmLW8xU21GQzVLbDlrUEI2VDZYN0p0UTR0WTJMVE9YVF9Obk85ZVljWDJkbF9sS1N3U3ZqZnJnY2h2TTczRlF1dmFGRDVaT0RadFh5YTNMWA?oc=5",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxUWlfc242SDN4dTd6NTNBajM2UjBmLW8xU21GQzVLbDlrUEI2VDZYN0p0UTR0WTJMVE9YVF9Obk85ZVljWDJkbF9sS1N3U3ZqZnJnY2h2TTczRlF1dmFGRDVaT0RadFh5YTNMWA?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-31",
+          "fields": {
+            "actor": "폭스바겐",
+            "buyer": "",
+            "place": "유럽",
+            "subject": "ID. 업",
+            "action": "출시",
+            "period": "2027",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxUWlfc242SDN4dTd6NTNBajM2UjBmLW8xU21GQzVLbDlrUEI2VDZYN0p0UTR0WTJMVE9YVF9Obk85ZVljWDJkbF9sS1N3U3ZqZnJnY2h2TTczRlF1dmFGRDVaT0RadFh5YTNMWA?oc=5"
         }
       ]
     }

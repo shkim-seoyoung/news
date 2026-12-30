@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-31",
+  "health": {
+    "rss": 156,
+    "candidates": 245,
+    "published": 4,
+    "added": 4,
+    "pending": 2,
+    "stages": {
+      "date_verified": 7,
+      "editorial_excluded": 212,
+      "eligible": 5,
+      "date_unverified": 12,
+      "accepted": 4,
+      "history_repeat": 4,
+      "date_outside_window": 1
+    },
+    "ai_blocked": false
+  },
+  "updated_at": "2026-12-31T06:47:25.928389+09:00",
+  "article_count": 4,
+  "ai_enabled": true,
+  "articles": [
+    {
+      "id": "603150311e1b5f",
+      "title": "현대차그룹, 해외 증설 속 한국 미래차 제조 허브 전략 가속 - Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KbkZoRndTUlRvRHlxM3pMakU3WllYOHVFVlJzb18zMXZtVDRWbTVFX09WLXlQXy1Ta3ZJVkxwSVJrWFlzY2g3RDFZbmRFUkhUMlFaY3BVUVlwanFvZzAxNmkzb2w?oc=5",
+      "source": "Dosya Haber",
+      "published": "2026-12-29T22:02:00.291850+09:00",
+      "rss_published": "2026-12-29T22:02:00+09:00",
+      "collected_at": "2026-12-30T06:47:25.979241+09:00",
+      "category": "자동차",
+      "description": "현대차그룹, 해외 증설 속 한국 미래차 제조 허브 전략 가속 Dosya Haber",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차그룹의 국내 생산 허브 전략에 대한 언급이 있으나 구체적인 투자나 생산 계획의 변화가 명시되지 않음.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차그룹",
+          "buyer": "",
+          "place": "한국",
+          "subject": "미래차 제조 허브",
+          "action": "전략 강화",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대차그룹",
+        "buyer": "",
+        "place": "한국",
+        "subject": "미래차 제조 허브",
+        "action": "전략 강화",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 84,
+      "event_cluster": "batch0-n003",
+      "related_articles": [],
+      "original_url": "https://dosyahaber.com/post/ko-2120b9f5-17537384630342",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-29T22:02:00.291850+09:00",
+      "source_excerpt": "2026-12-29T13:02:00.291850+00:00 현대차그룹, 해외 증설 속 한국 미래차 제조 허브 전략 가속 글로벌 자동차 공급과잉과 보호무역 강화 속에서 현대차그룹이 미국·인도 생산 확대와 동시에 국내 미래차 허브 구축에 나섰다. Dosya Haber 서울 — 글로벌 자동차 시장의 공급과잉과 각국의 보호무역 장벽이 높아지는 가운데, 현대자동차그룹이 한국을 미래차 핵심 제조 허브로 육성하는 전략을 본격화하고 있다. 미국과 인도 등 주요 해외 시장에서 현지 생산능력을 키우는 동시에 국내 생산 거점의 경쟁력을 유지하는 투트랙 전략이다. 글로벌 생산거점 재편과 투자 경쟁 최근 세계 완성차 업계는 각국 정부의 현지 생산 요구와 통상 환경 변화에 대응해 생산 설비 투자를 이어가고 있다. 공급과잉 우려에도 불구하고 미래차 전환을 위한 대규모 자본 투입이 지속되면서, 주요 국가들 사이의 자동차 투자 및 생산 물량 유치 경쟁도 한층 치열해지는 양상이다. 국내 제조 허브 전략의 의미 현대차그룹은 해외 시장의 관세 및 규제 리스크를 분산하기 위해 미국과 인도 등 전략 거점의 생산력을 확대하고 있다. 이와 병행해 국내에서는 미래차 중심의 제조 기반을 강화함으로써 글로벌 공급망의 핵심 축으로서 한국의 위상을 지키고 장기적인 성장 동력을 확보한다는 구상이다. 출처: 뉴스핌 on MSN",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "현대차그룹이 미국과 인도 등 해외 생산 거점 확대와 동시에 국내 미래차 제조 허브 구축을 병행하는 투트랙 전략을 가속화하고 있습니다. 글로벌 공급과잉과 보호무역주의 강화에 대응하여 국내 생산 경쟁력을 유지하고 미래차 핵심 거점으로서의 위상을 확보하려는 의도입니다.",
+      "impact": "글로벌 보호무역주의와 현지 생산 요구에 따른 생산 거점 재편이 가속화되고 있습니다. 국내 부품업계는 해외 동반 진출 및 현지 조달 비중 확대에 따른 일감 감소 우려와 미래차 전환 대응이라는 과제에 직면해 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "글로벌 자동차 시장의 공급과잉 및 보호무역 장벽 강화",
+          "미국·인도 등 주요 시장의 현지 생산 요구 증대",
+          "미래차 전환을 위한 대규모 자본 투입 및 투자 경쟁 심화"
+        ],
+        "key_points": [
+          "미국·인도 생산능력 확대 및 국내 미래차 제조 허브 구축",
+          "글로벌 공급망 내 한국의 핵심 제조 거점 위상 유지",
+          "해외 관세 및 규제 리스크 분산 전략"
+        ],
+        "what_to_watch": "국내 생산 거점의 미래차 전환 속도 및 국내 부품업계의 해외 동반 진출 현황",
+        "fact_check": "현대차그룹의 투트랙 전략은 글로벌 통상 환경 변화에 따른 대응책으로 확인됨"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "3d7c9b56fd3938d8",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "471064976274f297"
+    },
+    {
+      "id": "bcaa2a0772e0a3",
+      "title": "현대차 印 텔랑가나 165만㎡ 부지 확보로 글로벌 R&D 거점 확대 - 한국신용신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yTzZxcFdERGo5d3MzVDVNYWozUjFxN2pvN2dsZU9PVTFBbXptX0hkdnprRUR1aXNjLUZfVzU1cmxNOU5PZTFpRDRqbmVDU011RmdWZjRuclkyZnZfMkdXbVVmU25zYTdPSG84?oc=5",
+      "source": "한국신용신문",
+      "published": "2026-12-31T06:05:00+09:00",
+      "rss_published": "2026-12-31T06:05:00+09:00",
+      "collected_at": "2026-12-31T06:47:25.928389+09:00",
+      "category": "자동차",
+      "description": "현대차 印 텔랑가나 165만㎡ 부지 확보로 글로벌 R&D 거점 확대 한국신용신문",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "현대차 인도 R&D 거점 확대 및 투자 관련 중요 뉴스.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차",
+          "buyer": "",
+          "place": "인도",
+          "subject": "R&D 거점",
+          "action": "부지 확보",
+          "period": "",
+          "event_date": "2026-12-31",
+          "figures": "165만㎡"
+        }
+      },
+      "event_data": {
+        "actor": "현대차",
+        "buyer": "",
+        "place": "인도",
+        "subject": "R&D 거점",
+        "action": "부지 확보",
+        "period": "",
+        "event_date": "2026-12-31",
+        "figures": "165만㎡"
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch0-n007",
+      "related_articles": [],
+      "original_url": "https://www.creditnews.kr/news/articleView.html?idxno=34408",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-31T06:05:00+09:00",
+      "source_excerpt": "기자명 박헌석 기자 입력 2026.12.31 06:05 수정 2026.12.31 06:15 日本語版 인도법인 R&D 자회사 HMIE, 주정부로부터 최종 할당 통보 1조3700억 투입 R&D 센터와 연계해 2028년 가동 목표 AI 생성이미지. /랑펀미디어 현대자동차가 인도 텔랑가나주에 165만 제곱미터(㎡) 규모의 대규모 신규 부지를 확보하며 현지 연구개발(R&D) 역량 강화에 속도를 낸다. 최근 착공한 1조원이 넘는 대규모 글로벌 R&D 및 주행시험장 구축 프로젝트가 본격화했다. 22일 인도 증권거래소(NSE) 공시에 따르면 현대자동차 인도법인(HMIL)의 100% 자회사인 현대차인도엔지니어링(HMIE)은 텔랑가나주 산업인프라공사(TGIIC)로부터 신규 부지에 대한 최종 할당 통지서를 수령했다. 해당 부지는 텔랑가나주 상가레디 지역의 국가투자제조구역(NIMZ) 1단계 부지 내에 위치하며, 총면적은 165만㎡에 달한다. 잠정 취득 금액은 6억1160만 루피(약 101억원)로 책정됐다. HMIE는 현대차그룹이 인도 현지에 설립한 R&D 전담 법인이다. 현대차와 기아 글로벌 본사를 비롯해 인도 현지 법인들의 차량 개발과 엔지니어링을 지원하는 중추적인 역할을 수행하고 있다. 이번 신규 부지 확보는 HMIE의 연구 인프라와 테스트 역량을 대폭 확대하는 기반이 된다. 이번 부지 확보는 현대차가 인도 현지에 구축 중인 대규모 글로벌 R&D 센터 조성 사업의 일환이다. 앞서 현대차그룹은 지난 9일 텔랑가나주 자히라바드에서 825억 루피(약 1조3700억원)를 투입하는 글로벌 R&D 및 차량 테스트 센터 기공식을 열었다. 이번에 할당받은 부지 역시 자히라바드 프로젝트와 연계된 확장 부지다. 현대차는 2028년 말 가동을 목표로 이 일대에 대규모 인프라를 조성할 계획이다. 특히 274만㎡ 규모의 주행시험장에는 고속 주행로를 비롯해 비포장도로, 과속방지턱, 포트홀, 몬순 기후 등 인도의 지역적 특성을 반영한 14개의 테스트 트랙이 들어선다. 주행시험장과 함께 모듈형 테스트 건물, 시험 차량 제작 및 품질 검증을 위한 파일럿 센터도 함께 구축된다. 인공지능(AI)을 기반으로 한 테스트 데이터 분석 시설을 도입해 차량 개발 기간을 단축하고 품질 검증의 정확도를 높일 계획이다. 해당 부지가 위치한 자히라바드 산업단지는 하이데라바드-나그푸르 산업 회랑의 주요 거점이다. 푸네와 마칠리파트남을 잇는 65번 국도와 인접해 물류 접근성이 뛰어나다. 마힌드라 등 경쟁사들의 제조 시설도 밀집해 있어 자동차 산업 생태계가 잘 갖춰져 있다. 현대차는 인도를 글로벌 수출 허브이자 미래 모빌리티의 주요 거점으로 육성하기 위해 투자를 단행하고 있다. 현대차그룹은 2026년부터 2032년까지 인도 시장에 총 155억 달러(약 21조7000억원)를 투자해 생산 능력 확대, R&D 인프라 확충, 현지 부품 공급망 강화, 미래 기술 혁신 등을 추진한다는 중장기 전략을 발표한 바 있다. 현지 판매 실적도 안정적인 성장세를 보이고 있다. 현대차 인도법인의 지난 11월 총판매량은 7만550대로 전년 동월 대비 5.6% 늘었다. 내수 판매는 5만1850대로 3% 증가했으며, 수출은 1만8700대로 13.3% 뛰며 해외 시장 공략의 전초기지 역할을 수행하고 있다. 현대차 인도법인은 향후 HMIE와 주정부 간의 정식 매매 계약이 체결되는 대로 인도 증권거래소에 세부 사항을 추가로 공시할 예정이다. ※ 이 기사는 랑펀미디어 AI 시스템을 통해 수집된 정보를 바탕으로 작성되었습니다. 저작권자 © 한국신용신문 무단전재 및 재배포 금지 광고안내 제보 박헌석 기자 hspark@langfunmedia.com 다른기사보기 삼성전자, 3년 만에 GaN 파운드리 철수…DB하이텍 매각 검토 삼성전자, 애플에 모바일 D램 공급가 30% 인상 합의 현대차 보스턴다이내믹스 1조원 증자로 2028년 아틀라스 양산 엑스게이트 주가 급등에 웃은 가비아…절반만 팔고 213억 챙겼다 현금 3억 케이엠제약, 사옥 팔면서 자본잠식 관계사에 104억 또 연장 담보 공시 77건 몰아 낸 폰드그룹…대명화학 지분 13.7%로 급감 위기",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "현대차 인도법인이 텔랑가나주에 165만㎡ 규모의 부지를 추가 확보하며 글로벌 R&D 및 주행시험장 구축 프로젝트를 본격화합니다. 이는 2028년 가동을 목표로 하는 1조 3700억 원 규모 투자 사업의 일환으로, 인도 시장을 글로벌 수출 및 미래 모빌리티 허브로 육성하기 위한 전략입니다.",
+      "impact": "인도 내 R&D 인프라 확충은 현대차의 글로벌 연구개발 역량 강화와 현지 최적화 차량 개발을 가속화할 것입니다. 향후 인도 생산 거점의 고도화와 함께 현지 부품 공급망 강화가 동반될 것으로 보입니다.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "현대차그룹의 2026~2032년 인도 시장 155억 달러 투자 계획",
+          "인도 텔랑가나주 자히라바드 글로벌 R&D 및 테스트 센터 기공",
+          "인도 시장의 판매 성장세 지속(11월 전년 동월 대비 5.6% 증가)"
+        ],
+        "key_points": [
+          "텔랑가나주 상가레디 지역 165만㎡ 부지 확보",
+          "2028년 말 가동 목표, 14개 테스트 트랙 및 AI 데이터 분석 시설 도입",
+          "인도 시장 내 생산 능력 확대 및 현지 부품 공급망 강화 추진"
+        ],
+        "what_to_watch": "HMIE와 주정부 간 정식 매매 계약 체결 및 향후 인도 증권거래소 추가 공시 내용",
+        "fact_check": "인도 증권거래소(NSE) 공시를 통해 부지 할당 사실 확인"
+      },
+      "new_information": "현대차 인도법인 자회사 HMIE가 텔랑가나주 상가레디 지역의 165만㎡ 부지에 대한 최종 할당 통지서를 수령하며, 2028년 가동을 목표로 한 글로벌 R&D 센터 및 주행시험장 구축 프로젝트가 구체화됨.",
+      "source_comparison": "",
+      "news_relation": "후속보도",
+      "follow_up": {
+        "date": "2026-12-24",
+        "title": "현대차, 인도 50만평 R&D 부지 배정 확정…글로벌 거점 구축 유례없는 '속도전' - 더구루",
+        "summary": "현대차 인도법인이 텔랑가나주 상가레디 지역의 165만㎡ 부지에 대한 최종 배정 통지서를 수령하며 글로벌 R&D 센터 및 주행시험장 건설을 본격화합니다. 이번 부지 확보는 지난 9일 착공식 이후 약 2주 만에 이루어진 성과로, 현대차는 2028년 말 가동을 목표로 인도 내 연구개발 역량을 강화할 계획입니다.",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMmp3STVGMU5oeVh1LTRQRG5ndFpfVWU0VUJCcmItb2tjN2JabGZqWFgweDdkUk1MSUxMTHlBRzBWQ2ItVGRCeUdGSlUwVG95UnpRSW5QTHNDUElOLVE?oc=5"
+      },
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "2fb1ccbb584daece",
+      "event_root": "event-v13:현대차:인도:생산시설부지:부지배정확정:",
+      "history_verified": true,
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "2a486f187d607b45"
+    },
+    {
+      "id": "014591c6ed09fd",
+      "title": "Asia's Big 3 Set to Overtake Detroit Big 3 in U.S. for First Time - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNE96VVpCU0UxRURRa2VJZ0RnQlh2NmNHR0ZTVUV5X0Q5M1lCNjQtNm5VeVVILTFrVGtPQ2VrYWVpRDBVV2w3VWhwcDRBUU5VbnhUYU0zNHBMVlZSVnVBWE84R2oxaFRDOWdLTEs3aC13NE1fYzVQb1BRZVo1REtWSTNHRzkwbWVGZmFsZEcyc0FyOUJaSzRJdXluaTVydw?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-31T06:00:12+09:00",
+      "rss_published": "2026-12-31T06:00:12+09:00",
+      "collected_at": "2026-12-31T06:47:25.928389+09:00",
+      "category": "전동화",
+      "description": "Asia's Big 3 Set to Overtake Detroit Big 3 in U.S. for First Time Seoul Economic Daily",
+      "priority_markets": [
+        "미국"
+      ],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "미국 시장 내 아시아 3사 생산 및 판매 점유율 변화 분석.",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차그룹",
+          "buyer": "",
+          "place": "미국",
+          "subject": "시장 점유율",
+          "action": "추월",
+          "period": "",
+          "event_date": "2026-12-31",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대차그룹",
+        "buyer": "",
+        "place": "미국",
+        "subject": "시장 점유율",
+        "action": "추월",
+        "period": "",
+        "event_date": "2026-12-31",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 70,
+      "event_cluster": "batch0-n009",
+      "related_articles": [],
+      "original_url": "https://en.sedaily.com/world/2026/12/31/asias-big-3-set-to-overtake-detroit-big-3-in-us-for-first",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-31T06:00:12+09:00",
+      "source_excerpt": "| Summary | Save A A A From left, the logos of Toyota, Hyundai and Honda. AFP·Reuters-Yonhap News Asian automakers including Toyota, Honda and Hyundai Motor Group are expected to surpass their American rivals, the so-called Detroit Big 3, in the U.S. market for the first time ever. It is the first time that annual sales of the Detroit Big 3 have trailed those of their three Asian competitors in the U.S. auto market. The Washington Post reported on Dec. 29 local time, citing data from auto market research firm Cox Automotive, that the combined U.S. new-vehicle market share of General Motors, Ford and Stellantis will come to just 36.8% this year, a record low. By company, GM's market share was projected at 16.6%, Ford at 12.6% and Stellantis at 7.6%. By contrast, the combined share of the \"Asian Big 3\" — Toyota (15.8%), Hyundai Motor Group (11.8%) and Honda (9.4%) — is expected to reach 37%, narrowly ahead. In terms of sales volume, GM, Ford and Stellantis were estimated to sell 5.94 million vehicles this year, down 6% from a year earlier. GM will sell about 2.67 million vehicles this year, keeping its position as the No. 1 seller in the U.S. market for the year. Toyota's U.S. sales this year are seen rising 1% to 2.54 million vehicles, while total sales by the three Asian companies are projected at 5.95 million, up 3% from a year earlier. The Washington Post noted that the Asian Big 3 will sell 11,000 more vehicles in the U.S. than the three American majors, a slim margin but a deeply meaningful one. The other trio, Germany's three automakers — BMW, Volkswagen and Mercedes-Benz — are expected to post roughly flat sales this year. Their combined U.S. market share is projected at 8.2%, unchanged from 2025. U.S. Makers Focused on Pickups and SUVs Lose Ground to Asian Hybrids A Ford SUV is displayed at the media day event of the Detroit Auto Show in Detroit, Michigan. Reuters-Yonhap News Cox said automakers had to contend with the fallout from the White House's tariffs, the end of the federal tax credit for electric vehicles, an oil price shock triggered by the war in Iran, high borrowing costs, and an economy that looks solid but still feels like it is running in place. Even so, and despite a relatively resilient result, total new vehicles sold in the U.S. this year — passenger cars and trucks combined — are expected to exceed 16 million units, down 1.6% from last year. Cox analyst Erin Keating said Asian automakers have generally handled these challenges better. While U.S. automakers concentrated on high-margin pickup trucks and sport utility vehicles, their Asian rivals focused on hybrid models, and that proved effective, she said. Toyota said in its October sales report that electrified vehicles — effectively centered on hybrids — accounted for nearly 58% of its U.S. sales in the third quarter, and that Toyota and its luxury brand Lexus offer a total of 32 electrified models. Lance Woolfolk, an executive at American Honda, said in the October sales report that the company is focused on \"a winning formula of reasonable price points, record hybrid model sales and a balanced lineup of passenger cars and light trucks.\" Cox forecast that Honda's sales will rise 5%. South Korea's Hyundai Motor, including the Kia and Genesis brands, saw sales climb 3.6% as hybrids offset a sharp drop in battery electric vehicle sales. Keating called it \"a remarkable thing,\" adding that Asian automakers \"have paid close attention to consumer preferences in areas such as diversifying powertrains and prices.\" As recently as 1965, GM, Ford and Chrysler — the company that existed before the Stellantis merger — held a 92% share of the U.S. market, and they still held about 50% in 2008. # AsianBig3 # DetroitBig3 # HyundaiMotor # Toyota # Honda # Hybrids # USAutoMarket Original reporting by Park Yoon-sun for Seoul Economic Daily. AI-translated from Korean. Quotes from foreign sources are based on Korean-language reports and may not reflect exact original wording. View Korean original ↗ Translation Policy Watch · Seoul Economic Daily More → 3:32 Korean Firms Say They Can Bear 2.50% Rate, But BOK Base Rate Hits 3.25% 3:32 ← Back to Home",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "2026년 미국 자동차 시장에서 현대차그룹을 포함한 아시아 3사(토요타, 현대차, 혼다)의 합산 점유율이 사상 처음으로 미국 디트로이트 빅3(GM, 포드, 스텔란티스)를 추월할 전망입니다. 미국 업체들이 고수익 픽업트럭과 SUV에 집중하는 사이, 아시아 업체들은 하이브리드 모델을 앞세워 시장 점유율을 확대했습니다.",
+      "impact": "미국 시장 내 하이브리드 차량의 수요 증가가 아시아 완성차 업체의 점유율 상승을 견인했습니다. 이는 향후 현대차그룹의 미국 내 전동화 및 하이브리드 전략 수립에 중요한 지표가 될 것입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "미국 내 전기차 보조금 축소 및 고금리 기조",
+          "이란 전쟁으로 인한 유가 충격 등 시장 불확실성 증대",
+          "미국 빅3의 픽업트럭·SUV 집중 전략과 아시아 업체의 하이브리드 전략 대조"
+        ],
+        "key_points": [
+          "아시아 빅3 합산 점유율 37% vs 미국 빅3 36.8%로 역전",
+          "현대차그룹 미국 점유율 11.8% 기록",
+          "하이브리드 모델의 판매 효율성이 시장 점유율 확대의 핵심 요인"
+        ],
+        "what_to_watch": "미국 시장 내 하이브리드 차량 수요 지속 여부 및 현대차그룹의 전동화 전략 수정 가능성",
+        "fact_check": "워싱턴포스트 및 콕스 오토모티브 데이터 인용 보도"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "d7b1631a4d10b94c",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "fbc4990447058a90"
+    },
+    {
+      "id": "32783fc2543a94",
+      "title": "폭스바겐 2만유로대 소형 전기차 이름은 'ID. 업'...2027년 유럽 출시 - 생생비즈플러스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxUWlfc242SDN4dTd6NTNBajM2UjBmLW8xU21GQzVLbDlrUEI2VDZYN0p0UTR0WTJMVE9YVF9Obk85ZVljWDJkbF9sS1N3U3ZqZnJnY2h2TTczRlF1dmFGRDVaT0RadFh5YTNMWA?oc=5",
+      "source": "생생비즈플러스",
+      "published": "2026-12-30T17:43:00+09:00",
+      "rss_published": "2026-12-30T17:43:09+09:00",
+      "collected_at": "2026-12-31T06:47:25.928389+09:00",
+      "category": "스크랩 추적",
+      "description": "폭스바겐 2만유로대 소형 전기차 이름은 'ID. 업'...2027년 유럽 출시 생생비즈플러스",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "폭스바겐 신차 출시 계획 및 생산 전략",
+        "category": "자동차",
+        "event": {
+          "actor": "폭스바겐",
+          "buyer": "",
+          "place": "유럽",
+          "subject": "ID. 업",
+          "action": "출시",
+          "period": "2027",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "폭스바겐",
+        "buyer": "",
+        "place": "유럽",
+        "subject": "ID. 업",
+        "action": "출시",
+        "period": "2027",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 65,
+      "event_cluster": "batch0-n011",
+      "related_articles": [],
+      "original_url": "https://www.livebiz.today/news/articleView.html?idxno=208245",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-30T17:43:00+09:00",
+      "source_excerpt": "이전 기사보기 다음 기사보기 폭스바겐 2만유로대 소형 전기차 이름은 'ID. 업'...2027년 유럽 출시 가 가 기사의 본문 내용은 이 글자크기로 변경됩니다. 스크롤 이동 상태바 e-업 후속, 리비안 개발 소프트웨어 탑재 1회 충전 주행거리 최소 250㎞ 전망 s폭스바겐이 가장 작은 전기차의 이름을 'ID. 업'(ID. Up)으로 정했다. 단종된 경차 e-업의 뒤를 잇는 모델로, 2027년 유럽 시장에 출시될 예정이다. 미국 전기차 전문매체 인사이드EVs는 29일(현지시간) 폭스바겐이 소형 전기차의 이름을 ID. 업으로 확정했다고 밝혔다. ▲폭스바겐 ID. Up 참고 이미지. /인사이드EVs ID. 업은 폭스바겐이 지난해 공개한 콘셉트카 'ID. 에브리1'(ID. Every1)의 양산형이다. 인사이드EVs는 콘셉트카 'ID. 2all'이 양산형 'ID. 폴로'로 이어지면서 외관을 대부분 유지한 것처럼, ID. 업도 콘셉트카와 비슷한 모습으로 나올 것으로 내다봤다. ID. 업에는 미국 전기차 업체 리비안이 개발한 소프트웨어가 들어간다. ID. 폴로와 같은 MEB 플랫폼을 쓰는 전륜구동 모델이다. 최고 출력은 94마력, 최고 속도는 시속 130㎞다. 1회 충전 주행거리는 최소 250㎞로 추정된다. 콘셉트카 기준 차체는 길이 3.9m, 높이 1.5m, 너비 1.8m로 e-업과 ID. 폴로의 중간 크기다. 4도어 해치백 형태로 운전자를 포함해 4명이 탈 수 있다. 실내에는 대형 인포테인먼트 터치스크린과 얇은 디지털 계기판, 물리 버튼이 들어갈 것으로 예상된다. 폭스바겐은 독일 시장 기준 가격을 2만유로 수준으로 제시했다. 유럽 시장을 겨냥한 모델로, 미국에는 출시하지 않는다. 토마스 셰퍼 폭스바겐 브랜드 최고경영자(CEO)는 ID. 업에 대해 \"폭스바겐의 진정한 철학을 구현한 모델\"이라고 말했다. 관련기사 신형 코나부터 BMW 3시리즈까지...새해 신차 줄줄이 등장 美 컨슈머리포트 신뢰성 평가, 혼다 1위·램 꼴찌...제네시스 9계단 올라 12위 콘티넨탈, 폭스바겐 'ID.크로스'에 신차용 타이어 공급...소형 전기차 잇단 채택 미국서 중국車 못보나...'2042년까지 판매금지' 법 美 상원 통과·내년 1월 시행 전망 BYD, 중국 밖에서도 테슬라 제쳤다...1위 폭스바겐 3500대 차로 추격 LG엔솔, 사이버 공격으로 국내외 생산 '셧다운'...국가 핵심산업 피해 확산 우려↑ 포터2 일렉트릭·무쏘·티구안 등 18개 차종 9만4584대 리콜 장재훈 현대차 부회장 \"중국과 원가 격차 30%...3년 내 줄인다\" 공정위 \"애플, 시리 한국어 지원 정보 은폐·축소·누락\"...과징금 최대 640억원 가능 현대모비스, 올해 해외수주 145억달러 '목표 초과'..유럽 및 북미서 1조원 수주 SUV 시장 호령하던 경유 승용차...신차 1천 대 중 4대 꼴로 쪼그라들어 [생생 드라이브] 스포츠카도 편할 수 있다니...일상과 재미  다 잡은 폭스바겐 '골프 GTI' [포토] 활시위를 떠난 화살 같은 해치백...폭스바겐 '골프 GTI' 한국타이어, 3분기 영업익 5988억...본업 매출 2.8조 '역대 최고' 中 배터리 공세에 글로벌 점유율 73% 돌파...韓 3사는 내리막길 신동민 기자 shine.rpm9@livebiz.today 다른기사 보기 저작권자 © 생생비즈플러스 무단전재 및 재배포, AI학습 및 활용 금지 댓글 내용입력 더보기 삭제한 댓글은 다시 복구할 수 없습니다. 그래도 삭제하시겠습니까? 비밀번호 댓글 수정은 작성 후 1분내에만 가능합니다. 본문 / 400 비밀번호 내 댓글 모음 닫기",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "폭스바겐이 2027년 유럽 시장 출시를 목표로 하는 2만 유로대 소형 전기차의 명칭을 'ID. 업(ID. Up)'으로 확정했습니다. 리비안의 소프트웨어를 탑재하고 1회 충전 시 최소 250km 주행이 가능할 것으로 예상되며, 유럽 내 보급형 전기차 시장을 공략할 계획입니다.",
+      "impact": "유럽 시장 내 저가형 전기차 경쟁이 심화될 것으로 보입니다. 폭스바겐의 소형 전기차 전략은 향후 글로벌 완성차 업체들의 보급형 전기차 라인업 확대 및 원가 절감 경쟁에 영향을 미칠 것입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "폭스바겐의 보급형 전기차 라인업 강화 전략",
+          "단종된 경차 'e-업'의 후속 모델 개발 필요성",
+          "리비안과의 소프트웨어 협력 강화"
+        ],
+        "key_points": [
+          "모델명 'ID. 업' 확정 및 2027년 유럽 출시",
+          "리비안 소프트웨어 탑재 및 MEB 플랫폼 기반",
+          "1회 충전 주행거리 최소 250km, 가격 2만 유로 수준"
+        ],
+        "what_to_watch": "유럽 내 보급형 전기차 시장의 가격 경쟁력 확보 및 리비안 소프트웨어의 실제 적용 성능",
+        "fact_check": "인사이드EVs 보도 기반, 유럽 전용 모델로 미국 출시 계획 없음"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "413ff2fa1113ad14",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "02e526e1e93f9bab"
+    }
+  ]
+}
