@@ -1,0 +1,83 @@
+{
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T06:49:01.132393+09:00",
+  "source_url": "https://news.naver.com/main/ranking/popularDay.naver",
+  "articles": [
+    {
+      "id": "faa4c6d35bf60f",
+      "title": "“노후 시작 연령 69.8세… 적정 생활비는 202.1만원”",
+      "url": "https://n.news.naver.com/article/005/0001894665",
+      "source": "국민일보",
+      "collected_at": "2027-01-01T06:49:01.132393+09:00",
+      "summary": "국민 노후 시작 연령은 69.8세이며, 적정 노후 생활비로는 월 202.1만 원이 필요한 것으로 조사되었습니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2027-01-01T00:07:09+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/005/2027/01/01/0001894665_001_20270101000709676.png?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "0eb51f8ffcf575",
+      "title": "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방",
+      "url": "https://n.news.naver.com/article/028/0002839487",
+      "source": "한겨레",
+      "collected_at": "2027-01-01T06:49:01.132393+09:00",
+      "summary": "캄보디아에 구금되었던 경주시 공무원 등 한국인 2명이 18일 만에 석방되었습니다.",
+      "category": "국제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-31T21:08:10+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/028/2026/12/31/0002839487_001_20261231221225175.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "6f73a8201b2133",
+      "title": "지방세기본법·지방세법, 일몰 4시간 남기고 가까스로 국회 통과",
+      "url": "https://n.news.naver.com/article/214/0001545650",
+      "source": "MBC",
+      "collected_at": "2027-01-01T06:49:01.132393+09:00",
+      "summary": "지방세기본법과 지방세법 개정안이 일몰 시한을 4시간 앞두고 국회를 가까스로 통과했습니다.",
+      "category": "정치",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-31T20:05:54+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/214/2026/12/31/lyj0411_20261231_200551_3e3e3ef9_20261231210306977.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "4fe04c3370a9da",
+      "title": "'네팔 대홍수' 4개월 만에 실종 한국인 2명 시신 발견‥남은 실종자 7명",
+      "url": "https://n.news.naver.com/article/214/0001545659",
+      "source": "MBC",
+      "collected_at": "2027-01-01T06:49:01.132393+09:00",
+      "summary": "네팔 대홍수 발생 4개월 만에 실종되었던 한국인 2명의 시신이 발견되었습니다.",
+      "category": "국제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-31T20:13:39+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/214/2026/12/31/desk_20261231_201240_1_14_Large_20261231211912804.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "b2b2d4e471bbdd",
+      "title": "최초 여성 사단장 탄생…합참 작전본부장에 첫 해군 출신",
+      "url": "https://n.news.naver.com/article/032/0003492569",
+      "source": "경향신문",
+      "collected_at": "2027-01-01T06:49:01.132393+09:00",
+      "summary": "최초의 여성 사단장이 탄생했으며, 합동참모본부 작전본부장에는 사상 처음으로 해군 출신이 임명되었습니다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-31T20:33:02+09:00",
+      "date_status": "date_verified",
+      "image_url": "",
+      "importance": "보통"
+    }
+  ],
+  "note": "네이버 언론사별 인기 기사 참고 후 AI 재선정. 전체 통합 인기 순위가 아님. 제목 기반 요약."
+}
