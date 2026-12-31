@@ -1,26 +1,114 @@
 {
   "date": "2026-12-31",
   "health": {
-    "rss": 156,
-    "candidates": 245,
-    "published": 4,
-    "added": 4,
-    "pending": 2,
+    "rss": 159,
+    "candidates": 240,
+    "published": 11,
+    "added": 7,
+    "pending": 3,
     "stages": {
-      "date_verified": 7,
-      "editorial_excluded": 212,
-      "eligible": 5,
-      "date_unverified": 12,
-      "accepted": 4,
-      "history_repeat": 4,
-      "date_outside_window": 1
+      "editorial_excluded": 209,
+      "date_unverified": 15,
+      "date_verified": 4,
+      "history_repeat": 3,
+      "accepted": 8,
+      "eligible": 1
     },
     "ai_blocked": false
   },
-  "updated_at": "2026-12-31T06:47:25.928389+09:00",
-  "article_count": 4,
+  "updated_at": "2026-12-31T11:47:27.429915+09:00",
+  "article_count": 11,
   "ai_enabled": true,
   "articles": [
+    {
+      "id": "9cd52a05fcd55e",
+      "title": "Samsung SDI Takes Full Control of U.S. Stellantis Venture - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFhHMzZRWUlBTXlHV2FXM0xHTV9ramptYnZkY0dLTWI3U1FmTFZwdzlVcjdCclA5cUN1bHBnakEzZ2dNcWlCTURyejR0TmJVcUhucktBQl9kRnVMY3pqV2RLYktVTlZUMVdNYmZTZFA5QUF6NE54MlZtT3dSd3lIVngwM1UyWnVMYUlZU2JELVZLbDU3aVVJemNOel8tR1pGNVE?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-30T17:22:45+09:00",
+      "rss_published": "2026-12-30T17:22:45+09:00",
+      "collected_at": "2026-12-31T11:47:27.429915+09:00",
+      "category": "전동화",
+      "description": "Samsung SDI Takes Full Control of U.S. Stellantis Venture Seoul Economic Daily",
+      "priority_markets": [
+        "미국"
+      ],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 85,
+        "reason": "삼성SDI가 스텔란티스와의 미국 합작법인 지분을 전량 인수하며 생산 주도권을 확보함. 북미 전기차 배터리 공급망 및 생산 전략의 중대한 변화임.",
+        "category": "자동차",
+        "event": {
+          "actor": "삼성SDI",
+          "buyer": "스텔란티스",
+          "place": "미국",
+          "subject": "배터리 합작법인",
+          "action": "지분 인수 및 경영권 확보",
+          "period": "",
+          "event_date": "2026-12-30",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "삼성SDI",
+        "buyer": "스텔란티스",
+        "place": "미국",
+        "subject": "배터리 합작법인",
+        "action": "지분 인수 및 경영권 확보",
+        "period": "",
+        "event_date": "2026-12-30",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 85,
+      "event_cluster": "batch0-n009",
+      "related_articles": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yR2JtcWNtQWgxMGdnakFfQ2pqSlpCakNrUFpGOU9GN0QybHhfeFE3MUExUlUtZnJyQ1NTTWpXS05WdnNfYmJ0anFLWVI4N0FWSWpXVWROdk93emNyYTZiMEFSN1VxcU5NQ1gxQ093?oc=5",
+          "title": "Samsung SDI to Take Full Ownership of Stellantis Battery Joint Venture, Accelerating North American ESS Expansion - 알파경제",
+          "source": "알파경제",
+          "original_url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=206170",
+          "published": "2026-12-31T06:00:00+09:00",
+          "publisher_published": "2026-12-31T06:00:00+09:00",
+          "rss_published": "2026-12-31T06:00:00+09:00",
+          "date_status": "date_verified"
+        }
+      ],
+      "original_url": "https://en.sedaily.com/business/2026/12/30/samsung-sdi-ends-stellantis-venture-takes-full-control-of",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-30T17:22:45+09:00",
+      "source_excerpt": "| Summary | Save A A A StarPlus Energy (SPE) in Indiana, the United States. Samsung SDI Samsung SDI (006400) is strengthening its independent operating structure in the United States, acquiring the entire stake in its joint venture with Stellantis following a similar buyout of its venture with General Motors (GM). Samsung SDI said on Dec. 30 that it will acquire the entire 49% stake held by global automaker Stellantis in StarPlus Energy (SPE), their battery joint venture. The purchase price is about 1.0821 trillion won. SPE will be converted into a wholly owned operating entity with Samsung SDI holding a 100% stake next year, after approval from the U.S. Department of Energy (DOE) and other relevant authorities. Samsung SDI said the stake acquisition was a strategic decision reached by mutual agreement, taking into comprehensive account changes in the North American battery market environment and the medium- to long-term business directions of both companies. SPE is a battery joint venture established by Samsung SDI and Stellantis in Kokomo, Indiana, in 2022. The two companies built the joint venture to establish a battery production system for electric vehicles in North America and secure a stable battery supply chain, but they parted ways as the North American EV market froze. With the move, Samsung SDI has secured its second wholly owned battery production base in North America. In August, Samsung SDI acquired GM's entire 49.99% stake in Synergy Cells, their joint venture in Indiana, and took over ownership. Through the conversion of SPE into a solely operated entity, Samsung SDI plans to explore a range of business opportunities centered on energy storage systems (ESS), demand for which has surged recently in North America. SPE is currently operating some of its existing EV battery production lines after converting them for ESS use. In particular, it is strengthening its push into the market by moving into full-scale mass production of lithium iron phosphate (LFP) batteries for ESS, following nickel-cobalt-aluminum (NCA) batteries. Samsung SDI said it will maintain strategic cooperation with Stellantis even after the end of their joint venture relationship, including regular technology collaboration and the supply of EV batteries. Choi Joo-sun, president and CEO of Samsung SDI, said, \"This is a strategic decision to respond flexibly to changes in the North American battery market,\" adding, \"Our cooperative relationship with Stellantis will remain unchanged.\" The CEO stressed, \"Through the conversion of SPE into a solely operated entity, Samsung SDI will raise the utilization of its local production base and further accelerate efforts to strengthen the competitiveness of its North American battery business.\" Antonio Filosa, chief executive officer of Stellantis, said, \"This is meaningful progress for both Samsung SDI and Stellantis,\" adding, \"Stellantis places great importance on its partnership with Samsung SDI, and we look forward to continuing to explore new opportunities for cooperation in step with changes in the market.\" # SamsungSDI # Stellantis # StarPlusEnergy # EVBattery # ESS # LFP Original reporting by Jung Hye-jin for Seoul Economic Daily. AI-translated from Korean. Quotes from foreign sources are based on Korean-language reports and may not reflect exact original wording. View Korean original ↗ Translation Policy Watch · Seoul Economic Daily More → 0:50 US Chip Curbs, China Battery Tax Change - What Hits Korean Stocks First? 0:50 ← Back to Home",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "삼성SDI가 스텔란티스와의 배터리 합작법인인 스타플러스에너지(SPE)의 지분 49%를 약 1조 821억 원에 인수하며 지분 100%를 확보했습니다. 북미 전기차 시장 둔화에 대응해 합작 관계를 종료하고, 해당 생산 거점을 ESS(에너지저장장치) 배터리 생산 기지로 전환하여 운영할 계획입니다.",
+      "impact": "삼성SDI의 북미 생산 거점 단독 운영 전환은 향후 ESS 시장 공략을 위한 전략적 유연성을 확보하려는 움직임입니다. 자동차 부품 공급망 관점에서는 기존 전기차 배터리 공급 협력은 유지하되, 생산 시설의 용도 변경에 따른 물류 및 공급망 전략의 변화가 예상됩니다.",
+      "importance": "높음",
+      "detail": {
+        "background": [
+          "2022년 삼성SDI와 스텔란티스가 미국 인디애나주 코코모에 설립한 배터리 합작법인",
+          "북미 전기차 시장 수요 변화에 따라 양사 합의 하에 합작 관계 종료 결정"
+        ],
+        "key_points": [
+          "삼성SDI, 스텔란티스 보유 지분 49% 전량 인수(약 1조 821억 원)",
+          "미국 에너지부(DOE) 등 관계 당국 승인 후 내년 중 100% 자회사로 전환",
+          "기존 전기차 배터리 라인을 ESS용으로 전환 및 LFP 배터리 양산 추진",
+          "GM 합작법인(Synergy Cells)에 이어 두 번째 북미 단독 생산 기지 확보"
+        ],
+        "what_to_watch": "미국 당국의 승인 절차 완료 시점 및 ESS 시장에서의 구체적인 생산 물량 확대 계획",
+        "fact_check": "삼성SDI는 스텔란티스와의 기술 협력 및 전기차 배터리 공급은 지속할 예정임을 명시함"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "f72985d92249bbfb",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "45f06a9bcd8f85fd"
+    },
     {
       "id": "603150311e1b5f",
       "title": "현대차그룹, 해외 증설 속 한국 미래차 제조 허브 전략 가속 - Dosya Haber",
@@ -182,6 +270,227 @@
       "persistent_event_id": "2a486f187d607b45"
     },
     {
+      "id": "b68c88151ea3a9",
+      "title": "L&F to Acquire 40% Stake in Indonesian Precursor Producer for $59.8 Million, Strengthening U.S. Supply Chain - 알파경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSSVEtLVJZOC0ydnd1Ql9BOGZLbXAzbzFBSkpiZ2RLNzROMGQwY29EVlY2czZ6ZHRoRXN4TXpwM3kybHNGb0tnSzkwZHpIVTQzZE5KQmxUcTdRNGJfaXk0TGFobE1QeUVObmprV3Fn?oc=5",
+      "source": "알파경제",
+      "published": "2026-12-31T06:00:00+09:00",
+      "rss_published": "2026-12-31T06:00:00+09:00",
+      "collected_at": "2026-12-31T11:47:27.429915+09:00",
+      "category": "전동화",
+      "description": "L&F to Acquire 40% Stake in Indonesian Precursor Producer for $59.8 Million, Strengthening U.S. Supply Chain 알파경제",
+      "priority_markets": [
+        "미국"
+      ],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 75,
+        "reason": "엘앤에프의 인도 전구체 업체 지분 인수를 통한 미국 공급망 강화로 핵심 부품 공급 변화에 해당.",
+        "category": "자동차",
+        "event": {
+          "actor": "엘앤에프",
+          "buyer": "",
+          "place": "인도",
+          "subject": "전구체 생산시설",
+          "action": "지분 인수",
+          "period": "",
+          "event_date": "",
+          "figures": "59.8 million USD"
+        }
+      },
+      "event_data": {
+        "actor": "엘앤에프",
+        "buyer": "",
+        "place": "인도",
+        "subject": "전구체 생산시설",
+        "action": "지분 인수",
+        "period": "",
+        "event_date": "",
+        "figures": "59.8 million USD"
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 75,
+      "event_cluster": "batch0-n008",
+      "related_articles": [],
+      "original_url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=206167",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-31T06:00:00+09:00",
+      "content_status": "rss_only",
+      "date_status": "date_verified",
+      "summary_basis": "발행일 확인 · 제목과 RSS 기반",
+      "summary": "엘앤에프(L&F)가 인도네시아 전구체 생산 기업의 지분 40%를 약 5,980만 달러에 인수합니다. 이번 투자는 미국 공급망 강화 및 배터리 소재 수직 계열화를 위한 전략적 행보로 풀이됩니다.",
+      "impact": "배터리 소재 공급망의 다변화 및 현지 생산 역량 확보를 통해 미국 시장 내 경쟁력을 강화하려는 산업적 움직임입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "배터리 핵심 소재인 전구체의 안정적인 공급망 확보 필요성 증대"
+        ],
+        "key_points": [
+          "인도네시아 전구체 생산 기업 지분 40% 인수",
+          "투자 규모 약 5,980만 달러",
+          "미국 공급망 강화 및 소재 내재화 전략"
+        ],
+        "what_to_watch": "인도네시아 현지 생산 시설의 가동 시점 및 미국 시장으로의 소재 공급 물량",
+        "fact_check": "해당 투자는 미국 공급망 강화 목적임을 명시함"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "daa831a947294571",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "ad1e1439f0dec179"
+    },
+    {
+      "id": "1631a7cfc12074",
+      "title": "기아, 로봇 아틀라스·PBV 묶어 2880억달러 배송시장 공략 [CES 2027] - 데일리안",
+      "description": "기아, 로봇 아틀라스·PBV 묶어 2880억달러 배송시장 공략 [CES 2027] 데일리안",
+      "source": "데일리안",
+      "published": "2026-12-30T15:54:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONThWa3dna3ROZlVqUGtNelE2TWc0elBkQ0hEem92dFJvTzNCZ2h2SnQwWkNrVlktcmRreTlJSEF1YlFlU1ZzcGtIS0dRYWNPMFdCVF9wTjY2eVo0S0plRnAwZmRyR3JoS2ktV2NmOUE5NDhkTVZJWl82b2NHUkl2T2ROcEYxZGVMSWQwd0hFVVNMLVZsYTMzU1VnTmQ5YXZhUTJCNHk5VWpwWUM0ZEdUanVRWmdnSmFjdmVDaUdZUEw5YmdHbXFqdDN0RkpsUTFrcU9kZXRoQ1VBanI5aDAtai1Taw?oc=5",
+      "original_url": "https://www.dailian.co.kr/news/view/1733900/%EA%B8%B0%EC%95%84-%EC%95%84%ED%8B%80%EB%9D%BC%EC%8A%A4PBV-%EB%AC%B6%EC%96%B4-2880%EC%96%B5%EB%8B%AC-2026",
+      "source_link_status": "publisher",
+      "rss_published": "2026-12-30T15:54:00+09:00",
+      "publisher_published": "2026-12-30T15:54:00+09:00",
+      "content_status": "rss_only",
+      "date_status": "date_verified",
+      "section": "산업·업무",
+      "event_cluster": "batch0-n016",
+      "editorial_score_ai": 75,
+      "priority_markets": [],
+      "related_articles": [],
+      "event_data": {
+        "actor": "기아",
+        "buyer": "",
+        "place": "",
+        "subject": "PBV 및 로봇 아틀라스",
+        "action": "배송 시장 공략",
+        "period": "2027",
+        "event_date": "2026-12-30",
+        "figures": "2880억달러"
+      },
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "기아의 PBV 및 로봇 기술을 활용한 배송 시장 공략 전략으로 미래 사업 방향성 확인.",
+        "category": "자동차",
+        "event": {
+          "actor": "기아",
+          "buyer": "",
+          "place": "",
+          "subject": "PBV 및 로봇 아틀라스",
+          "action": "배송 시장 공략",
+          "period": "2027",
+          "event_date": "2026-12-30",
+          "figures": "2880억달러"
+        }
+      },
+      "collected_at": "2026-12-31T06:47:25.928389+09:00",
+      "category": "스크랩 추적",
+      "work_category": "자동차",
+      "summary_basis": "발행일 확인 · 제목과 RSS 기반",
+      "summary": "기아가 CES 2027에서 로봇 '아틀라스'와 목적 기반 모빌리티(PBV)를 결합한 물류 솔루션을 선보이며 2,880억 달러 규모의 배송 시장 공략을 본격화합니다.",
+      "impact": "물류 자동화 및 PBV 기술 고도화를 통해 미래 모빌리티 시장에서의 서비스 경쟁력을 강화하려는 전략입니다. 향후 물류 현장의 자동화 설비와 연계된 부품 및 모듈 공급 수요 변화를 주시할 필요가 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "CES 2027을 통한 기아의 미래 모빌리티 및 물류 솔루션 공개"
+        ],
+        "key_points": [
+          "로봇 아틀라스와 PBV를 결합한 통합 배송 시스템",
+          "2,880억 달러 규모의 글로벌 배송 시장 타겟팅",
+          "물류 효율성 극대화를 위한 기술 전략 발표"
+        ],
+        "what_to_watch": "PBV 양산 모델의 출시 일정 및 실제 물류 현장 도입 사례",
+        "fact_check": "기아의 PBV 전략과 로봇 기술의 융합을 통한 시장 공략 계획임"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "739412eaa5b77fb5",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "e522f21c82429f0b"
+    },
+    {
+      "id": "c671555d8a909c",
+      "title": "쏘렌토 제친 중국산 테슬라 모델Y…수입차 첫 10만대 돌파 초읽기 - 마이데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTGVMX0ZFRERmUEg5Rzh2Y1Z1VkI1ak54VjB2VjJJbzJuVDRxc3JNRmctb1dGLU8zcnItSmY4RFJTZG90M2tHaWRyN3p1QkFXM1RPOF9iNEpoam14WDI1Qw?oc=5",
+      "source": "마이데일리",
+      "published": "2026-12-31T08:00:00+09:00",
+      "rss_published": "2026-12-31T08:00:00+09:00",
+      "collected_at": "2026-12-31T11:47:27.429915+09:00",
+      "category": "자동차",
+      "description": "쏘렌토 제친 중국산 테슬라 모델Y…수입차 첫 10만대 돌파 초읽기 마이데일리",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "중국산 테슬라 모델Y의 국내 판매량 증가는 국내 완성차 시장의 경쟁 구도 및 수입차 물류/통관 영향과 관련이 있음.",
+        "category": "자동차",
+        "event": {
+          "actor": "테슬라",
+          "buyer": "",
+          "place": "한국",
+          "subject": "모델Y",
+          "action": "판매",
+          "period": "",
+          "event_date": "",
+          "figures": "10만대"
+        }
+      },
+      "event_data": {
+        "actor": "테슬라",
+        "buyer": "",
+        "place": "한국",
+        "subject": "모델Y",
+        "action": "판매",
+        "period": "",
+        "event_date": "",
+        "figures": "10만대"
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 70,
+      "event_cluster": "batch0-n006",
+      "related_articles": [],
+      "original_url": "https://mydaily.co.kr/page/view/2026123012355394047",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-31T08:00:00+09:00",
+      "content_status": "rss_only",
+      "date_status": "date_verified",
+      "summary_basis": "발행일 확인 · 제목과 RSS 기반",
+      "summary": "중국에서 생산된 테슬라 모델Y가 국내 수입차 시장에서 쏘렌토의 판매량을 제치고 수입차 최초로 누적 10만 대 돌파를 앞두고 있습니다.",
+      "impact": "국내 수입차 시장에서 중국산 전기차의 점유율 확대가 가속화되고 있습니다. 이는 국내 완성차 업계의 내수 시장 전략 및 전기차 가격 경쟁력 확보에 영향을 미치는 산업적 지표입니다.",
+      "importance": "보통",
+      "detail": {
+        "background": [
+          "테슬라 모델Y의 국내 판매 호조 및 중국 생산 모델의 가격 경쟁력"
+        ],
+        "key_points": [
+          "중국산 테슬라 모델Y, 수입차 판매 상위권 기록",
+          "수입차 최초 누적 10만 대 판매 돌파 임박",
+          "국내 인기 차종인 쏘렌토 판매량 추월"
+        ],
+        "what_to_watch": "중국산 전기차의 국내 시장 점유율 추이 및 국산 전기차의 대응 전략",
+        "fact_check": "판매량 수치는 시장 점유율 변화를 나타내는 지표로 활용됨"
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "eebfb48121f25c5e",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "70974ace4ba37108"
+    },
+    {
       "id": "014591c6ed09fd",
       "title": "Asia's Big 3 Set to Overtake Detroit Big 3 in U.S. for First Time - Seoul Economic Daily",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNE96VVpCU0UxRURRa2VJZ0RnQlh2NmNHR0ZTVUV5X0Q5M1lCNjQtNm5VeVVILTFrVGtPQ2VrYWVpRDBVV2w3VWhwcDRBUU5VbnhUYU0zNHBMVlZSVnVBWE84R2oxaFRDOWdLTEs3aC13NE1fYzVQb1BRZVo1REtWSTNHRzkwbWVGZmFsZEcyc0FyOUJaSzRJdXluaTVydw?oc=5",
@@ -260,6 +569,152 @@
       "persistent_event_id": "fbc4990447058a90"
     },
     {
+      "id": "1e5d4bc65d394c",
+      "title": "Chip Curbs, China Battery Tax Shift Loom Over Market's New Year - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS21rQXpqNThlYzNZOUE1ZVNXcTNxSTRCNDNfS1BqeGlidDlZbkQtdElfLXViRmNNdklhLTh1MV9xSEViYmUtLXc4d1RoRVc0MnM1UFJUcGpOOHNueU9iSXYwcDdtV1RydWVkX2JWMVM0cnNvRmFaS2NQZ2xnZWZJYjRDVFAwYmhhaXluMDFwVElJY090c2MwdENGSTEwZw?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-31T06:00:20+09:00",
+      "rss_published": "2026-12-31T06:00:20+09:00",
+      "collected_at": "2026-12-31T06:47:25.928389+09:00",
+      "category": "전동화",
+      "description": "Chip Curbs, China Battery Tax Shift Loom Over Market's New Year Seoul Economic Daily",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 65,
+        "reason": "중국의 배터리 세제 변화 및 반도체 규제는 자동차 공급망 및 생산 비용에 직접적인 영향을 미치는 통상 정책으로 판단됨.",
+        "category": "자동차",
+        "event": {
+          "actor": "중국 정부",
+          "buyer": "",
+          "place": "중국",
+          "subject": "배터리 세제",
+          "action": "정책 변경",
+          "period": "2027",
+          "event_date": "2026-12-31",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "중국 정부",
+        "buyer": "",
+        "place": "중국",
+        "subject": "배터리 세제",
+        "action": "정책 변경",
+        "period": "2027",
+        "event_date": "2026-12-31",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 65,
+      "event_cluster": "batch0-n007",
+      "related_articles": [],
+      "original_url": "https://en.sedaily.com/market/2026/12/31/chip-curbs-china-battery-tax-shift-loom-over-markets-new",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-31T06:00:20+09:00",
+      "source_excerpt": "| Summary | Save A A A U.S. President Donald Trump pats Chinese President Xi Jinping on the shoulder at a dinner with Xi held at the Trump National Doral Miami resort in Florida on Dec. 15 local time. AP-Yonhap A series of developments out of the United States and China is set to unfold while South Korea's stock market is closed for four days. Major issues tied to semiconductors and rechargeable batteries are scheduled in both countries. News that breaks during the holiday break will be reflected all at once in share prices on Jan. 4, the first trading day of the new year. According to the Korea Exchange on Dec. 31, the KOSPI closed out the year the previous session at 5,177.80, down 60.64 points, or 1.16%, from the prior trading day. Samsung Electronics (005930.KS) finished at 176,100 won, down 2.76%, and SK hynix (000660.KS) closed at 1.124 million won, down 2.85%. The KOSDAQ, by contrast, ended at 779.11, up 17.31 points, or 2.27%. The market was closed on Dec. 31 for the year-end holiday, and the first session of the new year opens at 10 a.m. on Jan. 4. Two external issues seen as variables for the domestic market are scheduled during the four-day stretch in which the local holiday overlaps with the weekend. The first is U.S. legislation tightening export controls on semiconductors bound for China. The measure strengthens oversight of exports of advanced artificial intelligence (AI) chips and requires allied countries to jointly control exports of chipmaking equipment. U.S. President Donald Trump said on Dec. 27 local time that he would not sign the bill but would not exercise his veto either. As a result, it is expected to become law without his signature early in the new year. Forecasts are split over how the bill will affect Korean companies. Some say the immediate blow will be limited because existing plants operated in China by Samsung Electronics and SK hynix are covered by certain exemptions. Others warn that difficulty bringing in advanced equipment could constrain efforts to upgrade processes at the Chinese plants. China's decision to scrap value-added tax rebates on battery exports is also drawing attention. China has refunded part of the VAT to companies exporting batteries. After lowering the rebate rate to 6% from 9% in April this year, it decided to eliminate it entirely starting Jan. 1 next year. The view is that if Chinese makers raise export prices, Korean battery companies' price competitiveness could improve. Combined with China's plan to adjust battery output, rechargeable battery shares have been strong recently. In the previous session, LG Energy Solution (373220.KS) closed at 367,000 won, up 3.53%, and EcoPro BM (247540.KQ) finished at 114,800 won, up 9.96%. The market on Jan. 4, the first trading day of the new year, will open at 10 a.m., an hour later than usual. # KOSPI # ChipExportControls # BatteryStocks # SamsungElectronics # SKhynix # LGEnergySolution # KoreaMarkets Original reporting by Lee Young-ho for Seoul Economic Daily. AI-translated from Korean. Quotes from foreign sources are based on Korean-language reports and may not reflect exact original wording. View Korean original ↗ Translation Policy Watch · Seoul Economic Daily More → 0:50 US Chip Curbs, China Battery Tax Change - What Hits Korean Stocks First? 0:50 ← Back to Home",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "미국의 대중국 반도체 수출 통제 법안과 중국의 배터리 수출 부가세 환급 폐지가 내년 초 시장의 주요 변수로 작용할 전망입니다. 한국 배터리 기업들은 중국의 수출 가격 인상 시 가격 경쟁력 확보가 기대되나, 반도체 업계는 장비 반입 제한에 따른 공정 고도화 차질 우려가 공존합니다.",
+      "impact": "중국의 배터리 수출 부가세 환급 폐지는 글로벌 배터리 공급망의 가격 구조를 변화시킬 수 있습니다. 국내 배터리 소재·부품 기업의 가격 경쟁력 변화와 반도체 장비 수급 제한에 따른 전방 산업의 생산 차질 가능성을 모니터링해야 합니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "미국 대통령이 대중국 반도체 수출 통제 법안에 거부권을 행사하지 않기로 함에 따라 내년 초 법안 발효가 확실시되며, 중국은 2027년 1월 1일부터 배터리 수출 부가세 환급을 전면 폐지합니다.",
+        "key_points": [
+          "미국 대중국 반도체 수출 통제 법안 발효 임박",
+          "중국, 배터리 수출 부가세 환급(기존 6%) 전면 폐지",
+          "국내 배터리 기업의 가격 경쟁력 개선 기대",
+          "삼성전자·SK하이닉스 중국 공장 장비 반입 제한 우려"
+        ],
+        "what_to_watch": "법안 발효 이후 중국 내 한국 반도체 공장의 공정 업그레이드 가능 여부와 중국산 배터리 수출 가격 인상 폭.",
+        "fact_check": "중국은 2026년 4월 부가세 환급률을 9%에서 6%로 낮춘 바 있으며, 2027년 1월 1일부터 전면 폐지함."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "fa5e80a2ff40f7b5",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "9876973b56ec0651"
+    },
+    {
+      "id": "b57e5e27665518",
+      "title": "美 전기차 시장 반등 시동…현대차·기아, 재도약 기회 잡을까 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWUJEbUhicWFxMEg2eFUwVGlObFJIQnRSRVhIWjktVFdCX1hrb1RLNjB5Mjh0b1NaMDdWZG9lNTRsZUozQmZFeFh4NVFvTU02OFlnODZid1dxUGZYbDZXb01kY25wcEFKTkhMOE5xUGdZQU9JWnY4NjE0eWNaSDEzaw?oc=5",
+      "source": "이데일리",
+      "published": "2026-12-30T18:06:28+09:00",
+      "rss_published": "2026-12-30T18:06:28+09:00",
+      "collected_at": "2026-12-31T06:47:25.928389+09:00",
+      "category": "전동화",
+      "description": "美 전기차 시장 반등 시동…현대차·기아, 재도약 기회 잡을까 이데일리",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "현대차·기아의 미국 시장 전략 및 생산 관련 분석",
+        "category": "자동차",
+        "event": {
+          "actor": "현대차·기아",
+          "buyer": "",
+          "place": "미국",
+          "subject": "전기차",
+          "action": "시장 대응",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "현대차·기아",
+        "buyer": "",
+        "place": "미국",
+        "subject": "전기차",
+        "action": "시장 대응",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "retry_pending": false,
+      "section": "산업·업무",
+      "editorial_score_ai": 65,
+      "event_cluster": "batch0-n011",
+      "related_articles": [],
+      "original_url": "https://www.edaily.co.kr/News/Read?newsId=05002006645683768&mediaCodeNo=257",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-30T18:06:28+09:00",
+      "source_excerpt": "[이데일리 이윤화 기자] 미국 전기차 시장이 올해 부진을 딛고 내년 반등할 것이란 전망이 나오면서 현대자동차·기아의 현지 사업 영향에도 관심이 쏠리고 있다. 미국 정부의 전기차 구매 세액공제 폐지 이후 위축됐던 수요가 점차 회복할 수 있다는 기대에서다. 현대차·기아는 미국 내 생산을 확대하고 전기차뿐 아니라 하이브리드(HEV), 주행거리 연장형 전기차(EREV)까지 라인업을 넓히며 대응할 계획이다. 현대자동차그룹의 미국 조지아주 메타플랜트 아메리카(HMGMA) 전경. 30일 자동차·증권업계에 따르면 유진투자증권은 2027년 미국 전기차 판매량을 139만대로 전망했다. 올해 예상치인 118만대보다 18% 증가한 규모로, 2년간 이어진 감소세를 끊고 성장세로 돌아설 것이란 분석이다. 미국 전기차용 배터리 판매량도 내년 108GWh로 올해보다 18% 늘어날 것으로 예상했다. 미국 자동차 시장조사업체 콕스오토모티브도 올해 4분기부터 회복을 예상했다. 올해 4분기 판매량은 약 24만 5000대로 전년 동기보다 4.7% 증가할 것으로 콕스는 내다봤고, 2027년 미국 전체 신차 판매(전기차 외 차종 포함)를 올해보다 0.8% 늘어난 1620만대로 예상했다. 현대차그룹은 미국 현지생산 확대를 핵심 전략으로 삼고 있다. 현대차는 지난 8월 ‘2026 CEO 인베스터 데이’에서 2030년까지 북미 생산능력을 50만대 추가하겠다고 밝혔다. 여기에는 조지아주 현대차그룹 메타플랜트 아메리카(HMGMA)의 증설분 20만대가 포함된다. 현지 부품 조달 비율도 80% 이상으로 끌어올릴 방침이다. 생산 차종을 전기차에 한정하지 않고 하이브리드까지 다변화하는 점도 눈에 띈다. HMGMA는 현대차 아이오닉 5와 아이오닉 9에 이어 기아 스포티지 하이브리드를 생산하고 있다. 전기차와 하이브리드를 한 거점에서 유연하게 조립해 수요 변화에 대응하는 구조다. 현대차는 앨라배마 공장에서 싼타페 EREV를 생산할 예정이다. 내년 상반기 출시 예정인 이 모델은 1회 주유와 충전으로 600마일 이상의 총 주행거리를 목표로 한다. 충전 인프라와 주행거리 부담을 덜 수 있는 대안으로 제시된다. 기아는 조지아주 웨스트포인트 공장에서 2027년형 텔루라이드 하이브리드 생산을 시작했다. 이 공장은 기존 내연기관 모델과 전기차 EV9·EV6에 이어 하이브리드까지 생산 차종을 넓혔다. 기아는 ‘2026 CEO 인베스터 데이’에서 북미 현지 생산 비중을 2025년 56%에서 2030년 67%로 높이겠다고 밝혔다. 조지아 공장(KMMG)과 HMGMA, 멕시코 공장(KMX)을 활용한다. 2030년 현지 생산 목표는 하이브리드 38만대, 전기차 7만 3000대로, 하이브리드와 전기차의 비중을 크게 높인다는 구상이다. 현대차는 아이오닉 5·9 등 전기차와 함께 투싼·싼타페·팰리세이드 하이브리드 등 SUV 중심의 친환경차 라인업을 강화했다. 기아는 EV6·EV9에 더해 상대적으로 가격 접근성이 높은 소형 전기 SUV EV3도 미국 시장에 출시한다. 전기차 구매를 망설이는 소비자에게는 텔루라이드와 스포티지 하이브리드를 대안으로 제시할 수 있다. 다만 미국 정부의 신차·중고 전기차 구매 세액공제가 2025년 9월 30일 이후 취득 차량부터 종료된만큼 가격 경쟁력이 필수 요인이 될 것으로 보인다. 소비자가 보조금 없이 차량 가격과 충전 편의성 등을 따져 전기차를 골라야 하는 환경이 된 것이다. 미국 내 생산 확대에 따른 인건비와 부품 조달 비용도 부담 요인이다. 완성차 업계 관계자는 “시장 반등이 현대차·기아의 실적 개선으로 이어지려면 판매량 확대와 함께 차종별 수익성 확보가 뒷받침돼야 한다”면서 “전기차 수요 회복에 대비하면서 하이브리드와 EREV로 수요 공백을 메우는 유연한 전략이 중요해질 전망”이라고 말했다.",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "미국 전기차 시장이 2027년 반등할 것으로 전망됨에 따라 현대차·기아는 현지 생산 확대와 하이브리드·EREV 등 라인업 다변화 전략을 강화하고 있습니다. 보조금 폐지 이후 가격 경쟁력 확보와 유연한 생산 체계 구축이 실적 개선의 핵심 과제로 떠오르고 있습니다.",
+      "impact": "미국 내 전기차 및 하이브리드 생산 비중 확대는 현대차그룹의 북미 공급망 전략에 직접적인 영향을 미칩니다. 특히 HMGMA와 기존 공장의 유연 생산 체계는 CKD 물량 및 부품 조달 구조 변화를 유발할 수 있으므로 향후 현지 부품 조달 비율 80% 달성 과정에서의 공급망 재편을 주시해야 합니다.",
+      "importance": "높음",
+      "detail": {
+        "background": "미국 전기차 시장은 2년간의 감소세를 뒤로하고 2027년 139만대 규모로 성장할 것으로 예상되며, 현대차그룹은 이에 대응해 북미 생산능력을 2030년까지 50만대 추가할 계획입니다.",
+        "key_points": [
+          "2027년 미국 전기차 판매량 139만대(전년 대비 18% 증가) 전망",
+          "현대차·기아, 전기차와 하이브리드를 통합 생산하는 유연 생산 체계 구축",
+          "현대차 싼타페 EREV 및 기아 텔루라이드 하이브리드 등 친환경 라인업 확대",
+          "2025년 9월 30일 이후 전기차 구매 세액공제 종료에 따른 가격 경쟁력 확보 필요"
+        ],
+        "what_to_watch": "미국 현지 생산 확대에 따른 인건비 및 부품 조달 비용 상승이 수익성에 미치는 영향과 하이브리드 모델의 판매 비중 변화.",
+        "fact_check": "현대차그룹은 2030년까지 북미 생산능력을 50만대 추가할 계획이며, 현지 부품 조달 비율을 80% 이상으로 목표하고 있음."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "e24bf8d06173beb0",
+      "image_url": "",
+      "persistent_event_id": "4b6a7288c1a18864"
+    },
+    {
       "id": "32783fc2543a94",
       "title": "폭스바겐 2만유로대 소형 전기차 이름은 'ID. 업'...2027년 유럽 출시 - 생생비즈플러스",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxUWlfc242SDN4dTd6NTNBajM2UjBmLW8xU21GQzVLbDlrUEI2VDZYN0p0UTR0WTJMVE9YVF9Obk85ZVljWDJkbF9sS1N3U3ZqZnJnY2h2TTczRlF1dmFGRDVaT0RadFh5YTNMWA?oc=5",
@@ -334,6 +789,79 @@
       "retry_pending": false,
       "image_url": "",
       "persistent_event_id": "02e526e1e93f9bab"
+    },
+    {
+      "id": "e66549cfdc6a2c",
+      "title": "일루넥스, 방열 코팅 분야 글로벌 공급망 분석 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZMFlYMm5XSFgwY0NIWjNYX3BBbkNxdTM0M2lEV291YnNPd0d5REgzTTIwMVk4dlNPbFV0TnNvdURjejVhOXJ6X0xxOWIweDN1Ums0U3NhMk1KVTZIZDFFdHpOSWpWRDhOWGNwdS1n0gFzQVVfeXFMTzdvT29rd2tCQUZGRUJPSVhJdmFuZnhmLTEzUFplbHlobG5nYlVyd2FnMGNLODFwazJUWmxYZ3RKc1hCU0h5aVFuYXBjUmF5UDVQWWRXSkxjLUgyalRGM2dNcTl0akwxSERwQ21iZW51RHpOQQ?oc=5",
+      "source": "한국일보",
+      "published": "2026-12-31T09:55:00+09:00",
+      "rss_published": "2026-12-31T09:55:00+09:00",
+      "collected_at": "2026-12-31T11:47:27.429915+09:00",
+      "category": "국내 주요 사건",
+      "description": "일루넥스, 방열 코팅 분야 글로벌 공급망 분석 한국일보",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 60,
+        "reason": "방열 코팅은 전기차 부품 공급망의 일부로 볼 수 있으나, 구체적인 공급 계약이나 생산 변화가 아닌 분석 기사임.",
+        "category": "자동차",
+        "event": {
+          "actor": "일루넥스",
+          "buyer": "",
+          "place": "",
+          "subject": "방열 코팅",
+          "action": "공급망 분석",
+          "period": "",
+          "event_date": "",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "일루넥스",
+        "buyer": "",
+        "place": "",
+        "subject": "방열 코팅",
+        "action": "공급망 분석",
+        "period": "",
+        "event_date": "",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 60,
+      "event_cluster": "batch0-n005",
+      "related_articles": [],
+      "original_url": "https://www.hankookilbo.com/news/article/A2026123016240000366",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-31T09:55:00+09:00",
+      "source_excerpt": "경제 산업 일루넥스, 방열 코팅 분야 글로벌 공급망 분석 입력 2026.12.31 09:55 한국일보를 선호 출처로 추가 이희원 객원기자 H.AI 요약 1 일루넥스는 경도화학공업을 대상으로 방열 코팅 산업 동향과 글로벌 공급망 분석을 진행했습니다. 2 이번 분석은 경도화학공업의 기술과 제품을 바탕으로 시장 변화와 경쟁사 공급망 구조를 비교했습니다. 3 일루넥스는 무역 환경과 수요 가능성을 함께 살펴 기술개발과 사업 확대에 활용할 자료를 마련했습니다. 펼치기 이미지 확대보기 AI·데이터 기반 산업 분석 전문기업 일루넥스는 경도화학공업을 대상으로 방열 코팅 분야의 산업 동향과 기업 경쟁력, 글로벌 공급망 분석을 진행했다고 밝혔다. 이번 분석은 경도화학공업이 보유한 기술과 제품을 바탕으로 관련 산업의 시장 변화와 경쟁기업의 공급망 구조를 비교하고, 향후 기술개발 및 사업 확대 방향을 검토하기 위해 진행됐다. 경도화학공업은 1977년 설립된 도료 제조기업으로 우레탄·에폭시·UV 경화형 도료 등 다양한 산업 분야에 적용되는 코팅 제품군을 보유하고 있다. 금속과 플라스틱 등 다양한 소재에 적용할 수 있는 프라이머 제품과 자체 기술개발 및 제품 평가 기반도 갖추고 있다. 일루넥스는 방열·도료 관련 산업의 국내외 시장 동향과 무역 환경을 조사해 품목별 경쟁 여건을 비교했다. 일루넥스에 따르면 분석 결과 제품 특성에 따라 시장 환경과 무역 경쟁력에 차이가 나타났다. 또한 자동차·전자 등 관련 산업의 글로벌 생산 및 조달 환경을 분석해 방열 소재의 잠재적 수요와 공급망 확대 가능성을 검토했다. 기업의 기술 및 사업 기반과 외부 시장 환경을 연계해 향후 기술개발과 사업 전략 수립에 활용할 수 있는 분석 자료를 마련했다. 신대현 경도화학공업 실장은 “이번 GVC 분석을 통해 당사가 보유한 기술과 제품의 경쟁력을 관련 산업 및 시장 환경 속에서 종합적으로 살펴볼 수 있었다”며 “특히 산업 동향과 글로벌 공급망 변화를 함께 검토함으로써 향후 기술개발 방향과 새로운 시장 기회를 모색하는데 의미 있는 참고자료가 됐다”고 밝혔다. 일루넥스는 산업·기업·무역 데이터의 수집과 연계, 분석을 기반으로 기업별 경쟁환경과 시장 변화를 파악하고 있다. 향후 다양한 산업 분야를 대상으로 기업의 기술개발과 사업 전략 수립을 지원하는 데이터 분석 서비스를 확대할 계획이다. H.AI 요약 1 일루넥스는 경도화학공업을 대상으로 방열 코팅 산업 동향과 글로벌 공급망 분석을 진행했습니다. 2 이번 분석은 경도화학공업의 기술과 제품을 바탕으로 시장 변화와 경쟁사 공급망 구조를 비교했습니다. 3 일루넥스는 무역 환경과 수요 가능성을 함께 살펴 기술개발과 사업 확대에 활용할 자료를 마련했습니다. 펼치기 <Copyright ⓒ 한국일보. All rights reserved. 무단 전재 및 재배포 금지>",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "일루넥스가 경도화학공업을 대상으로 방열 코팅 분야의 글로벌 공급망(GVC) 분석을 수행했습니다. 이번 분석은 자동차 및 전자 산업의 글로벌 생산 환경 변화에 따른 방열 소재의 수요와 공급망 확대 가능성을 검토하는 데 중점을 두었습니다.",
+      "impact": "자동차 전동화 및 전자 부품의 고도화로 인해 방열 소재의 중요성이 커지고 있습니다. 관련 소재의 공급망 분석은 향후 자동차 부품의 열 관리 솔루션 및 관련 소재 조달 전략 수립에 참고 자료로 활용될 수 있습니다.",
+      "importance": "보통",
+      "detail": {
+        "background": "일루넥스는 산업·기업·무역 데이터를 기반으로 기업의 기술개발과 사업 전략 수립을 지원하는 분석 서비스를 제공하고 있습니다.",
+        "key_points": [
+          "경도화학공업의 방열 코팅 기술 및 제품 경쟁력 분석",
+          "자동차·전자 산업의 글로벌 생산 및 조달 환경 조사",
+          "방열 소재의 잠재적 수요 및 공급망 확대 가능성 검토",
+          "기술개발 방향 및 신규 시장 기회 모색"
+        ],
+        "what_to_watch": "방열 코팅 소재의 자동차 산업 적용 확대 및 관련 공급망의 국산화 또는 다변화 추이.",
+        "fact_check": "경도화학공업은 1977년 설립된 도료 제조기업으로 우레탄, 에폭시, UV 경화형 도료 등을 생산함."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "bb4978010502e268",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "a5f02dd26668d320"
     }
   ]
 }

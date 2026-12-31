@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T06:48:47.930439+09:00",
+  "updated_at": "2026-12-31T11:48:55.112148+09:00",
   "source_url": "https://news.naver.com/main/ranking/popularDay.naver",
   "articles": [
     {
@@ -106,6 +106,36 @@
       "published": "2026-12-30T16:10:11+09:00",
       "date_status": "date_verified",
       "image_url": "https://imgnews.pstatic.net/image/011/2026/12/30/0004698066_001_20261230233129125.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "c182bbb0c069d4",
+      "title": "이재명 대통령 20대 지지율 13.4%…'탄핵 정국'에 2030 등 돌렸다",
+      "url": "https://n.news.naver.com/article/437/0000528192",
+      "source": "JTBC",
+      "collected_at": "2026-12-31T11:48:55.112148+09:00",
+      "summary": "리얼미터 조사 결과 이재명 대통령의 20대 지지율이 13.4%를 기록하며 탄핵 정국 속에서 청년층의 이탈이 가속화되고 있습니다.",
+      "category": "정치",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-31T10:01:20+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/437/2026/12/31/0000528192_001_20261231104311037.png?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "b96cbd61e33410",
+      "title": "[속보] '스포츠·공연 복합형 돔구장' 후보지 부산·인천 선정",
+      "url": "https://n.news.naver.com/article/052/0002454288",
+      "source": "YTN",
+      "collected_at": "2026-12-31T11:48:55.112148+09:00",
+      "summary": "문화체육관광부가 추진하는 스포츠·공연 복합형 돔구장 건립 후보지로 부산과 인천이 최종 선정되었습니다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2026-12-31T10:03:23+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/052/2026/12/31/202612311003235366_t_20261231100629953.jpg?type=w800",
       "importance": "보통"
     }
   ],

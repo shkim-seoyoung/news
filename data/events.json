@@ -7463,6 +7463,35 @@
         }
       ]
     },
+    "event-v13:삼성sdi:미국:배터리합작법인:지분인수및경영권확보:": {
+      "id": "45f06a9bcd8f85fd",
+      "title": "Samsung SDI Takes Full Control of U.S. Stellantis Venture - Seoul Economic Daily",
+      "summary": "삼성SDI가 스텔란티스와의 배터리 합작법인인 스타플러스에너지(SPE)의 지분 49%를 약 1조 821억 원에 인수하며 지분 100%를 확보했습니다. 북미 전기차 시장 둔화에 대응해 합작 관계를 종료하고, 해당 생산 거점을 ESS(에너지저장장치) 배터리 생산 기지로 전환하여 운영할 계획입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFhHMzZRWUlBTXlHV2FXM0xHTV9ramptYnZkY0dLTWI3U1FmTFZwdzlVcjdCclA5cUN1bHBnakEzZ2dNcWlCTURyejR0TmJVcUhucktBQl9kRnVMY3pqV2RLYktVTlZUMVdNYmZTZFA5QUF6NE54MlZtT3dSd3lIVngwM1UyWnVMYUlZU2JELVZLbDU3aVVJemNOel8tR1pGNVE?oc=5",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFhHMzZRWUlBTXlHV2FXM0xHTV9ramptYnZkY0dLTWI3U1FmTFZwdzlVcjdCclA5cUN1bHBnakEzZ2dNcWlCTURyejR0TmJVcUhucktBQl9kRnVMY3pqV2RLYktVTlZUMVdNYmZTZFA5QUF6NE54MlZtT3dSd3lIVngwM1UyWnVMYUlZU2JELVZLbDU3aVVJemNOel8tR1pGNVE?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-31",
+          "fields": {
+            "actor": "삼성SDI",
+            "buyer": "스텔란티스",
+            "place": "미국",
+            "subject": "배터리 합작법인",
+            "action": "지분 인수 및 경영권 확보",
+            "period": "",
+            "event_date": "2026-12-30",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFhHMzZRWUlBTXlHV2FXM0xHTV9ramptYnZkY0dLTWI3U1FmTFZwdzlVcjdCclA5cUN1bHBnakEzZ2dNcWlCTURyejR0TmJVcUhucktBQl9kRnVMY3pqV2RLYktVTlZUMVdNYmZTZFA5QUF6NE54MlZtT3dSd3lIVngwM1UyWnVMYUlZU2JELVZLbDU3aVVJemNOel8tR1pGNVE?oc=5"
+        }
+      ]
+    },
     "event-v13:현대차그룹:한국:미래차제조허브:전략강화:": {
       "id": "471064976274f297",
       "title": "현대차그룹, 해외 증설 속 한국 미래차 제조 허브 전략 가속 - Dosya Haber",
@@ -7489,6 +7518,93 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KbkZoRndTUlRvRHlxM3pMakU3WllYOHVFVlJzb18zMXZtVDRWbTVFX09WLXlQXy1Ta3ZJVkxwSVJrWFlzY2g3RDFZbmRFUkhUMlFaY3BVUVlwanFvZzAxNmkzb2w?oc=5"
+        }
+      ]
+    },
+    "event-v13:엘앤에프:인도:전구체생산시설:지분인수:": {
+      "id": "ad1e1439f0dec179",
+      "title": "L&F to Acquire 40% Stake in Indonesian Precursor Producer for $59.8 Million, Strengthening U.S. Supply Chain - 알파경제",
+      "summary": "엘앤에프(L&F)가 인도네시아 전구체 생산 기업의 지분 40%를 약 5,980만 달러에 인수합니다. 이번 투자는 미국 공급망 강화 및 배터리 소재 수직 계열화를 위한 전략적 행보로 풀이됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSSVEtLVJZOC0ydnd1Ql9BOGZLbXAzbzFBSkpiZ2RLNzROMGQwY29EVlY2czZ6ZHRoRXN4TXpwM3kybHNGb0tnSzkwZHpIVTQzZE5KQmxUcTdRNGJfaXk0TGFobE1QeUVObmprV3Fn?oc=5",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSSVEtLVJZOC0ydnd1Ql9BOGZLbXAzbzFBSkpiZ2RLNzROMGQwY29EVlY2czZ6ZHRoRXN4TXpwM3kybHNGb0tnSzkwZHpIVTQzZE5KQmxUcTdRNGJfaXk0TGFobE1QeUVObmprV3Fn?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-31",
+          "fields": {
+            "actor": "엘앤에프",
+            "buyer": "",
+            "place": "인도",
+            "subject": "전구체 생산시설",
+            "action": "지분 인수",
+            "period": "",
+            "event_date": "",
+            "figures": "59.8 million USD"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSSVEtLVJZOC0ydnd1Ql9BOGZLbXAzbzFBSkpiZ2RLNzROMGQwY29EVlY2czZ6ZHRoRXN4TXpwM3kybHNGb0tnSzkwZHpIVTQzZE5KQmxUcTdRNGJfaXk0TGFobE1QeUVObmprV3Fn?oc=5"
+        }
+      ]
+    },
+    "event-v13:기아::pbv및로봇아틀라스:배송시장공략:2027": {
+      "id": "e522f21c82429f0b",
+      "title": "기아, 로봇 아틀라스·PBV 묶어 2880억달러 배송시장 공략 [CES 2027] - 데일리안",
+      "summary": "기아가 CES 2027에서 로봇 '아틀라스'와 목적 기반 모빌리티(PBV)를 결합한 물류 솔루션을 선보이며 2,880억 달러 규모의 배송 시장 공략을 본격화합니다.",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONThWa3dna3ROZlVqUGtNelE2TWc0elBkQ0hEem92dFJvTzNCZ2h2SnQwWkNrVlktcmRreTlJSEF1YlFlU1ZzcGtIS0dRYWNPMFdCVF9wTjY2eVo0S0plRnAwZmRyR3JoS2ktV2NmOUE5NDhkTVZJWl82b2NHUkl2T2ROcEYxZGVMSWQwd0hFVVNMLVZsYTMzU1VnTmQ5YXZhUTJCNHk5VWpwWUM0ZEdUanVRWmdnSmFjdmVDaUdZUEw5YmdHbXFqdDN0RkpsUTFrcU9kZXRoQ1VBanI5aDAtai1Taw?oc=5",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONThWa3dna3ROZlVqUGtNelE2TWc0elBkQ0hEem92dFJvTzNCZ2h2SnQwWkNrVlktcmRreTlJSEF1YlFlU1ZzcGtIS0dRYWNPMFdCVF9wTjY2eVo0S0plRnAwZmRyR3JoS2ktV2NmOUE5NDhkTVZJWl82b2NHUkl2T2ROcEYxZGVMSWQwd0hFVVNMLVZsYTMzU1VnTmQ5YXZhUTJCNHk5VWpwWUM0ZEdUanVRWmdnSmFjdmVDaUdZUEw5YmdHbXFqdDN0RkpsUTFrcU9kZXRoQ1VBanI5aDAtai1Taw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-31",
+          "fields": {
+            "actor": "기아",
+            "buyer": "",
+            "place": "",
+            "subject": "PBV 및 로봇 아틀라스",
+            "action": "배송 시장 공략",
+            "period": "2027",
+            "event_date": "2026-12-30",
+            "figures": "2880억달러"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONThWa3dna3ROZlVqUGtNelE2TWc0elBkQ0hEem92dFJvTzNCZ2h2SnQwWkNrVlktcmRreTlJSEF1YlFlU1ZzcGtIS0dRYWNPMFdCVF9wTjY2eVo0S0plRnAwZmRyR3JoS2ktV2NmOUE5NDhkTVZJWl82b2NHUkl2T2ROcEYxZGVMSWQwd0hFVVNMLVZsYTMzU1VnTmQ5YXZhUTJCNHk5VWpwWUM0ZEdUanVRWmdnSmFjdmVDaUdZUEw5YmdHbXFqdDN0RkpsUTFrcU9kZXRoQ1VBanI5aDAtai1Taw?oc=5"
+        }
+      ]
+    },
+    "event-v13:테슬라:한국:모델y:판매:": {
+      "id": "70974ace4ba37108",
+      "title": "쏘렌토 제친 중국산 테슬라 모델Y…수입차 첫 10만대 돌파 초읽기 - 마이데일리",
+      "summary": "중국에서 생산된 테슬라 모델Y가 국내 수입차 시장에서 쏘렌토의 판매량을 제치고 수입차 최초로 누적 10만 대 돌파를 앞두고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTGVMX0ZFRERmUEg5Rzh2Y1Z1VkI1ak54VjB2VjJJbzJuVDRxc3JNRmctb1dGLU8zcnItSmY4RFJTZG90M2tHaWRyN3p1QkFXM1RPOF9iNEpoam14WDI1Qw?oc=5",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTGVMX0ZFRERmUEg5Rzh2Y1Z1VkI1ak54VjB2VjJJbzJuVDRxc3JNRmctb1dGLU8zcnItSmY4RFJTZG90M2tHaWRyN3p1QkFXM1RPOF9iNEpoam14WDI1Qw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-31",
+          "fields": {
+            "actor": "테슬라",
+            "buyer": "",
+            "place": "한국",
+            "subject": "모델Y",
+            "action": "판매",
+            "period": "",
+            "event_date": "",
+            "figures": "10만대"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTGVMX0ZFRERmUEg5Rzh2Y1Z1VkI1ak54VjB2VjJJbzJuVDRxc3JNRmctb1dGLU8zcnItSmY4RFJTZG90M2tHaWRyN3p1QkFXM1RPOF9iNEpoam14WDI1Qw?oc=5"
         }
       ]
     },
@@ -7521,6 +7637,64 @@
         }
       ]
     },
+    "event-v13:중국정부:중국:배터리세제:정책변경:2027": {
+      "id": "9876973b56ec0651",
+      "title": "Chip Curbs, China Battery Tax Shift Loom Over Market's New Year - Seoul Economic Daily",
+      "summary": "미국의 대중국 반도체 수출 통제 법안과 중국의 배터리 수출 부가세 환급 폐지가 내년 초 시장의 주요 변수로 작용할 전망입니다. 한국 배터리 기업들은 중국의 수출 가격 인상 시 가격 경쟁력 확보가 기대되나, 반도체 업계는 장비 반입 제한에 따른 공정 고도화 차질 우려가 공존합니다.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS21rQXpqNThlYzNZOUE1ZVNXcTNxSTRCNDNfS1BqeGlidDlZbkQtdElfLXViRmNNdklhLTh1MV9xSEViYmUtLXc4d1RoRVc0MnM1UFJUcGpOOHNueU9iSXYwcDdtV1RydWVkX2JWMVM0cnNvRmFaS2NQZ2xnZWZJYjRDVFAwYmhhaXluMDFwVElJY090c2MwdENGSTEwZw?oc=5",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOS21rQXpqNThlYzNZOUE1ZVNXcTNxSTRCNDNfS1BqeGlidDlZbkQtdElfLXViRmNNdklhLTh1MV9xSEViYmUtLXc4d1RoRVc0MnM1UFJUcGpOOHNueU9iSXYwcDdtV1RydWVkX2JWMVM0cnNvRmFaS2NQZ2xnZWZJYjRDVFAwYmhhaXluMDFwVElJY090c2MwdENGSTEwZw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-31",
+          "fields": {
+            "actor": "중국 정부",
+            "buyer": "",
+            "place": "중국",
+            "subject": "배터리 세제",
+            "action": "정책 변경",
+            "period": "2027",
+            "event_date": "2026-12-31",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS21rQXpqNThlYzNZOUE1ZVNXcTNxSTRCNDNfS1BqeGlidDlZbkQtdElfLXViRmNNdklhLTh1MV9xSEViYmUtLXc4d1RoRVc0MnM1UFJUcGpOOHNueU9iSXYwcDdtV1RydWVkX2JWMVM0cnNvRmFaS2NQZ2xnZWZJYjRDVFAwYmhhaXluMDFwVElJY090c2MwdENGSTEwZw?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차기아:미국:전기차:시장대응:": {
+      "id": "4b6a7288c1a18864",
+      "title": "美 전기차 시장 반등 시동…현대차·기아, 재도약 기회 잡을까 - 이데일리",
+      "summary": "미국 전기차 시장이 2027년 반등할 것으로 전망됨에 따라 현대차·기아는 현지 생산 확대와 하이브리드·EREV 등 라인업 다변화 전략을 강화하고 있습니다. 보조금 폐지 이후 가격 경쟁력 확보와 유연한 생산 체계 구축이 실적 개선의 핵심 과제로 떠오르고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWUJEbUhicWFxMEg2eFUwVGlObFJIQnRSRVhIWjktVFdCX1hrb1RLNjB5Mjh0b1NaMDdWZG9lNTRsZUozQmZFeFh4NVFvTU02OFlnODZid1dxUGZYbDZXb01kY25wcEFKTkhMOE5xUGdZQU9JWnY4NjE0eWNaSDEzaw?oc=5",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWUJEbUhicWFxMEg2eFUwVGlObFJIQnRSRVhIWjktVFdCX1hrb1RLNjB5Mjh0b1NaMDdWZG9lNTRsZUozQmZFeFh4NVFvTU02OFlnODZid1dxUGZYbDZXb01kY25wcEFKTkhMOE5xUGdZQU9JWnY4NjE0eWNaSDEzaw?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-31",
+          "fields": {
+            "actor": "현대차·기아",
+            "buyer": "",
+            "place": "미국",
+            "subject": "전기차",
+            "action": "시장 대응",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWUJEbUhicWFxMEg2eFUwVGlObFJIQnRSRVhIWjktVFdCX1hrb1RLNjB5Mjh0b1NaMDdWZG9lNTRsZUozQmZFeFh4NVFvTU02OFlnODZid1dxUGZYbDZXb01kY25wcEFKTkhMOE5xUGdZQU9JWnY4NjE0eWNaSDEzaw?oc=5"
+        }
+      ]
+    },
     "event-v13:폭스바겐:유럽:id업:출시:2027": {
       "id": "02e526e1e93f9bab",
       "title": "폭스바겐 2만유로대 소형 전기차 이름은 'ID. 업'...2027년 유럽 출시 - 생생비즈플러스",
@@ -7547,6 +7721,35 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxUWlfc242SDN4dTd6NTNBajM2UjBmLW8xU21GQzVLbDlrUEI2VDZYN0p0UTR0WTJMVE9YVF9Obk85ZVljWDJkbF9sS1N3U3ZqZnJnY2h2TTczRlF1dmFGRDVaT0RadFh5YTNMWA?oc=5"
+        }
+      ]
+    },
+    "event-v13:일루넥스::방열코팅:공급망분석:": {
+      "id": "a5f02dd26668d320",
+      "title": "일루넥스, 방열 코팅 분야 글로벌 공급망 분석 - 한국일보",
+      "summary": "일루넥스가 경도화학공업을 대상으로 방열 코팅 분야의 글로벌 공급망(GVC) 분석을 수행했습니다. 이번 분석은 자동차 및 전자 산업의 글로벌 생산 환경 변화에 따른 방열 소재의 수요와 공급망 확대 가능성을 검토하는 데 중점을 두었습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZMFlYMm5XSFgwY0NIWjNYX3BBbkNxdTM0M2lEV291YnNPd0d5REgzTTIwMVk4dlNPbFV0TnNvdURjejVhOXJ6X0xxOWIweDN1Ums0U3NhMk1KVTZIZDFFdHpOSWpWRDhOWGNwdS1n0gFzQVVfeXFMTzdvT29rd2tCQUZGRUJPSVhJdmFuZnhmLTEzUFplbHlobG5nYlVyd2FnMGNLODFwazJUWmxYZ3RKc1hCU0h5aVFuYXBjUmF5UDVQWWRXSkxjLUgyalRGM2dNcTl0akwxSERwQ21iZW51RHpOQQ?oc=5",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZMFlYMm5XSFgwY0NIWjNYX3BBbkNxdTM0M2lEV291YnNPd0d5REgzTTIwMVk4dlNPbFV0TnNvdURjejVhOXJ6X0xxOWIweDN1Ums0U3NhMk1KVTZIZDFFdHpOSWpWRDhOWGNwdS1n0gFzQVVfeXFMTzdvT29rd2tCQUZGRUJPSVhJdmFuZnhmLTEzUFplbHlobG5nYlVyd2FnMGNLODFwazJUWmxYZ3RKc1hCU0h5aVFuYXBjUmF5UDVQWWRXSkxjLUgyalRGM2dNcTl0akwxSERwQ21iZW51RHpOQQ?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2026-12-31",
+          "fields": {
+            "actor": "일루넥스",
+            "buyer": "",
+            "place": "",
+            "subject": "방열 코팅",
+            "action": "공급망 분석",
+            "period": "",
+            "event_date": "",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZMFlYMm5XSFgwY0NIWjNYX3BBbkNxdTM0M2lEV291YnNPd0d5REgzTTIwMVk4dlNPbFV0TnNvdURjejVhOXJ6X0xxOWIweDN1Ums0U3NhMk1KVTZIZDFFdHpOSWpWRDhOWGNwdS1n0gFzQVVfeXFMTzdvT29rd2tCQUZGRUJPSVhJdmFuZnhmLTEzUFplbHlobG5nYlVyd2FnMGNLODFwazJUWmxYZ3RKc1hCU0h5aVFuYXBjUmF5UDVQWWRXSkxjLUgyalRGM2dNcTl0akwxSERwQ21iZW51RHpOQQ?oc=5"
         }
       ]
     }
