@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T06:49:01.132393+09:00",
+  "updated_at": "2027-01-01T11:48:27.714877+09:00",
   "source_url": "https://news.naver.com/main/ranking/popularDay.naver",
   "articles": [
     {
@@ -75,7 +75,67 @@
       "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
       "published": "2026-12-31T20:33:02+09:00",
       "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/032/2026/12/31/0003492569_001_20261231204613293.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "f0382ed0502e8b",
+      "title": "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
+      "url": "https://n.news.naver.com/article/001/0016531219",
+      "source": "연합뉴스",
+      "collected_at": "2027-01-01T11:48:27.714877+09:00",
+      "summary": "2026년 한국의 연간 수출액이 역대 최대치인 1조 1,931억 달러를 기록하며 세계 4위 수준에 이를 것으로 전망됩니다.",
+      "category": "경제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2027-01-01T09:30:35+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/001/2027/01/01/PYH2026121515520005100_P4_20270101093111041.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "4b1b27d631fc6e",
+      "title": "[속보] 李 대통령 “2027년은 민생 역전의 시간…국민 삶의 대도약 이룰 것”",
+      "url": "https://n.news.naver.com/article/087/0001241929",
+      "source": "강원일보",
+      "collected_at": "2027-01-01T11:48:27.714877+09:00",
+      "summary": "이 대통령은 신년사를 통해 2027년을 민생 역전의 시간으로 삼고 국민 삶의 대도약을 이루겠다는 의지를 밝혔습니다.",
+      "category": "정치",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2027-01-01T06:26:09+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/087/2027/01/01/0001241929_001_20270101074306051.jpg?type=w800",
+      "importance": "보통"
+    },
+    {
+      "id": "ffbb94b8e15a58",
+      "title": "트럼프, 캐나다 자동차 관세 35%로 인상···“한국·일본 등도 막대한 흑자국” 거론",
+      "url": "https://n.news.naver.com/article/032/0003492613",
+      "source": "경향신문",
+      "collected_at": "2027-01-01T11:48:27.714877+09:00",
+      "summary": "트럼프 당선인이 캐나다산 자동차 관세를 35%로 인상하겠다고 밝히며 한국과 일본 등도 막대한 대미 흑자국으로 거론했습니다.",
+      "category": "국제",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2027-01-01T08:52:00+09:00",
+      "date_status": "date_verified",
       "image_url": "",
+      "importance": "보통"
+    },
+    {
+      "id": "f77dfef2188780",
+      "title": "익산 원룸서 20대 인도 여성 피살… 우간다 국적 용의자도 숨져",
+      "url": "https://n.news.naver.com/article/023/0004018722",
+      "source": "조선일보",
+      "collected_at": "2027-01-01T11:48:27.714877+09:00",
+      "summary": "익산의 한 원룸에서 20대 인도 여성이 둔기에 맞아 사망하고 용의자인 우간다 국적 남성도 숨진 채 발견되었습니다.",
+      "category": "사회",
+      "ranking_source": "네이버 언론사별 많이 본 뉴스",
+      "summary_basis": "제목 기반 AI 요약 · 본문 미검증",
+      "published": "2027-01-01T09:05:07+09:00",
+      "date_status": "date_verified",
+      "image_url": "https://imgnews.pstatic.net/image/023/2027/01/01/0004018722_001_20270101103108734.jpg?type=w800",
       "importance": "보통"
     }
   ],

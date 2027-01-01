@@ -7848,6 +7848,35 @@
         }
       ]
     },
+    "event-v13:미국정부:미국:중국차차단법안:법제화:": {
+      "id": "9123b215e8d1c1e9",
+      "title": "[뉴스+]美, 중국차 15년 차단 법제화…현대차·기아, '북미 방어막' 속 공급망·원가 시험대 - 비즈니스플러스",
+      "summary": "미국이 '커넥티드 차량 안보 법안(CVSA)'을 통해 중국계 자본 지분율 25% 초과 제조사의 미국 내 수입·판매·생산을 2042년까지 금지했습니다. 현대차·기아는 북미 시장에서 중국차와의 직접 경쟁 부담을 덜게 되었으나, 중국산 부품 배제를 위한 공급망 검증과 정제 구리 관세 부과에 따른 원가 상승 압박이라는 새로운 과제에 직면했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85d2ZBckY5ZXBaZmFxN1UwcDlwTE1ocDRjQktEWjFBUF9xWkZqcU5QVDRma21OSlp1ZE5KUTA0ekN2cFBhMmdTS0RRN1k5SFNZWThTSUFLMVcxVkdUaGJXQXhWaUFtcXhhWHNVV0tn?oc=5",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE85d2ZBckY5ZXBaZmFxN1UwcDlwTE1ocDRjQktEWjFBUF9xWkZqcU5QVDRma21OSlp1ZE5KUTA0ekN2cFBhMmdTS0RRN1k5SFNZWThTSUFLMVcxVkdUaGJXQXhWaUFtcXhhWHNVV0tn?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2027-01-01",
+          "fields": {
+            "actor": "미국 정부",
+            "buyer": "",
+            "place": "미국",
+            "subject": "중국차 차단 법안",
+            "action": "법제화",
+            "period": "",
+            "event_date": "2027-01-01",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85d2ZBckY5ZXBaZmFxN1UwcDlwTE1ocDRjQktEWjFBUF9xWkZqcU5QVDRma21OSlp1ZE5KUTA0ekN2cFBhMmdTS0RRN1k5SFNZWThTSUFLMVcxVkdUaGJXQXhWaUFtcXhhWHNVV0tn?oc=5"
+        }
+      ]
+    },
     "event-v13:정부:한국:전기차하이브리드차세제혜택:축소및종료:2027": {
       "id": "39030de772765cd5",
       "title": "전기차 세제 혜택 올해 ⅓ 줄어든다…하이브리드차는 종료 - 연합뉴스",
@@ -7874,6 +7903,35 @@
           },
           "change": "",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVanU0VDU0RjFIZUtqSXRYQVB1aHdUZWpMMVFud3lSdzBRdnA0dXBoQURHVG4wN3dyUklIenZrUEdaMnN0aUtSVHhLdjlaUnNtb1JIQmYwMk1rRGPSAWBBVV95cUxORmFRTERoaXFxejM4Vkphb0FGdjdFU1lOWk1yTUhpbEoyV3N4LUxZZW4wQ2s5cDd3aDdXa1BucVlKUlc1d1F1djFMSXpGUVRQWlRzeFRIY3Y4bHRzLXZ4cnc?oc=5"
+        }
+      ]
+    },
+    "event-v13:sk온:대한민국:서산3공장:증설연기및ess전환:": {
+      "id": "ca86b90bbd999268",
+      "title": "SK온, 서산 3공장 증설 또 연기…전기차 대신 ESS로 선회 - 메디컬투데이",
+      "summary": "SK온이 서산 3공장 증설 계획을 재차 연기하고, 당초 전기차용 배터리 생산을 목표로 했던 해당 시설을 ESS(에너지저장장치)용 배터리 생산 라인으로 전환하기로 결정했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DQ2U1cFJCczFaV2p6eFVIMDFyODFEYVAxX3hYX1IwbTdrWHgwYk9kTms4VlNnY19iWDFGWHZ1MWYtR1ZVSXRwaFN5aldFSnhfbU82TUZOVFliN2dUMll1VU03THFPYV9jeUlsSA?oc=5",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DQ2U1cFJCczFaV2p6eFVIMDFyODFEYVAxX3hYX1IwbTdrWHgwYk9kTms4VlNnY19iWDFGWHZ1MWYtR1ZVSXRwaFN5aldFSnhfbU82TUZOVFliN2dUMll1VU03THFPYV9jeUlsSA?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2027-01-01",
+          "fields": {
+            "actor": "SK온",
+            "buyer": "",
+            "place": "대한민국",
+            "subject": "서산 3공장",
+            "action": "증설 연기 및 ESS 전환",
+            "period": "",
+            "event_date": "2026-12-31",
+            "figures": ""
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DQ2U1cFJCczFaV2p6eFVIMDFyODFEYVAxX3hYX1IwbTdrWHgwYk9kTms4VlNnY19iWDFGWHZ1MWYtR1ZVSXRwaFN5aldFSnhfbU82TUZOVFliN2dUMll1VU03THFPYV9jeUlsSA?oc=5"
         }
       ]
     },

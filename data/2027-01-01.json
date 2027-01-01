@@ -1,24 +1,24 @@
 {
   "date": "2027-01-01",
   "health": {
-    "rss": 174,
-    "candidates": 244,
-    "published": 7,
-    "added": 7,
-    "pending": 3,
+    "rss": 169,
+    "candidates": 228,
+    "published": 9,
+    "added": 2,
+    "pending": 4,
     "stages": {
-      "editorial_excluded": 200,
-      "accepted": 7,
-      "eligible": 13,
-      "date_verified": 2,
-      "date_unverified": 17,
-      "history_repeat": 4,
-      "assessment_missing": 1
+      "editorial_excluded": 186,
+      "date_verified": 5,
+      "eligible": 11,
+      "date_unverified": 20,
+      "history_repeat": 3,
+      "accepted": 2,
+      "repeat_locked": 1
     },
     "ai_blocked": false
   },
-  "updated_at": "2027-01-01T06:47:42.412174+09:00",
-  "article_count": 7,
+  "updated_at": "2027-01-01T11:47:29.201316+09:00",
+  "article_count": 9,
   "ai_enabled": true,
   "articles": [
     {
@@ -426,6 +426,81 @@
       "persistent_event_id": "3e2502b5eeb8a2fc"
     },
     {
+      "id": "029fdec3937c1d",
+      "title": "[뉴스+]美, 중국차 15년 차단 법제화…현대차·기아, '북미 방어막' 속 공급망·원가 시험대 - 비즈니스플러스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85d2ZBckY5ZXBaZmFxN1UwcDlwTE1ocDRjQktEWjFBUF9xWkZqcU5QVDRma21OSlp1ZE5KUTA0ekN2cFBhMmdTS0RRN1k5SFNZWThTSUFLMVcxVkdUaGJXQXhWaUFtcXhhWHNVV0tn?oc=5",
+      "source": "비즈니스플러스",
+      "published": "2027-01-01T08:11:15+09:00",
+      "rss_published": "2027-01-01T08:11:15+09:00",
+      "collected_at": "2027-01-01T11:47:29.201316+09:00",
+      "category": "CKD·물류",
+      "description": "[뉴스+]美, 중국차 15년 차단 법제화…현대차·기아, '북미 방어막' 속 공급망·원가 시험대 비즈니스플러스",
+      "priority_markets": [
+        "미국"
+      ],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 80,
+        "reason": "미국의 중국차 차단 법제화는 현대차·기아의 북미 공급망 재편 및 원가 경쟁력에 직접적인 영향을 미치는 핵심 통상 정책임.",
+        "category": "자동차",
+        "event": {
+          "actor": "미국 정부",
+          "buyer": "",
+          "place": "미국",
+          "subject": "중국차 차단 법안",
+          "action": "법제화",
+          "period": "",
+          "event_date": "2027-01-01",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "미국 정부",
+        "buyer": "",
+        "place": "미국",
+        "subject": "중국차 차단 법안",
+        "action": "법제화",
+        "period": "",
+        "event_date": "2027-01-01",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "section": "산업·업무",
+      "editorial_score_ai": 80,
+      "event_cluster": "batch0-n006",
+      "related_articles": [],
+      "original_url": "http://www.businessplus.kr/news/articleView.html?idxno=122436",
+      "source_link_status": "publisher",
+      "publisher_published": "2027-01-01T08:11:15+09:00",
+      "source_excerpt": "트럼프 대통령 '커넥티드 차량 안보법' 서명…\"2042년까지 수입·제조 봉쇄\" 정제 구리 15% 관세·제3시장 풍선효과는 현대차·기아 수익성에 '변수' 도널드 트럼프 미국 대통령. /사진=연합뉴스 미국이 최소 2042년까지 중국산 자동차의 자국 진입을 법률로 막고 수입 정제 구리에 고율 관세를 매기기로 하면서, 한국 자동차업계는 핵심 수익처인 북미 시장에서 중장기 경쟁 부담을 덜게 된 반면 공급망 재편과 원가 상승, 비미국 시장 경쟁 격화라는 과제를 동시에 안게 됐다. 도널드 트럼프 미국 대통령은 지난달 30일(현지시간) 미 의회가 상원 만장일치와 하원 찬성 405표·반대 7표로 가결한 '커넥티드 차량 안보 법안'(CVSA)에 서명했다. 국가안보와 자국 제조업 일자리 수호를 앞세운 이 법은 중국계 자동차의 미국 내 수입·판매·생산을 전면 금지한다. 규제 대상은 중국 자본 지분율 25% 초과 제조사이며, 2030년부터 기준이 20% 초과로 강화된다. 2032년까지 중국산 대형 상용차와 버스로 범위가 확대되고, 미 상무부 판단에 따라 제한 기한을 무기한 연장할 수 있다. 마오닝 중국 외교부 대변인은 31일 정례브리핑에서 시장 원칙을 훼손하고 통상 현안을 정치화한 조치라고 반발하며 자국 기업의 정당한 권익을 지키겠다고 밝혔다. 업계는 이번 법제화가 국내 완성차 업체에 단기 판매 급증보다는 중장기 입지 강화로 이어질 가능성이 높다고 분석한다. 이미 미국 시장에는 100%를 웃도는 관세와 전임 행정부 규제가 적용돼 중국 브랜드 점유율이 미미한 상태였기 때문이다. 그럼에도 행정 규정을 연방법으로 격상하면서 중국 업체가 미국 현지 공장 건설이나 제3국 우회 생산으로 관세를 피해 진입할 통로까지 차단됐다는 점이 핵심 변화로 꼽힌다. 미국 현지 완성차 업체들이 수익성 부담으로 전기차 차종을 줄이는 가운데, 현대차와 기아는 북미에서 저가 중국차와의 정면 승부 우려를 덜고 전동화와 하이브리드 전략을 추진할 여력을 확보했다. 조지아주 현대차그룹 메타플랜트 아메리카(HMGMA)와 앨라배마 공장 등의 현지 가동률을 높이며 싼타페·팰리세이드·스포티지 하이브리드와 보급형 전기차 EV3 등으로 제품군을 다변화하는 전략에도 우호적인 환경이 조성됐다는 평가다. 미국 현지에서 하이브리드와 전기차 생산 비중을 단계적으로 확대해 온 국내 완성차 입장에서는 2030년 이후까지 중장기 투자 회수 가시성을 높였다는 분석도 나온다. 긍정적 요인 이면에는 공급망과 원자재 비용 부담이 자리한다. CVSA는 완성차 국적뿐 아니라 제3국 생산 차량이라도 중국과 연계된 소프트웨어와 통신·자율주행 하드웨어를 탑재하면 규제한다. 소프트웨어 제한은 2027년형 모델부터 즉시 발효되고 커넥티드 하드웨어 규제는 2030년 1월 시행된다. 위반 시 건당 최소 150만달러 또는 거래액의 5배 중 큰 금액의 민사 제재금이 부과돼, 현대차·기아와 북미향 전장·통신 모듈을 공급하는 국내 부품사들은 중국계 부품과 코드 배제를 위한 공급망 전수 검증이 불가피하다. 트럼프 대통령이 같은 날 무역확장법 232조에 근거해 서명한 정제 구리 관세 포고문도 수익성 변수다. 미국은 2027년 1월 1일부터 수입 정제 구리에 15% 관세를 부과하고 2028년에는 세율을 30%로 올린다. 발표 직후 런던금속거래소(LME) 구리 선물은 8%가량, 미국 구리 선물은 14% 넘게 급등했다. 미국이 구리 수요의 절반가량을 수입에 의존하는 데다 2028년 추가 인상을 앞둔 선제 비축 수요까지 겹치면 글로벌 수급 불균형이 장기화할 수 있다는 관측이다. 구동 모터와 와이어링 하네스, 배터리 배선 등에 구리가 다량 투입되는 친환경차 특성상, 2025년 하반기 미국 전기차 구매 세액공제 종료와 자동차·부품 관세 부담이 겹친 상황에서 구리값 상승은 현지 생산 원가와 부품 조달 비용을 끌어올릴 우려가 크다. 미국 판로가 최소 한 세대 가까이 막힌 중국 제조사들이 유럽과 동남아시아, 중남미, 한국 등 비미국 시장으로 수출을 집중시키는 '풍선효과'도 주목된다. 이들 지역은 한국 완성차의 주요 해외 시장이자 안방인 만큼, 중국발 저가 공세가 거세지면 판촉비 증가와 점유율 방어 부담이 커질 수 있다. 업계에선 미국의 중국차 배제가 한국 자동차산업의 북미 시장 안정성에는 긍정적이나, 실적 기여도는 원가 방어와 비미국 시장 대응력에 달려 있다고 본다. 국내 업계로서는 북미 현지 생산과 비중국계 부품 조달 비중을 높이는 동시에, 보조금이 사라진 미국 시장에서 고수익 하이브리드와 가격 경쟁력을 갖춘 전기차의 균형을 맞추는 작업이 시급하다는 게 업계 중론이다. 업계 관계자는 \"북미에서 중국 브랜드라는 중장기 위협이 제거된 점은 의미가 크지만, 커넥티드 부품 검증과 구리 등 원자재 원가 상승, 유럽·신흥국에서의 경쟁 심화에 대비한 공급망·수익성 관리가 향후 성패를 가를 것\"이라고 말했다. 박성대 기자 / 경제를 읽는 맑은 창 - 비즈니스플러스 키워드 #트럼프 #중국 #차 #자동차 #현대자동차 #기아 #현대차 #현대자동차그룹 #현대차그룹 SNS 기사보내기 페이스북(으)로 기사보내기 트위터(으)로 기사보내기 카카오스토리(으)로 기사보내기 URL복사(으)로 기사보내기 이메일(으)로 기사보내기 다른 공유 찾기 기사스크랩하기 박성대 기자 asrada83@businessplus.kr 다른기사 보기 저작권자 © 비즈니스플러스 무단전재 및 재배포 금지 비밀번호 닫기 댓글 내용입력 0 / 400 댓글 내용입력 0 / 400 등록 회원 로그인 비회원 글쓰기 이름 비밀번호 자동등록방지 로그인 옵션 창닫기 [신년사]정재헌 SKT 사장, 통신 전반 AX 전환…AI 사업화 성과에 무게 \"서울 하늘을 가득 채운 불꽃\"…롯데월드타워 더 카운트다운 성료 LG유플러스, 고객 1170명 초청해 'Simply. U+' 1주년 행사 우리금융, 아이유와 새해 광고 '우리는 해' 공개…소상공인·소방관도 출연 LG전자 베스트샵 은평점, 내년 1월 '리뉴얼 오픈' 행사 진행 르노코리아, 1월 그랑 콜레오스·필랑트, 최저 1.99% 할부·최대 330만원 지원",
+      "content_status": "publisher_excerpt",
+      "date_status": "date_verified",
+      "summary_basis": "원문 발췌 기반",
+      "summary": "미국이 '커넥티드 차량 안보 법안(CVSA)'을 통해 중국계 자본 지분율 25% 초과 제조사의 미국 내 수입·판매·생산을 2042년까지 금지했습니다. 현대차·기아는 북미 시장에서 중국차와의 직접 경쟁 부담을 덜게 되었으나, 중국산 부품 배제를 위한 공급망 검증과 정제 구리 관세 부과에 따른 원가 상승 압박이라는 새로운 과제에 직면했습니다.",
+      "impact": "북미 시장 내 중국 브랜드의 중장기적 위협이 제거되어 현대차·기아의 현지 생산 전략에 긍정적이나, 전장 부품의 중국산 코드 배제 및 원자재(구리) 가격 상승에 따른 생산 원가 관리가 중요해짐. 비미국 시장으로의 중국차 수출 집중(풍선효과)에 따른 글로벌 점유율 방어 전략이 요구됨.",
+      "importance": "높음",
+      "detail": {
+        "background": "미국 정부의 국가안보 및 자국 제조업 보호 기조 강화에 따라 중국산 커넥티드 차량 및 관련 부품의 미국 시장 진입을 원천 봉쇄하는 법안이 마련됨.",
+        "key_points": [
+          "CVSA 법안: 중국 지분 25% 초과 제조사 미국 내 활동 금지(2030년부터 20%로 강화)",
+          "공급망 규제: 2027년형 모델부터 중국산 소프트웨어 탑재 차량 규제, 2030년부터 하드웨어 규제 시행",
+          "원가 변수: 2027년부터 수입 정제 구리에 15% 관세 부과(2028년 30%로 인상)",
+          "시장 영향: 북미 시장 내 중국차 배제로 인한 현대차·기아의 입지 강화 및 비미국 시장에서의 경쟁 심화"
+        ],
+        "what_to_watch": "현대차·기아의 북미향 부품 공급망 내 중국산 부품 전수 검증 결과 및 구리 관세에 따른 전기차 생산 원가 변동폭.",
+        "fact_check": "트럼프 대통령이 2026년 12월 30일(현지시간) CVSA 법안에 서명 완료함."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "b1e72ee82a8703fd",
+      "retry_pending": false,
+      "image_url": "",
+      "persistent_event_id": "9123b215e8d1c1e9"
+    },
+    {
       "id": "d4f5d0cd53679d",
       "title": "전기차 세제 혜택 올해 ⅓ 줄어든다…하이브리드차는 종료 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVanU0VDU0RjFIZUtqSXRYQVB1aHdUZWpMMVFud3lSdzBRdnA0dXBoQURHVG4wN3dyUklIenZrUEdaMnN0aUtSVHhLdjlaUnNtb1JIQmYwMk1rRGPSAWBBVV95cUxORmFRTERoaXFxejM4Vkphb0FGdjdFU1lOWk1yTUhpbEoyV3N4LUxZZW4wQ2s5cDd3aDdXa1BucVlKUlc1d1F1djFMSXpGUVRQWlRzeFRIY3Y4bHRzLXZ4cnc?oc=5",
@@ -497,6 +572,76 @@
       "retry_pending": false,
       "image_url": "",
       "persistent_event_id": "39030de772765cd5"
+    },
+    {
+      "id": "9958fe8d739759",
+      "title": "SK온, 서산 3공장 증설 또 연기…전기차 대신 ESS로 선회 - 메디컬투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DQ2U1cFJCczFaV2p6eFVIMDFyODFEYVAxX3hYX1IwbTdrWHgwYk9kTms4VlNnY19iWDFGWHZ1MWYtR1ZVSXRwaFN5aldFSnhfbU82TUZOVFliN2dUMll1VU03THFPYV9jeUlsSA?oc=5",
+      "source": "메디컬투데이",
+      "published": "2026-12-31T12:11:00+09:00",
+      "rss_published": "2026-12-31T12:11:58+09:00",
+      "collected_at": "2027-01-01T06:47:42.412174+09:00",
+      "category": "자동차",
+      "description": "SK온, 서산 3공장 증설 또 연기…전기차 대신 ESS로 선회 메디컬투데이",
+      "priority_markets": [],
+      "editorial_cache_v3": {
+        "section": "산업·업무",
+        "score": 70,
+        "reason": "배터리 생산 시설 증설 연기 및 사업 방향 전환은 공급망 및 생산 계획에 직접적인 영향을 미침.",
+        "category": "자동차",
+        "event": {
+          "actor": "SK온",
+          "buyer": "",
+          "place": "대한민국",
+          "subject": "서산 3공장",
+          "action": "증설 연기 및 ESS 전환",
+          "period": "",
+          "event_date": "2026-12-31",
+          "figures": ""
+        }
+      },
+      "event_data": {
+        "actor": "SK온",
+        "buyer": "",
+        "place": "대한민국",
+        "subject": "서산 3공장",
+        "action": "증설 연기 및 ESS 전환",
+        "period": "",
+        "event_date": "2026-12-31",
+        "figures": ""
+      },
+      "work_category": "자동차",
+      "retry_pending": false,
+      "section": "산업·업무",
+      "editorial_score_ai": 75,
+      "event_cluster": "batch0-n013",
+      "related_articles": [],
+      "original_url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634506",
+      "source_link_status": "publisher",
+      "publisher_published": "2026-12-31T12:11:00+09:00",
+      "content_status": "rss_only",
+      "date_status": "date_verified",
+      "summary_basis": "발행일 확인 · 제목과 RSS 기반",
+      "summary": "SK온이 서산 3공장 증설 계획을 재차 연기하고, 당초 전기차용 배터리 생산을 목표로 했던 해당 시설을 ESS(에너지저장장치)용 배터리 생산 라인으로 전환하기로 결정했습니다.",
+      "impact": "전기차 시장 수요 둔화에 따른 배터리 업계의 생산 전략 수정이 가속화되고 있으며, ESS 시장 공략을 통한 수익성 다변화 움직임이 나타나고 있음.",
+      "importance": "보통",
+      "detail": {
+        "background": "전기차 캐즘(일시적 수요 정체) 현상 지속으로 인해 배터리 제조사들이 공장 가동률 조정 및 투자 속도 조절에 나선 상황임.",
+        "key_points": [
+          "서산 3공장 증설 계획 재연기",
+          "전기차 배터리에서 ESS 배터리로 생산 라인 용도 변경"
+        ],
+        "what_to_watch": "SK온의 ESS 시장 점유율 확대 전략 및 향후 전기차 배터리 수요 회복 시점의 투자 재개 여부.",
+        "fact_check": "해당 내용은 2026년 12월 31일 보도된 메디컬투데이 기사를 기반으로 함."
+      },
+      "new_information": "",
+      "source_comparison": "",
+      "news_relation": "신규 뉴스",
+      "ai_summary": true,
+      "integrated_summary": true,
+      "integration_signature": "cddf497c28630d4c",
+      "image_url": "",
+      "persistent_event_id": "ca86b90bbd999268"
     },
     {
       "id": "c796bbae521c1b",
