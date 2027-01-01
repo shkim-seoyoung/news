@@ -7963,6 +7963,122 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WQjM2SzZmNVhMSTB2bW1HWlFSMFFHaDJ3czI4dWtFWVlNYmQ4MjA0LVNDRVctN21JU21xc3Vmajd3RnlBMW91MTJ3Sng3VE9zSFVpOXM0QzhVX1Q2YkZDUkdGekt5bnIzUXc?oc=5"
         }
       ]
+    },
+    "event-v13:현대자동차:미국:공장증설:관세혜택검토:": {
+      "id": "4edddf80bf43331f",
+      "title": "트럼프, 미국 공장 증설 기업에 자동차 관세 10% 혜택…현대차도 수혜 가능성 - VOA 한국어 홈페이지",
+      "summary": "도널드 트럼프 미국 대통령이 미국 내 자동차 생산시설을 신설하거나 증설하는 기업에 수입 관세를 10%로 낮춰주는 포고문에 서명했습니다. 현대차그룹은 조지아주 공장 증설 계획이 신규 투자로 인정될 경우 관세 혜택을 받을 가능성이 있으나, 기존 투자 계획의 인정 여부와 세부 적용 기준은 상무부의 심사를 거쳐야 합니다.",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02M01GSXdwVG5IMGV1NmFBczgwVDg1RlpIWEk3SzNlUVdJNXlENDNQQUIwU3Rwczh2TDFkTmVjT0JOWVBHOHhxOWQ5VXBUb2M00gFTQVVfeXFMUE1fM2lNYjlVbmJQQmRkR3dKbHpRbmZKLU5IQzRINFIteEVpemY1Q3FHaWl6OUdiSGhHZWxHWGNZWmRQY3dXUVlxZ0V1ajdyd3ZGbHM?oc=5",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02M01GSXdwVG5IMGV1NmFBczgwVDg1RlpIWEk3SzNlUVdJNXlENDNQQUIwU3Rwczh2TDFkTmVjT0JOWVBHOHhxOWQ5VXBUb2M00gFTQVVfeXFMUE1fM2lNYjlVbmJQQmRkR3dKbHpRbmZKLU5IQzRINFIteEVpemY1Q3FHaWl6OUdiSGhHZWxHWGNZWmRQY3dXUVlxZ0V1ajdyd3ZGbHM?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2027-01-02",
+          "fields": {
+            "actor": "현대자동차",
+            "buyer": "",
+            "place": "미국",
+            "subject": "공장 증설",
+            "action": "관세 혜택 검토",
+            "period": "",
+            "event_date": "2027-01-02",
+            "figures": "10%"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02M01GSXdwVG5IMGV1NmFBczgwVDg1RlpIWEk3SzNlUVdJNXlENDNQQUIwU3Rwczh2TDFkTmVjT0JOWVBHOHhxOWQ5VXBUb2M00gFTQVVfeXFMUE1fM2lNYjlVbmJQQmRkR3dKbHpRbmZKLU5IQzRINFIteEVpemY1Q3FHaWl6OUdiSGhHZWxHWGNZWmRQY3dXUVlxZ0V1ajdyd3ZGbHM?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대글로비스:중국:자동차운반선:운송:": {
+      "id": "536c599781ee0b74",
+      "title": "1만800대급 6개월 앞당겼다…현대글로비스, 中 테슬라 싣고 출격 - 한국신용신문",
+      "summary": "현대글로비스가 1만 800CEU급 초대형 자동차운반선 '글로비스 링크'호를 예정보다 6개월 앞당겨 인도받았습니다. 해당 선박은 현대차·기아의 수출 물량뿐만 아니라 중국 상하이에서 생산된 테슬라 차량의 유럽 운송에도 투입될 예정입니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92ZHBTamJkSlJWT2ZfYnh2a2E3TEhKVWtLZWdTU2hhU2FJMGtTVlJ2aFdlWFRGWjJtZHNxb2p4MVVQaEVkQV9scXEtR2lMV0xpM1RNLWtXMEE2Z21BU0FGZnE4TFlPUWhwUjg4?oc=5",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE92ZHBTamJkSlJWT2ZfYnh2a2E3TEhKVWtLZWdTU2hhU2FJMGtTVlJ2aFdlWFRGWjJtZHNxb2p4MVVQaEVkQV9scXEtR2lMV0xpM1RNLWtXMEE2Z21BU0FGZnE4TFlPUWhwUjg4?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2027-01-02",
+          "fields": {
+            "actor": "현대글로비스",
+            "buyer": "테슬라",
+            "place": "중국",
+            "subject": "자동차 운반선",
+            "action": "운송",
+            "period": "",
+            "event_date": "2026-12-31",
+            "figures": "10800대급"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92ZHBTamJkSlJWT2ZfYnh2a2E3TEhKVWtLZWdTU2hhU2FJMGtTVlJ2aFdlWFRGWjJtZHNxb2p4MVVQaEVkQV9scXEtR2lMV0xpM1RNLWtXMEE2Z21BU0FGZnE4TFlPUWhwUjg4?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대자동차:인도:연간생산량:80만대돌파:2026": {
+      "id": "69ce30f30fc58585",
+      "title": "현대차, 인도서 첫 80만대 돌파…한국·유럽 꺾고 글로벌 2위 - 한국신용신문",
+      "summary": "현대차 인도법인이 2026년 연간 판매량 82만 4407대를 기록하며 사상 처음으로 80만 대를 돌파했습니다. SUV 중심의 고급화 전략이 성공하며 인도는 현대차의 글로벌 2위 핵심 시장으로 자리 잡았습니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfd09pUWpjME5PX3lMckRxYkJjVC0taFNCdE4tbDZlTUJ4NXo3UGZ1NXQwOUM4ZHBsWVNrY3FpTzFEZ0doNUNEYjA4Y0JtMnZua2pGMzBJbHlNenBTSGdxTTJGM2IwaGhLQk9J?oc=5",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfd09pUWpjME5PX3lMckRxYkJjVC0taFNCdE4tbDZlTUJ4NXo3UGZ1NXQwOUM4ZHBsWVNrY3FpTzFEZ0doNUNEYjA4Y0JtMnZua2pGMzBJbHlNenBTSGdxTTJGM2IwaGhLQk9J?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2027-01-02",
+          "fields": {
+            "actor": "현대자동차",
+            "buyer": "",
+            "place": "인도",
+            "subject": "연간 생산량",
+            "action": "80만 대 돌파",
+            "period": "2026",
+            "event_date": "2027-01-01",
+            "figures": "800000"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfd09pUWpjME5PX3lMckRxYkJjVC0taFNCdE4tbDZlTUJ4NXo3UGZ1NXQwOUM4ZHBsWVNrY3FpTzFEZ0doNUNEYjA4Y0JtMnZua2pGMzBJbHlNenBTSGdxTTJGM2IwaGhLQk9J?oc=5"
+        }
+      ]
+    },
+    "event-v13:현대차기아:미국:신차등록:점유율확보:2026년3분기": {
+      "id": "8891faf6fcb10f86",
+      "title": "현대차·기아, 미국 3분기 신차 등록서 12.2%로 포드 제치고 첫 3위 등극 - 글로벌이코노믹",
+      "summary": "현대차·기아가 2026년 3분기 미국 신차 등록 대수 기준 점유율 12.2%를 기록하며 포드(12.1%)를 제치고 처음으로 3위에 올랐습니다. 연간 판매량 격차 또한 전년 대비 크게 좁혀지며 미국 시장 내 입지가 강화되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlg0dU1vMkFqZzY5bmtwOWFJRGd2d3lzZ3hSbDJBd05NWXJEUGdLY0ZrQkhpbXJLN2tYbms0LWxkc0xhcm9lMGIydy1UQlpqMnVMQm1oMTZXY01TekloWG15UjVDb1R4ZVBwSnc5SUx1ZFFDbG9EeldPMkJPM3dSbmRn?oc=5",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlg0dU1vMkFqZzY5bmtwOWFJRGd2d3lzZ3hSbDJBd05NWXJEUGdLY0ZrQkhpbXJLN2tYbms0LWxkc0xhcm9lMGIydy1UQlpqMnVMQm1oMTZXY01TekloWG15UjVDb1R4ZVBwSnc5SUx1ZFFDbG9EeldPMkJPM3dSbmRn?oc=5"
+      ],
+      "facts": [],
+      "developments": [
+        {
+          "day": "2027-01-02",
+          "fields": {
+            "actor": "현대차·기아",
+            "buyer": "",
+            "place": "미국",
+            "subject": "신차 등록",
+            "action": "점유율 확보",
+            "period": "2026년 3분기",
+            "event_date": "2027-01-01",
+            "figures": "12.2%"
+          },
+          "change": "",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlg0dU1vMkFqZzY5bmtwOWFJRGd2d3lzZ3hSbDJBd05NWXJEUGdLY0ZrQkhpbXJLN2tYbms0LWxkc0xhcm9lMGIydy1UQlpqMnVMQm1oMTZXY01TekloWG15UjVDb1R4ZVBwSnc5SUx1ZFFDbG9EeldPMkJPM3dSbmRn?oc=5"
+        }
+      ]
     }
   }
 }
